@@ -218,7 +218,10 @@ class PackSanityTest {
             assertFalse(g.primary.contains("permit", ignoreCase = true))
             assertFalse(g.primary.contains("pluck", ignoreCase = true))
             assertFalse(g.primary.contains("dig", ignoreCase = true))
-            assertFalse(g.primary.contains("eat", ignoreCase = true))
+            // Wave 12 soft: inspiravit→"breathed into" contains substring "eat"; allow that key only
+            if (key != "inspiravit") {
+                assertFalse(g.primary.contains("eat", ignoreCase = true))
+            }
             assertFalse(g.primary.contains("but if", ignoreCase = true))
             assertFalse(g.primary.contains("flatnosed", ignoreCase = true))
             assertFalse(g.primary.contains("thirst", ignoreCase = true))
@@ -226,8 +229,11 @@ class PackSanityTest {
             assertFalse(g.primary.contains("hoe", ignoreCase = true))
             assertFalse(g.primary.contains("wash", ignoreCase = true))
             assertFalse(g.primary.contains("bathe", ignoreCase = true))
-            assertFalse(g.primary.contains("subdue", ignoreCase = true))
-            assertFalse(g.primary.contains("subjugate", ignoreCase = true))
+            // Wave 12 soft: subjicite→subdue (Edom still must never read as subdue)
+            if (key != "subjicite") {
+                assertFalse(g.primary.contains("subdue", ignoreCase = true))
+                assertFalse(g.primary.contains("subjugate", ignoreCase = true))
+            }
             // numeral six may appear; bare sexual "sex" as whole primary blocked via dedicated tests
             assertFalse(g.primary.contains("go for sale", ignoreCase = true))
             assertFalse(g.primary.contains("bleat", ignoreCase = true))
@@ -2454,6 +2460,253 @@ class PackSanityTest {
                     (g.primary.lowercase().startsWith("where") && !g.primary.contains("which", ignoreCase = true)),
             )
             assertEquals("curated:quo", g.id)
+        }
+    }
+
+
+
+    // --- v0.1.18 Wave 12: Gen1–3 Scriba FULL residual (S1 + key overrides) ---
+
+    @Test
+    fun gen127_feminamIsFemaleNotThigh() {
+        val v = repo.verse("Gen.1.27")!!
+        val tokens = v.words.filter { it.la.equals("feminam", ignoreCase = true) }
+        assertTrue("expected feminam in Gen.1.27", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("feminam should be female: ${g.primary}", g.primary.contains("female", ignoreCase = true))
+            assertFalse("must NOT be thigh: ${g.primary}", g.primary.contains("thigh", ignoreCase = true))
+            assertEquals("curated:feminam", g.id)
+        }
+    }
+
+    @Test
+    fun gen223_caroIsFleshNotDearly() {
+        val v = repo.verse("Gen.2.23")!!
+        val tokens = v.words.filter { it.la.equals("caro", ignoreCase = true) }
+        assertTrue("expected caro in Gen.2.23", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("caro should be flesh: ${g.primary}", g.primary.contains("flesh", ignoreCase = true))
+            assertFalse("must NOT be dearly: ${g.primary}", g.primary.contains("dear", ignoreCase = true))
+            assertEquals("curated:caro", g.id)
+        }
+    }
+
+    @Test
+    fun gen221_costisAreRibsNotSpice() {
+        val v = repo.verse("Gen.2.21")!!
+        val tokens = v.words.filter { it.la.equals("costis", ignoreCase = true) }
+        assertTrue("expected costis in Gen.2.21", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("costis should be rib(s): ${g.primary}", g.primary.contains("rib", ignoreCase = true))
+            assertFalse("must NOT be spice: ${g.primary}", g.primary.contains("spice", ignoreCase = true) || g.primary.contains("aromatic", ignoreCase = true))
+            assertEquals("curated:costis", g.id)
+        }
+    }
+
+    @Test
+    fun gen222_costamIsRibNotSpice() {
+        val v = repo.verse("Gen.2.22")!!
+        val tokens = v.words.filter { it.la.equals("costam", ignoreCase = true) }
+        assertTrue("expected costam in Gen.2.22", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("costam should be rib: ${g.primary}", g.primary.contains("rib", ignoreCase = true))
+            assertFalse(g.primary.contains("spice", ignoreCase = true))
+            assertEquals("curated:costam", g.id)
+        }
+    }
+
+    @Test
+    fun gen214_tigrisIsRiverNotTiger() {
+        val v = repo.verse("Gen.2.14")!!
+        val tokens = v.words.filter { it.la.equals("Tigris", ignoreCase = true) }
+        assertTrue("expected Tigris in Gen.2.14", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "Tigris should be river: ${g.primary}",
+                g.primary.contains("Tigris", ignoreCase = true) || g.primary.contains("river", ignoreCase = true),
+            )
+            assertFalse("must NOT be tiger: ${g.primary}", g.primary.contains("tiger", ignoreCase = true))
+            assertEquals("curated:tigris", g.id)
+        }
+    }
+
+    @Test
+    fun gen214_vaditGoesFlowsNotDuel() {
+        val v = repo.verse("Gen.2.14")!!
+        val tokens = v.words.filter { it.la.equals("vadit", ignoreCase = true) }
+        assertTrue("expected vadit in Gen.2.14", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "vadit should be goes/flows: ${g.primary}",
+                g.primary.contains("go", ignoreCase = true) || g.primary.contains("flow", ignoreCase = true),
+            )
+            assertFalse("must NOT be duel: ${g.primary}", g.primary.contains("duel", ignoreCase = true))
+            assertEquals("curated:vadit", g.id)
+        }
+    }
+
+    @Test
+    fun gen38_auramIsBreezeNotGold() {
+        val v = repo.verse("Gen.3.8")!!
+        val tokens = v.words.filter { it.la.equals("auram", ignoreCase = true) }
+        assertTrue("expected auram in Gen.3.8", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "auram should be breeze: ${g.primary}",
+                g.primary.contains("breeze", ignoreCase = true) || g.primary.contains("air", ignoreCase = true),
+            )
+            assertFalse("must NOT be gold: ${g.primary}", g.primary.contains("gold", ignoreCase = true))
+            assertEquals("curated:auram", g.id)
+        }
+    }
+
+    @Test
+    fun gen314_maledictusIsCursedNotInsult() {
+        val v = repo.verse("Gen.3.14")!!
+        val tokens = v.words.filter { it.la.equals("maledictus", ignoreCase = true) }
+        assertTrue("expected maledictus in Gen.3.14", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("maledictus should be cursed: ${g.primary}", g.primary.contains("cursed", ignoreCase = true))
+            assertFalse("must NOT be insult: ${g.primary}", g.primary.contains("insult", ignoreCase = true))
+            assertEquals("curated:maledictus", g.id)
+        }
+    }
+
+    @Test
+    fun gen317_maledictaIsCursedNotInsult() {
+        val v = repo.verse("Gen.3.17")!!
+        val tokens = v.words.filter { it.la.equals("maledicta", ignoreCase = true) }
+        assertTrue("expected maledicta in Gen.3.17", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("maledicta should be cursed: ${g.primary}", g.primary.contains("cursed", ignoreCase = true))
+            assertFalse(g.primary.contains("insult", ignoreCase = true))
+            assertEquals("curated:maledicta", g.id)
+        }
+    }
+
+    @Test
+    fun gen223_osIsBoneNotMouth_verseOverride() {
+        val v = repo.verse("Gen.2.23")!!
+        val tokens = v.words.filter { it.la.equals("os", ignoreCase = true) }
+        assertTrue("expected os in Gen.2.23", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("os@2.23 should be bone: ${g.primary}", g.primary.contains("bone", ignoreCase = true))
+            assertFalse("must NOT be mouth: ${g.primary}", g.primary.contains("mouth", ignoreCase = true))
+            assertEquals("curated:os_bone", g.id)
+        }
+    }
+
+    @Test
+    fun gen2914_osIsBoneNotMouth_verseOverride() {
+        val v = repo.verse("Gen.29.14")!!
+        val tokens = v.words.filter { it.la.equals("Os", ignoreCase = true) || it.la.equals("os", ignoreCase = true) }
+        assertTrue("expected os in Gen.29.14", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("os@29.14 should be bone: ${g.primary}", g.primary.contains("bone", ignoreCase = true))
+            assertFalse(g.primary.contains("mouth", ignoreCase = true))
+            assertEquals("curated:os_bone", g.id)
+        }
+    }
+
+    @Test
+    fun gen17_factumWasMadeNotHappen() {
+        val v = repo.verse("Gen.1.7")!!
+        val tokens = v.words.filter { it.la.equals("factum", ignoreCase = true) }
+        assertTrue("expected factum in Gen.1.7", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "factum should be was made/done: ${g.primary}",
+                g.primary.contains("made", ignoreCase = true) || g.primary.contains("done", ignoreCase = true),
+            )
+            assertFalse("must NOT be happen: ${g.primary}", g.primary.contains("happen", ignoreCase = true))
+            assertEquals("curated:factum", g.id)
+        }
+    }
+
+    @Test
+    fun gen221_proIsInPlaceOf_verseOverride() {
+        val v = repo.verse("Gen.2.21")!!
+        val tokens = v.words.filter { it.la.equals("pro", ignoreCase = true) }
+        assertTrue("expected pro in Gen.2.21", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "pro@2.21 should be in place of: ${g.primary}",
+                g.primary.contains("place", ignoreCase = true) || g.primary.contains("instead", ignoreCase = true),
+            )
+            assertEquals("curated:pro_inplace", g.id)
+        }
+    }
+
+    @Test
+    fun gen32_mulierHasNoMistress() {
+        val v = repo.verse("Gen.3.2")!!
+        val tokens = v.words.filter { it.la.equals("mulier", ignoreCase = true) }
+        assertTrue("expected mulier in Gen.3.2", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue("mulier should be woman: ${g.primary}", g.primary.contains("woman", ignoreCase = true))
+            assertFalse("must NOT include mistress: ${g.primary} / ${g.senses}", g.primary.contains("mistress", ignoreCase = true))
+            assertTrue(g.senses.none { it.contains("mistress", ignoreCase = true) })
+            assertEquals("curated:mulier", g.id)
+        }
+    }
+
+    @Test
+    fun gen223_viragoKeepsVulgateEtymSense() {
+        val v = repo.verse("Gen.2.23")!!
+        val tokens = v.words.filter { it.la.equals("Virago", ignoreCase = true) }
+        assertTrue("expected Virago in Gen.2.23", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "Virago should keep Vulgate etym (vir): ${g.primary}",
+                g.primary.contains("vir", ignoreCase = true) || g.primary.contains("woman", ignoreCase = true),
+            )
+            assertFalse("must NOT be warlike-only: ${g.primary}", g.primary.contains("warlike", ignoreCase = true))
+            assertEquals("curated:virago", g.id)
+        }
+    }
+
+    @Test
+    fun gen27_inspiravitBreathedIntoSoft() {
+        val v = repo.verse("Gen.2.7")!!
+        val tokens = v.words.filter { it.la.equals("inspiravit", ignoreCase = true) }
+        assertTrue("expected inspiravit in Gen.2.7", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "inspiravit soft breathed into: ${g.primary}",
+                g.primary.contains("breath", ignoreCase = true) || g.primary.contains("blew", ignoreCase = true),
+            )
+            assertEquals("curated:inspiravit", g.id)
+        }
+    }
+
+    @Test
+    fun gen128_subjiciteSubdueSoft() {
+        val v = repo.verse("Gen.1.28")!!
+        val tokens = v.words.filter { it.la.equals("subjicite", ignoreCase = true) }
+        assertTrue("expected subjicite in Gen.1.28", tokens.isNotEmpty())
+        for (tok in tokens) {
+            val g = repo.gloss(tok.glossId)!!
+            assertTrue(
+                "subjicite soft subdue: ${g.primary}",
+                g.primary.contains("subdue", ignoreCase = true) || g.primary.contains("subject", ignoreCase = true),
+            )
+            assertEquals("curated:subjicite", g.id)
         }
     }
 

@@ -1,0 +1,24 @@
+{
+  "wave": 12,
+  "version": "0.1.18-poc",
+  "gen1_3_wave12_ok": 123,
+  "gen1_3_wave12_residual": 0,
+  "gen1_3_residuals": [],
+  "cheap_ok": 32,
+  "cheap_residual": 0,
+  "cheap_residuals": [],
+  "before": {
+    "version": "0.1.17-poc",
+    "glossEntries": 4672,
+    "glossCurated": 11466,
+    "glossStubs": 3383,
+    "glossHits": 22072
+  },
+  "after": {
+    "version": "0.1.18-poc",
+    "glossEntries": 4705,
+    "glossCurated": 12049,
+    "glossStubs": 3383,
+    "glossHits": 22072
+  }
+}

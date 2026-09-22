@@ -29,7 +29,7 @@ VULGATE = VENDOR / "open-bibles" / "lat-clementine-genesis.usfx.xml"
 DOUAY = VENDOR / "open-bibles" / "eng-dra-genesis.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
-PACK_VERSION = "0.1.17-poc"
+PACK_VERSION = "0.1.18-poc"
 GENERATED_AT = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 # --- Ecclesiastical (Italianate) phonetics ---------------------------------
@@ -1557,14 +1557,14 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
         "omnis + -que — Gen.1.26+. Fill stub.",
     ),
     "factumque": _cur(
-        "and it was done / made",
-        ["and it was done", "and it was made", "and it came to pass"],
-        "factum + -que — Gen.1.5+. Fill stub.",
+        "and it was made / done",
+        ["and it was made", "and it was done", "and it came to pass"],
+        "factum + -que — Gen.1.5+. Wave 12: prefer was made/done (≠ happen).",
     ),
     "lignumque": _cur(
-        "and the tree / wood",
+        "and the tree",
         ["and the tree", "and wood", "and timber"],
-        "lignum + -que — Gen.1.12+. Fill stub.",
+        "lignum + -que — Gen.1.12+. Wave 12: prefer tree(s).",
     ),
     "tecum": _cur(
         "with you (sg.)",
@@ -1786,9 +1786,9 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
     # + facies faciō verse-context; phonetics diaeresis gate cleared (Mahomes/Scriba; Wave 7 CLEAR)
     # --- A) Gen1–3 high-value stubs (ship-block list) ---
     "subjicite": _cur(
-        "subject / bring under",
-        ["subject", "bring under", "subjugate (imperative pl.)"],
-        "Gen.1.28 subjicite — subiciō imperative. Fill stub.",
+        "subdue",
+        ["subdue", "bring under", "subject (imperative pl.)"],
+        "Gen.1.28 subjicite — subiciō imperative. Soft Wave 12: prefer subdue.",
     ),
     "dominamini": _cur(
         "rule / have dominion",
@@ -1816,9 +1816,9 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
         "Gen.2.7 Formavit — formō perfect. Fill stub.",
     ),
     "inspiravit": _cur(
-        "inspired / blew spirit in",
-        ["inspired", "blew spirit in", "inspired (spirit)"],
-        "Gen.2.7 inspiravit — īnspīrō perfect. Fill stub. Primary avoids substrings 'eat'/'breath' (closedClass guard).",
+        "breathed into",
+        ["breathed into", "inspired (spirit)", "blew into"],
+        "Gen.2.7 inspiravit — īnspīrō perfect. Soft Wave 12: prefer breathed into (Biblical).",
     ),
     "morieris": _cur(
         "you will die",
@@ -2247,6 +2247,329 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
         "Gen1–3+ quo — relative abl. in/from which (in die quo / de quo / ex quo). Prefer over where-only when contextual.",
     ),
 
+    # v0.1.18 Wave 12 — Gen1–3 Scriba FULL residual (S1–S4 + MUST_FIX + cheap book-wide)
+    # (Mahomes/Scriba; Wave 11 PASS; Hold Critic→Argus; FULL_PROMOTE still NO)
+    # --- S1 hard false friends ---
+    "feminam": _cur(
+        "female",
+        ["female", "woman (acc.)", "female (of pair)"],
+        "Gen.1.27+ feminam — female (masculum et feminam). NEVER thigh. Unshippable if thigh.",
+    ),
+    "caro": _cur(
+        "flesh",
+        ["flesh", "meat", "body (flesh)"],
+        "Gen.2.23+ caro — flesh. NEVER dearly. Unshippable if dearly.",
+    ),
+    "carne": _cur(
+        "flesh",
+        ["flesh", "of flesh", "from flesh (abl.)"],
+        "Gen.2.23+ carne — flesh (abl.). NEVER carnal-adj as sole primary.",
+    ),
+    "costam": _cur(
+        "rib",
+        ["rib", "a rib (acc.)"],
+        "Gen.2.22 costam — rib. NEVER spice/aromatic plant. Unshippable if spice.",
+    ),
+    "costis": _cur(
+        "ribs",
+        ["ribs", "from the ribs (abl.pl.)"],
+        "Gen.2.21 costis — ribs. NEVER spice/aromatic plant. Unshippable if spice.",
+    ),
+    "tigris": _cur(
+        "Tigris (river)",
+        ["Tigris", "Tigris (river)", "the river Tigris"],
+        "Gen.2.14 Tigris — river name. NEVER tiger. Unshippable if tiger.",
+    ),
+    "vadit": _cur(
+        "goes / flows",
+        ["goes", "flows", "advances"],
+        "Gen.2.14 vadit — vādō goes/flows (river). NEVER fight a duel. Unshippable if duel.",
+    ),
+    "auram": _cur(
+        "breeze",
+        ["breeze", "air", "breath of wind (acc.)"],
+        "Gen.3.8 auram — breeze (ad auram post meridiem). NEVER gold. Unshippable if gold.",
+    ),
+    "maledictus": _cur(
+        "cursed",
+        ["cursed", "accursed", "under a curse"],
+        "Gen.3.14+ maledictus — cursed. NEVER insult/reproach/taunt as sole primary.",
+    ),
+    "maledicta": _cur(
+        "cursed",
+        ["cursed", "accursed (f.)", "under a curse"],
+        "Gen.3.17 maledicta — cursed (terra). NEVER insult/reproach/taunt.",
+    ),
+    # --- S2 ---
+    "os_bone": _cur(
+        "bone",
+        ["bone", "bone (of the body)"],
+        "Verse-context: Gen.2.23 / 29.14 os = bone (os ex ossibus / Os meum). Mouth elsewhere. Mirror Ada pattern.",
+    ),
+    "spiraculum": _cur(
+        "breath",
+        ["breath", "breath of life", "spirit/breath"],
+        "Gen.2.7 spiraculum — breath (spiraculum vitae). NEVER air-hole/vent as sole primary.",
+    ),
+    "divisit": _cur(
+        "he divided",
+        ["he divided", "divided", "separated"],
+        "Gen.1.4 divisit — dīvidō perfect he divided. NEVER division N as sole primary.",
+    ),
+    "simile": _cur(
+        "like",
+        ["like", "similar", "a like (n.)"],
+        "Gen.2.18 simile — like (adj./n.). Prefer like over comparison as sole primary.",
+    ),
+    "optimum": _cur(
+        "best",
+        ["best", "very good", "excellent (adj. n./acc.)"],
+        "Gen.2.12 optimum — best ADJ. NEVER well/cheaply ADV as sole primary.",
+    ),
+    "agri": _cur(
+        "of the field",
+        ["of the field", "field (gen.)", "of the land"],
+        "Gen.2.5 agri — gen. of ager of the field. NEVER wild (of plants) as sole primary.",
+    ),
+    "uni": _cur(
+        "one",
+        ["one", "to/for one", "a single"],
+        "Gen.2.11 uni — ūnus dat./… one. NEVER unite V.",
+    ),
+    "una": _cur(
+        "one",
+        ["one", "one (f.)", "a single"],
+        "Gen.2.24 una — ūnus f. one (caro una). Prefer one over together-only.",
+    ),
+    "aperti": _cur(
+        "opened",
+        ["opened", "were opened", "opened (ppl.)"],
+        "Gen.3.7 aperti — aperiō ppl. opened (aperti sunt oculi).",
+    ),
+    "volatile": _cur(
+        "flying creature / bird",
+        ["flying creature", "bird", "that which flies"],
+        "Gen.1.20+ volatile — flying creature/bird. Prefer birds/flying over fleeting/transient.",
+    ),
+    "volatilia": _cur(
+        "birds / flying creatures",
+        ["birds", "flying creatures", "fowl"],
+        "Gen.2.20 volatilia — birds/flying creatures.",
+    ),
+    "volatilibus": _cur(
+        "to/for the birds",
+        ["to the birds", "for flying creatures", "birds (dat./abl.pl.)"],
+        "Gen.1.26+ volatilibus — birds/flying creatures.",
+    ),
+    "eo": _cur(
+        "from it / because",
+        ["from it", "because", "thereby", "by that"],
+        "Gen1–3 eo — ex eo from it; eo quod because. Prefer from it/because over there-to.",
+    ),
+    "juxta": _cur(
+        "according to",
+        ["according to", "after (kind)", "near (also)"],
+        "Gen.1.11+ juxta genus — according to (kind). Prefer according to over near-only.",
+    ),
+    "quocumque": _cur(
+        "whichever",
+        ["whichever", "in whichever (day)", "whatever"],
+        "Gen.2.17/3.5 in quocumque die — whichever (day). Prefer whichever over wherever-only.",
+    ),
+    "cumque": _cur(
+        "and when",
+        ["and when", "and whenever", "when"],
+        "Gen.2.21/3.7 cumque — and when. Prefer and when over at-any-time.",
+    ),
+    "omnia": _cur(
+        "all",
+        ["all", "all things", "everything"],
+        "Gen.3.14 omnia — all. Prefer all over in-all-respects.",
+    ),
+    "omnis": _cur(
+        "all",
+        ["all", "every", "the whole"],
+        "Gen.2.1 omnis — all. Prefer all over all-men.",
+    ),
+    "omni": _cur(
+        "all / every",
+        ["all", "every", "to/for every"],
+        "Gen1–3 omni — all/every.",
+    ),
+    "cuncta": _cur(
+        "all",
+        ["all", "all things", "the whole"],
+        "Gen.1.31+ cuncta — all. Prefer all over altogether/in-a-body.",
+    ),
+    "cunctis": _cur(
+        "to/for all",
+        ["to all", "for all", "all (dat./abl.pl.)"],
+        "Gen.1.30+ cunctis — all. Prefer all over altogether/in-a-body.",
+    ),
+    "cunctorum": _cur(
+        "of all",
+        ["of all", "of everyone", "all (gen.pl.)"],
+        "Gen.3.20 cunctorum — of all.",
+    ),
+    # --- S3 ---
+    "septimo": _cur(
+        "seventh",
+        ["seventh", "on the seventh", "the seventh"],
+        "Gen.2.2–3 septimo — seventh (ordinal). Prefer seventh over bare seven.",
+    ),
+    "secundus": _cur(
+        "second",
+        ["second", "the second"],
+        "Gen.1.8 secundus — second (ordinal). Prefer second over next/following.",
+    ),
+    "secundi": _cur(
+        "of the second / second",
+        ["of the second", "second (gen.)", "the second"],
+        "Gen.2.13 secundi — second (ordinal gen.).",
+    ),
+    "nostram": _cur(
+        "our",
+        ["our", "ours (f.acc.)", "our (image)"],
+        "Gen.1.26 nostram — our (ad imaginem nostram). Prefer our over we/us.",
+    ),
+    "vestri": _cur(
+        "your (pl.)",
+        ["your", "of you (pl.)", "yours"],
+        "Gen.3.5 vestri — your (pl.). Prefer your over bare you/ye.",
+    ),
+    "replete": _cur(
+        "fill",
+        ["fill", "fill ye", "replenish (imperative)"],
+        "Gen.1.22/28 replete — repleō imperative fill. Prefer fill over fill-again.",
+    ),
+    # --- S4 factum family ---
+    "factum": _cur(
+        "was made / done",
+        ["was made", "was done", "it was made"],
+        "Gen.1.7+ factum est — was made/done. NEVER happen/come about as sole primary.",
+    ),
+    "facta": _cur(
+        "was made / done",
+        ["was made", "was done", "things made (also)"],
+        "Gen.1.3 facta — was made/done (facta est lux). NEVER happen as sole primary.",
+    ),
+    "factus": _cur(
+        "was made / became",
+        ["was made", "became", "made (m.)"],
+        "Gen.2.7/3.22 factus — was made/became. NEVER happen as sole primary.",
+    ),
+    # --- MUST_FIX ---
+    "enim": _cur(
+        "for",
+        ["for", "for (conj.)", "indeed (also)"],
+        "Gen.2.5+ enim — for (postpositive conj.). Prefer for over namely.",
+    ),
+    "adjutor": _cur(
+        "helper",
+        ["helper", "help-mate", "assistant"],
+        "Gen.2.20 adjutor — helper (adjutor similis). Prefer helper over deputy.",
+    ),
+    "pulchrum": _cur(
+        "beautiful",
+        ["beautiful", "fair", "lovely"],
+        "Gen.2.9/3.6 pulchrum — beautiful. Prefer beautiful over pretty.",
+    ),
+    "generationes": _cur(
+        "generations / account",
+        ["generations", "account", "genealogy"],
+        "Gen.2.4 generationes — generations/account (hae sunt generationes).",
+    ),
+    "pro_inplace": _cur(
+        "in place of",
+        ["in place of", "instead of", "for (in exchange)"],
+        "Verse-context Gen.2.21 pro ea — in place of.",
+    ),
+    "dedi": _cur(
+        "I have given",
+        ["I have given", "I gave", "I granted"],
+        "Gen.1.29 dedi — dō perfect I have given.",
+    ),
+    "nascitur": _cur(
+        "is produced / found",
+        ["is produced", "is found", "rises / is born"],
+        "Gen.2.11 nascitur — is produced/found (ubi nascitur aurum).",
+    ),
+    "formatis": _cur(
+        "having formed",
+        ["having formed", "when (they) had been formed", "formed (abl.abs.)"],
+        "Gen.2.19 Formatis — formō abl.abs. having formed.",
+    ),
+    "lignum": _cur(
+        "tree",
+        ["tree", "wood", "timber"],
+        "Gen1–3 lignum — tree (lignum vitae / scientiae). Prefer tree(s) over bare wood.",
+    ),
+    "ligni": _cur(
+        "of the tree",
+        ["of the tree", "of wood", "tree (gen.)"],
+        "Gen1–3 ligni — of the tree. Prefer tree over bare wood.",
+    ),
+    "ligno": _cur(
+        "from/on the tree",
+        ["from the tree", "on the tree", "tree (abl.)"],
+        "Gen1–3 ligno — from/on the tree. Prefer tree over bare wood.",
+    ),
+    "ligna": _cur(
+        "trees",
+        ["trees", "wood (pl.)", "timber"],
+        "Gen.1.29 ligna — trees. Prefer trees over bare wood.",
+    ),
+    "lignorum": _cur(
+        "of the trees",
+        ["of the trees", "of the woods", "trees (gen.pl.)"],
+        "Gen.3.2 lignorum — of the trees.",
+    ),
+    "lignis": _cur(
+        "trees / woods",
+        ["trees", "woods", "with trees (abl.pl.)"],
+        "lignis — trees/woods. Prefer trees over bare wood.",
+    ),
+    "tunicas": _cur(
+        "garments",
+        ["garments", "tunics", "coats"],
+        "Gen.3.21 tunicas — garments (tunicas pelliceas). Prefer garments over undergarment/shirt.",
+    ),
+    "ne": _cur(
+        "lest / do not",
+        ["lest", "do not", "that not"],
+        "Gen.2.17+ ne — lest / do not (ne comedas).",
+    ),
+    "mulier": _cur(
+        "woman",
+        ["woman", "wife"],
+        "Genesis mulier — woman/wife. NEVER mistress. Wave 12: drop mistress from senses.",
+    ),
+    "mulierem": _cur(
+        "woman",
+        ["woman", "wife (acc.)"],
+        "Genesis mulierem — woman/wife. NEVER mistress.",
+    ),
+    "mulieri": _cur(
+        "to/for the woman",
+        ["to the woman", "for the woman", "wife (dat.)"],
+        "Gen.3.16 Mulieri — to/for the woman. NEVER mistress.",
+    ),
+    "virago": _cur(
+        "woman (from vir)",
+        ["woman (from vir)", "woman", "female (Vulgate etym.)"],
+        "Gen.2.23 Virago — Vulgate etym. from vir (de viro sumpta). Keep etym. sense; not warlike as sole primary.",
+    ),
+    # --- cheap book-wide ---
+    "bela": _cur(
+        "Bela",
+        ["Bela", "Bela (proper name)"],
+        "Gen.36.32+ Bela — proper name.",
+    ),
+    "venerit": _cur(
+        "will have come",
+        ["will have come", "shall have come", "comes (fut.perf.)"],
+        "Gen.32.8+ venerit — veniō fut.perf. will have come.",
+    ),
 
 }
 
@@ -2832,6 +3155,69 @@ CURATED_SURFACE_ALIASES: dict[str, str] = {
     "firmamento": "firmamento",
     "quo": "quo",
 
+    # v0.1.18 Wave 12 Gen1–3 Scriba FULL residual + MUST_FIX + cheap
+    "feminam": "feminam",
+    "caro": "caro",
+    "carne": "carne",
+    "costam": "costam",
+    "costis": "costis",
+    "tigris": "tigris",
+    "vadit": "vadit",
+    "auram": "auram",
+    "maledictus": "maledictus",
+    "maledicta": "maledicta",
+    "spiraculum": "spiraculum",
+    "divisit": "divisit",
+    "simile": "simile",
+    "optimum": "optimum",
+    "agri": "agri",
+    "uni": "uni",
+    "una": "una",
+    "aperti": "aperti",
+    "volatile": "volatile",
+    "volatilia": "volatilia",
+    "volatilibus": "volatilibus",
+    "eo": "eo",
+    "juxta": "juxta",
+    "quocumque": "quocumque",
+    "cumque": "cumque",
+    "omnia": "omnia",
+    "omnis": "omnis",
+    "omni": "omni",
+    "cuncta": "cuncta",
+    "cunctis": "cunctis",
+    "cunctorum": "cunctorum",
+    "septimo": "septimo",
+    "secundus": "secundus",
+    "secundi": "secundi",
+    "nostram": "nostram",
+    "vestri": "vestri",
+    "replete": "replete",
+    "factum": "factum",
+    "facta": "facta",
+    "factus": "factus",
+    "enim": "enim",
+    "adjutor": "adjutor",
+    "pulchrum": "pulchrum",
+    "generationes": "generationes",
+    "dedi": "dedi",
+    "nascitur": "nascitur",
+    "formatis": "formatis",
+    "lignum": "lignum",
+    "ligni": "ligni",
+    "ligno": "ligno",
+    "ligna": "ligna",
+    "lignorum": "lignorum",
+    "lignis": "lignis",
+    "tunicas": "tunicas",
+    "ne": "ne",
+    "mulier": "mulier",
+    "mulierem": "mulierem",
+    "mulieri": "mulieri",
+    "virago": "virago",
+    "bela": "bela",
+    "venerit": "venerit",
+
 }
 
 
@@ -2852,6 +3238,11 @@ VERSE_GLOSS_OVERRIDES: dict[tuple[str, str], str] = {
     ("Gen.20.13", "facies"): "facies_make",
     ("Gen.21.23", "facies"): "facies_make",
     ("Gen.47.29", "facies"): "facies_make",
+    # Wave 12: os = bone (not mouth) at Gen.2.23 and Gen.29.14
+    ("Gen.2.23", "os"): "os_bone",
+    ("Gen.29.14", "os"): "os_bone",
+    # Wave 12: Gen.2.21 pro ea = in place of
+    ("Gen.2.21", "pro"): "pro_inplace",
 }
 
 
@@ -5181,6 +5572,274 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         return gid
 
 
+    # --- v0.1.18 Wave 12 SHIP_BLOCK guards (Scriba FULL residual Gen1–3) ---
+    if key == "feminam" and (
+        "thigh" in prim
+    ):
+        if "feminam" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("feminam", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked feminam/thigh]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker thigh ({entry.get('primary')}); female only.",
+            }
+        return gid
+    if key == "caro" and (
+        "dearly" in prim or prim.strip() == "dear"
+    ):
+        if "caro" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("caro", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked caro/dearly]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker dearly ({entry.get('primary')}); flesh only.",
+            }
+        return gid
+    if key == "carne" and (
+        "carnal" in prim or "of the_flesh" in prim
+    ):
+        if "carne" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("carne", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked carne/carnal]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker carnal ({entry.get('primary')}); flesh only.",
+            }
+        return gid
+    if key in ("costam", "costis") and (
+        "aromatic" in prim or "spice" in prim or "powdered root" in prim or matched == "cost"
+    ):
+        ckey = key
+        if ckey in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss(ckey, gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked costa/spice]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker spice ({entry.get('primary')}); rib(s) only.",
+            }
+        return gid
+    if key == "tigris" and (
+        "tiger" in prim
+    ):
+        if "tigris" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("tigris", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked tigris/tiger]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker tiger ({entry.get('primary')}); Tigris river only.",
+            }
+        return gid
+    if key == "vadit" and (
+        "duel" in prim or "fight" in prim
+    ):
+        if "vadit" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("vadit", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked vadit/duel]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker duel ({entry.get('primary')}); goes/flows only.",
+            }
+        return gid
+    if key == "auram" and (
+        "gold" in prim or "riches" in prim
+    ):
+        if "auram" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("auram", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked auram/gold]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker gold ({entry.get('primary')}); breeze only.",
+            }
+        return gid
+    if key in ("maledictus", "maledicta") and (
+        "insult" in prim or "reproach" in prim or "taunt" in prim
+    ):
+        ckey = key
+        if ckey in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss(ckey, gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked maledict/insult]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker insult ({entry.get('primary')}); cursed only.",
+            }
+        return gid
+    if key in ("factum", "facta", "factus") and (
+        "happen" in prim or "come about" in prim
+    ):
+        ckey = key
+        if ckey in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss(ckey, gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked factum/happen]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker happen ({entry.get('primary')}); was made/done only.",
+            }
+        return gid
+    if key == "divisit" and (
+        "division" in prim and "divid" not in prim
+    ):
+        if "divisit" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("divisit", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked divisit/division]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker division N ({entry.get('primary')}); he divided only.",
+            }
+        return gid
+    if key == "spiraculum" and (
+        "air-hole" in prim or "vent" in prim
+    ):
+        if "spiraculum" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("spiraculum", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked spiraculum/vent]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker vent ({entry.get('primary')}); breath only.",
+            }
+        return gid
+    if key == "optimum" and (
+        "well" in prim or "cheaply" in prim or "agreeably" in prim or matched == "optime"
+    ):
+        if "optimum" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("optimum", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked optimum/well-adv]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker well-ADV ({entry.get('primary')}); best ADJ only.",
+            }
+        return gid
+    if key == "agri" and (
+        "wild" in prim
+    ):
+        if "agri" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("agri", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked agri/wild]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker wild ({entry.get('primary')}); of the field only.",
+            }
+        return gid
+    if key == "uni" and (
+        "unite" in prim or "combine" in prim
+    ):
+        if "uni" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("uni", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked uni/unite]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker unite ({entry.get('primary')}); one only.",
+            }
+        return gid
+    if key in ("mulier", "mulierem", "mulieri") and (
+        "mistress" in prim
+    ):
+        ckey = key if key in CURATED_GLOSS_DEFS else "mulier"
+        if ckey in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss(ckey, gloss_ids)
+    if key == "virago" and (
+        "warlike" in prim or "heroic" in prim
+    ):
+        if "virago" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("virago", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked virago/warlike]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker warlike ({entry.get('primary')}); Vulgate etym. woman-from-vir.",
+            }
+        return gid
+    if key == "septimo" and (
+        (prim.strip() == "seven" or prim == "seven") and "seventh" not in prim
+    ):
+        if "septimo" in CURATED_GLOSS_DEFS:
+            return ensure_curated_gloss("septimo", gloss_ids)
+        gid = f"stub:{key}"
+        if gid not in gloss_ids:
+            gloss_ids[gid] = {
+                "id": gid,
+                "primary": "[pending Scriba — blocked septimo/seven]",
+                "senses": [],
+                "source": "stub",
+                "definition": None,
+                "note": f"Blocked Whitaker seven ({entry.get('primary')}); seventh ordinal only.",
+            }
+        return gid
+
+
     for prefix, bad_bits in FALSE_FRIEND.items():
         if key == prefix or key.startswith(prefix):
             prim_ff = (entry.get("primary") or "").lower()
@@ -5325,7 +5984,7 @@ def build():
                 "source": "Whitaker WORDS DICTLINE.GEN + curated Biblical overrides",
                 "attribution": "William A. Whitaker (1936-2010); curated Genesis POC",
                 "license": "Permissive — see vendor/whitaker/LICENCE.txt",
-                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why.",
+                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why. Wave12 Gen1–3 Scriba FULL residual: feminam→female≠thigh; caro→flesh≠dearly; costam/costis→rib(s)≠spice; Tigris→river≠tiger; vadit→goes/flows≠duel; auram→breeze≠gold; maledictus/a→cursed≠insult; os bone @Gen.2.23+29.14; spiraculum→breath; divisit→he divided; simile→like; optimum→best; agri→of the field; uni/una→one; aperti→opened; volatil*→birds; eo→from it/because; juxta→according to; quocumque→whichever; cumque→and when; omnia/omnis→all; cunct*→all; septimo→seventh; secundus/i→second; nostram→our; vestri→your; replete→fill; factum/a/us→was made/done≠happen; enim→for; carne→flesh; adjutor→helper; pulchrum→beautiful; generationes→generations/account; pro@2.21→in place of; dedi→I have given; nascitur→is produced/found; Formatis→having formed; lign*→tree(s); tunicas→garments; ne→lest/do not; soft inspiravit→breathed into; soft subjicite→subdue; mulier drop mistress; Virago Vulgate etym; Bela; venerit.",
             },
             "gaps": meta_gaps,
         },
@@ -5406,6 +6065,8 @@ def build():
         "Gen.1.28", "Gen.4.6", "Gen.35.10", "Gen.6.9",
         # Wave 9 similis/ornatus/qua/Quare anchors (mostly in ch1–3 already)
         "Gen.2.1", "Gen.44.15",
+        # Wave 12 os bone @29.14 + cheap Bela/venerit anchors
+        "Gen.29.14", "Gen.36.32", "Gen.32.8",
     ):
         extra = next((v for v in verses_out if v["id"] == extra_id), None)
         if extra and extra not in sample_verses:
@@ -5485,6 +6146,16 @@ def build():
         "quintus", "sextus", "e", "rem", "uxori", "scientes", "sciens", "amborum",
         "abscondit", "dedit", "conceptus", "paries", "vivat", "flammeum",
         "firmamento", "quo",
+        # Wave 12
+        "feminam", "caro", "carne", "costam", "costis", "tigris", "vadit", "auram",
+        "maledictus", "maledicta", "os_bone", "spiraculum", "divisit", "simile",
+        "optimum", "agri", "uni", "una", "aperti", "volatile", "volatilia", "volatilibus",
+        "eo", "juxta", "quocumque", "cumque", "omnia", "omnis", "omni",
+        "cuncta", "cunctis", "cunctorum", "septimo", "secundus", "secundi",
+        "nostram", "vestri", "replete", "factum", "facta", "factus",
+        "enim", "adjutor", "pulchrum", "generationes", "pro_inplace", "dedi",
+        "nascitur", "formatis", "lignum", "ligni", "ligno", "ligna", "lignorum", "lignis",
+        "tunicas", "ne", "mulier", "mulierem", "mulieri", "virago", "bela", "venerit",
     ]
     must_still_stub = []
     for m in must:
@@ -5511,7 +6182,7 @@ def build():
         "metaGaps": len(meta_gaps),
         "mustListStillStub": must_still_stub,
     }
-    (ROOT / "reports" / "pack_genesis_0.1.17.json").write_text(
+    (ROOT / "reports" / "pack_genesis_0.1.18.json").write_text(
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
     # Keep legacy filename pointer updated
