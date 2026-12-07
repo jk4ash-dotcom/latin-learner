@@ -1,5 +1,5 @@
 PASS: kvm access
-PASS: emulator boot (35 sdk, 42s elapsed in script)
+PASS: emulator boot (35 sdk, 36s elapsed in script)
 PASS: apk install (versionName=0.1.20-poc)
 PASS: cold launch
 PASS: catalog loads, no error screen

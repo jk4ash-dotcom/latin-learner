@@ -27,7 +27,7 @@ record() {
     return 0
 }
 
-adbd() { "$ADB" -s "$SERIAL" "$@"; }
+adbd() { timeout 120 "$ADB" -s "$SERIAL" "$@"; }
 
 shutdown_emulator() {
     [ -n "$EMU_PID" ] || return 0

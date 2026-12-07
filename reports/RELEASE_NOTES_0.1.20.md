@@ -47,3 +47,7 @@ Details, counts and everything left out are in `reports/SCRIBA_BATCH_0.1.20.md`.
 ## Scriba round 2 and review nits
 
 See `reports/SCRIBA_ROUND2_0.1.20.md`. Amends A1-A6/A8, 29 names, 554 Wave B and 366 Wave C keys applied; pack build is now reproducible and a test fails if the committed pack is stale; catalog version and totals are pinned by a JVM test; user-visible "Scriba" wording replaced with "review".
+
+## Final Genesis batch
+
+See `reports/SCRIBA_ROUND4_0.1.20.md`. The last 1,232 stubs are glossed, so no token in Genesis is a stub. Gloss notes shown in the app no longer carry developer text, and no shipped asset names the reviewer.

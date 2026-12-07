@@ -63,9 +63,12 @@ class ScribaOverridesTest(unittest.TestCase):
             self.assertEqual(f"curated:{key}", gloss["id"])
 
     def test_probable_is_marked_exactly_where_scriba_tags_it(self):
-        rows = scriba._rows(scriba.STUB_PROPOSALS) + scriba._rows(scriba.NEXT_BATCH) + scriba._rows(scriba.WAVE_C)
+        rows = (
+            scriba._rows(scriba.STUB_PROPOSALS) + scriba._rows(scriba.NEXT_BATCH)
+            + scriba._rows(scriba.WAVE_C) + scriba._rows(scriba.FINAL_STUBS)
+        )
         tagged = {r["glossKey"].removeprefix("stub:") for r in rows if r["confidence"] == "probable"}
-        self.assertEqual({"motabilem", "visu", "vesceris", "quaeque", "dissimulante"}, tagged)
+        self.assertEqual({"motabilem", "visu", "vesceris", "quaeque", "dissimulante", "accingetur"}, tagged)
         marked = {k for k, g in scriba.KEY_GLOSSES.items() if "Probable" in g["note"]}
         self.assertEqual(tagged, marked)
 
@@ -105,7 +108,7 @@ class ScribaOverridesTest(unittest.TestCase):
         expected = {
             ("Gen.23.15", "valet"): "is worth", ("Gen.29.6", "valet"): "is well",
             ("Gen.31.29", "valet"): "is able (has power)", ("Gen.29.13", "duxit"): "led (him into his house)",
-            ("Gen.25.1", "duxit"): "took (a wife)", ("Gen.14.8", "direxerunt"): "drew up (battle line)",
+            ("Gen.25.1", "duxit"): "took (a wife)", ("Gen.26.34", "duxit"): "took (as wives)", ("Gen.14.8", "direxerunt"): "drew up (battle line)",
             ("Gen.18.16", "direxerunt"): "directed (eyes)", ("Gen.14.4", "recesserunt"): "withdrew (revolted)",
             ("Gen.37.17", "recesserunt"): "departed",
         }
@@ -115,6 +118,17 @@ class ScribaOverridesTest(unittest.TestCase):
         for key in scriba.PER_VERSE_KEYS:
             for ref in rows[key]["allRefs"].split():
                 self.assertIsNotNone(scriba.resolve(f"Gen.{ref}", key), (key, ref))
+
+    def test_every_final_stub_row_is_applied_by_key(self):
+        rows = scriba._rows(scriba.FINAL_STUBS)
+        self.assertEqual(1232, len(rows))
+        for row in rows:
+            key = row["glossKey"].removeprefix("stub:")
+            self.assertEqual(row["proposedPrimary"], scriba.KEY_GLOSSES[key]["primary"], key)
+
+    def test_notes_do_not_cite_a_review_version(self):
+        for gloss in scriba.KEY_GLOSSES.values():
+            self.assertNotRegex(gloss["note"] + gloss["source"], r"v0\.1\.\d+")
 
     def test_display_overrides_are_exactly_the_decided_ones(self):
         self.assertEqual(

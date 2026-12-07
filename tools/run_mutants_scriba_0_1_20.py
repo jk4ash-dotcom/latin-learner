@@ -3,7 +3,7 @@
 regenerated (unless marked stale), then the Python tests run, and the JVM tests run when Python did not kill it.
 Sources, assets and reports are restored afterwards.
 Usage: JAVA_HOME=... ANDROID_HOME=... tools/run_mutants_scriba_0_1_20.py [ID ...]"""
-import os, re, shutil, subprocess, sys, tempfile
+import os, re, shutil, signal, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPE = 'tools/pipeline/build_genesis_pack.py'
@@ -56,15 +56,29 @@ MUTANTS = [
     ('J04 stub copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '"Stub — pending review (Whitaker miss)."', '"Stub — pending Scriba (Whitaker miss)."'),
     ('J05 About phonetics copy names the reviewer', ABOUT_SCREEN, 'Pronunciations are reviewed for accuracy.', 'Scriba accuracy-gates vocalizations.'),
     ('J06 stub primary names the reviewer', PIPE, '"primary": "[pending review — Whitaker miss]",', '"primary": "[pending Scriba — Whitaker miss]",'),
+    ('K01 final stubs not applied', SCR, 'for key, row in round4_final_stubs().items():', 'for key, row in {}.items():', 'jvm'),
+    ('K02 duxit 26:34 loses its own gloss', SCR, '    ("Gen.26.34", "duxit"): "duxit_took_wives",\n', '', 'jvm'),
+    ('K03 gloss notes not sanitized', PIPE, 'user_notes.sanitize(gloss_ids)\n    gloss_ids = dict(sorted', 'gloss_ids = dict(sorted', 'jvm'),
+    ('K04 developer markers left in notes', 'tools/pipeline/user_notes.py', 'NEVER|NOT|Unshippable|Fill stub|Prefer|', 'NOT|'),
+    ('K05 reviewer named in pack meta', PIPE, '"note": "Documented POC scheme: ecclesiastical', '"note": "Scriba accuracy-gate required. Documented POC scheme: ecclesiastical', 'jvm'),
+    ('K06 review version back in notes', SCR, 'NOTE = "Corrected per review; Gloss', 'NOTE = "Corrected per review v0.1.19; Gloss', 'jvm'),
+    ('K07 ensureGlosses ignores the injected dispatcher', 'app/src/main/java/com/latinpoc/learner/data/PackRepository.kt', 'suspend fun ensureGlosses(): Map<String, Gloss> = withContext(io) {', 'suspend fun ensureGlosses(): Map<String, Gloss> = withContext(Dispatchers.IO) {'),
+    ('K08 ensureBook ignores the injected dispatcher', 'app/src/main/java/com/latinpoc/learner/data/PackRepository.kt', 'suspend fun ensureBook(book: String): Pack = withContext(io) {', 'suspend fun ensureBook(book: String): Pack = withContext(Dispatchers.IO) {'),
+    ('K09 pending suffix dropped from the verse sheet', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '" · pending review"', '""'),
+    ('K10 sample glosses ordered by hash', PIPE, 'for gid in sorted(sample_gloss_ids) if gid in gloss_map}', 'for gid in sample_gloss_ids if gid in gloss_map}'),
     ('J07 null-message error never reaches the UI', 'app/src/main/java/com/latinpoc/learner/navigation/NavGraph.kt', '.onFailure { err = LoadUiCopy.errorDetail(it) }', '.onFailure { }'),
 ]
 
 def backup():
     d = tempfile.mkdtemp(prefix='scriba_mut_backup_')
-    for rel in GENERATED:
-        src = os.path.join(ROOT, rel); dst = os.path.join(d, rel)
-        os.makedirs(os.path.dirname(dst), exist_ok=True)
-        shutil.copytree(src, dst) if os.path.isdir(src) else shutil.copy2(src, dst)
+    try:
+        for rel in GENERATED:
+            src = os.path.join(ROOT, rel); dst = os.path.join(d, rel)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            shutil.copytree(src, dst) if os.path.isdir(src) else shutil.copy2(src, dst)
+    except BaseException:
+        shutil.rmtree(d, ignore_errors=True)
+        raise
     return d
 
 def restore(d):
@@ -76,35 +90,44 @@ def restore(d):
 def run(cmd):
     return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
 
-only = sys.argv[1:]
-bk = backup()
-for name, rel, a, b, *flags in MUTANTS:
-    if only and name.split()[0] not in only:
-        continue
-    path = os.path.join(ROOT, rel)
-    orig = open(path).read()
-    if a not in orig:
-        print(f'{name}: PATTERN NOT FOUND', flush=True); continue
-    open(path, 'w').write(orig.replace(a, b, 1))
-    killers = []
-    try:
-        if rel.startswith('tools/'):
-            if 'stale' not in flags:
-                r = run(['python3', 'tools/pipeline/build_genesis_pack.py'])
+def terminate(signum, frame):
+    raise SystemExit(128 + signum)
+
+def run_mutants(only, bk):
+    for name, rel, a, b, *flags in MUTANTS:
+        if only and name.split()[0] not in only:
+            continue
+        path = os.path.join(ROOT, rel)
+        orig = open(path).read()
+        if a not in orig:
+            print(f'{name}: PATTERN NOT FOUND', flush=True); continue
+        open(path, 'w').write(orig.replace(a, b, 1))
+        killers = []
+        try:
+            if rel.startswith('tools/'):
+                if 'stale' not in flags:
+                    r = run(['python3', 'tools/pipeline/build_genesis_pack.py'])
+                    if r.returncode != 0:
+                        killers.append('pipeline crashed')
+                r = run(['python3', '-m', 'unittest', 'discover', '-s', 'tools/pipeline', '-p', 'test_*.py'])
                 if r.returncode != 0:
-                    killers.append('pipeline crashed')
-            r = run(['python3', '-m', 'unittest', 'discover', '-s', 'tools/pipeline', '-p', 'test_*.py'])
-            if r.returncode != 0:
-                killers += ['py:' + m for m in sorted(set(re.findall(r'^(?:FAIL|ERROR): (\w+)', r.stderr, re.M)))]
-        if not killers or 'jvm' in flags:
-            r = run(['./gradlew', '--offline', 'testDebugUnitTest', '--console=plain', '--continue'])
-            txt = r.stdout + r.stderr
-            if re.search(r'^e: ', txt, re.M):
-                killers.append('COMPILE ERROR')
-            else:
-                killers += ['jvm:' + c + '.' + t for c, t in sorted(set(re.findall(r'^(\w+) > (\S+) FAILED', txt, re.M)))]
+                    killers += ['py:' + m for m in sorted(set(re.findall(r'^(?:FAIL|ERROR): (\w+)', r.stderr, re.M)))]
+            if not killers or 'jvm' in flags:
+                r = run(['./gradlew', '--offline', 'testDebugUnitTest', '--console=plain', '--continue'])
+                txt = r.stdout + r.stderr
+                if re.search(r'^e: ', txt, re.M):
+                    killers.append('COMPILE ERROR')
+                else:
+                    killers += ['jvm:' + c + '.' + t for c, t in sorted(set(re.findall(r'^(\w+) > (\S+) FAILED', txt, re.M)))]
+        finally:
+            open(path, 'w').write(orig)
+            restore(bk)
+        print(f'{name}: ' + ('KILLED by ' + ', '.join(killers) if killers else 'SURVIVED'), flush=True)
+
+if __name__ == '__main__':
+    signal.signal(signal.SIGTERM, terminate)
+    bk = backup()
+    try:
+        run_mutants(sys.argv[1:], bk)
     finally:
-        open(path, 'w').write(orig)
-        restore(bk)
-    print(f'{name}: ' + ('KILLED by ' + ', '.join(killers) if killers else 'SURVIVED'), flush=True)
-shutil.rmtree(bk, ignore_errors=True)
+        shutil.rmtree(bk, ignore_errors=True)

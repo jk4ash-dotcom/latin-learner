@@ -31,10 +31,17 @@ class PackReproducibleTest(unittest.TestCase):
 
     def test_build_ignores_hash_seed_and_wall_clock(self):
         with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
-            regenerate(Path(a), PYTHONHASHSEED="1")
-            regenerate(Path(b), PYTHONHASHSEED="12345")
+            regenerate(Path(a), PYTHONHASHSEED="1", PACK_KEEP_HASH_SEED="1")
+            regenerate(Path(b), PYTHONHASHSEED="12345", PACK_KEEP_HASH_SEED="1")
             for rel in GENERATED:
                 self.assertEqual((Path(a) / rel).read_bytes(), (Path(b) / rel).read_bytes(), rel)
+
+    def test_hash_seed_override_really_runs_with_the_given_seed(self):
+        probe = "import os; print(os.environ['PYTHONHASHSEED'], hash('latin') != 0)"
+        out = subprocess.run(
+            [sys.executable, "-c", probe], env={**os.environ, "PYTHONHASHSEED": "12345"}, capture_output=True, text=True
+        ).stdout.split()
+        self.assertEqual(["12345", "True"], out)
 
     def test_source_date_epoch_sets_generated_at(self):
         with tempfile.TemporaryDirectory() as tmp:

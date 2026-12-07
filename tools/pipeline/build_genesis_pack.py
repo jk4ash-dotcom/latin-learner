@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import scriba_v0119
+import user_notes
 
 ROOT = Path(__file__).resolve().parents[2]
 VENDOR = ROOT / "vendor"
@@ -6017,13 +6018,13 @@ def build(out_root: Path = ROOT):
             },
             "phonetics": {
                 "scheme": "ecclesiastical-italianate-v1",
-                "note": "Documented POC scheme; diaeresis (Noë/Israël/Ismaël) skips ae/oe merge (confirmed Wave 8; phoneticPending cleared). v0.1.20: æ/œ count as front vowels for c/g (cælum = chelum); sc/xc before a front vowel = sh/ksh. Classical toggle later. Scriba accuracy-gate required.",
+                "note": "Documented POC scheme: ecclesiastical (Italianate), not classical. Diaeresis words (Noë, Israël, Ismaël) keep both vowels; æ/œ count as front vowels for c/g (cælum = chelum); sc/xc before a front vowel = sh/ksh. Classical toggle later.",
             },
             "glosses": {
                 "source": "Whitaker WORDS DICTLINE.GEN + curated Biblical overrides",
                 "attribution": "William A. Whitaker (1936-2010); curated Genesis POC",
                 "license": "Permissive — see vendor/whitaker/LICENCE.txt",
-                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why. Wave12 Gen1–3 Scriba FULL residual: feminam→female≠thigh; caro→flesh≠dearly; costam/costis→rib(s)≠spice; Tigris→river≠tiger; vadit→goes/flows≠duel; auram→breeze≠gold; maledictus/a→cursed≠insult; os bone @Gen.2.23+29.14; spiraculum→breath; divisit→he divided; simile→like; optimum→best; agri→of the field; uni/una→one; aperti→opened; volatil*→birds; eo→from it/because; juxta→according to; quocumque→whichever; cumque→and when; omnia/omnis→all; cunct*→all; septimo→seventh; secundus/i→second; nostram→our; vestri→your; replete→fill; factum/a/us→was made/done≠happen; enim→for; carne→flesh; adjutor→helper; pulchrum→beautiful; generationes→generations/account; pro@2.21→in place of; dedi→I have given; nascitur→is produced/found; Formatis→having formed; lign*→tree(s); tunicas→garments; ne→lest/do not; soft inspiravit→breathed into; soft subjicite→subdue; mulier drop mistress; Virago Vulgate etym; Bela; venerit. v0.1.20 Scriba review v0.1.19: Wave A HIGH gloss fixes (section 1d) and the 89 Gen1–3 stubs (section 2), applied from tools/pipeline/scriba_v0119.py. v0.1.20 round 2: amends A1-A6/A8, the 29 names, 554 Wave B and 366 Wave C keys; sheet/shee-to/shee-tis/pa-sheet display overrides.",
+                "policy": "Possible sense(s); Gloss ≠ verse translation. Curated Biblical Latin overrides take precedence over Whitaker's WORDS; reviewed glosses are applied by key or by verse where the sense depends on context.",
             },
             "gaps": meta_gaps,
         },
@@ -6065,6 +6066,7 @@ def build(out_root: Path = ROOT):
         },
     }
 
+    user_notes.sanitize(gloss_ids)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
     (ASSETS / "books").mkdir(parents=True, exist_ok=True)
@@ -6124,6 +6126,7 @@ def build(out_root: Path = ROOT):
         sample_gloss_ids.add(f"curated:{ckey}")
         ensure_curated_gloss(ckey, gloss_ids)
     gloss_map = gloss_ids
+    user_notes.sanitize(gloss_map)
     sample_pack = {
         "meta": pack["meta"],
         "chapters": [ch for ch in chapters if ch["chapter"] <= 4 or ch["chapter"] in (6, 7, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 21, 24, 25, 28, 29, 30, 35, 37, 38, 39, 41, 43, 47)],
@@ -6237,7 +6240,7 @@ def build(out_root: Path = ROOT):
 
 
 def main() -> None:
-    if os.environ.get("PYTHONHASHSEED") != HASH_SEED:
+    if os.environ.get("PYTHONHASHSEED") != HASH_SEED and not os.environ.get("PACK_KEEP_HASH_SEED"):
         os.execve(sys.executable, [sys.executable, *sys.argv], {**os.environ, "PYTHONHASHSEED": HASH_SEED})
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, default=ROOT, help="repo-shaped directory to write the pack into")

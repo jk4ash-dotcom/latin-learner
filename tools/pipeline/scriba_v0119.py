@@ -8,8 +8,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-SOURCE = "curated Biblical Latin (Genesis POC); reviewed v0.1.19"
-NOTE = "Corrected per review v0.1.19; Gloss ≠ verse translation."
+SOURCE = "curated Biblical Latin (Genesis POC); reviewed"
+NOTE = "Corrected per review; Gloss ≠ verse translation."
 NAME_DEFINITION = "proper name"
 PROBABLE_NOTE = "Probable (reviewer confidence: probable); Gloss ≠ verse translation."
 SATA_NOTE = "(satum = seah); Gloss ≠ verse translation."
@@ -17,6 +17,7 @@ DATA = Path(__file__).parent / "data"
 STUB_PROPOSALS = DATA / "scriba_gen1_3_stub_proposals_v0119.json"
 NEXT_BATCH = DATA / "scriba_round2_next_batch_v0119.json"
 WAVE_C = DATA / "scriba_round2_waveC_v0119.json"
+FINAL_STUBS = DATA / "scriba_round4_final_stubs_v0119.json"
 
 # (surface keys, primary). Surface keys are lemma_key() folds: lower-case, ae/oe expanded.
 WORDS: list[tuple[tuple[str, ...], str]] = [
@@ -244,6 +245,7 @@ VERSE_SENSES: dict[str, str] = {
     "valet_well": "is well",
     "valet_able": "is able (has power)",
     "duxit_took": "took (a wife)",
+    "duxit_took_wives": "took (as wives)",
     "duxit_led": "led (him into his house)",
     "direxerunt_drew": "drew up (battle line)",
     "direxerunt_directed": "directed (eyes)",
@@ -264,7 +266,8 @@ VERSE_OVERRIDES: dict[tuple[str, str], str] = {
     ("Gen.23.15", "valet"): "valet_worth",
     ("Gen.29.6", "valet"): "valet_well",
     ("Gen.31.29", "valet"): "valet_able",
-    **{(f"Gen.{r}", "duxit"): "duxit_took" for r in ("25.1", "25.20", "26.34", "28.9", "29.28")},
+    **{(f"Gen.{r}", "duxit"): "duxit_took" for r in ("25.1", "25.20", "28.9", "29.28")},
+    ("Gen.26.34", "duxit"): "duxit_took_wives",
     ("Gen.29.13", "duxit"): "duxit_led",
     ("Gen.14.8", "direxerunt"): "direxerunt_drew",
     ("Gen.18.16", "direxerunt"): "direxerunt_directed",
@@ -321,6 +324,12 @@ def round2_wave_c() -> dict[str, dict]:
     return {r["glossKey"].removeprefix("stub:"): r for r in rows}
 
 
+def round4_final_stubs() -> dict[str, dict]:
+    rows = _rows(FINAL_STUBS)
+    assert len(rows) == 1232, len(rows)
+    return {r["glossKey"].removeprefix("stub:"): r for r in rows}
+
+
 def _row_gloss(key: str, row: dict) -> dict:
     detail = row["lemma"] + (f"; {row['parse']}" if row["parse"] else "")
     note = PROBABLE_NOTE if row["confidence"] == "probable" else NOTE
@@ -370,6 +379,10 @@ def _build_table() -> tuple[dict[str, dict], dict[str, dict], dict[str, str]]:
     for key, row in round2_wave_c().items():
         probable = row["confidence"] == "probable"
         add_key(key, _row_gloss(key, row), "probable" if probable else "round2C")
+
+    for key, row in round4_final_stubs().items():
+        probable = row["confidence"] == "probable"
+        add_key(key, _row_gloss(key, row), "probable" if probable else "round4")
 
     for sid, primary in VERSE_SENSES.items():
         sense_glosses[sid] = _gloss(f"curated:{sid}", primary, None, NOTE)
