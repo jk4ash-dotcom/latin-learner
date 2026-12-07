@@ -1,0 +1,31 @@
+v0.1.19-poc JVM unit tests
+command: ./gradlew cleanTestDebugUnitTest testDebugUnitTest
+base: c73b445 (v0.1.18-poc) + v0.1.19 working tree
+TOTAL tests=187 failures=0 errors=0 skipped=0
+
+com.latinpoc.learner.AssetPathResolutionTest: tests=4 skipped=0 failures=0 errors=0
+com.latinpoc.learner.LoadUiInvariantTest: tests=13 skipped=0 failures=0 errors=0
+com.latinpoc.learner.PackSanityTest: tests=170 skipped=0 failures=0 errors=0
+
+LoadUiInvariantTest cases:
+  glossDisplay_nullStubPendingCurated
+  loadingCopy_isTheCatalogLoadingText
+  ensureGlosses_failureLeavesNotReady_thenRetrySucceeds
+  loadFailure_malformedCatalog_throwsSerializationError
+  ensureBook_indexesVersesAndIsIdempotent
+  catalogFirstLoad_leavesGlossesAndBooksCold
+  ensureGlosses_loadsOnceThenShortCircuits
+  catalogFirstLoad_readsOnlyCatalog
+  ensureBook_missingAsset_throwsAndStaysUnloaded_thenRetrySucceeds
+  loadFailure_missingCatalog_throwsNamingTheAsset
+  errorCopy_titleThenDetailFromThrowable
+  ensureBook_prefersGzipAssetWhenPresent
+  ensureBook_unknownBook_failsWithoutOpeningAssets
+
+gradle output tail:
+25 actionable tasks: 6 executed, 19 up-to-date
+
+release checks (assembleRelease verifyReleaseApkAssets):
+  verifyReleaseApkAssets OK
+  APK: versionCode=20 versionName=0.1.19-poc; uses-permission only com.latinpoc.learner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION (no INTERNET); merged manifest allowBackup="false"
+  lintRelease: 1 error, MissingClass androidx.startup.InitializationProvider at AndroidManifest.xml:31 (manifest unchanged by v0.1.19)

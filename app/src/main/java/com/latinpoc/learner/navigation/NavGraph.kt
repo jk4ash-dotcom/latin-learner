@@ -28,6 +28,7 @@ import androidx.navigation.navArgument
 import com.latinpoc.learner.LatinApp
 import com.latinpoc.learner.data.BookTitles
 import com.latinpoc.learner.data.ChapterIndex
+import com.latinpoc.learner.ui.LoadUiCopy
 import com.latinpoc.learner.ui.screens.AboutScreen
 import com.latinpoc.learner.ui.screens.BookScreen
 import com.latinpoc.learner.ui.screens.ChapterScreen
@@ -46,7 +47,7 @@ fun LatinNavGraph() {
         Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(24.dp)) {
                 if (loadError != null) {
-                    Text("Could not load catalog", style = MaterialTheme.typography.titleMedium)
+                    Text(LoadUiCopy.CATALOG_ERROR_TITLE, style = MaterialTheme.typography.titleMedium)
                     Spacer(Modifier.height(8.dp))
                     Text(
                         loadError ?: "",
@@ -56,7 +57,7 @@ fun LatinNavGraph() {
                 } else {
                     CircularProgressIndicator()
                     Spacer(Modifier.height(16.dp))
-                    Text("Loading Latin catalog…", style = MaterialTheme.typography.bodyLarge)
+                    Text(LoadUiCopy.CATALOG_LOADING, style = MaterialTheme.typography.bodyLarge)
                 }
             }
         }

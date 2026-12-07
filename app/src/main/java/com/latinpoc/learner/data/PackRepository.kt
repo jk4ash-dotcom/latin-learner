@@ -213,6 +213,29 @@ class PackRepository private constructor(
 
         fun parse(text: String): PackRepository = parseCombined(text)
 
+        internal suspend fun loadWithOpener(
+            assetOpener: (String) -> InputStream
+        ): PackRepository = withContext(Dispatchers.IO) { fromCatalog(assetOpener) }
+
+        private fun fromCatalog(assetOpener: (String) -> InputStream): PackRepository {
+            val catalogText = readAssetText(assetOpener, CATALOG)
+            val catalog = json.decodeFromString(Catalog.serializer(), catalogText)
+            val glossCandidates = assetCandidates(
+                catalog.glossesAssetGz,
+                catalog.glossesAsset,
+                GLOSSES_GZ,
+                GLOSSES_PLAIN
+            )
+            return PackRepository(
+                catalog,
+                glosses = null,
+                books = mutableMapOf(),
+                bookIndex = mutableMapOf(),
+                assetOpener = assetOpener,
+                glossCandidates = glossCandidates
+            )
+        }
+
         suspend fun load(context: Context): PackRepository {
             instance?.let { return it }
             return withContext(Dispatchers.IO) {
@@ -222,22 +245,7 @@ class PackRepository private constructor(
                         val opener: (String) -> InputStream = { path ->
                             appCtx.assets.open(path)
                         }
-                        val catalogText = readAssetText(opener, CATALOG)
-                        val catalog = json.decodeFromString(Catalog.serializer(), catalogText)
-                        val glossCandidates = assetCandidates(
-                            catalog.glossesAssetGz,
-                            catalog.glossesAsset,
-                            GLOSSES_GZ,
-                            GLOSSES_PLAIN
-                        )
-                        PackRepository(
-                            catalog,
-                            glosses = null,
-                            books = mutableMapOf(),
-                            bookIndex = mutableMapOf(),
-                            assetOpener = opener,
-                            glossCandidates = glossCandidates
-                        ).also { instance = it }
+                        fromCatalog(opener).also { instance = it }
                     }
                 }
             }

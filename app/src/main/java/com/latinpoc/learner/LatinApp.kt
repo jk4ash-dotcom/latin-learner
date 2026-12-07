@@ -2,6 +2,7 @@ package com.latinpoc.learner
 
 import android.app.Application
 import com.latinpoc.learner.data.PackRepository
+import com.latinpoc.learner.ui.LoadUiCopy
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -29,7 +30,7 @@ class LatinApp : Application() {
                         runCatching { repo.ensureGlosses() }
                     }
                 }
-                .onFailure { _loadError.value = it.message ?: "Failed to load pack" }
+                .onFailure { _loadError.value = LoadUiCopy.errorDetail(it) }
         }
     }
 
