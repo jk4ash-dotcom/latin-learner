@@ -39,9 +39,6 @@ class ScribaRound4PackTest {
             finalStubs = Json.parseToJsonElement(File("../tools/pipeline/data/scriba_round4_final_stubs_v0119.json").readText())
                 .jsonArray.map { it.jsonObject }
         }
-
-        private val DEV_MARKER =
-            Regex("""\b(?:NEVER|NOT|Unshippable|Fill stub|Prefer|DICTLINE|POS-preferred|Kill|override|SHIP_BLOCK|Wave ?\d+|v0\.1\.\d+)\b""")
     }
 
     private fun JsonObject.text(field: String) = getValue(field).jsonPrimitive.content
@@ -107,13 +104,6 @@ class ScribaRound4PackTest {
         assertTrue(offenders.take(3).joinToString { it.id }, offenders.isEmpty())
         assertEquals("Corrected per review; Gloss ≠ verse translation.", repo.gloss("curated:tenebo")!!.note)
         assertTrue(repo.gloss("curated:pascit")!!.note!!.startsWith("Corrected per review;"))
-    }
-
-    @Test
-    fun noUserVisibleNoteCarriesDeveloperText() {
-        val offenders = runBlocking { repo.ensureGlosses() }.values
-            .filter { g -> g.note?.let { DEV_MARKER.containsMatchIn(it) } == true }
-        assertTrue(offenders.take(3).joinToString { "${it.id}: ${it.note}" }, offenders.isEmpty())
     }
 
     @Test

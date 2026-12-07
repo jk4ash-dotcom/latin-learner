@@ -51,3 +51,7 @@ See `reports/SCRIBA_ROUND2_0.1.20.md`. Amends A1-A6/A8, 29 names, 554 Wave B and
 ## Final Genesis batch
 
 See `reports/SCRIBA_ROUND4_0.1.20.md`. The last 1,232 stubs are glossed, so no token in Genesis is a stub. Gloss notes shown in the app no longer carry developer text, and no shipped asset names the reviewer.
+
+## Review round 5
+
+See `reports/SCRIBA_ROUND5_0.1.20.md`. Adæ at 2:20, 3:17 and 3:21 is now dative, Esau's wife Ada (Gen 36) has her own entry, and the gloss notes keep their lemma and form lines without developer text. The emulator smoke script no longer touches an emulator it did not start.

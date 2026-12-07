@@ -22186,6 +22186,660 @@
           "glossId": "curated:salvabitur"
         }
       ]
+    },
+    {
+      "id": "Gen.36.2",
+      "book": "Gen",
+      "chapter": 36,
+      "verse": 2,
+      "latin": "Esau accepit uxores de filiabus Chanaan : Ada filiam Elon Hethæi, et Oolibama filiam Anæ filiæ Sebeon Hevæi :",
+      "english": {
+        "text": "Esau took wives of the daughters of Chanaan: Ada the daughter of Elon the Hethite, and Oolibama the daughter of Ana, the daughter of Sebeon the Hevite:",
+        "source": "Douay-Rheims Challoner (eng-dra)",
+        "license": "Public Domain"
+      },
+      "words": [
+        {
+          "la": "Esau",
+          "lemmaId": "esau",
+          "phonetic": "esau",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:esau"
+        },
+        {
+          "la": "accepit",
+          "lemmaId": "accepit",
+          "phonetic": "akchepit",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:accepit"
+        },
+        {
+          "la": "uxores",
+          "lemmaId": "uxores",
+          "phonetic": "uksores",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:uxor"
+        },
+        {
+          "la": "de",
+          "lemmaId": "de",
+          "phonetic": "de",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:de"
+        },
+        {
+          "la": "filiabus",
+          "lemmaId": "filiabus",
+          "phonetic": "filiabus",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:filiabus"
+        },
+        {
+          "la": "Chanaan",
+          "lemmaId": "chanaan",
+          "phonetic": "khanaan",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:chanaan"
+        },
+        {
+          "la": "Ada",
+          "lemmaId": "ada",
+          "phonetic": "ada",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ada_esau"
+        },
+        {
+          "la": "filiam",
+          "lemmaId": "filiam",
+          "phonetic": "filiam",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:filiam"
+        },
+        {
+          "la": "Elon",
+          "lemmaId": "elon",
+          "phonetic": "elon",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:elon"
+        },
+        {
+          "la": "Hethæi",
+          "lemmaId": "hethaei",
+          "phonetic": "hetei",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:hethaei"
+        },
+        {
+          "la": "et",
+          "lemmaId": "et",
+          "phonetic": "et",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:et"
+        },
+        {
+          "la": "Oolibama",
+          "lemmaId": "oolibama",
+          "phonetic": "oolibama",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:oolibama"
+        },
+        {
+          "la": "filiam",
+          "lemmaId": "filiam",
+          "phonetic": "filiam",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:filiam"
+        },
+        {
+          "la": "Anæ",
+          "lemmaId": "anae",
+          "phonetic": "ane",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:anae"
+        },
+        {
+          "la": "filiæ",
+          "lemmaId": "filiae",
+          "phonetic": "filie",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:filiae"
+        },
+        {
+          "la": "Sebeon",
+          "lemmaId": "sebeon",
+          "phonetic": "sebeon",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:sebeon"
+        },
+        {
+          "la": "Hevæi",
+          "lemmaId": "hevaei",
+          "phonetic": "hevei",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:hevaei"
+        }
+      ]
+    },
+    {
+      "id": "Gen.36.4",
+      "book": "Gen",
+      "chapter": 36,
+      "verse": 4,
+      "latin": "Peperit autem Ada Eliphaz : Basemath genuit Rahuel :",
+      "english": {
+        "text": "And Ada bore Eliphaz: Basemath bore Rahuel:",
+        "source": "Douay-Rheims Challoner (eng-dra)",
+        "license": "Public Domain"
+      },
+      "words": [
+        {
+          "la": "Peperit",
+          "lemmaId": "peperit",
+          "phonetic": "peperit",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:peperit"
+        },
+        {
+          "la": "autem",
+          "lemmaId": "autem",
+          "phonetic": "autem",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:autem"
+        },
+        {
+          "la": "Ada",
+          "lemmaId": "ada",
+          "phonetic": "ada",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ada_esau"
+        },
+        {
+          "la": "Eliphaz",
+          "lemmaId": "eliphaz",
+          "phonetic": "elifaz",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:eliphaz"
+        },
+        {
+          "la": "Basemath",
+          "lemmaId": "basemath",
+          "phonetic": "basemat",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:basemath"
+        },
+        {
+          "la": "genuit",
+          "lemmaId": "genuit",
+          "phonetic": "jenuit",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:genuit"
+        },
+        {
+          "la": "Rahuel",
+          "lemmaId": "rahuel",
+          "phonetic": "rahuel",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:rahuel"
+        }
+      ]
+    },
+    {
+      "id": "Gen.36.10",
+      "book": "Gen",
+      "chapter": 36,
+      "verse": 10,
+      "latin": "et hæc nomina filiorum ejus : Eliphaz filius Ada uxoris Esau : Rahuel quoque filius Basemath uxoris ejus.",
+      "english": {
+        "text": "And these the names of his sons: Eliphaz the son of Ada the wife of Esau: and Rahnel the son of Basemath his wife.",
+        "source": "Douay-Rheims Challoner (eng-dra)",
+        "license": "Public Domain"
+      },
+      "words": [
+        {
+          "la": "et",
+          "lemmaId": "et",
+          "phonetic": "et",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:et"
+        },
+        {
+          "la": "hæc",
+          "lemmaId": "haec",
+          "phonetic": "hek",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:haec"
+        },
+        {
+          "la": "nomina",
+          "lemmaId": "nomina",
+          "phonetic": "nomina",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:nomina"
+        },
+        {
+          "la": "filiorum",
+          "lemmaId": "filiorum",
+          "phonetic": "filiorum",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "ejus",
+          "lemmaId": "ejus",
+          "phonetic": "eyus",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ejus"
+        },
+        {
+          "la": "Eliphaz",
+          "lemmaId": "eliphaz",
+          "phonetic": "elifaz",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:eliphaz"
+        },
+        {
+          "la": "filius",
+          "lemmaId": "filius",
+          "phonetic": "filius",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "Ada",
+          "lemmaId": "ada",
+          "phonetic": "ada",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ada_esau"
+        },
+        {
+          "la": "uxoris",
+          "lemmaId": "uxoris",
+          "phonetic": "uksoris",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:uxor"
+        },
+        {
+          "la": "Esau",
+          "lemmaId": "esau",
+          "phonetic": "esau",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:esau"
+        },
+        {
+          "la": "Rahuel",
+          "lemmaId": "rahuel",
+          "phonetic": "rahuel",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:rahuel"
+        },
+        {
+          "la": "quoque",
+          "lemmaId": "quoque",
+          "phonetic": "kwokwe",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:quoque"
+        },
+        {
+          "la": "filius",
+          "lemmaId": "filius",
+          "phonetic": "filius",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "Basemath",
+          "lemmaId": "basemath",
+          "phonetic": "basemat",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:basemath"
+        },
+        {
+          "la": "uxoris",
+          "lemmaId": "uxoris",
+          "phonetic": "uksoris",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:uxor"
+        },
+        {
+          "la": "ejus",
+          "lemmaId": "ejus",
+          "phonetic": "eyus",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ejus"
+        }
+      ]
+    },
+    {
+      "id": "Gen.36.12",
+      "book": "Gen",
+      "chapter": 36,
+      "verse": 12,
+      "latin": "Erat autem Thamna concubina Eliphaz filii Esau : quæ peperit ei Amalech. Hi sunt filii Ada uxoris Esau.",
+      "english": {
+        "text": "And Thamna was the concubine of Eliphaz the son of Esau: and she bore him Amalech. These are the sons of Ada the wife of Esau.",
+        "source": "Douay-Rheims Challoner (eng-dra)",
+        "license": "Public Domain"
+      },
+      "words": [
+        {
+          "la": "Erat",
+          "lemmaId": "erat",
+          "phonetic": "erat",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:erat"
+        },
+        {
+          "la": "autem",
+          "lemmaId": "autem",
+          "phonetic": "autem",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:autem"
+        },
+        {
+          "la": "Thamna",
+          "lemmaId": "thamna",
+          "phonetic": "tamna",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:thamna"
+        },
+        {
+          "la": "concubina",
+          "lemmaId": "concubina",
+          "phonetic": "konkubina",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:concubina"
+        },
+        {
+          "la": "Eliphaz",
+          "lemmaId": "eliphaz",
+          "phonetic": "elifaz",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:eliphaz"
+        },
+        {
+          "la": "filii",
+          "lemmaId": "filii",
+          "phonetic": "filii",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "Esau",
+          "lemmaId": "esau",
+          "phonetic": "esau",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:esau"
+        },
+        {
+          "la": "quæ",
+          "lemmaId": "quae",
+          "phonetic": "kwe",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:quae"
+        },
+        {
+          "la": "peperit",
+          "lemmaId": "peperit",
+          "phonetic": "peperit",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:peperit"
+        },
+        {
+          "la": "ei",
+          "lemmaId": "ei",
+          "phonetic": "ei",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ei"
+        },
+        {
+          "la": "Amalech",
+          "lemmaId": "amalech",
+          "phonetic": "amalekh",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:amalech"
+        },
+        {
+          "la": "Hi",
+          "lemmaId": "hi",
+          "phonetic": "hi",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:hi"
+        },
+        {
+          "la": "sunt",
+          "lemmaId": "sunt",
+          "phonetic": "sunt",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:sunt"
+        },
+        {
+          "la": "filii",
+          "lemmaId": "filii",
+          "phonetic": "filii",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "Ada",
+          "lemmaId": "ada",
+          "phonetic": "ada",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ada_esau"
+        },
+        {
+          "la": "uxoris",
+          "lemmaId": "uxoris",
+          "phonetic": "uksoris",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:uxor"
+        },
+        {
+          "la": "Esau",
+          "lemmaId": "esau",
+          "phonetic": "esau",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:esau"
+        }
+      ]
+    },
+    {
+      "id": "Gen.36.16",
+      "book": "Gen",
+      "chapter": 36,
+      "verse": 16,
+      "latin": "dux Core, dux Gathan, dux Amalech. Hi filii Eliphaz in terra Edom, et hi filii Ada.",
+      "english": {
+        "text": "Duke Core, duke Gatham, duke Amalech: these are the sons of Eliphaz, in the land of Edom, and these the Bone of Ada.",
+        "source": "Douay-Rheims Challoner (eng-dra)",
+        "license": "Public Domain"
+      },
+      "words": [
+        {
+          "la": "dux",
+          "lemmaId": "dux",
+          "phonetic": "duks",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:dux"
+        },
+        {
+          "la": "Core",
+          "lemmaId": "core",
+          "phonetic": "kore",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:core"
+        },
+        {
+          "la": "dux",
+          "lemmaId": "dux",
+          "phonetic": "duks",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:dux"
+        },
+        {
+          "la": "Gathan",
+          "lemmaId": "gathan",
+          "phonetic": "gatan",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:gathan"
+        },
+        {
+          "la": "dux",
+          "lemmaId": "dux",
+          "phonetic": "duks",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:dux"
+        },
+        {
+          "la": "Amalech",
+          "lemmaId": "amalech",
+          "phonetic": "amalekh",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:amalech"
+        },
+        {
+          "la": "Hi",
+          "lemmaId": "hi",
+          "phonetic": "hi",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:hi"
+        },
+        {
+          "la": "filii",
+          "lemmaId": "filii",
+          "phonetic": "filii",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "Eliphaz",
+          "lemmaId": "eliphaz",
+          "phonetic": "elifaz",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:eliphaz"
+        },
+        {
+          "la": "in",
+          "lemmaId": "in",
+          "phonetic": "in",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:in"
+        },
+        {
+          "la": "terra",
+          "lemmaId": "terra",
+          "phonetic": "terra",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:terra"
+        },
+        {
+          "la": "Edom",
+          "lemmaId": "edom",
+          "phonetic": "edom",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:edom"
+        },
+        {
+          "la": "et",
+          "lemmaId": "et",
+          "phonetic": "et",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:et"
+        },
+        {
+          "la": "hi",
+          "lemmaId": "hi",
+          "phonetic": "hi",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:hi"
+        },
+        {
+          "la": "filii",
+          "lemmaId": "filii",
+          "phonetic": "filii",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "w:fili"
+        },
+        {
+          "la": "Ada",
+          "lemmaId": "ada",
+          "phonetic": "ada",
+          "phoneticScheme": "ecclesiastical-italianate-v1",
+          "phoneticPending": false,
+          "glossId": "curated:ada_esau"
+        }
+      ]
     }
   ],
   "glosses": {
@@ -22211,7 +22865,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "went away; departed; he/she went",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Perfect of abeō."
     },
     "curated:abimelech": {
       "id": "curated:abimelech",
@@ -22279,7 +22933,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "hid; has hidden; concealed (V)",
-      "note": "abscondit — perfect of abscondō hid (V)."
+      "note": "abscondit — perfect of abscondō hid (verb)."
     },
     "curated:acceperant": {
       "id": "curated:acceperant",
@@ -22324,32 +22978,37 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to; toward; near; at",
-      "note": "Preposition ad — not Adam."
+      "note": "Preposition ad."
     },
     "curated:ada": {
       "id": "curated:ada",
       "primary": "Ada (Lamech's wife)",
       "senses": [
-        "Ada",
-        "Ada (wife of Lamech)",
-        "Adah",
-        "proper name"
+        "Ada (Lamech's wife)"
       ],
       "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "Ada; Ada (wife of Lamech); Adah; proper name",
-      "note": "Elsewhere Adæ/Adae → Adam (gen.) curated:adae."
+      "definition": "Ada (Adah), wife of Lamech",
+      "note": "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'."
+    },
+    "curated:ada_esau": {
+      "id": "curated:ada_esau",
+      "primary": "Ada (Adah, Esau's wife)",
+      "senses": [
+        "Ada (Adah, Esau's wife)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC)",
+      "definition": "Ada (Adah), wife of Esau",
+      "note": "Ada (Adah), wife of Esau."
     },
     "curated:adae": {
       "id": "curated:adae",
-      "primary": "Adam (gen.)",
+      "primary": "to/for Adam (dat.)",
       "senses": [
-        "Adam (gen.)",
-        "of Adam",
-        "Adam"
+        "to/for Adam (dat.)"
       ],
       "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "Adam (gen.); of Adam; Adam",
-      "note": "Genesis Adæ/Adae genitive of Adam (e.g., 3.17, 3.21)."
+      "definition": "Adam; dat. sg.",
+      "note": "Adæ — dative of Adam."
     },
     "curated:adam": {
       "id": "curated:adam",
@@ -22374,7 +23033,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Admah (place); of Admah; Adama (gen.); Admah",
-      "note": "Genesis Adamæ — place-name Admah (/14.8)."
+      "note": "Genesis Adamæ — place-name Admah."
     },
     "curated:adamam": {
       "id": "curated:adamam",
@@ -22386,7 +23045,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Admah (place); Adama; Admah",
-      "note": "Genesis Adamam — place-name Admah ()."
+      "note": "Genesis Adamam — place-name Admah."
     },
     "curated:adduxit": {
       "id": "curated:adduxit",
@@ -22526,6 +23185,16 @@
       "definition": "alius; adj. n. nom./acc. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:amalech": {
+      "id": "curated:amalech",
+      "primary": "Amalech (proper name: Amalek)",
+      "senses": [
+        "Amalech (proper name: Amalek)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Amalech; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:amborum": {
       "id": "curated:amborum",
       "primary": "of both",
@@ -22548,6 +23217,16 @@
       "definition": "ambulo; perf. 3 sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:anae": {
+      "id": "curated:anae",
+      "primary": "Ana (proper name: Anah)",
+      "senses": [
+        "Ana (proper name: Anah)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Ana; proper noun, person, gen.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:ancilla": {
       "id": "curated:ancilla",
       "primary": "maidservant / handmaid",
@@ -22559,7 +23238,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "maidservant; handmaid; female slave; maid",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun ancilla."
     },
     "curated:ancillae": {
       "id": "curated:ancillae",
@@ -22571,7 +23250,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of the maidservant; maidservants; handmaid (gen./dat./nom.pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "ancilla declined."
     },
     "curated:ancillam": {
       "id": "curated:ancillam",
@@ -22594,7 +23273,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "maidservants; handmaids (acc. pl.)",
-      "note": "ancilla acc. pl. Covers ancillasque."
+      "note": "ancilla acc. pl."
     },
     "curated:anima": {
       "id": "curated:anima",
@@ -22607,7 +23286,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "soul; living being; life; breath",
-      "note": "Biblical living soul."
+      "note": "Noun anima. living soul."
     },
     "curated:animae": {
       "id": "curated:animae",
@@ -22619,7 +23298,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of the soul; living beings; soul (gen./dat./nom.pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "anima declined."
     },
     "curated:animam": {
       "id": "curated:animam",
@@ -22679,7 +23358,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "soul; spirit; living being (dat./abl.)",
-      "note": "Do not fold animadvert*."
+      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
     },
     "curated:animum": {
       "id": "curated:animum",
@@ -22745,7 +23424,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "appeared; he/she/it appeared",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Perfect of appāreō."
     },
     "curated:appellabatur": {
       "id": "curated:appellabatur",
@@ -22811,7 +23490,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "water; waters; a water",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun aqua."
     },
     "curated:aquae": {
       "id": "curated:aquae",
@@ -22823,7 +23502,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of water; waters; water (gen./dat./nom.pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "aqua declined."
     },
     "curated:aquam": {
       "id": "curated:aquam",
@@ -23052,7 +23731,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Bala (acc.); Bilhah (acc.); Bala",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Acc. of Bala/Bilhah."
     },
     "curated:bara": {
       "id": "curated:bara",
@@ -23062,6 +23741,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "proper name",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:basemath": {
+      "id": "curated:basemath",
+      "primary": "Basemath (proper name)",
+      "senses": [
+        "Basemath (proper name)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Basemath; proper noun, person",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:bela": {
@@ -23232,7 +23921,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "heaven; sky; heavens",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun caelum."
     },
     "curated:cain": {
       "id": "curated:cain",
@@ -23428,7 +24117,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "I ate; I have eaten",
-      "note": "/3.13 comedi — perfect 1sg of comedō."
+      "note": "comedi — perfect 1sg of comedō."
     },
     "curated:comedisti": {
       "id": "curated:comedisti",
@@ -23505,6 +24194,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "concipio; pres. ptc.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:concubina": {
+      "id": "curated:concubina",
+      "primary": "concubine",
+      "senses": [
+        "concubine"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "concubine",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:congregationesque": {
@@ -23591,6 +24290,16 @@
       "definition": "coquo; pres. subj. 1 pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:core": {
+      "id": "curated:core",
+      "primary": "Core (Korah)",
+      "senses": [
+        "Core (Korah)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "proper name",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:costam": {
       "id": "curated:costam",
       "primary": "rib",
@@ -23669,7 +24378,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "and when; and whenever; when",
-      "note": "/3.7 cumque — and when."
+      "note": "cumque — and when."
     },
     "curated:cuncta": {
       "id": "curated:cuncta",
@@ -23738,7 +24447,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "give; grant; dō imperative",
-      "note": "Biblical da — dō 2sg imperative (). Not Dan place unless surface Dan."
+      "note": "dō, 2 sg. imperative."
     },
     "curated:dabo": {
       "id": "curated:dabo",
@@ -23749,7 +24458,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "I will give; I shall give",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Future 1sg of dō."
     },
     "curated:de": {
       "id": "curated:de",
@@ -23762,7 +24471,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of; from; about; concerning",
-      "note": "Preposition de — not Deus/God."
+      "note": "Preposition de."
     },
     "curated:deambulantis": {
       "id": "curated:deambulantis",
@@ -23830,7 +24539,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "and gave; gave; dō perfect + -que",
-      "note": "High-freq deditque — dō perfect + -que."
+      "note": "deditque — dō perfect + -que."
     },
     "curated:dei": {
       "id": "curated:dei",
@@ -23887,7 +24596,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "God; deity; divine being",
-      "note": "Biblical noun Deus (not Whitaker deut/misuse)."
+      "note": "Noun Deus."
     },
     "curated:dicens": {
       "id": "curated:dicens",
@@ -23910,7 +24619,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "saying; speaking (pl.)",
-      "note": "Present participle pl."
+      "note": "Present participle pl. of dīcō."
     },
     "curated:die": {
       "id": "curated:die",
@@ -23967,7 +24676,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of days; days (gen. pl.)",
-      "note": "dies gen. pl. Covers dierumque."
+      "note": "dies gen. pl."
     },
     "curated:dies": {
       "id": "curated:dies",
@@ -23979,7 +24688,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "day; daylight; daytime",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun dies."
     },
     "curated:dii": {
       "id": "curated:dii",
@@ -23991,7 +24700,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "gods; gods (nom. pl.); deities",
-      "note": "dii — deus nom. pl. Biblical. Not single Deus primary here."
+      "note": "deus, nom. pl.: gods."
     },
     "curated:dividant": {
       "id": "curated:dividant",
@@ -24077,7 +24786,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "they said; they spoke",
-      "note": "Perfect pl."
+      "note": "Perfect pl. of dīcō."
     },
     "curated:dixit": {
       "id": "curated:dixit",
@@ -24112,7 +24821,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "at home; in the house; home (loc.)",
-      "note": "Not Domine (voc. Dominus)."
+      "note": "domus, locative: at home."
     },
     "curated:domibus": {
       "id": "curated:domibus",
@@ -24156,7 +24865,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "rule; have dominion; dominate (imperative pl.)",
-      "note": "dominamini — dominor imperative. Not domina mistress as primary."
+      "note": "dominamini — dominor imperative."
     },
     "curated:domine": {
       "id": "curated:domine",
@@ -24213,7 +24922,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Lord; master; owner (m.)",
-      "note": "Biblical Dominus — not domina/mistress."
+      "note": "Dominus."
     },
     "curated:domo": {
       "id": "curated:domo",
@@ -24274,7 +24983,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "house; home; household; family",
-      "note": "Dominus/Domine stay Lord."
+      "note": "Noun domus, house."
     },
     "curated:duas": {
       "id": "curated:duas",
@@ -24296,6 +25005,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "two; both",
       "note": "Numeral duo."
+    },
+    "curated:dux": {
+      "id": "curated:dux",
+      "primary": "chief / leader",
+      "senses": [
+        "chief",
+        "leader"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "chief; leader",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:e": {
       "id": "curated:e",
@@ -24320,7 +25040,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "she; that (f.); them (n. nom./acc. pl.); by that (abl.)",
-      "note": "is/ea/id feminine / n.pl. — Biblical pronoun."
+      "note": "is/ea/id feminine / n.pl. — pronoun."
     },
     "curated:eam": {
       "id": "curated:eam",
@@ -24332,7 +25052,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "her; it (f. acc.); that one (f. acc.)",
-      "note": "Acc. f. of is/ea/id — Biblical pronoun."
+      "note": "Acc. f. of is/ea/id — pronoun."
     },
     "curated:eas": {
       "id": "curated:eas",
@@ -24344,7 +25064,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "them; those (f. acc. pl.); them (f.)",
-      "note": "Acc. pl. f. of is/ea/id — Biblical pronoun."
+      "note": "Acc. pl. f. of is/ea/id — pronoun."
     },
     "curated:edom": {
       "id": "curated:edom",
@@ -24409,7 +25129,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to him; to her; for him/her; him/her (dat.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Dative of is/ea/id."
     },
     "curated:eis": {
       "id": "curated:eis",
@@ -24421,7 +25141,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to them; for them; by/with them (dat./abl. pl.)",
-      "note": "Dat./abl. pl. of is/ea/id — pronoun, not Whitaker miss."
+      "note": "Dat./abl. pl. of is/ea/id — pronoun."
     },
     "curated:eius": {
       "id": "curated:eius",
@@ -24459,7 +25179,27 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his; her; its; of him/her/it",
-      "note": "is/ea/id gen. — not ejuro/abjure."
+      "note": "is/ea/id gen."
+    },
+    "curated:eliphaz": {
+      "id": "curated:eliphaz",
+      "primary": "Eliphaz (proper name)",
+      "senses": [
+        "Eliphaz (proper name)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Eliphaz; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:elon": {
+      "id": "curated:elon",
+      "primary": "Elon (proper name)",
+      "senses": [
+        "Elon (proper name)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Elon; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:emisit": {
       "id": "curated:emisit",
@@ -24507,7 +25247,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of them; their; of those",
-      "note": "Gen. pl. of is/ea/id — Biblical."
+      "note": "Gen. pl. of is/ea/id."
     },
     "curated:eos": {
       "id": "curated:eos",
@@ -24519,7 +25259,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "them; those (m. acc. pl.); them (m.)",
-      "note": "Acc. pl."
+      "note": "Acc. pl. of is."
     },
     "curated:ephraim": {
       "id": "curated:ephraim",
@@ -24598,7 +25338,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "we will be; we shall be",
-      "note": "esse 1pl future — fill stub."
+      "note": "esse 1pl future."
     },
     "curated:eris": {
       "id": "curated:eris",
@@ -24609,7 +25349,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you will be; you shall be (2sg fut.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 2sg future."
     },
     "curated:erit": {
       "id": "curated:erit",
@@ -24621,7 +25361,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "will be; he/she/it will be; there will be",
-      "note": "esse 3sg future — fill stub."
+      "note": "esse 3sg future."
     },
     "curated:eritis": {
       "id": "curated:eritis",
@@ -24632,7 +25372,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you will be (pl.); you shall be (pl.)",
-      "note": "esse 2pl future — fill stub."
+      "note": "esse 2pl future."
     },
     "curated:ero": {
       "id": "curated:ero",
@@ -24643,7 +25383,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "I will be; I shall be",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 1sg future."
     },
     "curated:erubescebant": {
       "id": "curated:erubescebant",
@@ -24665,7 +25405,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "they will be; will be (3pl); there will be",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 3pl future."
     },
     "curated:es": {
       "id": "curated:es",
@@ -24711,7 +25451,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "I were; I might be; I would be (1sg impf. subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 1sg imperfect subjunctive."
     },
     "curated:essent": {
       "id": "curated:essent",
@@ -24723,7 +25463,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "they were; they might be; they would be (3pl impf. subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 3pl imperfect subjunctive."
     },
     "curated:esses": {
       "id": "curated:esses",
@@ -24735,7 +25475,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you were; you might be; you would be (2sg impf. subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 2sg imperfect subjunctive."
     },
     "curated:esset": {
       "id": "curated:esset",
@@ -24748,7 +25488,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "were; might be; would be; he/she/it were (3sg impf. subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 3sg imperfect subjunctive."
     },
     "curated:est": {
       "id": "curated:est",
@@ -24760,7 +25500,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "is; there is; he/she/it is",
-      "note": "esse 3sg — not Whitaker miss."
+      "note": "esse 3sg."
     },
     "curated:estis": {
       "id": "curated:estis",
@@ -24782,7 +25522,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "and; also; even",
-      "note": "Conjunction et — not eo/go/walk."
+      "note": "Conjunction et."
     },
     "curated:eum": {
       "id": "curated:eum",
@@ -24816,7 +25556,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to make; to do; faciō infinitive",
-      "note": "facere — faciō infinitive. Not face N."
+      "note": "facere — faciō infinitive."
     },
     "curated:faceret": {
       "id": "curated:faceret",
@@ -24839,7 +25579,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "let us make; let us do; we may make",
-      "note": "faciō 1pl present subjunctive — Not face N."
+      "note": "faciō 1pl present subjunctive."
     },
     "curated:facie": {
       "id": "curated:facie",
@@ -24863,7 +25603,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "face; countenance; surface/face (of)",
-      "note": "Noun facies acc. faciam etc. stay make."
+      "note": "faciēs, acc. sg."
     },
     "curated:faciens": {
       "id": "curated:faciens",
@@ -24899,7 +25639,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "face; countenance; appearance",
-      "note": "Noun facies — prefer N face (, 40.7). Faciō 2sg fut."
+      "note": "Noun faciēs, face."
     },
     "curated:facies_make": {
       "id": "curated:facies_make",
@@ -24911,7 +25651,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you will make; you will do; faciō 2sg future",
-      "note": "Verse-context: / 18.25 / 18.29 / 20.13 / 21.23 / 47.29 facies = faciō 2sg fut. Default surface curated:facies stays face N. Mirror Ada pattern."
+      "note": "Here faciēs is the future of faciō: 'you will make / do'. Elsewhere faciēs means 'face'."
     },
     "curated:facta": {
       "id": "curated:facta",
@@ -24969,7 +25709,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "was made; became; made (m.)",
-      "note": "/3.22 factus — was made/became."
+      "note": "factus — was made/became."
     },
     "curated:fecerant": {
       "id": "curated:fecerant",
@@ -25103,6 +25843,26 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "fio; pres. subj. 3 sg. + -que",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:filiabus": {
+      "id": "curated:filiabus",
+      "primary": "daughters",
+      "senses": [
+        "daughters"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "filia; dat./abl. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:filiae": {
+      "id": "curated:filiae",
+      "primary": "daughter(s)",
+      "senses": [
+        "daughter(s)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "daughter(s)",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:filiam": {
@@ -25239,7 +25999,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "will have been (pl.); may have been (pl.); have been (3pl)",
-      "note": "esse future perfect / perfect subjunctive 3pl — fill stub."
+      "note": "esse future perfect / perfect subjunctive 3pl."
     },
     "curated:fuerit": {
       "id": "curated:fuerit",
@@ -25251,7 +26011,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "will have been; may have been; has been (fut. perf./perf. subj.)",
-      "note": "esse future perfect / perfect subjunctive 3sg — fill stub."
+      "note": "esse future perfect / perfect subjunctive 3sg."
     },
     "curated:fuerunt": {
       "id": "curated:fuerunt",
@@ -25295,7 +26055,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "had been; would have been; might have been",
-      "note": "esse pluperfect subjunctive 3sg — fill stub."
+      "note": "esse pluperfect subjunctive 3sg."
     },
     "curated:fuit": {
       "id": "curated:fuit",
@@ -25308,6 +26068,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "was; has been; he/she/it was",
       "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+    },
+    "curated:gathan": {
+      "id": "curated:gathan",
+      "primary": "Gathan (proper name: Gatam)",
+      "senses": [
+        "Gathan (proper name: Gatam)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Gathan; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:gazam": {
       "id": "curated:gazam",
@@ -25423,7 +26193,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "kind; race; species; stock; offspring",
-      "note": "Noun genus — kind/race/stock. Biblical each after its kind."
+      "note": "Noun genus — kind/race/stock. each after its kind."
     },
     "curated:geraram": {
       "id": "curated:geraram",
@@ -25553,7 +26323,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "had; was having; possessed",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Imperfect of habeō."
     },
     "curated:habens": {
       "id": "curated:habens",
@@ -25589,7 +26359,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "dwelt; lived; inhabited",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Perfect of habitō."
     },
     "curated:habueruntque": {
       "id": "curated:habueruntque",
@@ -25620,7 +26390,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "these; these (f.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative hae."
     },
     "curated:haec": {
       "id": "curated:haec",
@@ -25632,7 +26402,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "this; these; this (f./n.pl.)",
-      "note": "Demonstrative hic/haec/hoc — Biblical."
+      "note": "Demonstrative hic/haec/hoc."
     },
     "curated:hanc": {
       "id": "curated:hanc",
@@ -25701,6 +26471,28 @@
       "definition": "Her; Her (proper name); Er",
       "note": "Genesis Her — proper name (Judah's son Er)."
     },
+    "curated:hethaei": {
+      "id": "curated:hethaei",
+      "primary": "Hittite (gen.) / of the Hittite",
+      "senses": [
+        "Hittite (gen.)",
+        "of the Hittite"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Hethæus; gen. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:hevaei": {
+      "id": "curated:hevaei",
+      "primary": "Hivite (gen.) / of the Hivite",
+      "senses": [
+        "Hivite (gen.)",
+        "of the Hivite"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Hevæus; gen. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:hevilath": {
       "id": "curated:hevilath",
       "primary": "Hevilath (land; Havilah)",
@@ -25742,7 +26534,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to these; by these; these (dat./abl. pl.); with these",
-      "note": "Demonstrative hic dat./abl.pl. — Not English his."
+      "note": "hic, dat./abl. pl. (not English 'his')."
     },
     "curated:hoc": {
       "id": "curated:hoc",
@@ -25754,7 +26546,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "this; this thing (n. nom./acc.); by this (abl.)",
-      "note": "Demonstrative hic/hoc — Biblical pronoun."
+      "note": "Demonstrative hic/hoc — pronoun."
     },
     "curated:humo": {
       "id": "curated:humo",
@@ -25766,7 +26558,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "from the ground; from the soil; ground/soil (abl.)",
-      "note": "/2.19 humo — abl. of humus ground/soil."
+      "note": "humo — abl. of humus ground/soil."
     },
     "curated:illa": {
       "id": "curated:illa",
@@ -25778,7 +26570,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "that; she; those (n. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illae": {
       "id": "curated:illae",
@@ -25789,7 +26581,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "those; they (f.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illam": {
       "id": "curated:illam",
@@ -25801,7 +26593,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "that; her; that one (f. acc.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illarum": {
       "id": "curated:illarum",
@@ -25812,7 +26604,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of those; their (f. gen. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illas": {
       "id": "curated:illas",
@@ -25823,7 +26615,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "those; them (f. acc.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:ille": {
       "id": "curated:ille",
@@ -25835,7 +26627,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "that; he; that one (m.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille."
     },
     "curated:illi": {
       "id": "curated:illi",
@@ -25847,7 +26639,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to that; to him; those (m. nom. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illis": {
       "id": "curated:illis",
@@ -25859,7 +26651,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to those; for those; by/with those (dat./abl. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illius": {
       "id": "curated:illius",
@@ -25895,7 +26687,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of those; their (m./n. gen. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illos": {
       "id": "curated:illos",
@@ -25906,7 +26698,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "those; them (m. acc.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illud": {
       "id": "curated:illud",
@@ -25918,7 +26710,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "that; it; that thing (n. nom./acc.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "ne tangeremus illud — demonstrative ille/illud."
     },
     "curated:illum": {
       "id": "curated:illum",
@@ -25930,7 +26722,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "that; him; that one (m. acc.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Demonstrative ille-family."
     },
     "curated:illuminent": {
       "id": "curated:illuminent",
@@ -25975,7 +26767,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "image; likeness; copy",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun imago."
     },
     "curated:immisit": {
       "id": "curated:immisit",
@@ -25999,7 +26791,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "in; into; on; among",
-      "note": "Preposition in — not fiber/sinew."
+      "note": "Preposition in."
     },
     "curated:indicavit": {
       "id": "curated:indicavit",
@@ -26205,7 +26997,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "cattle; beasts of burden; draft animals",
-      "note": "/1.25 jumenta — cattle/beasts of burden."
+      "note": "jumenta — cattle/beasts of burden."
     },
     "curated:juxta": {
       "id": "curated:juxta",
@@ -26439,7 +27231,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "place; spot; location; site",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun locus."
     },
     "curated:lot": {
       "id": "curated:lot",
@@ -26462,7 +27254,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "by light; with light; light (abl.)",
-      "note": "lux abl."
+      "note": "lux abl.. Do."
     },
     "curated:luceant": {
       "id": "curated:luceant",
@@ -26541,7 +27333,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "lights; luminaries; heavenly lights",
-      "note": "/1.16 luminaria — lights/luminaries."
+      "note": "luminaria — lights/luminaries."
     },
     "curated:lux": {
       "id": "curated:lux",
@@ -26553,7 +27345,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "light; daylight; day",
-      "note": "Fiat lux — noun lux/lucis, not luxury/sprain."
+      "note": "Fiat lux — noun lux/lucis."
     },
     "curated:major_greater_elder": {
       "id": "curated:major_greater_elder",
@@ -26669,7 +27461,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "hand; fist; band/troop",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun manus."
     },
     "curated:manuum": {
       "id": "curated:manuum",
@@ -26703,7 +27495,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "me (accusative); me",
-      "note": "/3.13 me — accusative of ego."
+      "note": "me — accusative of ego."
     },
     "curated:mea": {
       "id": "curated:mea",
@@ -26715,7 +27507,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my; mine; my (f.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family (f.)."
     },
     "curated:meae": {
       "id": "curated:meae",
@@ -26727,7 +27519,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my; of my; mine (f. gen./dat./nom.pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:meam": {
       "id": "curated:meam",
@@ -26738,7 +27530,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my (f. acc.); mine",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:mearum": {
       "id": "curated:mearum",
@@ -26750,7 +27542,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of my; of mine; my (f. gen. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:meas": {
       "id": "curated:meas",
@@ -26761,7 +27553,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my (f. pl.); mine",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:mecum": {
       "id": "curated:mecum",
@@ -26771,7 +27563,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "with me",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "mēcum = cum + mē."
     },
     "curated:mei": {
       "id": "curated:mei",
@@ -26783,7 +27575,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my; of me; mine (gen.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Genitive of meus/ego."
     },
     "curated:meis": {
       "id": "curated:meis",
@@ -26817,7 +27609,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to my; for my; by/with my (m./n.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:meorum": {
       "id": "curated:meorum",
@@ -26829,7 +27621,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of my; of mine; my (gen. pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:meos": {
       "id": "curated:meos",
@@ -26840,7 +27632,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my (m. pl.); mine",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:meum": {
       "id": "curated:meum",
@@ -26852,7 +27644,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my; mine; my (n./acc.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "meus-family."
     },
     "curated:meus": {
       "id": "curated:meus",
@@ -26864,7 +27656,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my; mine; my own",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Possessive adjective meus."
     },
     "curated:mi": {
       "id": "curated:mi",
@@ -26876,7 +27668,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my (voc.); to me; me",
-      "note": "Vocative meus (domine mi) / dat."
+      "note": "Vocative meus (domine mi) / dat. ego."
     },
     "curated:mihi": {
       "id": "curated:mihi",
@@ -26899,7 +27691,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "sent; he/she sent",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Perfect of mittō."
     },
     "curated:mittat": {
       "id": "curated:mittat",
@@ -26955,7 +27747,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "mōtābilis; acc. sg.",
-      "note": "Probable (reviewer confidence: probable); Gloss ≠ verse translation."
+      "note": "Probable sense."
     },
     "curated:moventur": {
       "id": "curated:moventur",
@@ -27092,7 +27884,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "lest; do not; that not",
-      "note": "ne — lest / do not (ne comedas)."
+      "note": "ne — lest / do."
     },
     "curated:nobis": {
       "id": "curated:nobis",
@@ -27151,7 +27943,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "name; title; reputation",
-      "note": "Noun nomen — name N. Covers nomenque."
+      "note": "Noun nomen — name (noun)."
     },
     "curated:nomina": {
       "id": "curated:nomina",
@@ -27206,7 +27998,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "we; us",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Personal pronoun nōs."
     },
     "curated:nostram": {
       "id": "curated:nostram",
@@ -27230,7 +28022,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "whether; surely not?; really?",
-      "note": "Interrogative particle — not Numerius."
+      "note": "Interrogative particle."
     },
     "curated:obdormisset": {
       "id": "curated:obdormisset",
@@ -27310,6 +28102,16 @@
       "definition": "all; every; the whole",
       "note": "omnis — all."
     },
+    "curated:oolibama": {
+      "id": "curated:oolibama",
+      "primary": "Oolibama (proper name: Oholibamah)",
+      "senses": [
+        "Oolibama (proper name: Oholibamah)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Oolibama; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:opera": {
       "id": "curated:opera",
       "primary": "works / deeds",
@@ -27321,7 +28123,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "works; deeds; tasks; labors",
-      "note": "opus nom/acc.pl."
+      "note": "opus nom/acc.pl. (or opera help)."
     },
     "curated:operaretur": {
       "id": "curated:operaretur",
@@ -27394,7 +28196,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "best; very good; excellent (adj. n./acc.)",
-      "note": "optimum — best ADJ."
+      "note": "optimum — best (adjective)."
     },
     "curated:opus": {
       "id": "curated:opus",
@@ -27441,7 +28243,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "bone; bone (of the body)",
-      "note": "Verse-context: / 29.14 os = bone (os ex ossibus / Os meum). Mouth elsewhere. Mirror Ada pattern."
+      "note": "os, ossis: bone. (Elsewhere ōs, ōris: mouth.)"
     },
     "curated:oves": {
       "id": "curated:oves",
@@ -27477,7 +28279,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "covenant; pact; agreement; treaty",
-      "note": "Noun pactum — Biblical covenant."
+      "note": "Noun pactum — covenant."
     },
     "curated:paries": {
       "id": "curated:paries",
@@ -27512,7 +28314,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "part; portion; share; piece",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun pars."
     },
     "curated:parte": {
       "id": "curated:parte",
@@ -27603,7 +28405,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of sin; sin (gen.); guilt",
-      "note": "peccatum gen."
+      "note": "peccatum gen. — sin (noun)."
     },
     "curated:peccatum": {
       "id": "curated:peccatum",
@@ -27616,7 +28418,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "sin; offense; transgression; fault",
-      "note": "Noun peccatum — sin N."
+      "note": "Noun peccatum — sin (noun)."
     },
     "curated:peperit": {
       "id": "curated:peperit",
@@ -27628,7 +28430,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "bore; gave birth; she bore",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Perfect of pariō."
     },
     "curated:percusserit": {
       "id": "curated:percusserit",
@@ -27781,7 +28583,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "drink; drinking; draught",
-      "note": "Noun potus — drink N."
+      "note": "Noun potus — drink (noun)."
     },
     "curated:praeceperam": {
       "id": "curated:praeceperam",
@@ -27882,7 +28684,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "in place of; instead of; for (in exchange)",
-      "note": "pro ea — in place of."
+      "note": "in place of."
     },
     "curated:producant": {
       "id": "curated:producant",
@@ -27967,7 +28769,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "beautiful; fair; lovely",
-      "note": "/3.6 pulchrum — beautiful."
+      "note": "pulchrum — beautiful."
     },
     "curated:putasne": {
       "id": "curated:putasne",
@@ -28000,7 +28802,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "which; that; whom (abl./rel.); by which",
-      "note": "Relative quā (/3.23 de qua…)."
+      "note": "Relative quā (de qua…)."
     },
     "curated:quae": {
       "id": "curated:quae",
@@ -28012,7 +28814,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "which; that; who (f./n.pl. rel.)",
-      "note": "Relative quae/quæ ()."
+      "note": "Relative quae/quæ."
     },
     "curated:quam": {
       "id": "curated:quam",
@@ -28037,7 +28839,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "why; wherefore; for what reason",
-      "note": "Quare/quare () — why."
+      "note": "Quare/quare — why."
     },
     "curated:quartus": {
       "id": "curated:quartus",
@@ -28048,7 +28850,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "fourth; the fourth",
-      "note": "/2.14 quartus — fourth (ordinal)."
+      "note": "quartus — fourth (ordinal)."
     },
     "curated:quas": {
       "id": "curated:quas",
@@ -28070,7 +28872,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "whom; which; that (m. acc.)",
-      "note": "Relative/interrogative quī — Biblical."
+      "note": "Relative/interrogative quī."
     },
     "curated:qui": {
       "id": "curated:qui",
@@ -28082,7 +28884,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "who; which; that (rel.)",
-      "note": "Relative qui — not queo/be able."
+      "note": "Relative qui."
     },
     "curated:quibus": {
       "id": "curated:quibus",
@@ -28107,7 +28909,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "what?; what; anything; something",
-      "note": "Interrogative/indefinite quid — Biblical. Not quis how?."
+      "note": "Interrogative/indefinite quid."
     },
     "curated:quidquam": {
       "id": "curated:quidquam",
@@ -28119,7 +28921,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "anything; something; at all",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Indefinite quidquam."
     },
     "curated:quintus": {
       "id": "curated:quintus",
@@ -28142,7 +28944,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "who?; who; anyone/someone (indef.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Quis enim — interrogative quis."
     },
     "curated:quo": {
       "id": "curated:quo",
@@ -28167,7 +28969,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "whichever; in whichever (day); whatever",
-      "note": "/3.5 in quocumque die — whichever (day)."
+      "note": "in quocumque die — whichever (day)."
     },
     "curated:quod": {
       "id": "curated:quod",
@@ -28193,6 +28995,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Rachel; Rachel (wife of Jacob); proper name",
       "note": "Genesis Rachel — proper name."
+    },
+    "curated:rahuel": {
+      "id": "curated:rahuel",
+      "primary": "Rahuel (proper name: Reuel)",
+      "senses": [
+        "Rahuel (proper name: Reuel)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Rahuel; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:rebecca": {
       "id": "curated:rebecca",
@@ -28241,7 +29053,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "fill; fill ye; replenish (imperative)",
-      "note": "/28 replete — repleō imperative fill."
+      "note": "replete — repleō imperative fill."
     },
     "curated:replevit": {
       "id": "curated:replevit",
@@ -28284,7 +29096,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "they answered; they replied",
-      "note": "Perfect pl."
+      "note": "Perfect pl. of respondeō."
     },
     "curated:respondit": {
       "id": "curated:respondit",
@@ -28349,7 +29161,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "and again; again",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "rursum + -que."
     },
     "curated:sale": {
       "id": "curated:sale",
@@ -28419,7 +29231,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Sarah (gen./dat.); of Sarah; to/for Sarah; Sarah",
-      "note": "Gen./dat."
+      "note": "Gen./dat. of Sara (Saræ)."
     },
     "curated:sarai": {
       "id": "curated:sarai",
@@ -28443,7 +29255,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Sarah (acc.); Sara (acc.); Sarah",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Acc. of Sara."
     },
     "curated:sciens": {
       "id": "curated:sciens",
@@ -28478,7 +29290,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of knowledge; knowledge (gen.)",
-      "note": "/2.17 scientiæ — gen. of scientia of knowledge."
+      "note": "scientiæ — gen. of scientia of knowledge."
     },
     "curated:se": {
       "id": "curated:se",
@@ -28493,6 +29305,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "himself; herself; itself; themselves; oneself",
       "note": "Reflexive sē."
+    },
+    "curated:sebeon": {
+      "id": "curated:sebeon",
+      "primary": "Sebeon (proper name: Zibeon)",
+      "senses": [
+        "Sebeon (proper name: Zibeon)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Sebeon; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:seboim": {
       "id": "curated:seboim",
@@ -28572,7 +29394,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Sella; Sella (wife of Lamech); Zillah; proper name",
-      "note": "Genesis Sella/Sellæ — Lamech's wife ()."
+      "note": "Genesis Sella/Sellæ — Lamech's wife."
     },
     "curated:sellae": {
       "id": "curated:sellae",
@@ -28585,7 +29407,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Sella; of Sella; to Sella; Zillah",
-      "note": "Genesis Sellæ — Lamech's wife ()."
+      "note": "Genesis Sellæ — Lamech's wife."
     },
     "curated:sem": {
       "id": "curated:sem",
@@ -28641,7 +29463,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "maidservant; female servant; handmaid (acc.)",
-      "note": "serva acc."
+      "note": "serva acc. — maidservant (noun)."
     },
     "curated:servi": {
       "id": "curated:servi",
@@ -28712,7 +29534,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "servant (acc.); slave; servant",
-      "note": "servus acc. Covers servumque."
+      "note": "servus acc."
     },
     "curated:servus": {
       "id": "curated:servus",
@@ -28724,7 +29546,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "servant; slave; bondman",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun servus."
     },
     "curated:sex": {
       "id": "curated:sex",
@@ -28735,7 +29557,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "six; 6",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Cardinal numeral sex."
     },
     "curated:sextus": {
       "id": "curated:sextus",
@@ -28805,7 +29627,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "I may be; I might be; let me be (1sg subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 1sg present subjunctive."
     },
     "curated:simeon": {
       "id": "curated:simeon",
@@ -28853,7 +29675,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "we may be; we might be; let us be",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 1pl present subjunctive."
     },
     "curated:sint": {
       "id": "curated:sint",
@@ -28865,7 +29687,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "they may be; may be (3pl); let them be",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 3pl present subjunctive."
     },
     "curated:sis": {
       "id": "curated:sis",
@@ -28877,7 +29699,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you may be; you might be; be (2sg subj.)",
-      "note": "esse 2sg present subjunctive — fill stub."
+      "note": "esse 2sg present subjunctive."
     },
     "curated:sit": {
       "id": "curated:sit",
@@ -28890,7 +29712,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "let it be; may be; may it be; let there be (subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 3sg present subjunctive."
     },
     "curated:sitis": {
       "id": "curated:sitis",
@@ -28902,7 +29724,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you may be (pl.); you might be (pl.); be (2pl subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "esse 2pl present subjunctive."
     },
     "curated:sodomam": {
       "id": "curated:sodomam",
@@ -28947,7 +29769,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "kind; species; sort; appearance",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun species."
     },
     "curated:spiraculum": {
       "id": "curated:spiraculum",
@@ -28971,7 +29793,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "star; planet; constellation",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun stella."
     },
     "curated:stellae": {
       "id": "curated:stellae",
@@ -28983,7 +29805,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of the star; stars; star (gen./dat./nom.pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "stella declined."
     },
     "curated:stellarum": {
       "id": "curated:stellarum",
@@ -29040,7 +29862,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; its own; their own; own",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Possessive suus."
     },
     "curated:suae": {
       "id": "curated:suae",
@@ -29093,7 +29915,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; their own; own (f. pl. acc.)",
-      "note": "Possessive suus f.pl."
+      "note": "Possessive suus f.pl. (species suas)."
     },
     "curated:subjicite": {
       "id": "curated:subjicite",
@@ -29119,7 +29941,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; their own; of himself; own (gen./nom.pl.)",
-      "note": "Possessive suus / reflexive gen. — Biblical."
+      "note": "Possessive suus / reflexive gen."
     },
     "curated:suis": {
       "id": "curated:suis",
@@ -29144,7 +29966,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "I am; to be (1sg present)",
-      "note": "Irregular esse — not summus/highest or sumo."
+      "note": "Irregular esse."
     },
     "curated:sumat": {
       "id": "curated:sumat",
@@ -29222,7 +30044,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; its own; their own; own (dat./abl.)",
-      "note": "Possessive suus — suo. Biblical pronoun/adj."
+      "note": "Possessive suus — suo. pronoun/adj."
     },
     "curated:suorum": {
       "id": "curated:suorum",
@@ -29260,7 +30082,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "above; over; upon; concerning",
-      "note": "Prep/adv super — not 'gods on high'."
+      "note": "Prep/adv super."
     },
     "curated:suum": {
       "id": "curated:suum",
@@ -29274,7 +30096,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; its own; their own; own (n./m. acc.)",
-      "note": "Possessive suus — Biblical pronoun/adj."
+      "note": "Possessive suus — pronoun/adj."
     },
     "curated:suus": {
       "id": "curated:suus",
@@ -29287,7 +30109,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; its own; their own",
-      "note": "Possessive suus nom. — Biblical. Align with suo/suam family."
+      "note": "Possessive suus nom."
     },
     "curated:tangeremus": {
       "id": "curated:tangeremus",
@@ -29319,7 +30141,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "with you; with thee",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "tēcum = cum + tē."
     },
     "curated:tenebat": {
       "id": "curated:tenebat",
@@ -29341,7 +30163,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "darkness; gloom; shadows",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun tenebrae."
     },
     "curated:tenebrarum": {
       "id": "curated:tenebrarum",
@@ -29389,7 +30211,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "earth; land; ground; country",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun terra."
     },
     "curated:terrae": {
       "id": "curated:terrae",
@@ -29402,7 +30224,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of the earth; to the earth; lands (nom. pl.); earth (gen./dat.)",
-      "note": "terra gen./dat./nom.pl. (incl."
+      "note": "terra gen./dat./nom.pl. (incl. terræ)."
     },
     "curated:terram": {
       "id": "curated:terram",
@@ -29425,7 +30247,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of lands; of the earth (gen. pl.)",
-      "note": "terra gen. pl. Family completeness (no bare form in Genesis)."
+      "note": "terra gen. pl.. Family completeness (no bare form in Genesis)."
     },
     "curated:terras": {
       "id": "curated:terras",
@@ -29448,7 +30270,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "lands; by/with/from lands; to lands",
-      "note": "terra dat./abl. pl. Covers terrisque ()."
+      "note": "terra dat./abl. pl."
     },
     "curated:tertii": {
       "id": "curated:tertii",
@@ -29473,6 +30295,16 @@
       "definition": "third; the third",
       "note": "tertius — third (ordinal)."
     },
+    "curated:thamna": {
+      "id": "curated:thamna",
+      "primary": "Thamna (proper name: Timna)",
+      "senses": [
+        "Thamna (proper name: Timna)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Thamna; proper noun, person",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:thare": {
       "id": "curated:thare",
       "primary": "Terah",
@@ -29495,7 +30327,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to you; for you; you (dat. sg.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Dative of tu."
     },
     "curated:tigris": {
       "id": "curated:tigris",
@@ -29539,7 +30371,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "three",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Numeral trēs."
     },
     "curated:tristior": {
       "id": "curated:tristior",
@@ -29561,7 +30393,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "your; thy; yours (f./n.pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Possessive tuus."
     },
     "curated:tuae": {
       "id": "curated:tuae",
@@ -29741,7 +30573,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "your; thy; yours (sg. m.)",
-      "note": "Possessive tuus — Biblical."
+      "note": "Possessive tuus."
     },
     "curated:ubi": {
       "id": "curated:ubi",
@@ -29753,7 +30585,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "where; when; whenever",
-      "note": "Adverb/conj ubi — not Ubii tribe."
+      "note": "Adverb/conj ubi."
     },
     "curated:una": {
       "id": "curated:una",
@@ -29885,7 +30717,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to his wife; for his wife; wife (dat.)",
-      "note": "/3.21 uxori — dative of uxor to/for (his) wife. over bare belonging-to."
+      "note": "uxori — dative of uxor to/for (his) wife."
     },
     "curated:vadit": {
       "id": "curated:vadit",
@@ -29920,7 +30752,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "they came; they arrived",
-      "note": "Perfect pl."
+      "note": "Perfect pl. of veniō."
     },
     "curated:venientibus": {
       "id": "curated:venientibus",
@@ -29953,7 +30785,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "come; comes; he/she/it comes; came (hist. present)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "veniō 3sg."
     },
     "curated:venite": {
       "id": "curated:venite",
@@ -29965,7 +30797,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "come! (pl.); come ye; come (2pl imp.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "veniō 2pl imperative."
     },
     "curated:vero": {
       "id": "curated:vero",
@@ -30010,7 +30842,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "vescor; fut. 2sg (or pres.)",
-      "note": "Probable (reviewer confidence: probable); Gloss ≠ verse translation."
+      "note": "Probable sense."
     },
     "curated:vescimur": {
       "id": "curated:vescimur",
@@ -30129,7 +30961,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "had seen; would have seen; saw (subj.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Pluperfect subjunctive of videō."
     },
     "curated:vidit": {
       "id": "curated:vidit",
@@ -30164,7 +30996,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "woman (from vir); woman; female (Vulgate etym.)",
-      "note": "Virago — Vulgate etym. from vir (de viro sumpta). Keep etym. sense; not warlike as sole primary."
+      "note": "Vulgate wordplay: virago from vir (de viro sumpta est)."
     },
     "curated:visu": {
       "id": "curated:visu",
@@ -30175,7 +31007,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "videō (supine) / vīsus; supine/abl.",
-      "note": "Probable (reviewer confidence: probable); Gloss ≠ verse translation."
+      "note": "Probable sense."
     },
     "curated:vita": {
       "id": "curated:vita",
@@ -30187,7 +31019,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "life; livelihood; manner of life",
-      "note": "Noun vita — not vit rim."
+      "note": "Noun vita."
     },
     "curated:vitae": {
       "id": "curated:vitae",
@@ -30199,7 +31031,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of life; lives; life (gen./dat./nom.pl.)",
-      "note": "vita declined — not vit rim."
+      "note": "vita declined."
     },
     "curated:vivat": {
       "id": "curated:vivat",
@@ -30244,7 +31076,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of the living; living (gen.)",
-      "note": "Present participle gen."
+      "note": "Present participle gen. of vīvō."
     },
     "curated:viventium": {
       "id": "curated:viventium",
@@ -30265,7 +31097,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "lived; he/she lived",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Perfect of vīvō."
     },
     "curated:vixitque": {
       "id": "curated:vixitque",
@@ -30276,7 +31108,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "and lived; and he lived",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "vīvō perfect + -que."
     },
     "curated:vobis": {
       "id": "curated:vobis",
@@ -30288,7 +31120,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to you (pl.); for you (pl.); you (dat./abl. pl.)",
-      "note": "Dative/abl. of vos — Biblical pronoun."
+      "note": "Dative/abl. of vos — pronoun."
     },
     "curated:vobiscum": {
       "id": "curated:vobiscum",
@@ -30298,7 +31130,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "with you (pl.)",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "vōbīscum = cum + vōbīs."
     },
     "curated:vocaberis": {
       "id": "curated:vocaberis",
@@ -30464,7 +31296,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "you (pl.); ye",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Personal pronoun vōs."
     },
     "curated:vox": {
       "id": "curated:vox",
@@ -30477,7 +31309,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "voice; sound; cry; tone",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "note": "Noun vox."
     },
     "curated:zelphae": {
       "id": "curated:zelphae",

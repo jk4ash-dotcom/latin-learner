@@ -16,3 +16,8 @@ reports/gradle-build*.log
 reports/build-*.log
 .kotlin/
 tools/pipeline/__pycache__/
+reports/emulator/.ui.xml
+reports/emulator/logcat.txt
+reports/emulator/emulator_stdout.log
+reports/emulator/smoke_result.failed.txt
+reports/emulator/*.new

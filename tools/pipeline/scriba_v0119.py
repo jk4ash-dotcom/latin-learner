@@ -11,7 +11,7 @@ from pathlib import Path
 SOURCE = "curated Biblical Latin (Genesis POC); reviewed"
 NOTE = "Corrected per review; Gloss ≠ verse translation."
 NAME_DEFINITION = "proper name"
-PROBABLE_NOTE = "Probable (reviewer confidence: probable); Gloss ≠ verse translation."
+PROBABLE_NOTE = "Probable sense."
 SATA_NOTE = "(satum = seah); Gloss ≠ verse translation."
 DATA = Path(__file__).parent / "data"
 STUB_PROPOSALS = DATA / "scriba_gen1_3_stub_proposals_v0119.json"

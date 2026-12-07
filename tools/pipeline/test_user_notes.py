@@ -12,27 +12,153 @@ import user_notes
 ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
 
+LEFTOVER_WORDS = re.compile(
+    r"stub|whitaker|dictline|unshippable|never|covers|high-freq|mirror|verse-context|align with|"
+    r"curated:|\bw:|wave\s*\d|v0\.1|override|scriba|reviewer|sole primary|keep etym|over bare|unless surface|default surface",
+    re.I,
+)
+LEFTOVER_SHAPES = (
+    re.compile(r"\(\s*[,)/]"),
+    re.compile(r"[,/]\s*\)"),
+    re.compile(r"^\s*[/,)]"),
+    re.compile(r"\s/\s?\d"),
+    re.compile(r"\d+\.\d+"),
+    re.compile(r"\bgen\.?\s?\d", re.I),
+    re.compile(r"\.\."),
+    re.compile(r"\s[,;]"),
+    re.compile(r"\b(?:N|V|ADJ)\b"),
+)
+
+
+def leftovers(note: str) -> list[str]:
+    found = [m.group(0) for m in LEFTOVER_WORDS.finditer(note)]
+    found += [p.pattern for p in LEFTOVER_SHAPES if p.search(note)]
+    if note.count("(") != note.count(")"):
+        found.append("unbalanced parentheses")
+    return found
+
+
+def shipped_glosses() -> dict:
+    return json.loads(gzip.decompress((ASSETS / "glosses.json.gz").read_bytes()))
+
 
 class UserNotesTest(unittest.TestCase):
-    def test_developer_sentences_are_dropped(self):
-        self.assertEqual("omnis — all.", user_notes.user_note("curated:omnis", "Gen.2.1 omnis — all. Prefer all over all-men."))
+    def note(self, raw: str, gloss_id: str = "curated:x") -> str:
+        return user_notes.user_note(gloss_id, raw)
+
+    def test_only_the_developer_clause_is_dropped(self):
+        self.assertEqual("Noun aqua.", self.note("Noun aqua — NEVER aquor fetch/bring water. Unshippable if fetch."))
+        self.assertEqual("Perfect pl. of dīcō.", self.note("Perfect pl. of dīcō — Fill stub."))
+        self.assertEqual("esse 3sg future.", self.note("esse 3sg future — fill stub."))
+        self.assertEqual("omnis — all.", self.note("Gen.2.1 omnis — all. Prefer all over all-men."))
+
+    def test_parenthesised_disclaimers_are_dropped(self):
+        self.assertEqual("Genitive of Deus.", self.note("Genitive of Deus (not Whitaker deut/misuse)."))
+        self.assertEqual("Genitive of Deus (see below).", self.note("Genitive of Deus (see below)."))
+
+    def test_abbreviations_do_not_split_a_sentence(self):
         self.assertEqual(
-            user_notes.CURATED_NOTE,
-            user_notes.user_note("curated:aqua", "Noun aqua — NEVER aquor fetch/bring water. Unshippable if fetch."),
+            "terra gen./dat./nom.pl. (incl. terræ).",
+            self.note("terra gen./dat./nom.pl. (incl. terræ) — NEVER terreō. Unshippable if frighten."),
         )
-        self.assertEqual(user_notes.CURATED_NOTE, user_notes.user_note("curated:sua", "Possessive suus — Fill stub."))
-        self.assertEqual(
-            user_notes.GENERIC_NOTE, user_notes.user_note("w:amo", "POS-preferred (V) over first DICTLINE stem.")
-        )
+        self.assertEqual("Acc. of Bala/Bilhah.", self.note("Acc. of Bala/Bilhah — NEVER bal-/bleat. Unshippable if bleat."))
+        self.assertEqual("terra dat./abl. pl.", self.note("terra dat./abl. pl. Covers terrisque (Gen.10.20)."))
+
+    def test_whole_reference_lists_are_removed(self):
+        self.assertEqual("comedi — perfect 1sg of comedō.", self.note("Gen.3.12/3.13 comedi — perfect 1sg of comedō. NEVER meal N."))
+        self.assertEqual("replete — repleō imperative fill.", self.note("Gen.1.22/28 replete — repleō imperative fill. Prefer fill over fill-again."))
+        self.assertEqual("Relative quae/quæ.", self.note("Relative quae/quæ (Gen1–3+). NEVER where ADV."))
+        self.assertEqual("Genesis Adamæ — place-name Admah.", self.note("Genesis Adamæ — place-name Admah (Gen.14.2/14.8). NEVER adamō/lust."))
+        self.assertEqual("Genesis Adæ genitive of Adam.", self.note("Genesis Adæ genitive of Adam (e.g. Gen.2.20, 3.17, 3.21)."))
+        self.assertEqual("Relative quā (de qua…).", self.note("Relative quā (Gen.3.23 de qua…)."))
+
+    def test_every_marker_is_matched_without_regard_to_case(self):
+        for marker in (
+            "NEVER x", "never x", "Not Whitaker miss", "NOT x", "Unshippable if x", "fill stub", "Fill Stub", "Prefer x",
+            "prefer x", "Kill x", "Mirror Ada pattern", "Default surface curated:facies stays face", "Verse-context: x",
+            "Align with suo", "Keep etym. sense", "over bare belonging-to", "Not Dan place unless surface Dan",
+            "Covers nomenque", "DICTLINE x", "Wave 7", "v0.1.11", "SHIP_BLOCK", "curated:adae", "w:adar",
+        ):
+            with self.subTest(marker=marker):
+                self.assertEqual("dicit — dīcō perfect.", self.note(f"dicit — dīcō perfect. {marker}."))
+                self.assertEqual("dicit — dīcō perfect.", self.note(f"dicit — dīcō perfect — {marker}."))
+                self.assertEqual("dicit — dīcō perfect.", self.note(f"dicit — dīcō perfect; {marker}."))
+
+    def test_filler_and_parts_of_speech(self):
+        self.assertEqual("deus, nom. pl.: gods.", self.note("Gen.3.5 dii — deus nom. pl. Biblical.", "curated:dii"))
+        self.assertEqual("deditque — dō perfect + -que.", self.note("High-freq deditque — dō perfect + -que. Fill stub."))
+        self.assertEqual("Noun nomen — name (noun).", self.note("Noun nomen — name N. Covers nomenque."))
+        self.assertEqual("optimum — best (adjective).", self.note("optimum — best ADJ. NEVER well ADV."))
+        self.assertEqual("abscondit — perfect of abscondō hid (verb).", self.note("abscondit — perfect of abscondō hid (V). NEVER hidden-adj."))
+
+    def test_notes_with_nothing_left_fall_back(self):
+        self.assertEqual(user_notes.CURATED_NOTE, self.note("NEVER x. Unshippable if x."))
+        self.assertEqual(user_notes.GENERIC_NOTE, self.note("NEVER x.", "w:amo"))
+        self.assertEqual(user_notes.GENERIC_NOTE, self.note("POS-preferred (V) over first DICTLINE stem.", "w:amo"))
+        self.assertEqual(user_notes.CURATED_NOTE, self.note("Curated for Biblical Latin; Gloss ≠ verse translation. Prefer over naive DICTLINE stem."))
+
+    def test_the_fallback_starts_below_three_letters(self):
+        self.assertEqual("est.", self.note("est — NEVER x."))
+        self.assertEqual(user_notes.CURATED_NOTE, self.note("ad — NEVER x."))
 
     def test_clean_notes_pass_through(self):
-        for note in ("Genitive of Deus.", "Corrected per review; Gloss ≠ verse translation.", "(satum = seah); Gloss ≠ verse translation."):
-            self.assertEqual(note, user_notes.user_note("curated:x", note))
+        for note in (
+            "Genitive of Deus.", "Corrected per review; Gloss ≠ verse translation.", "(satum = seah); Gloss ≠ verse translation.",
+            "Probable sense.", "Adæ — dative of Adam.", "Ada (Adah), wife of Esau.",
+            "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.",
+        ):
+            self.assertEqual(note, self.note(note))
 
-    def test_no_shipped_gloss_note_carries_a_developer_marker(self):
-        glosses = json.loads(gzip.decompress((ASSETS / "glosses.json.gz").read_bytes()))
-        bad = [(g["id"], g["note"]) for g in glosses.values() if g.get("note") and user_notes.DEV_MARKER.search(g["note"])]
+    def test_scriba_replacement_text(self):
+        expected = {
+            "curated:facies": "Noun faciēs, face.",
+            "curated:facies_make": "Here faciēs is the future of faciō: 'you will make / do'. Elsewhere faciēs means 'face'.",
+            "curated:faciem": "faciēs, acc. sg.",
+            "curated:os_bone": "os, ossis: bone. (Elsewhere ōs, ōris: mouth.)",
+            "curated:domus": "Noun domus, house.",
+            "curated:domi": "domus, locative: at home.",
+            "curated:dii": "deus, nom. pl.: gods.",
+            "curated:da": "dō, 2 sg. imperative.",
+            "curated:virago": "Vulgate wordplay: virago from vir (de viro sumpta est).",
+            "curated:his": "hic, dat./abl. pl. (not English 'his').",
+        }
+        glosses = shipped_glosses()
+        for gid, text in expected.items():
+            with self.subTest(gid=gid):
+                self.assertEqual(text, user_notes.user_note(gid, "Gen.1.1 x — NEVER y."))
+                self.assertEqual(text, glosses[gid]["note"])
+
+
+class LeftoverGuardTest(unittest.TestCase):
+    BAD = (
+        "esse 3sg future — fill stub.", "Fill Stub.", "not Whitaker miss", "Noun aqua — NEVER aquor.", "/3.13 me — accusative of ego.",
+        "Relative quae/quæ ().", "Admah (, 40.7)", "terra gen./dat./nom.pl. (incl.", "Covers nomenque.", "High-freq deditque",
+        "Elsewhere Adæ/Adae → Adam (gen.) curated:adae.", "Ada (Gen.4.23)", "Perfect pl..", "name N.", "best ADJ.", "hid (V).",
+        "x w:adam", "Wave 7", "v0.1.11", "Corrected per review v0.1.19", "Pending Scriba", "Probable (reviewer confidence: probable)",
+        "Mirror Ada pattern", "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
+    )
+    GOOD = (
+        "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
+        "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.", "hic, dat./abl. pl. (not English 'his').",
+    )
+
+    def test_guard_flags_every_known_leftover(self):
+        for note in self.BAD:
+            with self.subTest(note=note):
+                self.assertTrue(leftovers(note))
+
+    def test_guard_accepts_clean_notes(self):
+        for note in self.GOOD:
+            with self.subTest(note=note):
+                self.assertEqual([], leftovers(note))
+
+    def test_no_shipped_gloss_note_carries_developer_text_or_a_fragment(self):
+        bad = [(g["id"], g["note"]) for g in shipped_glosses().values() if g.get("note") and leftovers(g["note"])]
         self.assertEqual([], bad[:5])
+
+    def test_the_guard_does_not_share_the_filters_patterns(self):
+        self.assertFalse(hasattr(user_notes, "DEV_MARKER"))
+        self.assertNotEqual(user_notes.DEV_SEGMENT.pattern, LEFTOVER_WORDS.pattern)
 
     def test_no_shipped_asset_names_the_reviewer(self):
         for path in sorted(ASSETS.rglob("*")):
@@ -41,6 +167,48 @@ class UserNotesTest(unittest.TestCase):
             raw = path.read_bytes()
             text = gzip.decompress(raw) if path.suffix == ".gz" else raw
             self.assertNotIn(b"Scriba", text, str(path))
+
+
+class ScribaRound5NoteTest(unittest.TestCase):
+    def test_adae_is_dative_and_ada_has_two_wives(self):
+        glosses = shipped_glosses()
+        adae = glosses["curated:adae"]
+        self.assertEqual(("to/for Adam (dat.)", "Adam; dat. sg.", "Adæ — dative of Adam."), (adae["primary"], adae["definition"], adae["note"]))
+        self.assertEqual("Ada (Lamech's wife)", glosses["curated:ada"]["primary"])
+        esau = glosses["curated:ada_esau"]
+        self.assertEqual(("Ada (Adah, Esau's wife)", "Ada (Adah), wife of Esau."), (esau["primary"], esau["note"]))
+        self.assertNotIn("Lamech", esau["definition"])
+        self.assertEqual("Ada (Adah), wife of Lamech", glosses["curated:ada"]["definition"])
+
+    def test_ada_tokens_point_at_the_right_wife(self):
+        gen = json.loads(gzip.decompress((ASSETS / "books" / "Gen.json.gz").read_bytes()))
+        by_verse = {v["id"]: v["words"] for v in gen["verses"]}
+        ada = {
+            vid: {w["glossId"] for w in words if w["la"].lower().startswith(("ada", "adæ", "adae"))}
+            for vid, words in by_verse.items()
+        }
+        for vid in ("Gen.36.2", "Gen.36.4", "Gen.36.10", "Gen.36.12", "Gen.36.16"):
+            self.assertIn("curated:ada_esau", ada[vid], vid)
+        for vid in ("Gen.4.19", "Gen.4.20", "Gen.4.23"):
+            self.assertIn("curated:ada", ada[vid], vid)
+        for vid in ("Gen.2.20", "Gen.3.17", "Gen.3.21"):
+            self.assertIn("curated:adae", ada[vid], vid)
+
+    def test_lost_grammar_lines_are_back(self):
+        glosses = shipped_glosses()
+        for gid, text in {
+            "curated:tibi": "Dative of tu.", "curated:ero": "esse 1sg future.", "curated:mecum": "mēcum = cum + mē.",
+            "curated:balam": "Acc. of Bala/Bilhah.", "curated:sarae": "Gen./dat. of Sara (Saræ).", "curated:saram": "Acc. of Sara.",
+            "curated:dixerunt": "Perfect pl. of dīcō.", "curated:sex": "Cardinal numeral sex.",
+        }.items():
+            with self.subTest(gid=gid):
+                self.assertEqual(text, glosses[gid]["note"])
+
+    def test_probable_entries_say_probable_sense(self):
+        glosses = shipped_glosses()
+        probable = [g for g in glosses.values() if g.get("note", "").startswith("Probable")]
+        self.assertEqual(6, len(probable))
+        self.assertEqual({"Probable sense."}, {g["note"] for g in probable})
 
 
 if __name__ == "__main__":

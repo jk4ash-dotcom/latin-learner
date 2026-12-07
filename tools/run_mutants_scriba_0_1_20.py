@@ -23,7 +23,7 @@ MUTANTS = [
     ('Q06 diaeresis no longer blocks the digraph', PIPE, 'and not letters[j + 1][1]', 'and True'),
     ('G01 per-verse overrides ignored', SCR, 'sense = VERSE_OVERRIDES.get((vid, key))', 'sense = None'),
     ('G02 Gen 1-3 stub proposals not applied', SCR, 'for k, row in _stub_proposals().items():', 'for k, row in {}.items():'),
-    ('G03 probable not marked', SCR, 'PROBABLE_NOTE if probable else NOTE', 'NOTE'),
+    ('G03 probable not marked', SCR, 'PROBABLE_NOTE if row["confidence"] == "probable" else NOTE', 'NOTE'),
     ('G04 proper names not applied', SCR, 'for keys, primary in NAMES:', 'for keys, primary in []:'),
     ('G05 Gen.4.13 major gets the elder gloss', SCR, '("Gen.4.13", "major"): "major_greater",', '("Gen.4.13", "major"): "major_greater_elder",'),
     ('G06 generum override leaks to 30.36', SCR, '("Gen.19.12", "generum"): "generum_son_in_law",',
@@ -59,7 +59,22 @@ MUTANTS = [
     ('K01 final stubs not applied', SCR, 'for key, row in round4_final_stubs().items():', 'for key, row in {}.items():', 'jvm'),
     ('K02 duxit 26:34 loses its own gloss', SCR, '    ("Gen.26.34", "duxit"): "duxit_took_wives",\n', '', 'jvm'),
     ('K03 gloss notes not sanitized', PIPE, 'user_notes.sanitize(gloss_ids)\n    gloss_ids = dict(sorted', 'gloss_ids = dict(sorted', 'jvm'),
-    ('K04 developer markers left in notes', 'tools/pipeline/user_notes.py', 'NEVER|NOT|Unshippable|Fill stub|Prefer|', 'NOT|'),
+    ('K04 case-sensitive markers again', 'tools/pipeline/user_notes.py', 'rf"(?i)\\b(?:{SPLIT_BEFORE}', 'rf"\\b(?:{SPLIT_BEFORE}', 'jvm'),
+    ('N01 abbreviations split sentences', 'tools/pipeline/user_notes.py', 'text = _protect(text)', 'text = text', 'jvm'),
+    ('N02 only the first ref of a list removed', 'tools/pipeline/user_notes.py', '{REF}(?:/{REF})*|', '{REF}|', 'jvm'),
+    ('N03 Covers clause kept', 'tools/pipeline/user_notes.py', 'mirror|covers|align with', 'mirror|align with', 'jvm'),
+    ('N04 curated replacement texts ignored', 'tools/pipeline/user_notes.py', 'if gloss_id in NOTE_OVERRIDES:', 'if False:', 'jvm'),
+    ('N05 N/V/ADJ left as tags', 'tools/pipeline/user_notes.py', 'out = POS_TAG.sub(lambda m: f"({POS_WORDS[m.group(2)]})", out)', 'pass', 'jvm'),
+    ('N06 fallback boundary moved', 'tools/pipeline/user_notes.py', '"", text)) < 3:', '"", text)) < 5:'),
+    ('N07 notes never sanitized', 'tools/pipeline/user_notes.py', 'if gloss.get("note"):', 'if False:', 'jvm'),
+    ('N08 verse-context clause kept', 'tools/pipeline/user_notes.py', 'verse-context|stays?|', 'stays?|', 'jvm'),
+    ('N09 parenthesised disclaimers kept', 'tools/pipeline/user_notes.py', 'text = _drop_dev_parens(text)', 'text = text', 'jvm'),
+    ('H01 Adae back to genitive', PIPE, '"primary": "to/for Adam (dat.)",', '"primary": "Adam (gen.)",', 'jvm'),
+    ('H02 Esau Ada override dropped', PIPE, '    ("Gen.36.16", "ada"): "ada_esau",\n', '', 'jvm'),
+    ('H03 Ada (Lamech) definition names Esau', PIPE, '"definition": "Ada (Adah), wife of Lamech",', '"definition": "Ada (Adah), wife of Esau",', 'jvm'),
+    ('L01 probable note wordy again', SCR, 'PROBABLE_NOTE = "Probable sense."', 'PROBABLE_NOTE = "Probable (reviewer confidence: probable); Gloss ≠ verse translation."', 'jvm'),
+    ('M01 os_bone trap dropped', 'tools/pipeline/user_notes.py', '"curated:os_bone": "os, ossis: bone. (Elsewhere ōs, ōris: mouth.)"', '"curated:os_bone": "os, ossis: bone."', 'jvm'),
+    ('M02 facies_make trap dropped', 'tools/pipeline/user_notes.py', "'you will make / do'. Elsewhere faciēs means 'face'.", "'you will make / do'.", 'jvm'),
     ('K05 reviewer named in pack meta', PIPE, '"note": "Documented POC scheme: ecclesiastical', '"note": "Scriba accuracy-gate required. Documented POC scheme: ecclesiastical', 'jvm'),
     ('K06 review version back in notes', SCR, 'NOTE = "Corrected per review; Gloss', 'NOTE = "Corrected per review v0.1.19; Gloss', 'jvm'),
     ('K07 ensureGlosses ignores the injected dispatcher', 'app/src/main/java/com/latinpoc/learner/data/PackRepository.kt', 'suspend fun ensureGlosses(): Map<String, Gloss> = withContext(io) {', 'suspend fun ensureGlosses(): Map<String, Gloss> = withContext(Dispatchers.IO) {'),
@@ -87,10 +102,39 @@ def restore(d):
         if os.path.isdir(dst): shutil.rmtree(dst)
         shutil.copytree(src, dst) if os.path.isdir(src) else shutil.copy2(src, dst)
 
+CHILD = None
+RUN_TMP = None
+
+def kill_child_group():
+    if CHILD is not None and CHILD.poll() is None:
+        for sig in (signal.SIGTERM, signal.SIGKILL):
+            try:
+                os.killpg(CHILD.pid, sig)
+            except ProcessLookupError:
+                break
+            try:
+                CHILD.wait(timeout=5)
+                break
+            except subprocess.TimeoutExpired:
+                continue
+
 def run(cmd):
-    return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    global CHILD
+    env = dict(os.environ, TMPDIR=RUN_TMP) if RUN_TMP else None
+    CHILD = subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                             start_new_session=True, env=env)
+    try:
+        out, err = CHILD.communicate()
+    except BaseException:
+        kill_child_group()
+        raise
+    finally:
+        rc = CHILD.returncode
+        CHILD = None
+    return subprocess.CompletedProcess(cmd, rc, out, err)
 
 def terminate(signum, frame):
+    kill_child_group()
     raise SystemExit(128 + signum)
 
 def run_mutants(only, bk):
@@ -101,9 +145,9 @@ def run_mutants(only, bk):
         orig = open(path).read()
         if a not in orig:
             print(f'{name}: PATTERN NOT FOUND', flush=True); continue
-        open(path, 'w').write(orig.replace(a, b, 1))
         killers = []
         try:
+            open(path, 'w').write(orig.replace(a, b, 1))
             if rel.startswith('tools/'):
                 if 'stale' not in flags:
                     r = run(['python3', 'tools/pipeline/build_genesis_pack.py'])
@@ -126,8 +170,20 @@ def run_mutants(only, bk):
 
 if __name__ == '__main__':
     signal.signal(signal.SIGTERM, terminate)
+    RUN_TMP = tempfile.mkdtemp(prefix='scriba_mut_tmp_')
     bk = backup()
     try:
         run_mutants(sys.argv[1:], bk)
-    finally:
+        restore(bk)
+    except BaseException:
+        try:
+            restore(bk)
+        except BaseException:
+            print(f'restore failed; the backup is kept at {bk}', file=sys.stderr, flush=True)
+            shutil.rmtree(RUN_TMP, ignore_errors=True)
+            raise
         shutil.rmtree(bk, ignore_errors=True)
+        shutil.rmtree(RUN_TMP, ignore_errors=True)
+        raise
+    shutil.rmtree(bk, ignore_errors=True)
+    shutil.rmtree(RUN_TMP, ignore_errors=True)

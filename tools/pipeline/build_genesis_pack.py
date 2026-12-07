@@ -337,14 +337,14 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
         ["Adam", "Adam (first man)", "proper name"],
         "All Genesis Adam — proper name Adam. NEVER adamō/w:adam fall in love/lust with. Unshippable if wrong.",
     ),
-    # v0.1.6: Adam genitive Adæ/Adae (block w:adar plow carefully)
-    "adae": _cur(
-        "Adam (gen.)",
-        ["Adam (gen.)", "of Adam", "Adam"],
-        "Genesis Adæ/Adae genitive of Adam (e.g. Gen.2.20, 3.17, 3.21). NEVER w:adar plow carefully. "
-        "Gen.4.23 Adæ→Ada (Lamech wife) via verse-context override (Wave 7). "
-        "Gen.10/14 Adamam/Adamæ→Admah place (v0.1.11). Unshippable if plow.",
-    ),
+    # Adæ is dative of Adam (block w:adar plow carefully)
+    "adae": {
+        "primary": "to/for Adam (dat.)",
+        "senses": ["to/for Adam (dat.)"],
+        "source": "curated Biblical Latin (Genesis POC)",
+        "definition": "Adam; dat. sg.",
+        "note": "Adæ — dative of Adam.",
+    },
     # v0.1.7: terra NOUN family → earth/land (block w:terr / terreō frighten)
     # Do NOT fold: terror/terroris; terreō verb forms (terret…); terrestris.
     "terra": _cur(
@@ -1776,12 +1776,20 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
     ),
 
     # --- F) Gen.4.23 Ada + Sella (Lamech wives); Ada verse-override target ---
-    "ada": _cur(
-        "Ada (Lamech's wife)",
-        ["Ada", "Ada (wife of Lamech)", "Adah", "proper name"],
-        "Gen.4.23 Adæ = Ada (Lamech's wife), NOT Adam genitive. Verse-context override. "
-        "Elsewhere Adæ/Adae → Adam (gen.) curated:adae. Unshippable if Adam on Gen.4.23.",
-    ),
+    "ada": {
+        "primary": "Ada (Lamech's wife)",
+        "senses": ["Ada (Lamech's wife)"],
+        "source": "curated Biblical Latin (Genesis POC)",
+        "definition": "Ada (Adah), wife of Lamech",
+        "note": "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.",
+    },
+    "ada_esau": {
+        "primary": "Ada (Adah, Esau's wife)",
+        "senses": ["Ada (Adah, Esau's wife)"],
+        "source": "curated Biblical Latin (Genesis POC)",
+        "definition": "Ada (Adah), wife of Esau",
+        "note": "Ada (Adah), wife of Esau.",
+    },
     "sella": _cur(
         "Sella (Lamech's wife)",
         ["Sella", "Sella (wife of Lamech)", "Zillah", "proper name"],
@@ -3240,6 +3248,11 @@ CURATED_SURFACE_ALIASES: dict[str, str] = {
 VERSE_GLOSS_OVERRIDES: dict[tuple[str, str], str] = {
     # Gen.4.23 Adæ = Ada (Lamech's wife), NOT Adam (gen.)
     ("Gen.4.23", "adae"): "ada",
+    ("Gen.36.2", "ada"): "ada_esau",
+    ("Gen.36.4", "ada"): "ada_esau",
+    ("Gen.36.10", "ada"): "ada_esau",
+    ("Gen.36.12", "ada"): "ada_esau",
+    ("Gen.36.16", "ada"): "ada_esau",
     # Gen.6.14–16 / 18.29 (+ same faciō 2sg fut.) facies = you will make/do — NOT face N
     ("Gen.6.14", "facies"): "facies_make",
     ("Gen.6.15", "facies"): "facies_make",
@@ -6112,6 +6125,7 @@ def build(out_root: Path = ROOT):
         "Gen.2.1", "Gen.44.15",
         # Wave 12 os bone @29.14 + cheap Bela/venerit anchors
         "Gen.29.14", "Gen.36.32", "Gen.32.8",
+        "Gen.36.2", "Gen.36.4", "Gen.36.10", "Gen.36.12", "Gen.36.16",
     ):
         extra = next((v for v in verses_out if v["id"] == extra_id), None)
         if extra and extra not in sample_verses:

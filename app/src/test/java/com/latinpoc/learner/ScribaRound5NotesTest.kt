@@ -1,0 +1,144 @@
+package com.latinpoc.learner
+
+import com.latinpoc.learner.data.PackRepository
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.BeforeClass
+import org.junit.Test
+import java.io.File
+import java.io.FileNotFoundException
+
+class ScribaRound5NotesTest {
+
+    companion object {
+        private val assets = File("src/main/assets")
+        private lateinit var repo: PackRepository
+
+        @JvmStatic
+        @BeforeClass
+        fun loadShippedPack() {
+            repo = runBlocking {
+                PackRepository.loadWithOpener { path ->
+                    val file = File(assets, path)
+                    if (!file.isFile) throw FileNotFoundException(path)
+                    file.inputStream()
+                }.also {
+                    it.ensureBook("Gen")
+                    it.ensureGlosses()
+                }
+            }
+        }
+
+        private val leftoverWords = Regex(
+            "stub|whitaker|dictline|unshippable|never|covers|high-freq|mirror|verse-context|align with|" +
+                "curated:|\\bw:|wave\\s*\\d|v0\\.1|override|scriba|reviewer|sole primary|keep etym|over bare|unless surface|default surface",
+            RegexOption.IGNORE_CASE,
+        )
+        private val leftoverShapes = listOf(
+            Regex("""\(\s*[,)/]"""),
+            Regex("""[,/]\s*\)"""),
+            Regex("""^\s*[/,)]"""),
+            Regex("""\s/\s?\d"""),
+            Regex("""\d+\.\d+"""),
+            Regex("""\bgen\.?\s?\d""", RegexOption.IGNORE_CASE),
+            Regex("""\.\."""),
+            Regex("""\s[,;]"""),
+            Regex("""\b(?:N|V|ADJ)\b"""),
+        )
+
+        fun leftovers(note: String): List<String> =
+            leftoverWords.findAll(note).map { it.value }.toList() +
+                leftoverShapes.filter { it.containsMatchIn(note) }.map { it.pattern } +
+                listOfNotNull("unbalanced parentheses".takeIf { note.count { it == '(' } != note.count { it == ')' } })
+    }
+
+    private fun gloss(key: String) = repo.gloss("curated:$key")!!
+
+    private fun tokenGloss(verse: String, surface: String) =
+        repo.gloss(repo.verse(verse)!!.words.single { it.la.lowercase() == surface }.glossId)!!
+
+    @Test
+    fun noShippedNoteCarriesDeveloperTextOrAFragment() {
+        val offenders = runBlocking { repo.ensureGlosses() }.values
+            .filter { g -> g.note?.let { leftovers(it).isNotEmpty() } == true }
+        assertTrue(offenders.take(5).joinToString { "${it.id}: ${it.note}" }, offenders.isEmpty())
+    }
+
+    @Test
+    fun theGuardFlagsEveryKnownLeftover() {
+        val bad = listOf(
+            "esse 3sg future — fill stub.", "Fill Stub.", "not Whitaker miss", "Noun aqua — NEVER aquor.", "/3.13 me — accusative of ego.",
+            "Relative quae/quæ ().", "Admah (, 40.7)", "terra gen./dat./nom.pl. (incl.", "Covers nomenque.", "High-freq deditque",
+            "Elsewhere Adæ/Adae → Adam (gen.) curated:adae.", "Ada (Gen.4.23)", "Perfect pl..", "name N.", "best ADJ.", "hid (V).",
+            "x w:adam", "Wave 7", "v0.1.11", "Pending Scriba", "Probable (reviewer confidence: probable)", "Mirror Ada pattern",
+            "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
+        )
+        for (note in bad) assertTrue(note, leftovers(note).isNotEmpty())
+        val good = listOf(
+            "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
+            "hic, dat./abl. pl. (not English 'his').",
+        )
+        for (note in good) assertEquals(note, emptyList<String>(), leftovers(note))
+    }
+
+    @Test
+    fun adaeIsDativeAtAllThreeVerses() {
+        for (verse in listOf("Gen.2.20", "Gen.3.17", "Gen.3.21")) {
+            val g = tokenGloss(verse, "adæ")
+            assertEquals(verse, "to/for Adam (dat.)", g.primary)
+            assertEquals("Adam; dat. sg.", g.definition)
+            assertEquals("Adæ — dative of Adam.", g.note)
+        }
+    }
+
+    @Test
+    fun esausAdaIsNotLamechsAda() {
+        for (verse in listOf("Gen.36.2", "Gen.36.4", "Gen.36.10", "Gen.36.12", "Gen.36.16")) {
+            val g = tokenGloss(verse, "ada")
+            assertEquals(verse, "Ada (Adah, Esau's wife)", g.primary)
+            assertFalse(g.definition!!.contains("Lamech"))
+            assertEquals("Ada (Adah), wife of Esau.", g.note)
+        }
+        for (verse in listOf("Gen.4.19", "Gen.4.20")) assertEquals("Ada (Lamech's wife)", tokenGloss(verse, "ada").primary)
+        assertEquals("Ada (Adah), wife of Lamech", gloss("ada").definition)
+        assertEquals(
+            "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.",
+            tokenGloss("Gen.4.23", "adæ").note,
+        )
+    }
+
+    @Test
+    fun plainWordsTrapsAreBack() {
+        assertEquals("Here faciēs is the future of faciō: 'you will make / do'. Elsewhere faciēs means 'face'.", gloss("facies_make").note)
+        assertEquals("Noun faciēs, face.", gloss("facies").note)
+        assertEquals("faciēs, acc. sg.", gloss("faciem").note)
+        assertEquals("os, ossis: bone. (Elsewhere ōs, ōris: mouth.)", gloss("os_bone").note)
+        assertEquals("Noun domus, house.", gloss("domus").note)
+        assertEquals("domus, locative: at home.", gloss("domi").note)
+        assertEquals("deus, nom. pl.: gods.", gloss("dii").note)
+        assertEquals("dō, 2 sg. imperative.", gloss("da").note)
+        assertEquals("Vulgate wordplay: virago from vir (de viro sumpta est).", gloss("virago").note)
+        assertEquals("hic, dat./abl. pl. (not English 'his').", gloss("his").note)
+    }
+
+    @Test
+    fun lostGrammarLinesAreBack() {
+        val expected = mapOf(
+            "tibi" to "Dative of tu.", "ero" to "esse 1sg future.", "mecum" to "mēcum = cum + mē.", "vobiscum" to "vōbīscum = cum + vōbīs.",
+            "balam" to "Acc. of Bala/Bilhah.", "sarae" to "Gen./dat. of Sara (Saræ).", "dixerunt" to "Perfect pl. of dīcō.",
+            "terrae" to "terra gen./dat./nom.pl. (incl. terræ).", "nomen" to "Noun nomen — name (noun).",
+        )
+        for ((key, note) in expected) assertEquals(key, note, gloss(key).note)
+    }
+
+    @Test
+    fun theSixProbableEntriesSaySo() {
+        val probable = runBlocking { repo.ensureGlosses() }.values.filter { it.note?.startsWith("Probable") == true }
+        assertEquals(6, probable.size)
+        assertTrue(probable.all { it.note == "Probable sense." })
+        assertNotNull(probable.firstOrNull { it.id == "curated:accingetur" })
+    }
+}

@@ -1,5 +1,7 @@
 PASS: kvm access
-PASS: emulator boot (35 sdk, 36s elapsed in script)
+PASS: apk identity (sha256 0ab7b7b57db9b018, git b001187)
+PASS: free emulator port (emulator-5580)
+PASS: emulator boot (35 sdk, 33s elapsed in script)
 PASS: apk install (versionName=0.1.20-poc)
 PASS: cold launch
 PASS: catalog loads, no error screen
