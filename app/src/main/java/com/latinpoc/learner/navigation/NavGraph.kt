@@ -2,6 +2,7 @@ package com.latinpoc.learner.navigation
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.height
@@ -28,7 +29,9 @@ import androidx.navigation.navArgument
 import com.latinpoc.learner.LatinApp
 import com.latinpoc.learner.data.BookTitles
 import com.latinpoc.learner.data.ChapterIndex
+import com.latinpoc.learner.data.PackRepository
 import com.latinpoc.learner.ui.LoadUiCopy
+import com.latinpoc.learner.ui.LoadUiState
 import com.latinpoc.learner.ui.screens.AboutScreen
 import com.latinpoc.learner.ui.screens.BookScreen
 import com.latinpoc.learner.ui.screens.ChapterScreen
@@ -37,34 +40,49 @@ import com.latinpoc.learner.ui.screens.VerseScreen
 
 @Composable
 fun LatinNavGraph() {
-    val navController = rememberNavController()
     val app = LatinApp.from(LocalContext.current)
     val repo by app.repository.collectAsStateWithLifecycle()
     val loadError by app.loadError.collectAsStateWithLifecycle()
+    LatinNavHost(LoadUiState.from(repo, loadError))
+}
 
-    val ready = repo
-    if (ready == null) {
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(24.dp)) {
-                if (loadError != null) {
-                    Text(LoadUiCopy.CATALOG_ERROR_TITLE, style = MaterialTheme.typography.titleMedium)
-                    Spacer(Modifier.height(8.dp))
-                    Text(
-                        loadError ?: "",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.error
-                    )
-                } else {
-                    CircularProgressIndicator()
-                    Spacer(Modifier.height(16.dp))
-                    Text(LoadUiCopy.CATALOG_LOADING, style = MaterialTheme.typography.bodyLarge)
-                }
-            }
+@Composable
+fun LatinNavHost(state: LoadUiState, startDestination: String = Routes.HOME) {
+    when (state) {
+        LoadUiState.Loading -> CatalogStatusBox {
+            CircularProgressIndicator()
+            Spacer(Modifier.height(16.dp))
+            Text(LoadUiCopy.CATALOG_LOADING, style = MaterialTheme.typography.bodyLarge)
         }
-        return
+        is LoadUiState.Error -> CatalogStatusBox {
+            Text(state.title, style = MaterialTheme.typography.titleMedium)
+            Spacer(Modifier.height(8.dp))
+            Text(
+                state.detail,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.error
+            )
+        }
+        is LoadUiState.Ready -> LatinRoutes(state.repo, startDestination)
     }
+}
 
-    NavHost(navController, startDestination = Routes.HOME) {
+@Composable
+private fun CatalogStatusBox(content: @Composable ColumnScope.() -> Unit) {
+    Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            modifier = Modifier.padding(24.dp),
+            content = content
+        )
+    }
+}
+
+@Composable
+private fun LatinRoutes(ready: PackRepository, startDestination: String) {
+    val navController = rememberNavController()
+
+    NavHost(navController, startDestination = startDestination) {
         composable(Routes.HOME) {
             HomeScreen(
                 books = ready.bookSummaries,
@@ -91,7 +109,7 @@ fun LatinNavGraph() {
             LaunchedEffect(book) {
                 runCatching { ready.ensureBook(book) }
                     .onSuccess { chapters = it.chapters }
-                    .onFailure { err = it.message }
+                    .onFailure { err = LoadUiCopy.errorDetail(it) }
             }
             when {
                 err != null -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
@@ -126,7 +144,7 @@ fun LatinNavGraph() {
             LaunchedEffect(book, chapter) {
                 runCatching { ready.ensureBook(book) }
                     .onSuccess { readyChapter = true }
-                    .onFailure { err = it.message }
+                    .onFailure { err = LoadUiCopy.errorDetail(it) }
             }
             when {
                 err != null -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
@@ -158,7 +176,7 @@ fun LatinNavGraph() {
                     ready.ensureGlosses()
                 }
                     .onSuccess { verseReady = true }
-                    .onFailure { err = it.message }
+                    .onFailure { err = LoadUiCopy.errorDetail(it) }
             }
             when {
                 err != null -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {

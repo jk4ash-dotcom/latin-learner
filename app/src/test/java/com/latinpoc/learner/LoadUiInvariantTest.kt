@@ -1,10 +1,15 @@
 package com.latinpoc.learner
 
+import com.latinpoc.learner.TestPacks.bookJson
+import com.latinpoc.learner.TestPacks.fakeAssets
+import com.latinpoc.learner.TestPacks.glossesJson
+import com.latinpoc.learner.TestPacks.gzip
 import com.latinpoc.learner.data.Gloss
 import com.latinpoc.learner.data.GlossDisplay
 import com.latinpoc.learner.data.PackRepository
 import com.latinpoc.learner.data.Token
 import com.latinpoc.learner.ui.LoadUiCopy
+import java.io.IOException
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.SerializationException
 import org.junit.Assert.assertEquals
@@ -15,134 +20,8 @@ import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Assert.fail
 import org.junit.Test
-import java.io.ByteArrayInputStream
-import java.io.ByteArrayOutputStream
-import java.io.FileNotFoundException
-import java.io.IOException
-import java.io.InputStream
-import java.util.zip.GZIPOutputStream
 
 class LoadUiInvariantTest {
-
-    private val catalogJson = """
-        {
-          "name": "latin-learner-test",
-          "version": "0.1.19-poc-test",
-          "scope": "JVM fixture",
-          "books": [
-            {
-              "osis": "Gen",
-              "title": "Genesis",
-              "chapters": 1,
-              "verses": 2,
-              "asset": "data/books/Gen.json",
-              "assetGz": "data/books/Gen.json.gz"
-            }
-          ],
-          "glossesAsset": "data/glosses.json",
-          "glossesAssetGz": "data/glosses.json.gz",
-          "totals": { "books": 1, "verses": 2, "glosses": 2 }
-        }
-    """.trimIndent()
-
-    private val glossesJson = """
-        {
-          "curated:deus": {
-            "id": "curated:deus",
-            "primary": "God",
-            "senses": ["God", "deity"],
-            "source": "curated",
-            "definition": "the true God",
-            "note": "Biblical primary"
-          },
-          "stub:xyz": {
-            "id": "stub:xyz",
-            "primary": "xyz",
-            "senses": [],
-            "source": "stub"
-          }
-        }
-    """.trimIndent()
-
-    private val bookJson = """
-        {
-          "meta": {
-            "name": "latin-learner-test",
-            "version": "0.1.19-poc-test",
-            "book": "Gen",
-            "title": "Genesis",
-            "scope": "JVM fixture"
-          },
-          "chapters": [
-            {
-              "book": "Gen",
-              "chapter": 1,
-              "verseIds": ["Gen.1.1", "Gen.1.2"]
-            }
-          ],
-          "verses": [
-            {
-              "id": "Gen.1.1",
-              "book": "Gen",
-              "chapter": 1,
-              "verse": 1,
-              "latin": "Deus",
-              "english": { "text": "God", "source": "Douay-Rheims Challoner", "license": "Public Domain" },
-              "words": [
-                {
-                  "la": "Deus",
-                  "phonetic": "dé-us",
-                  "phoneticScheme": "ecclesiastical-italianate-v1",
-                  "phoneticPending": false,
-                  "glossId": "curated:deus"
-                }
-              ]
-            },
-            {
-              "id": "Gen.1.2",
-              "book": "Gen",
-              "chapter": 1,
-              "verse": 2,
-              "latin": "xyz",
-              "english": { "text": "xyz", "source": "Douay-Rheims Challoner", "license": "Public Domain" },
-              "words": [
-                {
-                  "la": "xyz",
-                  "phonetic": "ks",
-                  "phoneticScheme": "ecclesiastical-italianate-v1",
-                  "phoneticPending": true,
-                  "glossId": "stub:xyz"
-                }
-              ]
-            }
-          ],
-          "glosses": {}
-        }
-    """.trimIndent()
-
-    private class FakeAssets(initial: Map<String, ByteArray>) {
-        val files: MutableMap<String, ByteArray> = initial.toMutableMap()
-        val opens = mutableListOf<String>()
-        val opener: (String) -> InputStream = { path ->
-            opens += path
-            val body = files[path] ?: throw FileNotFoundException(path)
-            ByteArrayInputStream(body)
-        }
-    }
-
-    private fun fakeAssets(vararg overrides: Pair<String, ByteArray>) = FakeAssets(
-        mapOf(
-            "data/catalog.json" to catalogJson.toByteArray(),
-            "data/glosses.json" to glossesJson.toByteArray(),
-            "data/books/Gen.json" to bookJson.toByteArray()
-        ) + overrides
-    )
-
-    private fun gzip(text: String): ByteArray {
-        val out = ByteArrayOutputStream()
-        GZIPOutputStream(out).use { it.write(text.toByteArray()) }
-        return out.toByteArray()
-    }
 
     @Test
     fun catalogFirstLoad_leavesGlossesAndBooksCold() = runBlocking {
@@ -227,15 +106,27 @@ class LoadUiInvariantTest {
     }
 
     @Test
-    fun ensureBook_prefersGzipAssetWhenPresent() = runBlocking {
-        val assets = fakeAssets("data/books/Gen.json.gz" to gzip(bookJson))
-        assets.files.remove("data/books/Gen.json")
+    fun ensureBook_prefersGzipAssetOverPlain() = runBlocking {
+        val gzBook = bookJson.replace("\"latin\": \"Deus\"", "\"latin\": \"DeusGz\"")
+        val assets = fakeAssets("data/books/Gen.json.gz" to gzip(gzBook))
         val repo = PackRepository.loadWithOpener(assets.opener)
 
         repo.ensureBook("Gen")
 
-        assertNotNull(repo.verse("Gen.1.1"))
-        assertEquals("data/books/Gen.json.gz", assets.opens.last())
+        assertEquals("DeusGz", repo.verse("Gen.1.1")!!.latin)
+        assertFalse("data/books/Gen.json" in assets.opens)
+    }
+
+    @Test
+    fun ensureGlosses_prefersGzipAssetOverPlain() = runBlocking {
+        val gzGlosses = glossesJson.replace("\"primary\": \"God\"", "\"primary\": \"GodGz\"")
+        val assets = fakeAssets("data/glosses.json.gz" to gzip(gzGlosses))
+        val repo = PackRepository.loadWithOpener(assets.opener)
+
+        repo.ensureGlosses()
+
+        assertEquals("GodGz", repo.gloss("curated:deus")!!.primary)
+        assertFalse("data/glosses.json" in assets.opens)
     }
 
     @Test
@@ -306,11 +197,6 @@ class LoadUiInvariantTest {
         assertEquals("the true God", curatedShown.definition)
         assertEquals("curated", curatedShown.source)
         assertEquals("Biblical primary", curatedShown.policyNote)
-    }
-
-    @Test
-    fun loadingCopy_isTheCatalogLoadingText() {
-        assertEquals("Loading Latin catalog…", LoadUiCopy.CATALOG_LOADING)
     }
 
     @Test

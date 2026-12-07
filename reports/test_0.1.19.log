@@ -1,31 +1,80 @@
-v0.1.19-poc JVM unit tests
+v0.1.19-poc JVM unit tests (batch 2: Critic CHANGES at 06a5aca)
 command: ./gradlew cleanTestDebugUnitTest testDebugUnitTest
-base: c73b445 (v0.1.18-poc) + v0.1.19 working tree
-TOTAL tests=187 failures=0 errors=0 skipped=0
+base: 06a5aca + this commit
+TOTAL tests=205 failures=0 errors=0 skipped=0
 
-com.latinpoc.learner.AssetPathResolutionTest: tests=4 skipped=0 failures=0 errors=0
-com.latinpoc.learner.LoadUiInvariantTest: tests=13 skipped=0 failures=0 errors=0
-com.latinpoc.learner.PackSanityTest: tests=170 skipped=0 failures=0 errors=0
+AssetPathResolutionTest: tests=4 skipped=0 failures=0 errors=0
+CatalogLoaderTest: tests=4 skipped=0 failures=0 errors=0
+LoadUiInvariantTest: tests=13 skipped=0 failures=0 errors=0
+LoadUiStateTest: tests=5 skipped=0 failures=0 errors=0
+NavGraphUiTest: tests=7 skipped=0 failures=0 errors=0
+PackSanityTest: tests=170 skipped=0 failures=0 errors=0
+ShippedPackLoadTest: tests=2 skipped=0 failures=0 errors=0
 
 LoadUiInvariantTest cases:
   glossDisplay_nullStubPendingCurated
-  loadingCopy_isTheCatalogLoadingText
+  ensureGlosses_prefersGzipAssetOverPlain
   ensureGlosses_failureLeavesNotReady_thenRetrySucceeds
   loadFailure_malformedCatalog_throwsSerializationError
   ensureBook_indexesVersesAndIsIdempotent
+  ensureBook_prefersGzipAssetOverPlain
   catalogFirstLoad_leavesGlossesAndBooksCold
   ensureGlosses_loadsOnceThenShortCircuits
   catalogFirstLoad_readsOnlyCatalog
   ensureBook_missingAsset_throwsAndStaysUnloaded_thenRetrySucceeds
   loadFailure_missingCatalog_throwsNamingTheAsset
   errorCopy_titleThenDetailFromThrowable
-  ensureBook_prefersGzipAssetWhenPresent
   ensureBook_unknownBook_failsWithoutOpeningAssets
 
-gradle output tail:
-25 actionable tasks: 6 executed, 19 up-to-date
+ShippedPackLoadTest cases:
+  shippedGenesis_loadsFromGzipOnlyAssets
+  shippedGlosses_loadFromGzipOnlyAssets
 
-release checks (assembleRelease verifyReleaseApkAssets):
+LoadUiStateTest cases:
+  noRepoWithError_isErrorWithCatalogTitleAndDetail
+  repoWinsOverStaleError
+  repoPresent_isReady
+  errorTitleIsLoadErrorWording
+  noRepoNoError_isLoading
+
+CatalogLoaderTest cases:
+  throwingLoader_publishesErrorDetailAndNoRepository
+  glossWarmupFailure_keepsRepositoryAndRaisesNoError
+  successfulLoad_publishesRepositoryAndWarmsGlosses
+  nullMessageFailure_publishesDefaultDetail
+
+NavGraphUiTest cases:
+  readyState_showsHomeNotLoadStatus
+  chapterScreen_nullMessageFailure_showsDefaultDetail
+  loadingState_showsLoadingText
+  bookScreen_nullMessageFailure_showsDefaultDetail
+  verseScreen_nullMessageFailure_showsDefaultDetail
+  latinNavGraph_withRealApp_loadsShippedPackToHome
+  errorState_showsErrorTitleAndDetail
+
+release checks (./gradlew assembleRelease verifyReleaseApkAssets):
   verifyReleaseApkAssets OK
-  APK: versionCode=20 versionName=0.1.19-poc; uses-permission only com.latinpoc.learner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION (no INTERNET); merged manifest allowBackup="false"
-  lintRelease: 1 error, MissingClass androidx.startup.InitializationProvider at AndroidManifest.xml:31 (manifest unchanged by v0.1.19)
+  APK: versionCode=20 versionName=0.1.19-poc; uses-permission only com.latinpoc.learner.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION (no INTERNET)
+  merged release manifest: allowBackup="false"; no androidx.activity.ComponentActivity (ui-test-manifest is debug-only)
+  AndroidManifest.xml source diff vs c73b445: 0 lines
+
+lintRelease (./gradlew lintRelease): FAILED, 2 errors, 10 warnings
+  errors (identical to c73b445): MissingClass androidx.startup.InitializationProvider at AndroidManifest.xml:31; MissingClass androidx.profileinstaller.ProfileInstallReceiver at AndroidManifest.xml:44
+  warnings: 5 are online-only GradleDependency 'newer version' notices; the other 5 match Critic's offline run
+
+mutants (each applied alone, ./gradlew testDebugUnitTest, then restored; all 15 killed):
+  M09 gloss candidates drop .gz: KILLED by LoadUiInvariantTest.ensureGlosses_prefersGzipAssetOverPlain, ShippedPackLoadTest.shippedGlosses_loadFromGzipOnlyAssets
+  M16 gloss candidates plain first: KILLED by LoadUiInvariantTest.ensureGlosses_prefersGzipAssetOverPlain
+  M11 ensureBook plain before gz: KILLED by LoadUiInvariantTest.ensureBook_prefersGzipAssetOverPlain
+  M06a NavGraph error title uses loading constant: KILLED by NavGraphUiTest.errorState_showsErrorTitleAndDetail
+  M06b LoadUiState error title wrong: KILLED by LoadUiStateTest.errorTitleIsLoadErrorWording, LoadUiStateTest.noRepoWithError_isErrorWithCatalogTitleAndDetail, NavGraphUiTest.errorState_showsErrorTitleAndDetail
+  M07a CatalogLoader onFailure swallowed: KILLED by CatalogLoaderTest.nullMessageFailure_publishesDefaultDetail, CatalogLoaderTest.throwingLoader_publishesErrorDetailAndNoRepository
+  M07b CatalogLoader gloss warm-up failure not swallowed: KILLED by CatalogLoaderTest.glossWarmupFailure_keepsRepositoryAndRaisesNoError
+  M07c CatalogLoader gloss warm-up removed: KILLED by CatalogLoaderTest.successfulLoad_publishesRepositoryAndWarmsGlosses
+  M08a LoadUiState loading/error branch inverted: KILLED by LoadUiStateTest.errorTitleIsLoadErrorWording, LoadUiStateTest.noRepoNoError_isLoading, LoadUiStateTest.noRepoWithError_isErrorWithCatalogTitleAndDetail, NavGraphUiTest.errorState_showsErrorTitleAndDetail
+  M08b NavGraph loading/error bodies swapped: KILLED by NavGraphUiTest.errorState_showsErrorTitleAndDetail, NavGraphUiTest.loadingState_showsLoadingText
+  M08c LatinNavGraph ignores repo: KILLED by NavGraphUiTest.latinNavGraph_withRealApp_loadsShippedPackToHome
+  L2a book screen uses it.message: KILLED by NavGraphUiTest.bookScreen_nullMessageFailure_showsDefaultDetail
+  L2b chapter screen uses it.message: KILLED by NavGraphUiTest.chapterScreen_nullMessageFailure_showsDefaultDetail
+  L2c verse screen uses it.message: KILLED by NavGraphUiTest.verseScreen_nullMessageFailure_showsDefaultDetail
+  (M06a/M06b, M07a/b/c and M08a/b/c are the new-code equivalents of Critic M06, M07 and M08; the code they targeted moved into LoadUiState, CatalogLoader and LatinNavHost. M12, load() caching, is not covered.)

@@ -1,4 +1,4 @@
-# Open questions for Scriba (Biblical Latin) — post v0.1.19 Critic FULL #1 (Load/UI JVM) · content still Wave 12 @ 436fb68
+# Open questions for Scriba (Biblical Latin) — post v0.1.18 Wave 12 Gen1–3 Scriba FULL residual
 
 ## Phonetics
 1. Confirm ecclesiastical-italianate-v1 rules (soft c/g, ti+vowel, ae/oe→e) for Genesis proper names.
@@ -29,7 +29,6 @@
 20. ~~v0.1.17 Wave 11~~ → `maria` seas (≠ Marius); `habens`/`habent` having (≠ thong/strap); `tertius`/`tertii` third (≠ three); `signa` signs (≠ battle standard); `annos` years (≠ aged); `grandia` great (≠ increase); `quintus` fifth; `sextus` sixth; `e` from/out of (≠ -dem/idem); `rem` thing/matter (≠ oar); `uxori` to/for (his) wife; `scientes`/`sciens` knowing; `amborum` of both; `abscondit` hid (V); `dedit` gave; `conceptus` conception(s) N; `paries` you will bear (≠ wall); `vivat` may live; `flammeum` flaming (≠ bridal veil); soft `firmamento`/`quo`. **Scriba Wave 10 surfaces PASS + FURTHER_AMENDS**; Hold Critic→Argus.
 21. ~~v0.1.18 Wave 12~~ → Scriba FULL residual Gen1–3 (S1–S4 + MUST_FIX + cheap): feminam/caro/cost*/Tigris/vadit/auram/maledict*; os bone @2.23+29.14; spiraculum/divisit/simile/optimum/agri/uni/una/aperti/volatil*/eo/juxta/quocumque/cumque/omnia*/cunct*; septimo/secundus*/nostram/vestri/replete; factum family ≠happen; enim/carne/adjutor/pulchrum/generationes; pro@2.21; dedi/nascitur/Formatis/lign*/tunicas/ne; soft inspiravit/subjicite; mulier drop mistress; Virago etym.; Bela/venerit. **Await Scriba Re-CLEAR**; Hold Critic→Argus.
 22. Remaining `stub:*` after Wave 12 — further pass expected later (FULL_PROMOTE still NO); Hold Critic→Argus.
-22b. ~~v0.1.19 Critic FULL batch item #1~~ → Load/UI invariant JVM tests with fake `assetOpener` (catalog-first `glossesReady` false, `ensureGlosses`, `ensureBook`/BookIndex, `GlossDisplay.forToken` null/stub/pending/curated + Nav load/error copy). Content pack unchanged @ 436fb68. **Hold Argus.**
 23. Homograph policy (v0.1.2): Biblical N/V **only** for deus/dominus — **not** prep/conj/pron/adv. Documented in `docs/SOURCES.md` + pack builder. Prefer full WORDS morphology later?
 
 ## Versification
