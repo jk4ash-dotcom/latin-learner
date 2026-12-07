@@ -30,6 +30,7 @@ import com.latinpoc.learner.LatinApp
 import com.latinpoc.learner.data.BookTitles
 import com.latinpoc.learner.data.ChapterIndex
 import com.latinpoc.learner.data.PackRepository
+import com.latinpoc.learner.runCatchingCancellable
 import com.latinpoc.learner.ui.LoadUiCopy
 import com.latinpoc.learner.ui.LoadUiState
 import com.latinpoc.learner.ui.screens.AboutScreen
@@ -107,7 +108,7 @@ private fun LatinRoutes(ready: PackRepository, startDestination: String) {
             var chapters by remember(book) { mutableStateOf<List<ChapterIndex>?>(null) }
             var err by remember(book) { mutableStateOf<String?>(null) }
             LaunchedEffect(book) {
-                runCatching { ready.ensureBook(book) }
+                runCatchingCancellable { ready.ensureBook(book) }
                     .onSuccess { chapters = it.chapters }
                     .onFailure { err = LoadUiCopy.errorDetail(it) }
             }
@@ -142,7 +143,7 @@ private fun LatinRoutes(ready: PackRepository, startDestination: String) {
             var readyChapter by remember(book, chapter) { mutableStateOf(false) }
             var err by remember(book, chapter) { mutableStateOf<String?>(null) }
             LaunchedEffect(book, chapter) {
-                runCatching { ready.ensureBook(book) }
+                runCatchingCancellable { ready.ensureBook(book) }
                     .onSuccess { readyChapter = true }
                     .onFailure { err = LoadUiCopy.errorDetail(it) }
             }
@@ -171,7 +172,7 @@ private fun LatinRoutes(ready: PackRepository, startDestination: String) {
             var verseReady by remember(id) { mutableStateOf(ready.verse(id) != null && ready.glossesReady) }
             var err by remember(id) { mutableStateOf<String?>(null) }
             LaunchedEffect(id) {
-                runCatching {
+                runCatchingCancellable {
                     ready.ensureBook(book)
                     ready.ensureGlosses()
                 }

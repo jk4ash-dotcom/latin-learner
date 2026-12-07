@@ -6,11 +6,10 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
-import java.io.BufferedReader
+import java.io.ByteArrayOutputStream
 import java.io.FileNotFoundException
 import java.io.IOException
 import java.io.InputStream
-import java.io.InputStreamReader
 import java.io.PushbackInputStream
 import java.util.zip.GZIPInputStream
 
@@ -21,8 +20,7 @@ import java.util.zip.GZIPInputStream
 class PackRepository private constructor(
     val catalog: Catalog,
     @Volatile private var glosses: Map<String, Gloss>?,
-    private val books: MutableMap<String, Pack>,
-    private val bookIndex: MutableMap<String, BookIndex>,
+    initialBooks: Map<String, LoadedBook>,
     private val assetOpener: (String) -> InputStream,
     private val glossCandidates: List<String>
 ) {
@@ -32,24 +30,21 @@ class PackRepository private constructor(
 
     val glossesReady: Boolean get() = glosses != null
 
-    fun chaptersFor(book: String): List<ChapterIndex> =
-        books[book]?.chapters ?: emptyList()
+    @Volatile
+    private var books: Map<String, LoadedBook> = initialBooks
 
-    fun verse(id: String): Verse? {
-        val book = id.substringBefore('.')
-        bookIndex[book]?.byId?.get(id)?.let { return it }
-        return books[book]?.verses?.firstOrNull { it.id == id }
-    }
+    fun chaptersFor(book: String): List<ChapterIndex> =
+        books[book]?.pack?.chapters ?: emptyList()
+
+    fun verse(id: String): Verse? = books[id.substringBefore('.')]?.index?.byId?.get(id)
 
     fun gloss(id: String?): Gloss? {
         val key = id ?: return null
         return glosses?.get(key)
     }
 
-    fun versesInChapter(book: String, chapter: Int): List<Verse> {
-        bookIndex[book]?.byChapter?.get(chapter)?.let { return it }
-        return books[book]?.verses?.filter { it.book == book && it.chapter == chapter } ?: emptyList()
-    }
+    fun versesInChapter(book: String, chapter: Int): List<Verse> =
+        books[book]?.index?.byChapter?.get(chapter) ?: emptyList()
 
     fun isBookLoaded(book: String): Boolean = books.containsKey(book)
 
@@ -65,22 +60,23 @@ class PackRepository private constructor(
     }
 
     suspend fun ensureBook(book: String): Pack = withContext(Dispatchers.IO) {
-        books[book]?.let { return@withContext it }
+        books[book]?.let { return@withContext it.pack }
         bookMutex.withLock {
-            books[book]?.let { return@withLock it }
+            books[book]?.let { return@withLock it.pack }
             val summary = catalog.books.find { it.osis == book }
                 ?: error("Unknown book $book")
             val candidates = assetCandidates(summary.assetGz, summary.asset)
             val text = readAssetText(assetOpener, *candidates.toTypedArray())
             val pack = json.decodeFromString(Pack.serializer(), text)
-            books[book] = pack
-            bookIndex[book] = BookIndex.from(pack)
+            books = books + (book to LoadedBook(pack, BookIndex.from(pack)))
             pack
         }
     }
 
     private val bookMutex = Mutex()
     private val glossMutex = Mutex()
+
+    private class LoadedBook(val pack: Pack, val index: BookIndex)
 
     private data class BookIndex(
         val byId: Map<String, Verse>,
@@ -112,6 +108,8 @@ class PackRepository private constructor(
         private const val GLOSSES_GZ = "data/glosses.json.gz"
         private const val GLOSSES_PLAIN = "data/glosses.json"
 
+        const val MAX_ASSET_BYTES = 32 * 1024 * 1024
+
         @Volatile
         private var instance: PackRepository? = null
 
@@ -129,8 +127,14 @@ class PackRepository private constructor(
             paths.filterNotNull()
                 .map { it.trim() }
                 .filter { it.isNotEmpty() }
+                .onEach(::requireSafeAssetPath)
                 .map { normalizeAssetPath(it) }
                 .distinct()
+
+        private fun requireSafeAssetPath(path: String) {
+            val unsafe = path.startsWith("/") || '\\' in path || path.split('/').any { it == ".." }
+            require(!unsafe) { "Unsafe asset path in catalog: $path" }
+        }
 
         fun readAssetText(opener: (String) -> InputStream, vararg candidates: String): String {
             require(candidates.isNotEmpty()) { "No asset candidates" }
@@ -140,6 +144,8 @@ class PackRepository private constructor(
                     opener(path).use { raw ->
                         return decodePossiblyGzipped(raw)
                     }
+                } catch (e: AssetTooLargeException) {
+                    throw AssetTooLargeException(e.maxBytes, path)
                 } catch (e: FileNotFoundException) {
                     last = e
                 } catch (e: IOException) {
@@ -152,7 +158,7 @@ class PackRepository private constructor(
             )
         }
 
-        fun decodePossiblyGzipped(raw: InputStream): String {
+        fun decodePossiblyGzipped(raw: InputStream, maxBytes: Int = MAX_ASSET_BYTES): String {
             val pushback = PushbackInputStream(raw, 2)
             val header = ByteArray(2)
             val n = pushback.read(header)
@@ -165,7 +171,19 @@ class PackRepository private constructor(
                 } else {
                     pushback
                 }
-            return BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { it.readText() }
+            return String(readCapped(stream, maxBytes), Charsets.UTF_8)
+        }
+
+        private fun readCapped(stream: InputStream, maxBytes: Int): ByteArray {
+            val out = ByteArrayOutputStream()
+            val buf = ByteArray(8192)
+            while (true) {
+                val n = stream.read(buf)
+                if (n < 0) break
+                if (out.size() + n > maxBytes) throw AssetTooLargeException(maxBytes)
+                out.write(buf, 0, n)
+            }
+            return out.toByteArray()
         }
 
         fun parseCombined(text: String): PackRepository {
@@ -193,19 +211,18 @@ class PackRepository private constructor(
                 )
             )
             val byBook = pack.verses.groupBy { it.book }.mapValues { (book, verses) ->
-                Pack(
+                val bookPack = Pack(
                     meta = pack.meta.copy(book = book, title = BookTitles.title(book)),
                     chapters = pack.chapters.filter { it.book == book },
                     verses = verses,
                     glosses = emptyMap()
                 )
-            }.toMutableMap()
-            val indexes = byBook.mapValues { (_, p) -> BookIndex.from(p) }.toMutableMap()
+                LoadedBook(bookPack, BookIndex.from(bookPack))
+            }
             return PackRepository(
                 catalog,
                 pack.glosses,
                 byBook,
-                indexes,
                 { error("no assets in parseCombined") },
                 emptyList()
             )
@@ -229,8 +246,7 @@ class PackRepository private constructor(
             return PackRepository(
                 catalog,
                 glosses = null,
-                books = mutableMapOf(),
-                bookIndex = mutableMapOf(),
+                initialBooks = emptyMap(),
                 assetOpener = assetOpener,
                 glossCandidates = glossCandidates
             )
@@ -256,3 +272,8 @@ class PackRepository private constructor(
         }
     }
 }
+
+class AssetTooLargeException(val maxBytes: Int, path: String? = null) :
+    IllegalStateException(
+        "Asset${path?.let { " $it" } ?: ""} exceeds the $maxBytes-byte limit after decompression"
+    )

@@ -2,12 +2,14 @@ package com.latinpoc.learner
 
 import com.latinpoc.learner.data.PackRepository
 import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 import java.io.FileNotFoundException
+import java.util.zip.GZIPInputStream
 
 class ShippedPackLoadTest {
 
@@ -43,5 +45,18 @@ class ShippedPackLoadTest {
 
         assertNotNull(repo.verse("Gen.1.1"))
         assertTrue(repo.versesInChapter("Gen", 1).isNotEmpty())
+    }
+
+    @Test
+    fun decodePossiblyGzipped_matchesPlainGunzipOfEveryShippedAsset() {
+        val gzFiles = shippedAssets.walkTopDown().filter { it.isFile && it.name.endsWith(".gz") }.toList()
+        assertTrue(gzFiles.isNotEmpty())
+        for (file in gzFiles) {
+            val expected = GZIPInputStream(file.inputStream()).use { it.readBytes() }.toString(Charsets.UTF_8)
+
+            val actual = file.inputStream().use { PackRepository.decodePossiblyGzipped(it) }
+
+            assertEquals(file.name, expected, actual)
+        }
     }
 }

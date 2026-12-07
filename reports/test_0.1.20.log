@@ -1,0 +1,114 @@
+v0.1.20-poc JVM unit tests (cleanup batch on b3636db)
+command: ./gradlew --offline clean cleanTestDebugUnitTest testDebugUnitTest verifyReleaseApkAssets lintRelease
+base: b3636db + this commit
+TOTAL tests=223 failures=0 errors=0 skipped=0
+
+AssetPathResolutionTest: tests=4 skipped=0 failures=0 errors=0
+AssetSafetyTest: tests=7 skipped=0 failures=0 errors=0
+CatalogFailureAppTest: tests=1 skipped=0 failures=0 errors=0
+CatalogLoaderTest: tests=5 skipped=0 failures=0 errors=0
+LoadUiInvariantTest: tests=13 skipped=0 failures=0 errors=0
+LoadUiStateTest: tests=5 skipped=0 failures=0 errors=0
+NavGraphUiTest: tests=8 skipped=0 failures=0 errors=0
+PackRepositoryConcurrencyTest: tests=1 skipped=0 failures=0 errors=0
+PackRepositoryLoadCacheTest: tests=3 skipped=0 failures=0 errors=0
+PackSanityTest: tests=170 skipped=0 failures=0 errors=0
+RunCatchingCancellableTest: tests=3 skipped=0 failures=0 errors=0
+ShippedPackLoadTest: tests=3 skipped=0 failures=0 errors=0
+
+AssetPathResolutionTest cases:
+  readAssetText_readsGzipMagic
+  assetCandidates_prefersGzThenPlain_dedupes
+  readAssetText_fallsBackWhenGzMissing_plainJson
+  readAssetText_allMissing_listsTriedPaths
+AssetSafetyTest cases:
+  decodePossiblyGzipped_capIsInclusive_plainAndGzip
+  ensureBook_gzipBombOverTheCap_failsClearly_andDoesNotFallBackToPlain
+  assetCandidates_rejectsEveryUnsafeForm
+  ensureGlosses_gzipBombOverTheCap_failsAndStaysNotReady
+  assetCandidates_acceptsDotsInsideNames
+  load_unsafeGlossPath_failsAtCatalogLoad
+  ensureBook_unsafeCatalogPath_failsWithoutOpeningAnyBookAsset
+CatalogFailureAppTest cases:
+  catalogFailureInTheRealApp_reachesTheErrorScreen_notAnEndlessSpinner
+CatalogLoaderTest cases:
+  cancelledLoad_raisesNoErrorAndNoRepository
+  throwingLoader_publishesErrorDetailAndNoRepository
+  glossWarmupFailure_keepsRepositoryAndRaisesNoError
+  successfulLoad_publishesRepositoryAndWarmsGlosses
+  nullMessageFailure_publishesDefaultDetail
+LoadUiInvariantTest cases:
+  glossDisplay_nullStubPendingCurated
+  ensureGlosses_prefersGzipAssetOverPlain
+  ensureGlosses_failureLeavesNotReady_thenRetrySucceeds
+  loadFailure_malformedCatalog_throwsSerializationError
+  ensureBook_indexesVersesAndIsIdempotent
+  ensureBook_prefersGzipAssetOverPlain
+  catalogFirstLoad_leavesGlossesAndBooksCold
+  ensureGlosses_loadsOnceThenShortCircuits
+  catalogFirstLoad_readsOnlyCatalog
+  ensureBook_missingAsset_throwsAndStaysUnloaded_thenRetrySucceeds
+  loadFailure_missingCatalog_throwsNamingTheAsset
+  errorCopy_titleThenDetailFromThrowable
+  ensureBook_unknownBook_failsWithoutOpeningAssets
+LoadUiStateTest cases:
+  noRepoWithError_isErrorWithCatalogTitleAndDetail
+  repoWinsOverStaleError
+  repoPresent_isReady
+  errorTitleIsLoadErrorWording
+  noRepoNoError_isLoading
+NavGraphUiTest cases:
+  readyState_showsHomeNotLoadStatus
+  chapterScreen_nullMessageFailure_showsDefaultDetail
+  loadingState_showsLoadingText
+  verseScreen_glossLoadFailure_showsTheErrorInsteadOfSilentlyMissingGlosses
+  bookScreen_nullMessageFailure_showsDefaultDetail
+  verseScreen_nullMessageFailure_showsDefaultDetail
+  latinNavGraph_withRealApp_loadsShippedPackToHome
+  errorState_showsErrorTitleAndDetail
+PackRepositoryConcurrencyTest cases:
+  concurrentReaders_neverLoseALoadedBook_whileMoreBooksAreLoading
+PackRepositoryLoadCacheTest cases:
+  load_returnsTheSameInstanceOnEveryCall
+  clearInstanceForTests_forcesAFreshLoad
+  load_concurrentFirstCalls_shareOneInstance
+RunCatchingCancellableTest cases:
+  ordinaryFailure_isCaptured
+  success_isWrapped
+  cancellation_isRethrownNotCaptured
+ShippedPackLoadTest cases:
+  decodePossiblyGzipped_matchesPlainGunzipOfEveryShippedAsset
+  shippedGenesis_loadsFromGzipOnlyAssets
+  shippedGlosses_loadFromGzipOnlyAssets
+
+verifyReleaseApkAssets: OK
+lintRelease: 0 errors, 5 warnings (was 2 errors, 5 warnings at b3636db and c73b445)
+release APK: entry list identical to b3636db build; merged manifest differs only in versionCode 21 / versionName 0.1.20-poc; permissions: DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION only (no INTERNET); allowBackup=false.
+dependency verification: gradle/verification-metadata.xml (sha256, 421 components); tampering one checksum fails assembleDebug with "Dependency verification failed".
+flake check: PackRepositoryConcurrencyTest, PackRepositoryLoadCacheTest, CatalogFailureAppTest, CatalogLoaderTest, 5 consecutive runs, all green.
+
+Mutants (tools/run_mutants_0_1_20.py, each applied alone, full JVM suite): 17/19 killed
+P01 allow absolute path: KILLED by AssetSafetyTest.assetCandidates_rejectsEveryUnsafeForm, AssetSafetyTest.ensureBook_unsafeCatalogPath_failsWithoutOpeningAnyBookAsset
+P02 allow backslash: KILLED by AssetSafetyTest.assetCandidates_rejectsEveryUnsafeForm, AssetSafetyTest.ensureBook_unsafeCatalogPath_failsWithoutOpeningAnyBookAsset
+P03 allow .. segment: KILLED by AssetSafetyTest.assetCandidates_rejectsEveryUnsafeForm, AssetSafetyTest.ensureBook_unsafeCatalogPath_failsWithoutOpeningAnyBookAsset, AssetSafetyTest.load_unsafeGlossPath_failsAtCatalogLoad
+P04 safe-path check not applied: KILLED by AssetSafetyTest.assetCandidates_rejectsEveryUnsafeForm, AssetSafetyTest.ensureBook_unsafeCatalogPath_failsWithoutOpeningAnyBookAsset, AssetSafetyTest.load_unsafeGlossPath_failsAtCatalogLoad
+C01 size cap not enforced: KILLED by AssetSafetyTest.decodePossiblyGzipped_capIsInclusive_plainAndGzip, AssetSafetyTest.ensureBook_gzipBombOverTheCap_failsClearly_andDoesNotFallBackToPlain, AssetSafetyTest.ensureGlosses_gzipBombOverTheCap_failsAndStaysNotReady
+C02 size cap off by one: KILLED by AssetSafetyTest.decodePossiblyGzipped_capIsInclusive_plainAndGzip
+C03 size error loses the path: KILLED by AssetSafetyTest.ensureBook_gzipBombOverTheCap_failsClearly_andDoesNotFallBackToPlain
+C04 size error falls through to next candidate: KILLED by AssetSafetyTest.ensureBook_gzipBombOverTheCap_failsClearly_andDoesNotFallBackToPlain, AssetSafetyTest.ensureGlosses_gzipBombOverTheCap_failsAndStaysNotReady
+T01 books published by in-place mutation: KILLED by PackRepositoryConcurrencyTest.concurrentReaders_neverLoseALoadedBook_whileMoreBooksAreLoading
+L1a LatinApp.loadError stubbed: KILLED by CatalogFailureAppTest.catalogFailureInTheRealApp_reachesTheErrorScreen_notAnEndlessSpinner
+L1b NavGraph drops loadError: KILLED by CatalogFailureAppTest.catalogFailureInTheRealApp_reachesTheErrorScreen_notAnEndlessSpinner
+L1c LatinApp ignores loadRepository seam: KILLED by CatalogFailureAppTest.catalogFailureInTheRealApp_reachesTheErrorScreen_notAnEndlessSpinner
+L2 verse screen drops ensureGlosses retry: KILLED by NavGraphUiTest.verseScreen_glossLoadFailure_showsTheErrorInsteadOfSilentlyMissingGlosses
+M12a load() does not cache: KILLED by PackRepositoryLoadCacheTest.load_concurrentFirstCalls_shareOneInstance, PackRepositoryLoadCacheTest.load_returnsTheSameInstanceOnEveryCall
+M12b load() skips locked re-check: KILLED by PackRepositoryLoadCacheTest.load_concurrentFirstCalls_shareOneInstance
+N4a helper swallows cancellation: KILLED by CatalogLoaderTest.cancelledLoad_raisesNoErrorAndNoRepository, RunCatchingCancellableTest.cancellation_isRethrownNotCaptured
+N4b CatalogLoader load uses plain runCatching: KILLED by CatalogLoaderTest.cancelledLoad_raisesNoErrorAndNoRepository
+N4c CatalogLoader warm-up uses plain runCatching: SURVIVED
+N4d NavGraph verse effect uses plain runCatching: SURVIVED
+
+Survivors, equivalent by construction (the state they write is discarded when the coroutine is cancelled):
+  N4c CatalogLoader warm-up child launch with plain runCatching
+  N4d NavGraph verse LaunchedEffect with plain runCatching
+Not run: device or emulator launch (no /dev/kvm).

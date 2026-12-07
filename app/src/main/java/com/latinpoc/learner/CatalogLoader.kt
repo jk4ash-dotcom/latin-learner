@@ -20,11 +20,11 @@ class CatalogLoader(
     val loadError: StateFlow<String?> = _loadError.asStateFlow()
 
     fun start(): Job = scope.launch {
-        runCatching { load() }
+        runCatchingCancellable { load() }
             .onSuccess { repo ->
                 _repository.value = repo
                 launch {
-                    runCatching { repo.ensureGlosses() }
+                    runCatchingCancellable { repo.ensureGlosses() }
                 }
             }
             .onFailure { _loadError.value = LoadUiCopy.errorDetail(it) }

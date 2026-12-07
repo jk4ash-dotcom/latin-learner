@@ -6,12 +6,14 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 
-class LatinApp : Application() {
+open class LatinApp : Application() {
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
-    private val catalog = CatalogLoader(appScope) { PackRepository.load(this@LatinApp) }
+    private val catalog = CatalogLoader(appScope) { loadRepository() }
 
     val repository get() = catalog.repository
     val loadError get() = catalog.loadError
+
+    protected open suspend fun loadRepository(): PackRepository = PackRepository.load(this)
 
     override fun onCreate() {
         super.onCreate()

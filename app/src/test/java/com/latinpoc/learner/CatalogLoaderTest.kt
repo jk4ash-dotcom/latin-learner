@@ -6,6 +6,8 @@ import com.latinpoc.learner.ui.LoadUiCopy
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.cancelAndJoin
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -65,5 +67,16 @@ class CatalogLoaderTest {
         assertNull(catalog.loadError.value)
         assertFalse(repo.glossesReady)
         assertFalse("warm-up failure must not cancel the loader", job.isCancelled)
+    }
+
+    @Test
+    fun cancelledLoad_raisesNoErrorAndNoRepository() = runBlocking {
+        val catalog = loader { awaitCancellation() }
+
+        val job = catalog.start()
+        job.cancelAndJoin()
+
+        assertNull(catalog.loadError.value)
+        assertNull(catalog.repository.value)
     }
 }

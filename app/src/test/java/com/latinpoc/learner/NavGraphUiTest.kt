@@ -2,6 +2,7 @@ package com.latinpoc.learner
 
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithText
 import com.latinpoc.learner.TestPacks.fakeAssets
 import com.latinpoc.learner.data.PackRepository
@@ -91,4 +92,17 @@ class NavGraphUiTest {
     @Test
     fun verseScreen_nullMessageFailure_showsDefaultDetail() =
         assertNullMessageFailureShowsDefaultDetail(Routes.verse("Gen.1.1"))
+
+    @Test
+    fun verseScreen_glossLoadFailure_showsTheErrorInsteadOfSilentlyMissingGlosses() {
+        val assets = fakeAssets()
+        assets.files.remove("data/glosses.json")
+        val repo = runBlocking { PackRepository.loadWithOpener(assets.opener) }
+        compose.setContent { LatinNavHost(LoadUiState.Ready(repo), Routes.verse("Gen.1.1")) }
+
+        compose.waitUntil(5_000) {
+            compose.onAllNodes(hasText("Missing asset", substring = true)).fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onNodeWithText("[no gloss]").assertDoesNotExist()
+    }
 }
