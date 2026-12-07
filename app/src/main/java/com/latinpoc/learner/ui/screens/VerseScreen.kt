@@ -170,7 +170,7 @@ fun VerseScreen(
                 Spacer(Modifier.height(8.dp))
                 Text(token.la, style = MaterialTheme.typography.titleLarge, color = Ink)
                 Text(
-                    token.phonetic + if (token.phoneticPending) " · pending Scriba" else "",
+                    GlossDisplay.phoneticLine(token),
                     style = MaterialTheme.typography.titleMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(top = 2.dp)

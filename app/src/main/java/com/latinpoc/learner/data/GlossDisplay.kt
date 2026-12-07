@@ -1,7 +1,7 @@
 package com.latinpoc.learner.data
 
 /**
- * UI-facing gloss presentation. Stubs stay clearly labeled for Scriba.
+ * UI-facing gloss presentation. Stubs stay clearly labeled.
  */
 object GlossDisplay {
     data class Shown(
@@ -14,6 +14,9 @@ object GlossDisplay {
 
     fun displayTokens(verse: Verse): List<Token> = verse.words
 
+    fun phoneticLine(token: Token): String =
+        token.phonetic + if (token.phoneticPending) " · pending review" else ""
+
     fun forToken(token: Token, gloss: Gloss?): Shown {
         if (gloss == null) {
             return Shown(
@@ -21,7 +24,7 @@ object GlossDisplay {
                 senses = emptyList(),
                 definition = null,
                 source = "",
-                policyNote = "Gloss unresolved — Scriba may fill."
+                policyNote = "Gloss unresolved — pending review."
             )
         }
         val stub = gloss.id.startsWith("stub:") || gloss.source == "stub"
@@ -31,8 +34,8 @@ object GlossDisplay {
             definition = gloss.definition,
             source = gloss.source,
             policyNote = when {
-                stub -> "Stub — pending Scriba (Whitaker miss)."
-                token.phoneticPending -> "Phonetic marked pending for Scriba review."
+                stub -> "Stub — pending review (Whitaker miss)."
+                token.phoneticPending -> "Phonetic marked pending for review."
                 else -> gloss.note
             }
         )

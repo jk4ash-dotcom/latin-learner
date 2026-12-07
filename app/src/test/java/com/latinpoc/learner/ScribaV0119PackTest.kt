@@ -110,8 +110,9 @@ class ScribaV0119PackTest {
 
     @Test
     fun waveA_verseSpecificOverridesLeaveOtherOccurrencesAlone() {
-        assertEquals("ancestors (pl.)", gloss("Gen.19.33", "major").primary)
-        assertFalse(gloss("Gen.30.36", "generum").primary == "son-in-law")
+        assertEquals("greater", gloss("Gen.4.13", "Major").primary)
+        assertEquals("curated:generum_son_in_law", token("Gen.19.12", "generum").glossId)
+        assertEquals("curated:generum_son_in_law", token("Gen.30.36", "generum").glossId)
     }
 
     @Test

@@ -12,9 +12,12 @@ Phonetics: documented ecclesiastical (Italianate) scheme — not classical.
 """
 from __future__ import annotations
 
+import argparse
 import gzip
 import json
+import os
 import re
+import sys
 import unicodedata
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -24,15 +27,20 @@ import scriba_v0119
 
 ROOT = Path(__file__).resolve().parents[2]
 VENDOR = ROOT / "vendor"
-ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
-TEST_RES = ROOT / "app" / "src" / "test" / "resources" / "data"
+ASSETS_REL = Path("app") / "src" / "main" / "assets" / "data"
+TEST_RES_REL = Path("app") / "src" / "test" / "resources" / "data"
+REPORTS_REL = Path("reports")
+HASH_SEED = "0"
+DEFAULT_SOURCE_DATE_EPOCH = 1796644800
 
 VULGATE = VENDOR / "open-bibles" / "lat-clementine-genesis.usfx.xml"
 DOUAY = VENDOR / "open-bibles" / "eng-dra-genesis.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
 PACK_VERSION = "0.1.20-poc"
-GENERATED_AT = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+GENERATED_AT = datetime.fromtimestamp(
+    int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
+).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 # --- Ecclesiastical (Italianate) phonetics ---------------------------------
 FRONT = set("eiy")
@@ -3744,11 +3752,11 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — Whitaker miss]",
+                "primary": "[pending review — Whitaker miss]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
-                "note": "No DICTLINE stem hit for surface; Scriba to fill.",
+                "note": "No DICTLINE stem hit for surface; pending review.",
             }
         return gid
 
@@ -3780,7 +3788,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked meiō/urinate]",
+                "primary": "[pending review — blocked meiō/urinate]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3797,7 +3805,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked qui how?]",
+                "primary": "[pending review — blocked qui how?]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3824,7 +3832,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked illūdō/sexual]",
+                "primary": "[pending review — blocked illūdō/sexual]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3851,7 +3859,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked maneō/sexual overnight]",
+                "primary": "[pending review — blocked maneō/sexual overnight]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3871,7 +3879,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked adamō/lust]",
+                "primary": "[pending review — blocked adamō/lust]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3890,7 +3898,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked adar/plow]",
+                "primary": "[pending review — blocked adar/plow]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3915,7 +3923,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sell/chair]",
+                "primary": "[pending review — blocked sell/chair]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3944,7 +3952,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked terreō/frighten]",
+                "primary": "[pending review — blocked terreō/frighten]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3971,7 +3979,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked caeli/beer]",
+                "primary": "[pending review — blocked caeli/beer]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -3998,7 +4006,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked diesis/quarter tone]",
+                "primary": "[pending review — blocked diesis/quarter tone]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4025,7 +4033,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked luc grove/luxury]",
+                "primary": "[pending review — blocked luc grove/luxury]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4052,7 +4060,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked aquor/fetch-water]",
+                "primary": "[pending review — blocked aquor/fetch-water]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4079,7 +4087,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked tenebrō/darken]",
+                "primary": "[pending review — blocked tenebrō/darken]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4112,7 +4120,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked faciō/make]",
+                "primary": "[pending review — blocked faciō/make]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4139,7 +4147,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked animus/mind]",
+                "primary": "[pending review — blocked animus/mind]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4159,7 +4167,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked imaginor/imagine]",
+                "primary": "[pending review — blocked imaginor/imagine]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4183,7 +4191,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked speciō/look]",
+                "primary": "[pending review — blocked speciō/look]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4209,7 +4217,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked stellō/set-with-stars]",
+                "primary": "[pending review — blocked stellō/set-with-stars]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4230,7 +4238,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked tibi/flute]",
+                "primary": "[pending review — blocked tibi/flute]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4250,7 +4258,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked ei/Ah-Woe]",
+                "primary": "[pending review — blocked ei/Ah-Woe]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4267,7 +4275,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked Eos/dawn]",
+                "primary": "[pending review — blocked Eos/dawn]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4287,7 +4295,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked suas/suadeō]",
+                "primary": "[pending review — blocked suas/suadeō]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4314,7 +4322,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sit/allow]",
+                "primary": "[pending review — blocked sit/allow]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4335,7 +4343,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked erunt/eruō]",
+                "primary": "[pending review — blocked erunt/eruō]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4356,7 +4364,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked ess-/eat]",
+                "primary": "[pending review — blocked ess-/eat]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4373,7 +4381,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sint/but-if]",
+                "primary": "[pending review — blocked sint/but-if]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4392,7 +4400,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sim/flatnosed]",
+                "primary": "[pending review — blocked sim/flatnosed]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4409,7 +4417,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sitis/thirst]",
+                "primary": "[pending review — blocked sitis/thirst]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4428,7 +4436,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked ero/basket]",
+                "primary": "[pending review — blocked ero/basket]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4446,7 +4454,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked eris/hedgehog]",
+                "primary": "[pending review — blocked eris/hedgehog]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4474,7 +4482,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sara/hoe]",
+                "primary": "[pending review — blocked sara/hoe]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4492,7 +4500,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked lot/wash]",
+                "primary": "[pending review — blocked lot/wash]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4511,7 +4519,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked edom/subdue]",
+                "primary": "[pending review — blocked edom/subdue]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4530,7 +4538,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sex≠six]",
+                "primary": "[pending review — blocked sex≠six]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4551,7 +4559,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked venit/sale]",
+                "primary": "[pending review — blocked venit/sale]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4571,7 +4579,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked Admah/lust]",
+                "primary": "[pending review — blocked Admah/lust]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4590,7 +4598,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked bala/bleat]",
+                "primary": "[pending review — blocked bala/bleat]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4609,7 +4617,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked her/adhere]",
+                "primary": "[pending review — blocked her/adhere]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4628,7 +4636,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sale/leap]",
+                "primary": "[pending review — blocked sale/leap]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4656,7 +4664,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked domō/subdue]",
+                "primary": "[pending review — blocked domō/subdue]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4688,7 +4696,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked locō/place-V]",
+                "primary": "[pending review — blocked locō/place-V]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4711,7 +4719,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked serviō/serve]",
+                "primary": "[pending review — blocked serviō/serve]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4728,7 +4736,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked pactum/compose]",
+                "primary": "[pending review — blocked pactum/compose]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4764,7 +4772,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked vocō/call]",
+                "primary": "[pending review — blocked vocō/call]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4787,7 +4795,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked operiō/cover]",
+                "primary": "[pending review — blocked operiō/cover]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4810,7 +4818,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked gener/son-in-law]",
+                "primary": "[pending review — blocked gener/son-in-law]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4829,7 +4837,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked bovō/bellow]",
+                "primary": "[pending review — blocked bovō/bellow]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4853,7 +4861,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked ancillor/V]",
+                "primary": "[pending review — blocked ancillor/V]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4875,7 +4883,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked vestiō/clothe]",
+                "primary": "[pending review — blocked vestiō/clothe]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4901,7 +4909,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked pars/forbear-bear]",
+                "primary": "[pending review — blocked pars/forbear-bear]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4924,7 +4932,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked nominō/name-V]",
+                "primary": "[pending review — blocked nominō/name-V]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4947,7 +4955,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked portō/carry]",
+                "primary": "[pending review — blocked portō/carry]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4967,7 +4975,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked potum/possum]",
+                "primary": "[pending review — blocked potum/possum]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -4989,7 +4997,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked similō/imitate]",
+                "primary": "[pending review — blocked similō/imitate]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5008,7 +5016,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked ornō/equip]",
+                "primary": "[pending review — blocked ornō/equip]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5027,7 +5035,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked qua/where]",
+                "primary": "[pending review — blocked qua/where]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5045,7 +5053,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked quare/how]",
+                "primary": "[pending review — blocked quare/how]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5065,7 +5073,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked luminare/car-light]",
+                "primary": "[pending review — blocked luminare/car-light]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5081,7 +5089,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked humō/bury]",
+                "primary": "[pending review — blocked humō/bury]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5098,7 +5106,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked comedi/meal]",
+                "primary": "[pending review — blocked comedi/meal]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5114,7 +5122,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked me/my]",
+                "primary": "[pending review — blocked me/my]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5130,7 +5138,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked quod/because-only]",
+                "primary": "[pending review — blocked quod/because-only]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5146,7 +5154,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked vero/yes]",
+                "primary": "[pending review — blocked vero/yes]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5162,7 +5170,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked scientia/conscious]",
+                "primary": "[pending review — blocked scientia/conscious]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5178,7 +5186,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked quartus/four]",
+                "primary": "[pending review — blocked quartus/four]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5194,7 +5202,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked secundum/after]",
+                "primary": "[pending review — blocked secundum/after]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5210,7 +5218,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked jumentum/mule]",
+                "primary": "[pending review — blocked jumentum/mule]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5226,7 +5234,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked firmamentum/support]",
+                "primary": "[pending review — blocked firmamentum/support]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5242,7 +5250,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked quam/how-only]",
+                "primary": "[pending review — blocked quam/how-only]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5260,7 +5268,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked maria/Marius]",
+                "primary": "[pending review — blocked maria/Marius]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5277,7 +5285,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked haben/thong]",
+                "primary": "[pending review — blocked haben/thong]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5294,7 +5302,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked tertius/three]",
+                "primary": "[pending review — blocked tertius/three]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5310,7 +5318,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked signa/battle-standard]",
+                "primary": "[pending review — blocked signa/battle-standard]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5326,7 +5334,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked annos/aged]",
+                "primary": "[pending review — blocked annos/aged]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5342,7 +5350,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked grandia/increase]",
+                "primary": "[pending review — blocked grandia/increase]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5358,7 +5366,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked quintus/five]",
+                "primary": "[pending review — blocked quintus/five]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5374,7 +5382,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sextus/six]",
+                "primary": "[pending review — blocked sextus/six]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5390,7 +5398,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked e/-dem]",
+                "primary": "[pending review — blocked e/-dem]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5406,7 +5414,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked rem/oar]",
+                "primary": "[pending review — blocked rem/oar]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5422,7 +5430,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked uxori/belonging]",
+                "primary": "[pending review — blocked uxori/belonging]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5439,7 +5447,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked sciens/conscious]",
+                "primary": "[pending review — blocked sciens/conscious]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5455,7 +5463,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked amborum/go-round]",
+                "primary": "[pending review — blocked amborum/go-round]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5472,7 +5480,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked abscondit/hidden-adj]",
+                "primary": "[pending review — blocked abscondit/hidden-adj]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5488,7 +5496,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked dedit/surrender]",
+                "primary": "[pending review — blocked dedit/surrender]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5504,7 +5512,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked conceptus/take-in]",
+                "primary": "[pending review — blocked conceptus/take-in]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5520,7 +5528,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked paries/wall]",
+                "primary": "[pending review — blocked paries/wall]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5536,7 +5544,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked vivat/animated]",
+                "primary": "[pending review — blocked vivat/animated]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5552,7 +5560,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked flammeum/bridal-veil]",
+                "primary": "[pending review — blocked flammeum/bridal-veil]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5568,7 +5576,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked firmamento/support]",
+                "primary": "[pending review — blocked firmamento/support]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5584,7 +5592,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked quo/where-only]",
+                "primary": "[pending review — blocked quo/where-only]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5603,7 +5611,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked feminam/thigh]",
+                "primary": "[pending review — blocked feminam/thigh]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5619,7 +5627,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked caro/dearly]",
+                "primary": "[pending review — blocked caro/dearly]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5635,7 +5643,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked carne/carnal]",
+                "primary": "[pending review — blocked carne/carnal]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5652,7 +5660,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked costa/spice]",
+                "primary": "[pending review — blocked costa/spice]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5668,7 +5676,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked tigris/tiger]",
+                "primary": "[pending review — blocked tigris/tiger]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5684,7 +5692,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked vadit/duel]",
+                "primary": "[pending review — blocked vadit/duel]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5700,7 +5708,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked auram/gold]",
+                "primary": "[pending review — blocked auram/gold]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5717,7 +5725,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked maledict/insult]",
+                "primary": "[pending review — blocked maledict/insult]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5734,7 +5742,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked factum/happen]",
+                "primary": "[pending review — blocked factum/happen]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5750,7 +5758,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked divisit/division]",
+                "primary": "[pending review — blocked divisit/division]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5766,7 +5774,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked spiraculum/vent]",
+                "primary": "[pending review — blocked spiraculum/vent]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5782,7 +5790,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked optimum/well-adv]",
+                "primary": "[pending review — blocked optimum/well-adv]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5798,7 +5806,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked agri/wild]",
+                "primary": "[pending review — blocked agri/wild]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5814,7 +5822,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked uni/unite]",
+                "primary": "[pending review — blocked uni/unite]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5836,7 +5844,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked virago/warlike]",
+                "primary": "[pending review — blocked virago/warlike]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5852,7 +5860,7 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
         if gid not in gloss_ids:
             gloss_ids[gid] = {
                 "id": gid,
-                "primary": "[pending Scriba — blocked septimo/seven]",
+                "primary": "[pending review — blocked septimo/seven]",
                 "senses": [],
                 "source": "stub",
                 "definition": None,
@@ -5869,11 +5877,11 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
                 if gid not in gloss_ids:
                     gloss_ids[gid] = {
                         "id": gid,
-                        "primary": "[pending Scriba — false Whitaker demoted]",
+                        "primary": "[pending review — false Whitaker demoted]",
                         "senses": [],
                         "source": "stub",
                         "definition": None,
-                        "note": f"Demoted Whitaker hit ({entry.get('primary')}); Scriba to fill.",
+                        "note": f"Demoted Whitaker hit ({entry.get('primary')}); pending review.",
                     }
                 return gid
 
@@ -5894,7 +5902,10 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
 
 # --- Build pack --------------------------------------------------------------
 
-def build():
+def build(out_root: Path = ROOT):
+    ASSETS = out_root / ASSETS_REL
+    TEST_RES = out_root / TEST_RES_REL
+    REPORTS = out_root / REPORTS_REL
     assert VULGATE.exists(), VULGATE
     assert DOUAY.exists(), DOUAY
 
@@ -5927,10 +5938,13 @@ def build():
         for surface in tokenize_latin(latin_text):
             key = lemma_key(surface)
             phonetic, pending = ecclesiastical_phonetic(surface)
+            display_override = scriba_v0119.phonetic_override(surface)
+            if display_override:
+                phonetic, pending = display_override, False
             if pending or not phonetic:
                 phonetic_pending += 1
                 if not phonetic:
-                    phonetic = "[pending Scriba]"
+                    phonetic = "[pending review]"
                     pending = True
             # Wave 7+: verse-context curated override (e.g. Gen.4.23 Adæ→Ada)
             scriba = scriba_v0119.resolve(vid, key)
@@ -5955,7 +5969,7 @@ def build():
                     "lemmaId": key or None,
                     "phonetic": phonetic,
                     "phoneticScheme": "ecclesiastical-italianate-v1",
-                    "phoneticPending": pending or phonetic == "[pending Scriba]",
+                    "phoneticPending": pending or phonetic == "[pending review]",
                     "glossId": gid,
                 }
             )
@@ -6009,7 +6023,7 @@ def build():
                 "source": "Whitaker WORDS DICTLINE.GEN + curated Biblical overrides",
                 "attribution": "William A. Whitaker (1936-2010); curated Genesis POC",
                 "license": "Permissive — see vendor/whitaker/LICENCE.txt",
-                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why. Wave12 Gen1–3 Scriba FULL residual: feminam→female≠thigh; caro→flesh≠dearly; costam/costis→rib(s)≠spice; Tigris→river≠tiger; vadit→goes/flows≠duel; auram→breeze≠gold; maledictus/a→cursed≠insult; os bone @Gen.2.23+29.14; spiraculum→breath; divisit→he divided; simile→like; optimum→best; agri→of the field; uni/una→one; aperti→opened; volatil*→birds; eo→from it/because; juxta→according to; quocumque→whichever; cumque→and when; omnia/omnis→all; cunct*→all; septimo→seventh; secundus/i→second; nostram→our; vestri→your; replete→fill; factum/a/us→was made/done≠happen; enim→for; carne→flesh; adjutor→helper; pulchrum→beautiful; generationes→generations/account; pro@2.21→in place of; dedi→I have given; nascitur→is produced/found; Formatis→having formed; lign*→tree(s); tunicas→garments; ne→lest/do not; soft inspiravit→breathed into; soft subjicite→subdue; mulier drop mistress; Virago Vulgate etym; Bela; venerit. v0.1.20 Scriba review v0.1.19: Wave A HIGH gloss fixes (section 1d) and the 89 Gen1–3 stubs (section 2), applied from tools/pipeline/scriba_v0119.py.",
+                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why. Wave12 Gen1–3 Scriba FULL residual: feminam→female≠thigh; caro→flesh≠dearly; costam/costis→rib(s)≠spice; Tigris→river≠tiger; vadit→goes/flows≠duel; auram→breeze≠gold; maledictus/a→cursed≠insult; os bone @Gen.2.23+29.14; spiraculum→breath; divisit→he divided; simile→like; optimum→best; agri→of the field; uni/una→one; aperti→opened; volatil*→birds; eo→from it/because; juxta→according to; quocumque→whichever; cumque→and when; omnia/omnis→all; cunct*→all; septimo→seventh; secundus/i→second; nostram→our; vestri→your; replete→fill; factum/a/us→was made/done≠happen; enim→for; carne→flesh; adjutor→helper; pulchrum→beautiful; generationes→generations/account; pro@2.21→in place of; dedi→I have given; nascitur→is produced/found; Formatis→having formed; lign*→tree(s); tunicas→garments; ne→lest/do not; soft inspiravit→breathed into; soft subjicite→subdue; mulier drop mistress; Virago Vulgate etym; Bela; venerit. v0.1.20 Scriba review v0.1.19: Wave A HIGH gloss fixes (section 1d) and the 89 Gen1–3 stubs (section 2), applied from tools/pipeline/scriba_v0119.py. v0.1.20 round 2: amends A1-A6/A8, the 29 names, 554 Wave B and 366 Wave C keys; sheet/shee-to/shee-tis/pa-sheet display overrides.",
             },
             "gaps": meta_gaps,
         },
@@ -6051,13 +6065,17 @@ def build():
         },
     }
 
+    gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
     (ASSETS / "books").mkdir(parents=True, exist_ok=True)
     TEST_RES.mkdir(parents=True, exist_ok=True)
+    REPORTS.mkdir(parents=True, exist_ok=True)
 
     def write_json_gz(path: Path, obj):
         raw = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-        with gzip.open(str(path) + ".gz", "wb", compresslevel=9) as gz:
+        with open(str(path) + ".gz", "wb") as out, gzip.GzipFile(
+            filename="", mode="wb", compresslevel=9, fileobj=out, mtime=0
+        ) as gz:
             gz.write(raw)
 
     write_json_gz(ASSETS / "books" / "Gen.json", pack)
@@ -6110,7 +6128,7 @@ def build():
         "meta": pack["meta"],
         "chapters": [ch for ch in chapters if ch["chapter"] <= 4 or ch["chapter"] in (6, 7, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 21, 24, 25, 28, 29, 30, 35, 37, 38, 39, 41, 43, 47)],
         "verses": sample_verses,
-        "glosses": {gid: gloss_map[gid] for gid in sample_gloss_ids if gid in gloss_map},
+        "glosses": {gid: gloss_map[gid] for gid in sorted(sample_gloss_ids) if gid in gloss_map},
     }
     (TEST_RES / "pack_genesis_samples.json").write_text(
         json.dumps(sample_pack, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
@@ -6207,16 +6225,24 @@ def build():
         "metaGaps": len(meta_gaps),
         "mustListStillStub": must_still_stub,
     }
-    (ROOT / "reports" / "pack_genesis_0.1.20.json").write_text(
+    (REPORTS / "pack_genesis_0.1.20.json").write_text(
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
     # Keep legacy filename pointer updated
-    (ROOT / "reports" / "pack_genesis_0.1.0.json").write_text(
+    (REPORTS / "pack_genesis_0.1.0.json").write_text(
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
     print(json.dumps(stats, indent=2))
     print("Assets written under", ASSETS)
 
 
+def main() -> None:
+    if os.environ.get("PYTHONHASHSEED") != HASH_SEED:
+        os.execve(sys.executable, [sys.executable, *sys.argv], {**os.environ, "PYTHONHASHSEED": HASH_SEED})
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", type=Path, default=ROOT, help="repo-shaped directory to write the pack into")
+    build(parser.parse_args().out.resolve())
+
+
 if __name__ == "__main__":
-    build()
+    main()

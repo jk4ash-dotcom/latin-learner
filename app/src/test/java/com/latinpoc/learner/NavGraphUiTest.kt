@@ -2,7 +2,6 @@ package com.latinpoc.learner
 
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.onNodeWithText
 import com.latinpoc.learner.TestPacks.fakeAssets
 import com.latinpoc.learner.data.PackRepository
@@ -11,6 +10,7 @@ import com.latinpoc.learner.navigation.LatinNavHost
 import com.latinpoc.learner.navigation.Routes
 import com.latinpoc.learner.ui.LoadUiCopy
 import com.latinpoc.learner.ui.LoadUiState
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 import org.junit.Test
@@ -27,7 +27,7 @@ class NavGraphUiTest {
 
     private fun repoWhoseBookLoadThrowsWithoutMessage(): PackRepository = runBlocking {
         val assets = fakeAssets()
-        PackRepository.loadWithOpener { path ->
+        PackRepository.loadOn(Dispatchers.Unconfined) { path ->
             if (path.startsWith("data/books/")) throw IllegalStateException()
             assets.opener(path)
         }
@@ -76,9 +76,8 @@ class NavGraphUiTest {
         val repo = repoWhoseBookLoadThrowsWithoutMessage()
         compose.setContent { LatinNavHost(LoadUiState.Ready(repo), startDestination) }
 
-        compose.waitUntil(5_000) {
-            compose.onAllNodesWithText(LoadUiCopy.DEFAULT_ERROR_DETAIL).fetchSemanticsNodes().isNotEmpty()
-        }
+        compose.waitForIdle()
+        compose.onNodeWithText(LoadUiCopy.DEFAULT_ERROR_DETAIL).assertExists()
     }
 
     @Test
@@ -97,12 +96,11 @@ class NavGraphUiTest {
     fun verseScreen_glossLoadFailure_showsTheErrorInsteadOfSilentlyMissingGlosses() {
         val assets = fakeAssets()
         assets.files.remove("data/glosses.json")
-        val repo = runBlocking { PackRepository.loadWithOpener(assets.opener) }
+        val repo = runBlocking { PackRepository.loadOn(Dispatchers.Unconfined, assets.opener) }
         compose.setContent { LatinNavHost(LoadUiState.Ready(repo), Routes.verse("Gen.1.1")) }
 
-        compose.waitUntil(5_000) {
-            compose.onAllNodes(hasText("Missing asset", substring = true)).fetchSemanticsNodes().isNotEmpty()
-        }
+        compose.waitForIdle()
+        compose.onNodeWithText("Missing asset", substring = true).assertExists()
         compose.onNodeWithText("[no gloss]").assertDoesNotExist()
     }
 }

@@ -1,14 +1,22 @@
-"""Scriba review v0.1.19 gloss overrides (section 1d HIGH, section 2 Gen 1-3 stubs) for build_genesis_pack.py."""
+"""Scriba review v0.1.19 gloss overrides for build_genesis_pack.py.
+
+Round 1: section 1d HIGH fixes and the 89 Gen 1-3 stubs. Round 2: amends A2-A6/A8, the 29 names,
+the 554 Wave B keys (next_batch) and the 366 single-token keys (waveC).
+"""
 from __future__ import annotations
 
 import json
 from pathlib import Path
 
-SOURCE = "curated Biblical Latin (Genesis POC); Scriba review v0.1.19"
-NOTE = "Corrected per Scriba review v0.1.19; Gloss ≠ verse translation."
+SOURCE = "curated Biblical Latin (Genesis POC); reviewed v0.1.19"
+NOTE = "Corrected per review v0.1.19; Gloss ≠ verse translation."
 NAME_DEFINITION = "proper name"
-PROBABLE_NOTE = "Probable (Scriba confidence: probable); Gloss ≠ verse translation."
-STUB_PROPOSALS = Path(__file__).parent / "data" / "scriba_gen1_3_stub_proposals_v0119.json"
+PROBABLE_NOTE = "Probable (reviewer confidence: probable); Gloss ≠ verse translation."
+SATA_NOTE = "(satum = seah); Gloss ≠ verse translation."
+DATA = Path(__file__).parent / "data"
+STUB_PROPOSALS = DATA / "scriba_gen1_3_stub_proposals_v0119.json"
+NEXT_BATCH = DATA / "scriba_round2_next_batch_v0119.json"
+WAVE_C = DATA / "scriba_round2_waveC_v0119.json"
 
 # (surface keys, primary). Surface keys are lemma_key() folds: lower-case, ae/oe expanded.
 WORDS: list[tuple[tuple[str, ...], str]] = [
@@ -62,7 +70,8 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("tribuum",), "of the tribes"),
     (("coctione",), "cooked dish"),
     (("germanus",), "brother"),
-    (("pullis", "pullos", "pullum"), "foals / colt"),
+    (("pullis", "pullos"), "foals"),
+    (("pullum",), "colt"),
     (("indiget",), "needs"),
     (("talari",), "ankle-length"),
     (("pertinax",), "stubborn"),
@@ -77,7 +86,8 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("auribus",), "ears"),
     (("secum",), "with himself"),
     (("tenues",), "thin"),
-    (("poterit", "poterimus"), "will be able"),
+    (("poterit",), "will be able"),
+    (("poterimus",), "we will be able / can we"),
     (("valle", "vallem", "convalle"), "valley"),
     (("haeres",), "heir"),
     (("scire",), "to know"),
@@ -87,7 +97,8 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("vice", "vicibus"), "time(s) / turn"),
     (("dans",), "giving"),
     (("canos",), "grey hairs"),
-    (("alios", "aliam"), "others / another"),
+    (("alios",), "others"),
+    (("aliam",), "another"),
     (("arcum", "arcu"), "bow"),
     (("lateres",), "bricks"),
     (("capere",), "to take"),
@@ -100,7 +111,8 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("mandi",), "to be eaten"),
     (("nox",), "night"),
     (("insulae",), "islands"),
-    (("tenebo", "tenebam"), "hold"),
+    (("tenebo",), "I will keep to"),
+    (("tenebam",), "I was holding"),
     (("sinum",), "bosom"),
     (("libet",), "it pleases"),
     (("libera",), "free"),
@@ -112,7 +124,7 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("veneris",), "you come"),
     (("totus", "totis", "toto"), "whole"),
     (("plantam",), "sole / heel"),
-    (("putet",), "he think"),
+    (("putet",), "(lest) he think"),
     (("sede",), "seat"),
     (("sedisse",), "to have sat"),
     (("vini",), "of wine"),
@@ -138,7 +150,8 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("aedibus",), "house"),
     (("quadam",), "a certain"),
     (("referte",), "bring back"),
-    (("suspendi", "suspendit"), "hung (put on) / hanged"),
+    (("suspendi",), "I put (on)"),
+    (("suspendit",), "hanged"),
     (("stipula",), "stalk / stubble"),
     (("oris",), "of the mouth"),
     (("collo",), "neck"),
@@ -146,7 +159,9 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("currum", "currus"), "chariot"),
     (("laborum",), "of labours"),
     (("emendum", "emendi"), "buying"),
-    (("emit", "emistis", "ememus"), "bought / we will buy"),
+    (("emit",), "bought"),
+    (("emistis",), "you bought"),
+    (("ememus",), "we will buy"),
     (("cognoscens",), "recognising"),
     (("probentur",), "be tested"),
     (("ligetur",), "be bound"),
@@ -189,9 +204,16 @@ WORDS: list[tuple[tuple[str, ...], str]] = [
     (("educ", "educam"), "bring out"),
 ]
 
-PROBABLE_WORDS: list[tuple[tuple[str, ...], str, str]] = [
-    (("sata",), "measures", "satum, dry measure"),
-]
+SATA = (("sata",), "measures", "satum, dry measure")
+
+PHONETIC_DISPLAY_OVERRIDES: dict[str, str] = {
+    "scit": "sheet",
+    "scito": "shee-to",
+    "scitis": "shee-tis",
+    "pascit": "pa-sheet",
+}
+
+PASCIT_GLOSS = (("pascit",), "feeds (shepherds)")
 
 NAMES: list[tuple[tuple[str, ...], str]] = [
     (("abram", "abrae"), "Abram (proper name)"),
@@ -208,7 +230,7 @@ NAMES: list[tuple[tuple[str, ...], str]] = [
     (("ammonitarum",), "Ammonites"),
 ]
 
-# (verse id, surface key) -> sense id; sense id -> primary.
+# sense id -> primary; (verse id, surface key) -> sense id.
 VERSE_SENSES: dict[str, str] = {
     "hic_this": "this (one)",
     "hic_here": "here",
@@ -218,6 +240,15 @@ VERSE_SENSES: dict[str, str] = {
     "major_greater": "greater",
     "major_greater_elder": "greater / elder",
     "generum_son_in_law": "son-in-law",
+    "valet_worth": "is worth",
+    "valet_well": "is well",
+    "valet_able": "is able (has power)",
+    "duxit_took": "took (a wife)",
+    "duxit_led": "led (him into his house)",
+    "direxerunt_drew": "drew up (battle line)",
+    "direxerunt_directed": "directed (eyes)",
+    "recesserunt_withdrew": "withdrew (revolted)",
+    "recesserunt_departed": "departed",
 }
 
 VERSE_OVERRIDES: dict[tuple[str, str], str] = {
@@ -229,7 +260,21 @@ VERSE_OVERRIDES: dict[tuple[str, str], str] = {
     ("Gen.4.13", "major"): "major_greater",
     **{(f"Gen.{r}", "major"): "major_greater_elder" for r in ("19.31", "25.23", "48.14", "48.19", "49.3")},
     ("Gen.19.12", "generum"): "generum_son_in_law",
+    ("Gen.30.36", "generum"): "generum_son_in_law",
+    ("Gen.23.15", "valet"): "valet_worth",
+    ("Gen.29.6", "valet"): "valet_well",
+    ("Gen.31.29", "valet"): "valet_able",
+    **{(f"Gen.{r}", "duxit"): "duxit_took" for r in ("25.1", "25.20", "26.34", "28.9", "29.28")},
+    ("Gen.29.13", "duxit"): "duxit_led",
+    ("Gen.14.8", "direxerunt"): "direxerunt_drew",
+    ("Gen.18.16", "direxerunt"): "direxerunt_directed",
+    ("Gen.14.4", "recesserunt"): "recesserunt_withdrew",
+    ("Gen.37.17", "recesserunt"): "recesserunt_departed",
 }
+
+KEY_SENSES: dict[str, str] = {k: "major_greater_elder" for k in ("major", "majore", "majorem", "majoris", "majores")}
+
+PER_VERSE_KEYS = frozenset(k for _, k in VERSE_OVERRIDES) & {"valet", "duxit", "direxerunt", "recesserunt"}
 
 
 def _senses(primary: str) -> list[str]:
@@ -248,10 +293,38 @@ def _gloss(gid: str, primary: str, definition: str | None, note: str) -> dict:
     }
 
 
+def _rows(path: Path) -> list[dict]:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 def _stub_proposals() -> dict[str, dict]:
-    rows = json.loads(STUB_PROPOSALS.read_text(encoding="utf-8"))
+    rows = _rows(STUB_PROPOSALS)
     assert len(rows) == 89, len(rows)
     return {r["glossKey"].removeprefix("stub:"): r for r in rows}
+
+
+def round2_left_out() -> list[dict]:
+    rows = [r for r in _rows(NEXT_BATCH) if r["section"] == "andy_left_out"]
+    assert len(rows) == 33, len(rows)
+    return rows
+
+
+def round2_wave_b() -> dict[str, dict]:
+    rows = [r for r in _rows(NEXT_BATCH) if r["section"] == "waveB_queue"]
+    assert len(rows) == 554, len(rows)
+    return {r["glossKey"].removeprefix("stub:"): r for r in rows}
+
+
+def round2_wave_c() -> dict[str, dict]:
+    rows = _rows(WAVE_C)
+    assert len(rows) == 366, len(rows)
+    return {r["glossKey"].removeprefix("stub:"): r for r in rows}
+
+
+def _row_gloss(key: str, row: dict) -> dict:
+    detail = row["lemma"] + (f"; {row['parse']}" if row["parse"] else "")
+    note = PROBABLE_NOTE if row["confidence"] == "probable" else NOTE
+    return _gloss(f"curated:{key}", row["proposedPrimary"], detail, note)
 
 
 def _build_table() -> tuple[dict[str, dict], dict[str, dict], dict[str, str]]:
@@ -267,30 +340,55 @@ def _build_table() -> tuple[dict[str, dict], dict[str, dict], dict[str, str]]:
     for keys, primary in WORDS:
         for k in keys:
             add_key(k, _gloss(f"curated:{k}", primary, None, NOTE), "wordA")
-    for keys, primary, detail in PROBABLE_WORDS:
-        for k in keys:
-            add_key(k, _gloss(f"curated:{k}", primary, f"{primary}; {detail}", PROBABLE_NOTE), "probable")
+    keys, primary, detail = SATA
+    for k in keys:
+        add_key(k, _gloss(f"curated:{k}", primary, f"{primary}; {detail}", SATA_NOTE), "round2A")
     for keys, primary in NAMES:
         for k in keys:
             add_key(k, _gloss(f"curated:{k}", primary, NAME_DEFINITION, NOTE), "name")
     for k, row in _stub_proposals().items():
-        detail = row["lemma"] + (f"; {row['parse']}" if row["parse"] else "")
         probable = row["confidence"] == "probable"
-        add_key(
-            k,
-            _gloss(f"curated:{k}", row["proposedPrimary"], detail, PROBABLE_NOTE if probable else NOTE),
-            "probable" if probable else "stubB",
-        )
+        add_key(k, _row_gloss(k, row), "probable" if probable else "stubB")
+
+    for keys, primary in (PASCIT_GLOSS,):
+        for k in keys:
+            add_key(k, _gloss(f"curated:{k}", primary, "pasco, pres. 3 sg.", NOTE), "round2A")
+    for row in round2_left_out():
+        key = lemma_key_of(row)
+        if row["glossKey"] in ("curated:generum", "w:major"):
+            continue
+        definition = NAME_DEFINITION if "proper name" in row["proposedPrimary"] else None
+        gloss = _gloss(f"curated:{key}", row["proposedPrimary"], definition, NOTE)
+        if definition is None:
+            gloss["definition"] = f"{row['proposedPrimary']}; {row['parse']}" if row["parse"] else gloss["definition"]
+        add_key(key, gloss, "round2A")
+    for key, row in round2_wave_b().items():
+        if key in PER_VERSE_KEYS:
+            continue
+        probable = row["confidence"] == "probable"
+        add_key(key, _row_gloss(key, row), "probable" if probable else "round2B")
+    for key, row in round2_wave_c().items():
+        probable = row["confidence"] == "probable"
+        add_key(key, _row_gloss(key, row), "probable" if probable else "round2C")
+
     for sid, primary in VERSE_SENSES.items():
         sense_glosses[sid] = _gloss(f"curated:{sid}", primary, None, NOTE)
     return key_glosses, sense_glosses, categories
+
+
+def lemma_key_of(row: dict) -> str:
+    return row["surface"].lower()
 
 
 KEY_GLOSSES, SENSE_GLOSSES, CATEGORIES = _build_table()
 
 
 def resolve(vid: str, key: str) -> dict | None:
-    sense = VERSE_OVERRIDES.get((vid, key))
+    sense = VERSE_OVERRIDES.get((vid, key)) or KEY_SENSES.get(key)
     if sense is not None:
         return SENSE_GLOSSES[sense]
     return KEY_GLOSSES.get(key)
+
+
+def phonetic_override(surface: str) -> str | None:
+    return PHONETIC_DISPLAY_OVERRIDES.get(surface.lower())

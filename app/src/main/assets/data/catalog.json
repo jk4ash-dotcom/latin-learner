@@ -1,7 +1,7 @@
 {
   "name": "latin-learner",
   "version": "0.1.20-poc",
-  "generatedAt": "2026-12-07T13:43:14Z",
+  "generatedAt": "2026-12-07T12:00:00Z",
   "scope": "Genesis only (POC)",
   "navOrder": "Catholic canon (Genesis)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
@@ -22,10 +22,10 @@
   "totals": {
     "books": 1,
     "verses": 1530,
-    "glosses": 4785,
-    "glossHits": 22201,
-    "glossCurated": 12979,
-    "glossStubs": 3254,
+    "glosses": 4789,
+    "glossHits": 24223,
+    "glossCurated": 15048,
+    "glossStubs": 1232,
     "phoneticPending": 0,
     "englishGaps": 22
   }

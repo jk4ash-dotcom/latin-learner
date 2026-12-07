@@ -1,0 +1,60 @@
+import os
+import subprocess
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+BUILD = ROOT / "tools" / "pipeline" / "build_genesis_pack.py"
+GENERATED = [
+    "app/src/main/assets/data/books/Gen.json.gz",
+    "app/src/main/assets/data/glosses.json.gz",
+    "app/src/main/assets/data/catalog.json",
+    "app/src/test/resources/data/pack_genesis_samples.json",
+    "reports/pack_genesis_0.1.20.json",
+    "reports/pack_genesis_0.1.0.json",
+]
+
+
+def regenerate(out: Path, **env: str) -> None:
+    run_env = {**os.environ, **env}
+    subprocess.run([sys.executable, str(BUILD), "--out", str(out)], check=True, env=run_env, capture_output=True)
+
+
+class PackReproducibleTest(unittest.TestCase):
+    def test_committed_pack_equals_a_fresh_build(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            regenerate(Path(tmp))
+            stale = [rel for rel in GENERATED if (ROOT / rel).read_bytes() != (Path(tmp) / rel).read_bytes()]
+        self.assertEqual([], stale, "regenerate with: python3 tools/pipeline/build_genesis_pack.py")
+
+    def test_build_ignores_hash_seed_and_wall_clock(self):
+        with tempfile.TemporaryDirectory() as a, tempfile.TemporaryDirectory() as b:
+            regenerate(Path(a), PYTHONHASHSEED="1")
+            regenerate(Path(b), PYTHONHASHSEED="12345")
+            for rel in GENERATED:
+                self.assertEqual((Path(a) / rel).read_bytes(), (Path(b) / rel).read_bytes(), rel)
+
+    def test_source_date_epoch_sets_generated_at(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            regenerate(Path(tmp), SOURCE_DATE_EPOCH="86400")
+            self.assertIn('"generatedAt": "1970-01-02T00:00:00Z"', (Path(tmp) / GENERATED[2]).read_text())
+
+    def test_gzip_header_carries_no_timestamp_or_name(self):
+        for rel in GENERATED[:2]:
+            head = (ROOT / rel).read_bytes()[:10]
+            self.assertEqual(b"\x1f\x8b", head[:2], rel)
+            self.assertEqual(0, head[3], f"{rel}: FNAME/FEXTRA flags set")
+            self.assertEqual(b"\x00\x00\x00\x00", head[4:8], f"{rel}: mtime set")
+
+    def test_gloss_catalog_is_sorted_by_id(self):
+        import gzip
+        import json
+
+        glosses = json.loads(gzip.decompress((ROOT / GENERATED[1]).read_bytes()))
+        self.assertEqual(sorted(glosses), list(glosses))
+
+
+if __name__ == "__main__":
+    unittest.main()

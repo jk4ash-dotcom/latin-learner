@@ -92,8 +92,15 @@ fun verifyApkAssets(taskName: String, apkRel: String, assembleTask: String) {
 verifyApkAssets("verifyDebugApkAssets", "outputs/apk/debug/app-debug.apk", "assembleDebug")
 verifyApkAssets("verifyReleaseApkAssets", "outputs/apk/release/app-release.apk", "assembleRelease")
 
+tasks.register<Exec>("pipelineTests") {
+    group = "verification"
+    description = "Run the Python pack-pipeline tests, including regenerate-and-compare of the shipped pack"
+    workingDir = rootProject.projectDir
+    commandLine("python3", "-m", "unittest", "discover", "-s", "tools/pipeline", "-p", "test_*.py")
+}
+
 tasks.named("check") {
-    dependsOn("verifyDebugApkAssets")
+    dependsOn("verifyDebugApkAssets", "pipelineTests")
 }
 
 configurations.configureEach {

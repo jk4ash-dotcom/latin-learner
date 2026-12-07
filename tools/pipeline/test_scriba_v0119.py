@@ -63,23 +63,71 @@ class ScribaOverridesTest(unittest.TestCase):
             self.assertEqual(f"curated:{key}", gloss["id"])
 
     def test_probable_is_marked_exactly_where_scriba_tags_it(self):
-        rows = json.loads(scriba.STUB_PROPOSALS.read_text(encoding="utf-8"))
+        rows = scriba._rows(scriba.STUB_PROPOSALS) + scriba._rows(scriba.NEXT_BATCH) + scriba._rows(scriba.WAVE_C)
         tagged = {r["glossKey"].removeprefix("stub:") for r in rows if r["confidence"] == "probable"}
-        self.assertEqual({"motabilem", "visu", "vesceris"}, tagged)
+        self.assertEqual({"motabilem", "visu", "vesceris", "quaeque", "dissimulante"}, tagged)
         marked = {k for k, g in scriba.KEY_GLOSSES.items() if "Probable" in g["note"]}
-        self.assertEqual(tagged | {"sata"}, marked)
+        self.assertEqual(tagged, marked)
 
     def test_verse_overrides_win_over_key_overrides(self):
         self.assertEqual("this (one)", scriba.resolve("Gen.5.1", "hic")["primary"])
         self.assertEqual("here", scriba.resolve("Gen.16.13", "hic")["primary"])
         self.assertEqual("son-in-law", scriba.resolve("Gen.19.12", "generum")["primary"])
-        self.assertIsNone(scriba.resolve("Gen.30.36", "generum"))
+        self.assertEqual("son-in-law", scriba.resolve("Gen.30.36", "generum")["primary"])
+        self.assertIsNone(scriba.resolve("Gen.30.35", "generum"))
+        self.assertEqual("greater", scriba.resolve("Gen.4.13", "major")["primary"])
 
-    def test_scriba_text_that_is_left_open_is_not_applied(self):
-        for key in ("saul", "messa", "dicturus", "dicturi"):
-            self.assertNotIn(key, scriba.KEY_GLOSSES)
-        for ref in ("Gen.19.33", "Gen.19.34", "Gen.19.37"):
-            self.assertIsNone(scriba.resolve(ref, "major"))
+    def test_a2_every_major_form_is_greater_elder_except_the_verse_pinned_one(self):
+        for key in ("major", "majore", "majorem", "majoris", "majores"):
+            self.assertEqual("greater / elder", scriba.resolve("Gen.19.33", key)["primary"], key)
+
+    def test_a3_a4_a5_a6_a8_use_scribas_text(self):
+        self.assertEqual("about to say (will say)", scriba.KEY_GLOSSES["dicturi"]["primary"])
+        self.assertEqual("about to say (would say)", scriba.KEY_GLOSSES["dicturus"]["primary"])
+        self.assertEqual("Duma (proper name: Dumah)", scriba.KEY_GLOSSES["duma"]["primary"])
+        self.assertEqual("(lest) he think", scriba.KEY_GLOSSES["putet"]["primary"])
+        self.assertEqual("I will keep to", scriba.KEY_GLOSSES["tenebo"]["primary"])
+        self.assertEqual("will be able", scriba.KEY_GLOSSES["poterit"]["primary"])
+        self.assertEqual("we will be able / can we", scriba.KEY_GLOSSES["poterimus"]["primary"])
+        self.assertEqual("measures", scriba.KEY_GLOSSES["sata"]["primary"])
+        self.assertTrue(scriba.KEY_GLOSSES["sata"]["note"].startswith("(satum = seah)"))
+
+    def test_every_round2_row_is_applied_by_key(self):
+        rows = [r for r in scriba._rows(scriba.NEXT_BATCH) if r["section"] == "waveB_queue"] + scriba._rows(scriba.WAVE_C)
+        self.assertEqual(554 + 366, len(rows))
+        for row in rows:
+            key = row["glossKey"].removeprefix("stub:")
+            if key in scriba.PER_VERSE_KEYS:
+                continue
+            self.assertEqual(row["proposedPrimary"], scriba.KEY_GLOSSES[key]["primary"], key)
+
+    def test_per_verse_notes_are_honoured(self):
+        expected = {
+            ("Gen.23.15", "valet"): "is worth", ("Gen.29.6", "valet"): "is well",
+            ("Gen.31.29", "valet"): "is able (has power)", ("Gen.29.13", "duxit"): "led (him into his house)",
+            ("Gen.25.1", "duxit"): "took (a wife)", ("Gen.14.8", "direxerunt"): "drew up (battle line)",
+            ("Gen.18.16", "direxerunt"): "directed (eyes)", ("Gen.14.4", "recesserunt"): "withdrew (revolted)",
+            ("Gen.37.17", "recesserunt"): "departed",
+        }
+        for (vid, key), primary in expected.items():
+            self.assertEqual(primary, scriba.resolve(vid, key)["primary"], (vid, key))
+        rows = {r["glossKey"].removeprefix("stub:"): r for r in scriba._rows(scriba.NEXT_BATCH)}
+        for key in scriba.PER_VERSE_KEYS:
+            for ref in rows[key]["allRefs"].split():
+                self.assertIsNotNone(scriba.resolve(f"Gen.{ref}", key), (key, ref))
+
+    def test_display_overrides_are_exactly_the_decided_ones(self):
+        self.assertEqual(
+            {"scit": "sheet", "scito": "shee-to", "scitis": "shee-tis", "pascit": "pa-sheet"},
+            scriba.PHONETIC_DISPLAY_OVERRIDES,
+        )
+        self.assertEqual("sheet", scriba.phonetic_override("Scit"))
+        self.assertIsNone(scriba.phonetic_override("crescite"))
+
+    def test_user_visible_text_does_not_name_the_reviewer(self):
+        for gloss in [*scriba.KEY_GLOSSES.values(), *scriba.SENSE_GLOSSES.values()]:
+            for field in ("source", "note", "primary", "definition"):
+                self.assertNotIn("Scriba", gloss[field], gloss["id"])
 
 
 if __name__ == "__main__":

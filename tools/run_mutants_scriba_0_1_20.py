@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Scriba v0.1.19 batch mutants. Each is applied alone; for pipeline mutants the pack is regenerated,
-then the Python tests and the JVM tests run. Sources, assets and reports are restored afterwards.
+"""Scriba v0.1.19 batch mutants (rounds 1 and 2). Each is applied alone; for pipeline mutants the pack is
+regenerated (unless marked stale), then the Python tests run, and the JVM tests run when Python did not kill it.
+Sources, assets and reports are restored afterwards.
 Usage: JAVA_HOME=... ANDROID_HOME=... tools/run_mutants_scriba_0_1_20.py [ID ...]"""
-import os, re, shutil, subprocess, sys
+import os, re, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPE = 'tools/pipeline/build_genesis_pack.py'
@@ -33,11 +34,33 @@ MUTANTS = [
     ('U01 plural never singular', ABOUT_COPY, 'if (n == 1) one else many', 'many'),
     ('U02 internal Argus note back in About', ABOUT_SCREEN, '                AboutCopy.SECURITY,', '                "No INTERNET permission. Argus: emoji2 kept on classpath.",'),
     ('U03 About totals line bypasses the helper', ABOUT_SCREEN, '"${AboutCopy.totalsLine(totals)}.",', '"${totals.books} books · ${totals.verses} verses · ${totals.glosses} gloss entries.",'),
+    ('R01 display overrides not applied', PIPE, 'display_override = scriba_v0119.phonetic_override(surface)', 'display_override = None'),
+    ('R02 pascit display override dropped', SCR, '    "pascit": "pa-sheet",\n', ''),
+    ('R03 major aliases dropped', SCR, 'for k in ("major", "majore", "majorem", "majoris", "majores")}', 'for k in ()}'),
+    ('R04 left-out names, dicturi, dicturus skipped', SCR, 'if row["glossKey"] in ("curated:generum", "w:major"):', 'if True:'),
+    ('R05 generum 30.36 not retargeted', SCR, '    ("Gen.30.36", "generum"): "generum_son_in_law",\n', ''),
+    ('R06 emit not split from emistis', SCR, '(("emit",), "bought"),', '(("emit",), "bought / we will buy"),'),
+    ('R07 valet 29.6 gets the wrong sense', SCR, '("Gen.29.6", "valet"): "valet_well",', '("Gen.29.6", "valet"): "valet_worth",'),
+    ('R08 next_batch not applied', SCR, 'for key, row in round2_wave_b().items():', 'for key, row in {}.items():'),
+    ('R09 waveC not applied', SCR, 'for key, row in round2_wave_c().items():', 'for key, row in {}.items():'),
+    ('R10 sata note lost', SCR, 'f"{primary}; {detail}", SATA_NOTE)', 'f"{primary}; {detail}", NOTE)'),
+    ('R11 gloss ids not sorted', PIPE, 'gloss_ids = dict(sorted(gloss_ids.items()))', 'gloss_ids = dict(gloss_ids)'),
+    ('R12 gzip mtime stamped', PIPE, 'compresslevel=9, fileobj=out, mtime=0', 'compresslevel=9, fileobj=out, mtime=1'),
+    ('R13 generatedAt from the wall clock', PIPE, 'int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH))', 'int(__import__("time").time())'),
+    ('R14 gloss edited without regenerating', SCR, '(("lac",), "milk"),', '(("lac",), "milkk"),', 'stale'),
+    ('R15 phonetic edited without regenerating', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("tch" if front_at(i + 1) else "k")', 'stale'),
+    ('R16 catalog total edited without regenerating', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'stale'),
+    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.20-poc"', 'PACK_VERSION = "0.1.21-poc"'),
+    ('J02 catalog glosses total off by one', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'jvm'),
+    ('J03 phonetic-pending copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '" · pending review"', '" · pending Scriba"'),
+    ('J04 stub copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '"Stub — pending review (Whitaker miss)."', '"Stub — pending Scriba (Whitaker miss)."'),
+    ('J05 About phonetics copy names the reviewer', ABOUT_SCREEN, 'Pronunciations are reviewed for accuracy.', 'Scriba accuracy-gates vocalizations.'),
+    ('J06 stub primary names the reviewer', PIPE, '"primary": "[pending review — Whitaker miss]",', '"primary": "[pending Scriba — Whitaker miss]",'),
+    ('J07 null-message error never reaches the UI', 'app/src/main/java/com/latinpoc/learner/navigation/NavGraph.kt', '.onFailure { err = LoadUiCopy.errorDetail(it) }', '.onFailure { }'),
 ]
 
 def backup():
-    d = '/tmp/scriba_mut_backup'
-    shutil.rmtree(d, ignore_errors=True)
+    d = tempfile.mkdtemp(prefix='scriba_mut_backup_')
     for rel in GENERATED:
         src = os.path.join(ROOT, rel); dst = os.path.join(d, rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
@@ -55,7 +78,7 @@ def run(cmd):
 
 only = sys.argv[1:]
 bk = backup()
-for name, rel, a, b in MUTANTS:
+for name, rel, a, b, *flags in MUTANTS:
     if only and name.split()[0] not in only:
         continue
     path = os.path.join(ROOT, rel)
@@ -66,19 +89,22 @@ for name, rel, a, b in MUTANTS:
     killers = []
     try:
         if rel.startswith('tools/'):
-            r = run(['python3', 'tools/pipeline/build_genesis_pack.py'])
-            if r.returncode != 0:
-                killers.append('pipeline crashed')
-            r = run(['python3', '-m', 'unittest', 'tools/pipeline/test_scriba_v0119.py'])
+            if 'stale' not in flags:
+                r = run(['python3', 'tools/pipeline/build_genesis_pack.py'])
+                if r.returncode != 0:
+                    killers.append('pipeline crashed')
+            r = run(['python3', '-m', 'unittest', 'discover', '-s', 'tools/pipeline', '-p', 'test_*.py'])
             if r.returncode != 0:
                 killers += ['py:' + m for m in sorted(set(re.findall(r'^(?:FAIL|ERROR): (\w+)', r.stderr, re.M)))]
-        r = run(['./gradlew', '--offline', 'testDebugUnitTest', '--console=plain', '--continue'])
-        txt = r.stdout + r.stderr
-        if re.search(r'^e: ', txt, re.M):
-            killers.append('COMPILE ERROR')
-        else:
-            killers += ['jvm:' + c + '.' + t for c, t in sorted(set(re.findall(r'^(\w+) > (\S+) FAILED', txt, re.M)))]
+        if not killers or 'jvm' in flags:
+            r = run(['./gradlew', '--offline', 'testDebugUnitTest', '--console=plain', '--continue'])
+            txt = r.stdout + r.stderr
+            if re.search(r'^e: ', txt, re.M):
+                killers.append('COMPILE ERROR')
+            else:
+                killers += ['jvm:' + c + '.' + t for c, t in sorted(set(re.findall(r'^(\w+) > (\S+) FAILED', txt, re.M)))]
     finally:
         open(path, 'w').write(orig)
         restore(bk)
     print(f'{name}: ' + ('KILLED by ' + ', '.join(killers) if killers else 'SURVIVED'), flush=True)
+shutil.rmtree(bk, ignore_errors=True)

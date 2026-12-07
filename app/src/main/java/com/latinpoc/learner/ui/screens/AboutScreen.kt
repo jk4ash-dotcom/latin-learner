@@ -83,7 +83,7 @@ fun AboutScreen(
             Text("Phonetics", style = MaterialTheme.typography.titleMedium)
             Text(
                 "Ecclesiastical (Italianate) scheme v1 — documented in docs/SOURCES.md. " +
-                    "Classical pronunciation toggle is future work. Scriba accuracy-gates vocalizations.",
+                    "Classical pronunciation toggle is future work. Pronunciations are reviewed for accuracy.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
@@ -91,7 +91,7 @@ fun AboutScreen(
             Text("Glosses", style = MaterialTheme.typography.titleMedium)
             Text(
                 "Whitaker’s WORDS (William A. Whitaker) — permissive licence. " +
-                    "UI: “Possible sense(s)” — Gloss ≠ verse translation. Stubs marked for Scriba.",
+                    "UI: “Possible sense(s)” — Gloss ≠ verse translation. Stubs are marked pending review.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )

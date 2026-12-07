@@ -1,6 +1,7 @@
 package com.latinpoc.learner.data
 
 import android.content.Context
+import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -22,7 +23,8 @@ class PackRepository private constructor(
     @Volatile private var glosses: Map<String, Gloss>?,
     initialBooks: Map<String, LoadedBook>,
     private val assetOpener: (String) -> InputStream,
-    private val glossCandidates: List<String>
+    private val glossCandidates: List<String>,
+    private val io: CoroutineDispatcher
 ) {
     val metaVersion: String get() = catalog.version
     val scope: String get() = catalog.scope
@@ -48,7 +50,7 @@ class PackRepository private constructor(
 
     fun isBookLoaded(book: String): Boolean = books.containsKey(book)
 
-    suspend fun ensureGlosses(): Map<String, Gloss> = withContext(Dispatchers.IO) {
+    suspend fun ensureGlosses(): Map<String, Gloss> = withContext(io) {
         glosses?.let { return@withContext it }
         glossMutex.withLock {
             glosses?.let { return@withLock it }
@@ -59,7 +61,7 @@ class PackRepository private constructor(
         }
     }
 
-    suspend fun ensureBook(book: String): Pack = withContext(Dispatchers.IO) {
+    suspend fun ensureBook(book: String): Pack = withContext(io) {
         books[book]?.let { return@withContext it.pack }
         bookMutex.withLock {
             books[book]?.let { return@withLock it.pack }
@@ -224,7 +226,8 @@ class PackRepository private constructor(
                 pack.glosses,
                 byBook,
                 { error("no assets in parseCombined") },
-                emptyList()
+                emptyList(),
+                Dispatchers.IO
             )
         }
 
@@ -232,9 +235,14 @@ class PackRepository private constructor(
 
         internal suspend fun loadWithOpener(
             assetOpener: (String) -> InputStream
-        ): PackRepository = withContext(Dispatchers.IO) { fromCatalog(assetOpener) }
+        ): PackRepository = loadOn(Dispatchers.IO, assetOpener)
 
-        private fun fromCatalog(assetOpener: (String) -> InputStream): PackRepository {
+        internal suspend fun loadOn(
+            io: CoroutineDispatcher,
+            assetOpener: (String) -> InputStream
+        ): PackRepository = withContext(io) { fromCatalog(assetOpener, io) }
+
+        private fun fromCatalog(assetOpener: (String) -> InputStream, io: CoroutineDispatcher): PackRepository {
             val catalogText = readAssetText(assetOpener, CATALOG)
             val catalog = json.decodeFromString(Catalog.serializer(), catalogText)
             val glossCandidates = assetCandidates(
@@ -248,7 +256,8 @@ class PackRepository private constructor(
                 glosses = null,
                 initialBooks = emptyMap(),
                 assetOpener = assetOpener,
-                glossCandidates = glossCandidates
+                glossCandidates = glossCandidates,
+                io = io
             )
         }
 
@@ -261,7 +270,7 @@ class PackRepository private constructor(
                         val opener: (String) -> InputStream = { path ->
                             appCtx.assets.open(path)
                         }
-                        fromCatalog(opener).also { instance = it }
+                        fromCatalog(opener, Dispatchers.IO).also { instance = it }
                     }
                 }
             }

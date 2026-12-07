@@ -43,3 +43,7 @@ Details, counts and everything left out are in `reports/SCRIBA_BATCH_0.1.20.md`.
 - Release APK entry list is identical to b3636db, and the merged manifest differs only in versionCode 20 to 21 and versionName 0.1.19-poc to 0.1.20-poc. `aapt dump permissions` shows only `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`, no INTERNET, and `allowBackup` is still false.
 - Not tested on a device. The box has no emulator.
 - Mutation results: `tools/run_mutants_0_1_20.py`, summary in `reports/test_0.1.20.log`.
+
+## Scriba round 2 and review nits
+
+See `reports/SCRIBA_ROUND2_0.1.20.md`. Amends A1-A6/A8, 29 names, 554 Wave B and 366 Wave C keys applied; pack build is now reproducible and a test fails if the committed pack is stale; catalog version and totals are pinned by a JVM test; user-visible "Scriba" wording replaced with "review".

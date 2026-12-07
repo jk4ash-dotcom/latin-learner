@@ -51,7 +51,9 @@ class AboutCopyTest {
         compose.onNodeWithText("1 book · 1530 verses · 4785 gloss entries.", substring = true).assertExists()
         compose.onNodeWithText("1 books", substring = true).assertDoesNotExist()
         compose.onNodeWithText("Works offline; no internet permission.").assertExists()
-        for (internal in listOf("Argus", "emoji2", "EmojiCompatInitializer")) {
+        compose.onNodeWithText("Pronunciations are reviewed for accuracy.", substring = true).assertExists()
+        compose.onNodeWithText("Stubs are marked pending review.", substring = true).assertExists()
+        for (internal in listOf("Argus", "emoji2", "EmojiCompatInitializer", "Scriba")) {
             compose.onAllNodes(hasText(internal, substring = true)).assertCountEquals(0)
         }
     }
