@@ -22,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.latinpoc.learner.BuildConfig
 import com.latinpoc.learner.data.CatalogTotals
+import com.latinpoc.learner.ui.AboutCopy
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -55,7 +56,7 @@ fun AboutScreen(
             Spacer(Modifier.height(8.dp))
             Text(
                 "Offline Latin Bible learner POC. Scope: ${scope.ifBlank { "Genesis" }}. " +
-                    "${totals.books} books · ${totals.verses} verses · ${totals.glosses} gloss entries.",
+                    "${AboutCopy.totalsLine(totals)}.",
                 style = MaterialTheme.typography.bodyLarge
             )
             Spacer(Modifier.height(12.dp))
@@ -104,8 +105,7 @@ fun AboutScreen(
             Spacer(Modifier.height(12.dp))
             Text("Security", style = MaterialTheme.typography.titleMedium)
             Text(
-                "No INTERNET permission. Offline assets only. Argus: emoji2 kept on classpath; " +
-                    "EmojiCompatInitializer removed; allowBackup=false.",
+                AboutCopy.SECURITY,
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )

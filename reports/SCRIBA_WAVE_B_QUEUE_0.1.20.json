@@ -1,0 +1,8376 @@
+{
+ "note": "Stub keys still unresolved after the v0.1.20 Scriba batch that fall in Wave B (2+ Genesis tokens, or a capitalised surface = likely proper name). Scriba has not proposed glosses for these, so none were applied.",
+ "counts": {
+  "allStubKeys": 2153,
+  "allStubTokens": 3254,
+  "waveBKeys": 920,
+  "waveBTokens": 2021,
+  "multiOccurrenceKeys": 554,
+  "properNameLikelyKeys": 607,
+  "singleOccurrenceNonNameKeys(WaveC)": 1233
+ },
+ "keys": [
+  {
+   "key": "aliud",
+   "tokens": 7,
+   "firstRef": "Gen.4.25",
+   "surfaces": [
+    "aliud",
+    "Aliud"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "benedicat",
+   "tokens": 7,
+   "firstRef": "Gen.27.4",
+   "surfaces": [
+    "benedicat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "bersabee",
+   "tokens": 7,
+   "firstRef": "Gen.21.14",
+   "surfaces": [
+    "Bersabee"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "exaudivit",
+   "tokens": 7,
+   "firstRef": "Gen.21.17",
+   "surfaces": [
+    "Exaudivit",
+    "exaudivit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habitabat",
+   "tokens": 7,
+   "firstRef": "Gen.14.7",
+   "surfaces": [
+    "habitabat",
+    "Habitabat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "haran",
+   "tokens": 7,
+   "firstRef": "Gen.11.31",
+   "surfaces": [
+    "Haran"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hemor",
+   "tokens": 7,
+   "firstRef": "Gen.33.19",
+   "surfaces": [
+    "Hemor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hujus",
+   "tokens": 7,
+   "firstRef": "Gen.24.13",
+   "surfaces": [
+    "hujus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "mesopotamia",
+   "tokens": 7,
+   "firstRef": "Gen.25.20",
+   "surfaces": [
+    "Mesopotamia"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "oolibama",
+   "tokens": 7,
+   "firstRef": "Gen.36.2",
+   "surfaces": [
+    "Oolibama"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "rebeccae",
+   "tokens": 7,
+   "firstRef": "Gen.24.53",
+   "surfaces": [
+    "Rebeccæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "segor",
+   "tokens": 7,
+   "firstRef": "Gen.13.10",
+   "surfaces": [
+    "Segor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "seth",
+   "tokens": 7,
+   "firstRef": "Gen.4.25",
+   "surfaces": [
+    "Seth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sodomam",
+   "tokens": 7,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "Sodomam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sodomorum",
+   "tokens": 7,
+   "firstRef": "Gen.14.2",
+   "surfaces": [
+    "Sodomorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "surrexit",
+   "tokens": 7,
+   "firstRef": "Gen.19.1",
+   "surfaces": [
+    "surrexit",
+    "Surrexit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tradidit",
+   "tokens": 7,
+   "firstRef": "Gen.27.17",
+   "surfaces": [
+    "tradidit",
+    "Tradidit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "uno",
+   "tokens": 7,
+   "firstRef": "Gen.27.45",
+   "surfaces": [
+    "uno"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "adducite",
+   "tokens": 6,
+   "firstRef": "Gen.42.20",
+   "surfaces": [
+    "adducite",
+    "Adducite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aran",
+   "tokens": 6,
+   "firstRef": "Gen.11.26",
+   "surfaces": [
+    "Aran"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "arphaxad",
+   "tokens": 6,
+   "firstRef": "Gen.10.22",
+   "surfaces": [
+    "Arphaxad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "basemath",
+   "tokens": 6,
+   "firstRef": "Gen.26.34",
+   "surfaces": [
+    "Basemath"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "duas",
+   "tokens": 6,
+   "firstRef": "Gen.4.19",
+   "surfaces": [
+    "duas"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "duobus",
+   "tokens": 6,
+   "firstRef": "Gen.5.18",
+   "surfaces": [
+    "duobus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "duos",
+   "tokens": 6,
+   "firstRef": "Gen.22.3",
+   "surfaces": [
+    "duos",
+    "Duos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "duxit",
+   "tokens": 6,
+   "firstRef": "Gen.25.1",
+   "surfaces": [
+    "duxit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "earum",
+   "tokens": 6,
+   "firstRef": "Gen.30.38",
+   "surfaces": [
+    "earum"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "eliphaz",
+   "tokens": 6,
+   "firstRef": "Gen.36.4",
+   "surfaces": [
+    "Eliphaz"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "filiabus",
+   "tokens": 6,
+   "firstRef": "Gen.24.3",
+   "surfaces": [
+    "filiabus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fuerat",
+   "tokens": 6,
+   "firstRef": "Gen.24.63",
+   "surfaces": [
+    "fuerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "gentium",
+   "tokens": 6,
+   "firstRef": "Gen.10.5",
+   "surfaces": [
+    "gentium",
+    "Gentium"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habeo",
+   "tokens": 6,
+   "firstRef": "Gen.19.8",
+   "surfaces": [
+    "Habeo",
+    "habeo"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habitare",
+   "tokens": 6,
+   "firstRef": "Gen.13.6",
+   "surfaces": [
+    "habitare"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "interrogavit",
+   "tokens": 6,
+   "firstRef": "Gen.32.29",
+   "surfaces": [
+    "Interrogavit",
+    "interrogavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "introduxit",
+   "tokens": 6,
+   "firstRef": "Gen.24.32",
+   "surfaces": [
+    "introduxit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "juravit",
+   "tokens": 6,
+   "firstRef": "Gen.21.31",
+   "surfaces": [
+    "juravit",
+    "Juravit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "moriar",
+   "tokens": 6,
+   "firstRef": "Gen.19.19",
+   "surfaces": [
+    "moriar"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ore",
+   "tokens": 6,
+   "firstRef": "Gen.8.11",
+   "surfaces": [
+    "ore"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ovibus",
+   "tokens": 6,
+   "firstRef": "Gen.29.3",
+   "surfaces": [
+    "ovibus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "pergens",
+   "tokens": 6,
+   "firstRef": "Gen.27.9",
+   "surfaces": [
+    "pergens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "potest",
+   "tokens": 6,
+   "firstRef": "Gen.13.16",
+   "surfaces": [
+    "potest"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "quidquid",
+   "tokens": 6,
+   "firstRef": "Gen.31.18",
+   "surfaces": [
+    "quidquid"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "regnavit",
+   "tokens": 6,
+   "firstRef": "Gen.36.33",
+   "surfaces": [
+    "regnavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "sebeon",
+   "tokens": 6,
+   "firstRef": "Gen.36.2",
+   "surfaces": [
+    "Sebeon"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "via",
+   "tokens": 6,
+   "firstRef": "Gen.16.7",
+   "surfaces": [
+    "via"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vivit",
+   "tokens": 6,
+   "firstRef": "Gen.9.3",
+   "surfaces": [
+    "vivit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ascendit",
+   "tokens": 5,
+   "firstRef": "Gen.13.1",
+   "surfaces": [
+    "Ascendit",
+    "ascendit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aspectu",
+   "tokens": 5,
+   "firstRef": "Gen.29.17",
+   "surfaces": [
+    "aspectu"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "bathuel",
+   "tokens": 5,
+   "firstRef": "Gen.22.23",
+   "surfaces": [
+    "Bathuel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bibere",
+   "tokens": 5,
+   "firstRef": "Gen.19.33",
+   "surfaces": [
+    "bibere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "chodorlahomor",
+   "tokens": 5,
+   "firstRef": "Gen.14.1",
+   "surfaces": [
+    "Chodorlahomor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cognovit",
+   "tokens": 5,
+   "firstRef": "Gen.4.1",
+   "surfaces": [
+    "cognovit",
+    "Cognovit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "consurgens",
+   "tokens": 5,
+   "firstRef": "Gen.19.27",
+   "surfaces": [
+    "consurgens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "crescere",
+   "tokens": 5,
+   "firstRef": "Gen.17.6",
+   "surfaces": [
+    "crescere",
+    "Crescere"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dimisit",
+   "tokens": 5,
+   "firstRef": "Gen.8.6",
+   "surfaces": [
+    "dimisit",
+    "Dimisit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dormivit",
+   "tokens": 5,
+   "firstRef": "Gen.19.35",
+   "surfaces": [
+    "dormivit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "duae",
+   "tokens": 5,
+   "firstRef": "Gen.19.30",
+   "surfaces": [
+    "duæ",
+    "Duæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "enos",
+   "tokens": 5,
+   "firstRef": "Gen.4.26",
+   "surfaces": [
+    "Enos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "esto",
+   "tokens": 5,
+   "firstRef": "Gen.17.1",
+   "surfaces": [
+    "esto",
+    "Esto"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "fuerant",
+   "tokens": 5,
+   "firstRef": "Gen.30.37",
+   "surfaces": [
+    "fuerant"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "galaad",
+   "tokens": 5,
+   "firstRef": "Gen.31.21",
+   "surfaces": [
+    "Galaad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gomorrhae",
+   "tokens": 5,
+   "firstRef": "Gen.14.2",
+   "surfaces": [
+    "Gomorrhæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habere",
+   "tokens": 5,
+   "firstRef": "Gen.36.6",
+   "surfaces": [
+    "habere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "hebron",
+   "tokens": 5,
+   "firstRef": "Gen.13.18",
+   "surfaces": [
+    "Hebron"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ingredere",
+   "tokens": 5,
+   "firstRef": "Gen.7.1",
+   "surfaces": [
+    "Ingredere",
+    "ingredere"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jared",
+   "tokens": 5,
+   "firstRef": "Gen.5.15",
+   "surfaces": [
+    "Jared"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "liam",
+   "tokens": 5,
+   "firstRef": "Gen.29.23",
+   "surfaces": [
+    "Liam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "loquar",
+   "tokens": 5,
+   "firstRef": "Gen.18.27",
+   "surfaces": [
+    "loquar"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "malaleel",
+   "tokens": 5,
+   "firstRef": "Gen.5.12",
+   "surfaces": [
+    "Malaleel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "nobiscum",
+   "tokens": 5,
+   "firstRef": "Gen.34.10",
+   "surfaces": [
+    "nobiscum"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "nuntiavit",
+   "tokens": 5,
+   "firstRef": "Gen.9.22",
+   "surfaces": [
+    "nuntiavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "obtulit",
+   "tokens": 5,
+   "firstRef": "Gen.4.4",
+   "surfaces": [
+    "obtulit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "phaleg",
+   "tokens": 5,
+   "firstRef": "Gen.10.25",
+   "surfaces": [
+    "Phaleg"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "possumus",
+   "tokens": 5,
+   "firstRef": "Gen.24.50",
+   "surfaces": [
+    "possumus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "poterat",
+   "tokens": 5,
+   "firstRef": "Gen.13.6",
+   "surfaces": [
+    "poterat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "rahuel",
+   "tokens": 5,
+   "firstRef": "Gen.36.4",
+   "surfaces": [
+    "Rahuel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "reversusque",
+   "tokens": 5,
+   "firstRef": "Gen.13.3",
+   "surfaces": [
+    "Reversusque",
+    "reversusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sela",
+   "tokens": 5,
+   "firstRef": "Gen.38.5",
+   "surfaces": [
+    "Sela"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tulitque",
+   "tokens": 5,
+   "firstRef": "Gen.12.5",
+   "surfaces": [
+    "Tulitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "veneruntque",
+   "tokens": 5,
+   "firstRef": "Gen.11.31",
+   "surfaces": [
+    "veneruntque",
+    "Veneruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "videbo",
+   "tokens": 5,
+   "firstRef": "Gen.9.16",
+   "surfaces": [
+    "videbo"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "acciderat",
+   "tokens": 4,
+   "firstRef": "Gen.24.67",
+   "surfaces": [
+    "acciderat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "accidit",
+   "tokens": 4,
+   "firstRef": "Gen.31.35",
+   "surfaces": [
+    "accidit",
+    "Accidit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ana",
+   "tokens": 4,
+   "firstRef": "Gen.36.20",
+   "surfaces": [
+    "Ana"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aser",
+   "tokens": 4,
+   "firstRef": "Gen.30.13",
+   "surfaces": [
+    "Aser"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "benedicens",
+   "tokens": 4,
+   "firstRef": "Gen.24.48",
+   "surfaces": [
+    "benedicens",
+    "Benedicens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cainan",
+   "tokens": 4,
+   "firstRef": "Gen.5.9",
+   "surfaces": [
+    "Cainan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "delebo",
+   "tokens": 4,
+   "firstRef": "Gen.6.7",
+   "surfaces": [
+    "Delebo",
+    "delebo"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dicentem",
+   "tokens": 4,
+   "firstRef": "Gen.27.6",
+   "surfaces": [
+    "dicentem"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dison",
+   "tokens": 4,
+   "firstRef": "Gen.36.21",
+   "surfaces": [
+    "Dison"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dixerit",
+   "tokens": 4,
+   "firstRef": "Gen.21.12",
+   "surfaces": [
+    "dixerit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ducit",
+   "tokens": 4,
+   "firstRef": "Gen.24.62",
+   "surfaces": [
+    "ducit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "egredere",
+   "tokens": 4,
+   "firstRef": "Gen.8.16",
+   "surfaces": [
+    "Egredere",
+    "egredere"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "egredientur",
+   "tokens": 4,
+   "firstRef": "Gen.15.14",
+   "surfaces": [
+    "egredientur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "evigilans",
+   "tokens": 4,
+   "firstRef": "Gen.9.24",
+   "surfaces": [
+    "Evigilans",
+    "evigilans"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "fecistis",
+   "tokens": 4,
+   "firstRef": "Gen.34.30",
+   "surfaces": [
+    "fecistis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "genuitque",
+   "tokens": 4,
+   "firstRef": "Gen.4.20",
+   "surfaces": [
+    "Genuitque",
+    "genuitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gomorrham",
+   "tokens": 4,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "Gomorrham"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habet",
+   "tokens": 4,
+   "firstRef": "Gen.16.5",
+   "surfaces": [
+    "habet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "habuit",
+   "tokens": 4,
+   "firstRef": "Gen.26.14",
+   "surfaces": [
+    "habuit",
+    "Habuit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "has",
+   "tokens": 4,
+   "firstRef": "Gen.19.25",
+   "surfaces": [
+    "has"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "hethaei",
+   "tokens": 4,
+   "firstRef": "Gen.25.9",
+   "surfaces": [
+    "Hethæi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hunc",
+   "tokens": 4,
+   "firstRef": "Gen.30.37",
+   "surfaces": [
+    "hunc"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "invenisset",
+   "tokens": 4,
+   "firstRef": "Gen.4.15",
+   "surfaces": [
+    "invenisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "invocavit",
+   "tokens": 4,
+   "firstRef": "Gen.12.8",
+   "surfaces": [
+    "invocavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ire",
+   "tokens": 4,
+   "firstRef": "Gen.24.58",
+   "surfaces": [
+    "ire",
+    "Ire"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "issachar",
+   "tokens": 4,
+   "firstRef": "Gen.30.18",
+   "surfaces": [
+    "Issachar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jordanem",
+   "tokens": 4,
+   "firstRef": "Gen.13.11",
+   "surfaces": [
+    "Jordanem"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "lotan",
+   "tokens": 4,
+   "firstRef": "Gen.36.20",
+   "surfaces": [
+    "Lotan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "melcha",
+   "tokens": 4,
+   "firstRef": "Gen.11.29",
+   "surfaces": [
+    "Melcha"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mesopotamiam",
+   "tokens": 4,
+   "firstRef": "Gen.24.10",
+   "surfaces": [
+    "Mesopotamiam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "narravit",
+   "tokens": 4,
+   "firstRef": "Gen.24.66",
+   "surfaces": [
+    "narravit",
+    "Narravit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "natique",
+   "tokens": 4,
+   "firstRef": "Gen.10.1",
+   "surfaces": [
+    "natique",
+    "Natique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "nephthali",
+   "tokens": 4,
+   "firstRef": "Gen.30.8",
+   "surfaces": [
+    "Nephthali"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "noverat",
+   "tokens": 4,
+   "firstRef": "Gen.27.14",
+   "surfaces": [
+    "noverat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "onan",
+   "tokens": 4,
+   "firstRef": "Gen.38.4",
+   "surfaces": [
+    "Onan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ostendit",
+   "tokens": 4,
+   "firstRef": "Gen.39.16",
+   "surfaces": [
+    "ostendit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "palaestinorum",
+   "tokens": 4,
+   "firstRef": "Gen.21.33",
+   "surfaces": [
+    "Palæstinorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pascebat",
+   "tokens": 4,
+   "firstRef": "Gen.29.9",
+   "surfaces": [
+    "pascebat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "portantes",
+   "tokens": 4,
+   "firstRef": "Gen.37.25",
+   "surfaces": [
+    "portantes"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "possitis",
+   "tokens": 4,
+   "firstRef": "Gen.42.34",
+   "surfaces": [
+    "possitis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "reu",
+   "tokens": 4,
+   "firstRef": "Gen.11.18",
+   "surfaces": [
+    "Reu"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "risit",
+   "tokens": 4,
+   "firstRef": "Gen.17.17",
+   "surfaces": [
+    "risit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "saba",
+   "tokens": 4,
+   "firstRef": "Gen.10.7",
+   "surfaces": [
+    "Saba"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sarug",
+   "tokens": 4,
+   "firstRef": "Gen.11.20",
+   "surfaces": [
+    "Sarug"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sedit",
+   "tokens": 4,
+   "firstRef": "Gen.31.34",
+   "surfaces": [
+    "sedit",
+    "Sedit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sennaar",
+   "tokens": 4,
+   "firstRef": "Gen.10.10",
+   "surfaces": [
+    "Sennaar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sepelierunt",
+   "tokens": 4,
+   "firstRef": "Gen.25.9",
+   "surfaces": [
+    "sepelierunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "stare",
+   "tokens": 4,
+   "firstRef": "Gen.21.29",
+   "surfaces": [
+    "stare"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "thamar",
+   "tokens": 4,
+   "firstRef": "Gen.38.6",
+   "surfaces": [
+    "Thamar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "venistis",
+   "tokens": 4,
+   "firstRef": "Gen.26.27",
+   "surfaces": [
+    "venistis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "videntis",
+   "tokens": 4,
+   "firstRef": "Gen.16.13",
+   "surfaces": [
+    "videntis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vidisti",
+   "tokens": 4,
+   "firstRef": "Gen.16.13",
+   "surfaces": [
+    "vidisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "zabulon",
+   "tokens": 4,
+   "firstRef": "Gen.30.20",
+   "surfaces": [
+    "Zabulon"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zara",
+   "tokens": 4,
+   "firstRef": "Gen.36.13",
+   "surfaces": [
+    "Zara"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "abiisset",
+   "tokens": 3,
+   "firstRef": "Gen.21.14",
+   "surfaces": [
+    "abiisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "adoraverunt",
+   "tokens": 3,
+   "firstRef": "Gen.33.7",
+   "surfaces": [
+    "adoraverunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "anae",
+   "tokens": 3,
+   "firstRef": "Gen.36.2",
+   "surfaces": [
+    "Anæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aperuit",
+   "tokens": 3,
+   "firstRef": "Gen.4.11",
+   "surfaces": [
+    "aperuit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "apparuerunt",
+   "tokens": 3,
+   "firstRef": "Gen.8.5",
+   "surfaces": [
+    "apparuerunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "aram",
+   "tokens": 3,
+   "firstRef": "Gen.10.22",
+   "surfaces": [
+    "Aram"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aseneth",
+   "tokens": 3,
+   "firstRef": "Gen.41.45",
+   "surfaces": [
+    "Aseneth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "attulit",
+   "tokens": 3,
+   "firstRef": "Gen.27.14",
+   "surfaces": [
+    "attulit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "audierit",
+   "tokens": 3,
+   "firstRef": "Gen.16.11",
+   "surfaces": [
+    "audierit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "audivit",
+   "tokens": 3,
+   "firstRef": "Gen.29.33",
+   "surfaces": [
+    "audivit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "bathuelis",
+   "tokens": 3,
+   "firstRef": "Gen.24.24",
+   "surfaces": [
+    "Bathuelis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bibendum",
+   "tokens": 3,
+   "firstRef": "Gen.24.17",
+   "surfaces": [
+    "bibendum"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "cenez",
+   "tokens": 3,
+   "firstRef": "Gen.36.11",
+   "surfaces": [
+    "Cenez"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chananaeorum",
+   "tokens": 3,
+   "firstRef": "Gen.10.18",
+   "surfaces": [
+    "Chananæorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "circumcidetur",
+   "tokens": 3,
+   "firstRef": "Gen.17.10",
+   "surfaces": [
+    "circumcidetur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "circumcidit",
+   "tokens": 3,
+   "firstRef": "Gen.17.23",
+   "surfaces": [
+    "circumcidit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "concepitque",
+   "tokens": 3,
+   "firstRef": "Gen.21.2",
+   "surfaces": [
+    "Concepitque",
+    "concepitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "coxit",
+   "tokens": 3,
+   "firstRef": "Gen.18.7",
+   "surfaces": [
+    "coxit",
+    "Coxit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "daboque",
+   "tokens": 3,
+   "firstRef": "Gen.17.8",
+   "surfaces": [
+    "Daboque",
+    "daboque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dadan",
+   "tokens": 3,
+   "firstRef": "Gen.10.7",
+   "surfaces": [
+    "Dadan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dederunt",
+   "tokens": 3,
+   "firstRef": "Gen.19.33",
+   "surfaces": [
+    "Dederunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "det",
+   "tokens": 3,
+   "firstRef": "Gen.23.9",
+   "surfaces": [
+    "det",
+    "Det"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "devoravit",
+   "tokens": 3,
+   "firstRef": "Gen.37.20",
+   "surfaces": [
+    "devoravit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "disan",
+   "tokens": 3,
+   "firstRef": "Gen.36.21",
+   "surfaces": [
+    "Disan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "diximus",
+   "tokens": 3,
+   "firstRef": "Gen.26.28",
+   "surfaces": [
+    "diximus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dixisti",
+   "tokens": 3,
+   "firstRef": "Gen.12.19",
+   "surfaces": [
+    "dixisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "donavit",
+   "tokens": 3,
+   "firstRef": "Gen.33.5",
+   "surfaces": [
+    "donavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "duxerunt",
+   "tokens": 3,
+   "firstRef": "Gen.11.29",
+   "surfaces": [
+    "Duxerunt",
+    "duxerunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "egredietur",
+   "tokens": 3,
+   "firstRef": "Gen.15.4",
+   "surfaces": [
+    "egredietur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "elon",
+   "tokens": 3,
+   "firstRef": "Gen.26.34",
+   "surfaces": [
+    "Elon"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "emerat",
+   "tokens": 3,
+   "firstRef": "Gen.17.23",
+   "surfaces": [
+    "emerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "emerent",
+   "tokens": 3,
+   "firstRef": "Gen.41.57",
+   "surfaces": [
+    "emerent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "emite",
+   "tokens": 3,
+   "firstRef": "Gen.42.2",
+   "surfaces": [
+    "emite"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ephratam",
+   "tokens": 3,
+   "firstRef": "Gen.35.16",
+   "surfaces": [
+    "Ephratam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "erexit",
+   "tokens": 3,
+   "firstRef": "Gen.28.18",
+   "surfaces": [
+    "erexit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "eser",
+   "tokens": 3,
+   "firstRef": "Gen.36.21",
+   "surfaces": [
+    "Eser"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "faciamque",
+   "tokens": 3,
+   "firstRef": "Gen.12.2",
+   "surfaces": [
+    "Faciamque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "faciat",
+   "tokens": 3,
+   "firstRef": "Gen.28.3",
+   "surfaces": [
+    "faciat",
+    "Faciat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "facite",
+   "tokens": 3,
+   "firstRef": "Gen.41.55",
+   "surfaces": [
+    "facite",
+    "Facite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "factique",
+   "tokens": 3,
+   "firstRef": "Gen.5.11",
+   "surfaces": [
+    "Factique",
+    "factique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "feceris",
+   "tokens": 3,
+   "firstRef": "Gen.20.6",
+   "surfaces": [
+    "feceris"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fecisset",
+   "tokens": 3,
+   "firstRef": "Gen.6.6",
+   "surfaces": [
+    "fecisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "festinans",
+   "tokens": 3,
+   "firstRef": "Gen.24.46",
+   "surfaces": [
+    "festinans"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "foderant",
+   "tokens": 3,
+   "firstRef": "Gen.26.15",
+   "surfaces": [
+    "foderant"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fueruntque",
+   "tokens": 3,
+   "firstRef": "Gen.12.16",
+   "surfaces": [
+    "fueruntque",
+    "Fueruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "fugeret",
+   "tokens": 3,
+   "firstRef": "Gen.31.20",
+   "surfaces": [
+    "fugeret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "gerarae",
+   "tokens": 3,
+   "firstRef": "Gen.20.2",
+   "surfaces": [
+    "Geraræ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "geraris",
+   "tokens": 3,
+   "firstRef": "Gen.20.1",
+   "surfaces": [
+    "Geraris"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habetis",
+   "tokens": 3,
+   "firstRef": "Gen.44.19",
+   "surfaces": [
+    "Habetis",
+    "habetis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habitavitque",
+   "tokens": 3,
+   "firstRef": "Gen.21.21",
+   "surfaces": [
+    "Habitavitque",
+    "habitavitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hauriendam",
+   "tokens": 3,
+   "firstRef": "Gen.24.11",
+   "surfaces": [
+    "hauriendam"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "heliopoleos",
+   "tokens": 3,
+   "firstRef": "Gen.41.45",
+   "surfaces": [
+    "Heliopoleos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hevila",
+   "tokens": 3,
+   "firstRef": "Gen.10.7",
+   "surfaces": [
+    "Hevila"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hos",
+   "tokens": 3,
+   "firstRef": "Gen.19.9",
+   "surfaces": [
+    "hos"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ibique",
+   "tokens": 3,
+   "firstRef": "Gen.19.17",
+   "surfaces": [
+    "ibique",
+    "Ibique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ihelon",
+   "tokens": 3,
+   "firstRef": "Gen.36.5",
+   "surfaces": [
+    "Ihelon"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "impleverat",
+   "tokens": 3,
+   "firstRef": "Gen.17.25",
+   "surfaces": [
+    "impleverat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "inquiunt",
+   "tokens": 3,
+   "firstRef": "Gen.19.9",
+   "surfaces": [
+    "inquiunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "intulit",
+   "tokens": 3,
+   "firstRef": "Gen.8.9",
+   "surfaces": [
+    "intulit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "inundaverunt",
+   "tokens": 3,
+   "firstRef": "Gen.7.6",
+   "surfaces": [
+    "inundaverunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "invenero",
+   "tokens": 3,
+   "firstRef": "Gen.18.26",
+   "surfaces": [
+    "invenero"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ipsius",
+   "tokens": 3,
+   "firstRef": "Gen.12.12",
+   "surfaces": [
+    "ipsius"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "irent",
+   "tokens": 3,
+   "firstRef": "Gen.11.31",
+   "surfaces": [
+    "irent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "irruit",
+   "tokens": 3,
+   "firstRef": "Gen.14.15",
+   "surfaces": [
+    "irruit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ismaelis",
+   "tokens": 3,
+   "firstRef": "Gen.25.13",
+   "surfaces": [
+    "Ismaëlis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ite",
+   "tokens": 3,
+   "firstRef": "Gen.41.55",
+   "surfaces": [
+    "Ite",
+    "ite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ivit",
+   "tokens": 3,
+   "firstRef": "Gen.12.4",
+   "surfaces": [
+    "ivit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "jamque",
+   "tokens": 3,
+   "firstRef": "Gen.19.9",
+   "surfaces": [
+    "jamque",
+    "Jamque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jectan",
+   "tokens": 3,
+   "firstRef": "Gen.10.25",
+   "surfaces": [
+    "Jectan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jehus",
+   "tokens": 3,
+   "firstRef": "Gen.36.5",
+   "surfaces": [
+    "Jehus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jobab",
+   "tokens": 3,
+   "firstRef": "Gen.10.29",
+   "surfaces": [
+    "Jobab"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "judicet",
+   "tokens": 3,
+   "firstRef": "Gen.16.5",
+   "surfaces": [
+    "judicet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "loquimini",
+   "tokens": 3,
+   "firstRef": "Gen.32.4",
+   "surfaces": [
+    "loquimini"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "madian",
+   "tokens": 3,
+   "firstRef": "Gen.25.2",
+   "surfaces": [
+    "Madian"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mathusala",
+   "tokens": 3,
+   "firstRef": "Gen.5.25",
+   "surfaces": [
+    "Mathusala"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "melchae",
+   "tokens": 3,
+   "firstRef": "Gen.11.29",
+   "surfaces": [
+    "Melchæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "morietur",
+   "tokens": 3,
+   "firstRef": "Gen.26.11",
+   "surfaces": [
+    "morietur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "morior",
+   "tokens": 3,
+   "firstRef": "Gen.25.32",
+   "surfaces": [
+    "morior"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "nabaioth",
+   "tokens": 3,
+   "firstRef": "Gen.25.13",
+   "surfaces": [
+    "Nabaioth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "noluerit",
+   "tokens": 3,
+   "firstRef": "Gen.24.5",
+   "surfaces": [
+    "noluerit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "nuntiaverunt",
+   "tokens": 3,
+   "firstRef": "Gen.12.15",
+   "surfaces": [
+    "nuntiaverunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "omnesque",
+   "tokens": 3,
+   "firstRef": "Gen.7.14",
+   "surfaces": [
+    "omnesque",
+    "Omnesque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "parere",
+   "tokens": 3,
+   "firstRef": "Gen.29.35",
+   "surfaces": [
+    "parere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "perrexit",
+   "tokens": 3,
+   "firstRef": "Gen.24.10",
+   "surfaces": [
+    "perrexit",
+    "Perrexit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phares",
+   "tokens": 3,
+   "firstRef": "Gen.38.29",
+   "surfaces": [
+    "Phares"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phicol",
+   "tokens": 3,
+   "firstRef": "Gen.21.22",
+   "surfaces": [
+    "Phicol"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ponamque",
+   "tokens": 3,
+   "firstRef": "Gen.6.18",
+   "surfaces": [
+    "Ponamque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "possimus",
+   "tokens": 3,
+   "firstRef": "Gen.19.32",
+   "surfaces": [
+    "possimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "poterant",
+   "tokens": 3,
+   "firstRef": "Gen.36.7",
+   "surfaces": [
+    "poterant"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "potero",
+   "tokens": 3,
+   "firstRef": "Gen.18.17",
+   "surfaces": [
+    "potero"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "putiphare",
+   "tokens": 3,
+   "firstRef": "Gen.41.45",
+   "surfaces": [
+    "Putiphare"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "quemcumque",
+   "tokens": 3,
+   "firstRef": "Gen.31.32",
+   "surfaces": [
+    "quemcumque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "quicumque",
+   "tokens": 3,
+   "firstRef": "Gen.9.6",
+   "surfaces": [
+    "Quicumque",
+    "quicumque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "rachelis",
+   "tokens": 3,
+   "firstRef": "Gen.30.22",
+   "surfaces": [
+    "Rachelis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "reddere",
+   "tokens": 3,
+   "firstRef": "Gen.20.7",
+   "surfaces": [
+    "reddere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "reduxero",
+   "tokens": 3,
+   "firstRef": "Gen.42.37",
+   "surfaces": [
+    "reduxero"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "reptant",
+   "tokens": 3,
+   "firstRef": "Gen.7.21",
+   "surfaces": [
+    "reptant"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "respexit",
+   "tokens": 3,
+   "firstRef": "Gen.4.4",
+   "surfaces": [
+    "respexit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "respondens",
+   "tokens": 3,
+   "firstRef": "Gen.15.9",
+   "surfaces": [
+    "respondens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "responderuntque",
+   "tokens": 3,
+   "firstRef": "Gen.24.50",
+   "surfaces": [
+    "Responderuntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "respondimus",
+   "tokens": 3,
+   "firstRef": "Gen.42.31",
+   "surfaces": [
+    "respondimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "responditque",
+   "tokens": 3,
+   "firstRef": "Gen.21.26",
+   "surfaces": [
+    "Responditque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "reversique",
+   "tokens": 3,
+   "firstRef": "Gen.14.7",
+   "surfaces": [
+    "Reversique",
+    "reversique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "revertar",
+   "tokens": 3,
+   "firstRef": "Gen.18.14",
+   "surfaces": [
+    "revertar"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "revertebatur",
+   "tokens": 3,
+   "firstRef": "Gen.8.7",
+   "surfaces": [
+    "revertebatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "revertere",
+   "tokens": 3,
+   "firstRef": "Gen.16.9",
+   "surfaces": [
+    "Revertere"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "seboim",
+   "tokens": 3,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "Seboim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sensit",
+   "tokens": 3,
+   "firstRef": "Gen.19.33",
+   "surfaces": [
+    "sensit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "separavit",
+   "tokens": 3,
+   "firstRef": "Gen.25.6",
+   "surfaces": [
+    "separavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "sepho",
+   "tokens": 3,
+   "firstRef": "Gen.36.11",
+   "surfaces": [
+    "Sepho"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sobal",
+   "tokens": 3,
+   "firstRef": "Gen.36.20",
+   "surfaces": [
+    "Sobal"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sodomis",
+   "tokens": 3,
+   "firstRef": "Gen.13.12",
+   "surfaces": [
+    "Sodomis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "stabat",
+   "tokens": 3,
+   "firstRef": "Gen.18.8",
+   "surfaces": [
+    "stabat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "statimque",
+   "tokens": 3,
+   "firstRef": "Gen.15.4",
+   "surfaces": [
+    "Statimque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sue",
+   "tokens": 3,
+   "firstRef": "Gen.25.2",
+   "surfaces": [
+    "Sue"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "surgens",
+   "tokens": 3,
+   "firstRef": "Gen.24.54",
+   "surfaces": [
+    "Surgens",
+    "surgens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thamna",
+   "tokens": 3,
+   "firstRef": "Gen.36.12",
+   "surfaces": [
+    "Thamna"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "theman",
+   "tokens": 3,
+   "firstRef": "Gen.36.11",
+   "surfaces": [
+    "Theman"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "timeo",
+   "tokens": 3,
+   "firstRef": "Gen.27.12",
+   "surfaces": [
+    "timeo"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "tollite",
+   "tokens": 3,
+   "firstRef": "Gen.43.13",
+   "surfaces": [
+    "tollite",
+    "Tollite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tulerunt",
+   "tokens": 3,
+   "firstRef": "Gen.14.11",
+   "surfaces": [
+    "Tulerunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "valet",
+   "tokens": 3,
+   "firstRef": "Gen.23.15",
+   "surfaces": [
+    "valet",
+    "Valet"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "veniat",
+   "tokens": 3,
+   "firstRef": "Gen.42.15",
+   "surfaces": [
+    "veniat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "veniret",
+   "tokens": 3,
+   "firstRef": "Gen.26.17",
+   "surfaces": [
+    "veniret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venissent",
+   "tokens": 3,
+   "firstRef": "Gen.12.5",
+   "surfaces": [
+    "venissent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venisset",
+   "tokens": 3,
+   "firstRef": "Gen.24.58",
+   "surfaces": [
+    "venisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "videbitis",
+   "tokens": 3,
+   "firstRef": "Gen.43.3",
+   "surfaces": [
+    "videbitis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "videntes",
+   "tokens": 3,
+   "firstRef": "Gen.6.2",
+   "surfaces": [
+    "videntes",
+    "Videntes"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "videre",
+   "tokens": 3,
+   "firstRef": "Gen.27.1",
+   "surfaces": [
+    "videre"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "viderunt",
+   "tokens": 3,
+   "firstRef": "Gen.9.23",
+   "surfaces": [
+    "viderunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vidimus",
+   "tokens": 3,
+   "firstRef": "Gen.26.28",
+   "surfaces": [
+    "Vidimus",
+    "vidimus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zelphae",
+   "tokens": 3,
+   "firstRef": "Gen.35.26",
+   "surfaces": [
+    "Zelphæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "abierunt",
+   "tokens": 2,
+   "firstRef": "Gen.14.11",
+   "surfaces": [
+    "abierunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "abstulit",
+   "tokens": 2,
+   "firstRef": "Gen.24.27",
+   "surfaces": [
+    "abstulit",
+    "Abstulit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "accipere",
+   "tokens": 2,
+   "firstRef": "Gen.28.1",
+   "surfaces": [
+    "accipere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "accipiemus",
+   "tokens": 2,
+   "firstRef": "Gen.34.16",
+   "surfaces": [
+    "accipiemus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "accrescens",
+   "tokens": 2,
+   "firstRef": "Gen.49.22",
+   "surfaces": [
+    "accrescens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "adad",
+   "tokens": 2,
+   "firstRef": "Gen.36.35",
+   "surfaces": [
+    "Adad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "adducat",
+   "tokens": 2,
+   "firstRef": "Gen.18.19",
+   "surfaces": [
+    "adducat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "adorare",
+   "tokens": 2,
+   "firstRef": "Gen.37.7",
+   "surfaces": [
+    "adorare"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "adorassent",
+   "tokens": 2,
+   "firstRef": "Gen.33.7",
+   "surfaces": [
+    "adorassent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "aedificavitque",
+   "tokens": 2,
+   "firstRef": "Gen.13.18",
+   "surfaces": [
+    "ædificavitque",
+    "Ædificavitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "agnovisset",
+   "tokens": 2,
+   "firstRef": "Gen.37.33",
+   "surfaces": [
+    "agnovisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "amabat",
+   "tokens": 2,
+   "firstRef": "Gen.25.28",
+   "surfaces": [
+    "amabat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "amalech",
+   "tokens": 2,
+   "firstRef": "Gen.36.12",
+   "surfaces": [
+    "Amalech"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ambulavit",
+   "tokens": 2,
+   "firstRef": "Gen.5.22",
+   "surfaces": [
+    "ambulavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "amorrhaei",
+   "tokens": 2,
+   "firstRef": "Gen.14.13",
+   "surfaces": [
+    "Amorrhæi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "amorrhaeum",
+   "tokens": 2,
+   "firstRef": "Gen.10.16",
+   "surfaces": [
+    "Amorrhæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "amraphel",
+   "tokens": 2,
+   "firstRef": "Gen.14.1",
+   "surfaces": [
+    "Amraphel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aner",
+   "tokens": 2,
+   "firstRef": "Gen.14.13",
+   "surfaces": [
+    "Aner"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "animantium",
+   "tokens": 2,
+   "firstRef": "Gen.7.21",
+   "surfaces": [
+    "animantium"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "aperiens",
+   "tokens": 2,
+   "firstRef": "Gen.8.6",
+   "surfaces": [
+    "aperiens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "aperuitque",
+   "tokens": 2,
+   "firstRef": "Gen.21.19",
+   "surfaces": [
+    "Aperuitque",
+    "aperuitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "apparebit",
+   "tokens": 2,
+   "firstRef": "Gen.9.14",
+   "surfaces": [
+    "apparebit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "appellabatur",
+   "tokens": 2,
+   "firstRef": "Gen.29.16",
+   "surfaces": [
+    "appellabatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "arbee",
+   "tokens": 2,
+   "firstRef": "Gen.23.2",
+   "surfaces": [
+    "Arbee"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "arioch",
+   "tokens": 2,
+   "firstRef": "Gen.14.1",
+   "surfaces": [
+    "Arioch"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ascendere",
+   "tokens": 2,
+   "firstRef": "Gen.41.43",
+   "surfaces": [
+    "ascendere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ascendisti",
+   "tokens": 2,
+   "firstRef": "Gen.49.4",
+   "surfaces": [
+    "ascendisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "assur",
+   "tokens": 2,
+   "firstRef": "Gen.10.11",
+   "surfaces": [
+    "Assur"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "audivimus",
+   "tokens": 2,
+   "firstRef": "Gen.41.13",
+   "surfaces": [
+    "audivimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "augebo",
+   "tokens": 2,
+   "firstRef": "Gen.17.20",
+   "surfaces": [
+    "augebo"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "benedixerat",
+   "tokens": 2,
+   "firstRef": "Gen.24.1",
+   "surfaces": [
+    "benedixerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "benedixerit",
+   "tokens": 2,
+   "firstRef": "Gen.27.29",
+   "surfaces": [
+    "benedixerit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "beria",
+   "tokens": 2,
+   "firstRef": "Gen.46.17",
+   "surfaces": [
+    "Beria"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bethlehem",
+   "tokens": 2,
+   "firstRef": "Gen.35.19",
+   "surfaces": [
+    "Bethlehem"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cecidit",
+   "tokens": 2,
+   "firstRef": "Gen.17.3",
+   "surfaces": [
+    "Cecidit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cernens",
+   "tokens": 2,
+   "firstRef": "Gen.30.1",
+   "surfaces": [
+    "Cernens",
+    "cernens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cernitis",
+   "tokens": 2,
+   "firstRef": "Gen.47.23",
+   "surfaces": [
+    "cernitis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "cessassent",
+   "tokens": 2,
+   "firstRef": "Gen.8.8",
+   "surfaces": [
+    "cessassent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "cessavit",
+   "tokens": 2,
+   "firstRef": "Gen.18.33",
+   "surfaces": [
+    "cessavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "chananaeus",
+   "tokens": 2,
+   "firstRef": "Gen.12.6",
+   "surfaces": [
+    "Chananæus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "clamavit",
+   "tokens": 2,
+   "firstRef": "Gen.22.11",
+   "surfaces": [
+    "clamavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "claudebatur",
+   "tokens": 2,
+   "firstRef": "Gen.29.2",
+   "surfaces": [
+    "claudebatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "coeperat",
+   "tokens": 2,
+   "firstRef": "Gen.17.1",
+   "surfaces": [
+    "cœperat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "coeperunt",
+   "tokens": 2,
+   "firstRef": "Gen.8.3",
+   "surfaces": [
+    "cœperunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "comedere",
+   "tokens": 2,
+   "firstRef": "Gen.40.17",
+   "surfaces": [
+    "comedere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "comederunt",
+   "tokens": 2,
+   "firstRef": "Gen.14.24",
+   "surfaces": [
+    "comederunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "comedissent",
+   "tokens": 2,
+   "firstRef": "Gen.18.9",
+   "surfaces": [
+    "comedissent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "comesturi",
+   "tokens": 2,
+   "firstRef": "Gen.43.16",
+   "surfaces": [
+    "comesturi"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "comitatu",
+   "tokens": 2,
+   "firstRef": "Gen.50.9",
+   "surfaces": [
+    "comitatu"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "comparet",
+   "tokens": 2,
+   "firstRef": "Gen.37.30",
+   "surfaces": [
+    "comparet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "concidit",
+   "tokens": 2,
+   "firstRef": "Gen.4.5",
+   "surfaces": [
+    "concidit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "conciperent",
+   "tokens": 2,
+   "firstRef": "Gen.30.38",
+   "surfaces": [
+    "conciperent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "concipiens",
+   "tokens": 2,
+   "firstRef": "Gen.30.7",
+   "surfaces": [
+    "concipiens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "confiteri",
+   "tokens": 2,
+   "firstRef": "Gen.26.7",
+   "surfaces": [
+    "confiteri"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "congregamini",
+   "tokens": 2,
+   "firstRef": "Gen.49.1",
+   "surfaces": [
+    "Congregamini"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "coxerat",
+   "tokens": 2,
+   "firstRef": "Gen.18.8",
+   "surfaces": [
+    "coxerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "crevit",
+   "tokens": 2,
+   "firstRef": "Gen.21.8",
+   "surfaces": [
+    "Crevit",
+    "crevit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cunctorumque",
+   "tokens": 2,
+   "firstRef": "Gen.8.1",
+   "surfaces": [
+    "cunctorumque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "custodierit",
+   "tokens": 2,
+   "firstRef": "Gen.26.5",
+   "surfaces": [
+    "custodierit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dabimus",
+   "tokens": 2,
+   "firstRef": "Gen.34.16",
+   "surfaces": [
+    "dabimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dabis",
+   "tokens": 2,
+   "firstRef": "Gen.15.2",
+   "surfaces": [
+    "dabis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dederis",
+   "tokens": 2,
+   "firstRef": "Gen.28.22",
+   "surfaces": [
+    "dederis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "deducetis",
+   "tokens": 2,
+   "firstRef": "Gen.42.38",
+   "surfaces": [
+    "deducetis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "deficiente",
+   "tokens": 2,
+   "firstRef": "Gen.47.15",
+   "surfaces": [
+    "deficiente"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "denuntiavit",
+   "tokens": 2,
+   "firstRef": "Gen.43.3",
+   "surfaces": [
+    "Denuntiavit",
+    "denuntiavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "deposuit",
+   "tokens": 2,
+   "firstRef": "Gen.24.18",
+   "surfaces": [
+    "deposuit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "descenderuntque",
+   "tokens": 2,
+   "firstRef": "Gen.15.11",
+   "surfaces": [
+    "Descenderuntque",
+    "descenderuntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "descendit",
+   "tokens": 2,
+   "firstRef": "Gen.11.5",
+   "surfaces": [
+    "Descendit",
+    "descendit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "descenditque",
+   "tokens": 2,
+   "firstRef": "Gen.12.10",
+   "surfaces": [
+    "descenditque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dicebat",
+   "tokens": 2,
+   "firstRef": "Gen.37.21",
+   "surfaces": [
+    "dicebat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dicente",
+   "tokens": 2,
+   "firstRef": "Gen.31.3",
+   "surfaces": [
+    "dicente"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dicentium",
+   "tokens": 2,
+   "firstRef": "Gen.26.20",
+   "surfaces": [
+    "dicentium"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "diceret",
+   "tokens": 2,
+   "firstRef": "Gen.26.16",
+   "surfaces": [
+    "diceret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dicetis",
+   "tokens": 2,
+   "firstRef": "Gen.45.9",
+   "surfaces": [
+    "dicetis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dicito",
+   "tokens": 2,
+   "firstRef": "Gen.44.4",
+   "surfaces": [
+    "dicito"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dictumque",
+   "tokens": 2,
+   "firstRef": "Gen.15.13",
+   "surfaces": [
+    "Dictumque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "diligebat",
+   "tokens": 2,
+   "firstRef": "Gen.25.28",
+   "surfaces": [
+    "diligebat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dimittite",
+   "tokens": 2,
+   "firstRef": "Gen.24.56",
+   "surfaces": [
+    "dimittite"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "direxerunt",
+   "tokens": 2,
+   "firstRef": "Gen.14.8",
+   "surfaces": [
+    "direxerunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dixerat",
+   "tokens": 2,
+   "firstRef": "Gen.42.4",
+   "surfaces": [
+    "dixerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dixeratis",
+   "tokens": 2,
+   "firstRef": "Gen.43.27",
+   "surfaces": [
+    "dixeratis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dixero",
+   "tokens": 2,
+   "firstRef": "Gen.24.14",
+   "surfaces": [
+    "dixero"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "dixistis",
+   "tokens": 2,
+   "firstRef": "Gen.42.16",
+   "surfaces": [
+    "dixistis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "do",
+   "tokens": 2,
+   "firstRef": "Gen.9.12",
+   "surfaces": [
+    "do",
+    "Do"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dormivitque",
+   "tokens": 2,
+   "firstRef": "Gen.19.33",
+   "surfaces": [
+    "dormivitque",
+    "Dormivitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dothain",
+   "tokens": 2,
+   "firstRef": "Gen.37.17",
+   "surfaces": [
+    "Dothain"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ebal",
+   "tokens": 2,
+   "firstRef": "Gen.10.28",
+   "surfaces": [
+    "Ebal"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "edisserat",
+   "tokens": 2,
+   "firstRef": "Gen.41.15",
+   "surfaces": [
+    "edisserat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "eduxit",
+   "tokens": 2,
+   "firstRef": "Gen.11.31",
+   "surfaces": [
+    "eduxit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "eduxitque",
+   "tokens": 2,
+   "firstRef": "Gen.15.5",
+   "surfaces": [
+    "Eduxitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ejusdem",
+   "tokens": 2,
+   "firstRef": "Gen.26.34",
+   "surfaces": [
+    "ejusdem"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "elamitarum",
+   "tokens": 2,
+   "firstRef": "Gen.14.1",
+   "surfaces": [
+    "Elamitarum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "elevasset",
+   "tokens": 2,
+   "firstRef": "Gen.18.2",
+   "surfaces": [
+    "elevasset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "emamus",
+   "tokens": 2,
+   "firstRef": "Gen.42.7",
+   "surfaces": [
+    "emamus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "emarcuit",
+   "tokens": 2,
+   "firstRef": "Gen.32.25",
+   "surfaces": [
+    "emarcuit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "emitque",
+   "tokens": 2,
+   "firstRef": "Gen.33.19",
+   "surfaces": [
+    "Emitque",
+    "emitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eratque",
+   "tokens": 2,
+   "firstRef": "Gen.7.6",
+   "surfaces": [
+    "Eratque",
+    "eratque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "escol",
+   "tokens": 2,
+   "firstRef": "Gen.14.13",
+   "surfaces": [
+    "Escol"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "excederet",
+   "tokens": 2,
+   "firstRef": "Gen.41.49",
+   "surfaces": [
+    "excederet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "extenditque",
+   "tokens": 2,
+   "firstRef": "Gen.8.9",
+   "surfaces": [
+    "extenditque",
+    "Extenditque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "factusque",
+   "tokens": 2,
+   "firstRef": "Gen.21.20",
+   "surfaces": [
+    "factusque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fecimus",
+   "tokens": 2,
+   "firstRef": "Gen.26.29",
+   "surfaces": [
+    "fecimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "festinavit",
+   "tokens": 2,
+   "firstRef": "Gen.18.6",
+   "surfaces": [
+    "Festinavit",
+    "festinavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "fixerat",
+   "tokens": 2,
+   "firstRef": "Gen.13.3",
+   "surfaces": [
+    "fixerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fixit",
+   "tokens": 2,
+   "firstRef": "Gen.31.25",
+   "surfaces": [
+    "fixit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fleret",
+   "tokens": 2,
+   "firstRef": "Gen.23.2",
+   "surfaces": [
+    "fleret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fletu",
+   "tokens": 2,
+   "firstRef": "Gen.37.35",
+   "surfaces": [
+    "fletu"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "fugere",
+   "tokens": 2,
+   "firstRef": "Gen.19.20",
+   "surfaces": [
+    "fugere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "genuisset",
+   "tokens": 2,
+   "firstRef": "Gen.22.20",
+   "surfaces": [
+    "genuisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "gomer",
+   "tokens": 2,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Gomer"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habeam",
+   "tokens": 2,
+   "firstRef": "Gen.30.3",
+   "surfaces": [
+    "habeam"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "habeat",
+   "tokens": 2,
+   "firstRef": "Gen.38.23",
+   "surfaces": [
+    "Habeat",
+    "habeat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habebis",
+   "tokens": 2,
+   "firstRef": "Gen.15.4",
+   "surfaces": [
+    "habebis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "habebit",
+   "tokens": 2,
+   "firstRef": "Gen.18.10",
+   "surfaces": [
+    "habebit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "haberent",
+   "tokens": 2,
+   "firstRef": "Gen.30.38",
+   "surfaces": [
+    "haberent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "habitaverunt",
+   "tokens": 2,
+   "firstRef": "Gen.11.2",
+   "surfaces": [
+    "habitaverunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "hai",
+   "tokens": 2,
+   "firstRef": "Gen.12.8",
+   "surfaces": [
+    "Hai"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hesron",
+   "tokens": 2,
+   "firstRef": "Gen.46.9",
+   "surfaces": [
+    "Hesron"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hethaeo",
+   "tokens": 2,
+   "firstRef": "Gen.49.30",
+   "surfaces": [
+    "Hethæo"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hevaei",
+   "tokens": 2,
+   "firstRef": "Gen.34.2",
+   "surfaces": [
+    "Hevæi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hiram",
+   "tokens": 2,
+   "firstRef": "Gen.36.43",
+   "surfaces": [
+    "Hiram"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "horraei",
+   "tokens": 2,
+   "firstRef": "Gen.36.20",
+   "surfaces": [
+    "Horræi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "horraeorum",
+   "tokens": 2,
+   "firstRef": "Gen.36.29",
+   "surfaces": [
+    "Horræorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hujuscemodi",
+   "tokens": 2,
+   "firstRef": "Gen.39.10",
+   "surfaces": [
+    "Hujuscemodi",
+    "hujuscemodi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hus",
+   "tokens": 2,
+   "firstRef": "Gen.22.21",
+   "surfaces": [
+    "Hus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "illuderet",
+   "tokens": 2,
+   "firstRef": "Gen.39.14",
+   "surfaces": [
+    "illuderet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "implevit",
+   "tokens": 2,
+   "firstRef": "Gen.21.1",
+   "surfaces": [
+    "implevit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "imposuisti",
+   "tokens": 2,
+   "firstRef": "Gen.26.10",
+   "surfaces": [
+    "imposuisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "imposuit",
+   "tokens": 2,
+   "firstRef": "Gen.21.14",
+   "surfaces": [
+    "imposuit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "increpavit",
+   "tokens": 2,
+   "firstRef": "Gen.21.25",
+   "surfaces": [
+    "increpavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "indicasti",
+   "tokens": 2,
+   "firstRef": "Gen.12.18",
+   "surfaces": [
+    "indicasti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ineamus",
+   "tokens": 2,
+   "firstRef": "Gen.26.28",
+   "surfaces": [
+    "ineamus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ingrederetur",
+   "tokens": 2,
+   "firstRef": "Gen.12.11",
+   "surfaces": [
+    "ingrederetur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ingrediaris",
+   "tokens": 2,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "ingrediaris"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "interficient",
+   "tokens": 2,
+   "firstRef": "Gen.12.12",
+   "surfaces": [
+    "interficient"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "interrogans",
+   "tokens": 2,
+   "firstRef": "Gen.29.5",
+   "surfaces": [
+    "interrogans"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "introiens",
+   "tokens": 2,
+   "firstRef": "Gen.38.9",
+   "surfaces": [
+    "introiens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "introierunt",
+   "tokens": 2,
+   "firstRef": "Gen.7.16",
+   "surfaces": [
+    "introierunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "inveneris",
+   "tokens": 2,
+   "firstRef": "Gen.31.32",
+   "surfaces": [
+    "inveneris"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "invenisti",
+   "tokens": 2,
+   "firstRef": "Gen.31.37",
+   "surfaces": [
+    "invenisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "invenitque",
+   "tokens": 2,
+   "firstRef": "Gen.37.15",
+   "surfaces": [
+    "invenitque",
+    "Invenitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "irad",
+   "tokens": 2,
+   "firstRef": "Gen.4.18",
+   "surfaces": [
+    "Irad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "irascaris",
+   "tokens": 2,
+   "firstRef": "Gen.18.32",
+   "surfaces": [
+    "irascaris"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "iratusque",
+   "tokens": 2,
+   "firstRef": "Gen.4.5",
+   "surfaces": [
+    "iratusque",
+    "Iratusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ismaelem",
+   "tokens": 2,
+   "firstRef": "Gen.16.16",
+   "surfaces": [
+    "Ismaëlem"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ismaelitis",
+   "tokens": 2,
+   "firstRef": "Gen.37.27",
+   "surfaces": [
+    "Ismaëlitis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "javan",
+   "tokens": 2,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Javan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jecsan",
+   "tokens": 2,
+   "firstRef": "Gen.25.2",
+   "surfaces": [
+    "Jecsan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "levavit",
+   "tokens": 2,
+   "firstRef": "Gen.21.16",
+   "surfaces": [
+    "levavit",
+    "Levavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ligans",
+   "tokens": 2,
+   "firstRef": "Gen.42.25",
+   "surfaces": [
+    "ligans",
+    "Ligans"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "loquaris",
+   "tokens": 2,
+   "firstRef": "Gen.31.24",
+   "surfaces": [
+    "loquaris"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "loquatur",
+   "tokens": 2,
+   "firstRef": "Gen.44.18",
+   "surfaces": [
+    "loquatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "loquebantur",
+   "tokens": 2,
+   "firstRef": "Gen.29.9",
+   "surfaces": [
+    "loquebantur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "loquebatur",
+   "tokens": 2,
+   "firstRef": "Gen.16.13",
+   "surfaces": [
+    "loquebatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "loqueretur",
+   "tokens": 2,
+   "firstRef": "Gen.34.6",
+   "surfaces": [
+    "loqueretur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "lugens",
+   "tokens": 2,
+   "firstRef": "Gen.37.34",
+   "surfaces": [
+    "lugens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "luza",
+   "tokens": 2,
+   "firstRef": "Gen.28.19",
+   "surfaces": [
+    "Luza"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "manassen",
+   "tokens": 2,
+   "firstRef": "Gen.48.13",
+   "surfaces": [
+    "Manassen"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "manendum",
+   "tokens": 2,
+   "firstRef": "Gen.24.23",
+   "surfaces": [
+    "manendum"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "manserunt",
+   "tokens": 2,
+   "firstRef": "Gen.24.54",
+   "surfaces": [
+    "manserunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "mathusael",
+   "tokens": 2,
+   "firstRef": "Gen.4.18",
+   "surfaces": [
+    "Mathusaël"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mathusalam",
+   "tokens": 2,
+   "firstRef": "Gen.5.21",
+   "surfaces": [
+    "Mathusalam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "maviael",
+   "tokens": 2,
+   "firstRef": "Gen.4.18",
+   "surfaces": [
+    "Maviaël"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mesraim",
+   "tokens": 2,
+   "firstRef": "Gen.10.6",
+   "surfaces": [
+    "Mesraim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "meza",
+   "tokens": 2,
+   "firstRef": "Gen.36.13",
+   "surfaces": [
+    "Meza"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ministrabat",
+   "tokens": 2,
+   "firstRef": "Gen.39.4",
+   "surfaces": [
+    "ministrabat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "mittens",
+   "tokens": 2,
+   "firstRef": "Gen.27.42",
+   "surfaces": [
+    "mittens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "mittet",
+   "tokens": 2,
+   "firstRef": "Gen.24.7",
+   "surfaces": [
+    "mittet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "moab",
+   "tokens": 2,
+   "firstRef": "Gen.19.37",
+   "surfaces": [
+    "Moab"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "montium",
+   "tokens": 2,
+   "firstRef": "Gen.8.5",
+   "surfaces": [
+    "montium"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "moreretur",
+   "tokens": 2,
+   "firstRef": "Gen.38.11",
+   "surfaces": [
+    "moreretur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "moriatur",
+   "tokens": 2,
+   "firstRef": "Gen.27.10",
+   "surfaces": [
+    "moriatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "nahath",
+   "tokens": 2,
+   "firstRef": "Gen.36.13",
+   "surfaces": [
+    "Nahath"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "natu",
+   "tokens": 2,
+   "firstRef": "Gen.48.14",
+   "surfaces": [
+    "natu"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "nemrod",
+   "tokens": 2,
+   "firstRef": "Gen.10.8",
+   "surfaces": [
+    "Nemrod"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "niniven",
+   "tokens": 2,
+   "firstRef": "Gen.10.11",
+   "surfaces": [
+    "Niniven"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "numerare",
+   "tokens": 2,
+   "firstRef": "Gen.13.16",
+   "surfaces": [
+    "numerare"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "obiit",
+   "tokens": 2,
+   "firstRef": "Gen.25.18",
+   "surfaces": [
+    "obiit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "occurreret",
+   "tokens": 2,
+   "firstRef": "Gen.27.20",
+   "surfaces": [
+    "occurreret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "operuerat",
+   "tokens": 2,
+   "firstRef": "Gen.7.20",
+   "surfaces": [
+    "operuerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "oppresserat",
+   "tokens": 2,
+   "firstRef": "Gen.41.56",
+   "surfaces": [
+    "oppresserat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "oppressura",
+   "tokens": 2,
+   "firstRef": "Gen.41.36",
+   "surfaces": [
+    "oppressura"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "oramus",
+   "tokens": 2,
+   "firstRef": "Gen.43.20",
+   "surfaces": [
+    "Oramus",
+    "oramus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "oriebantur",
+   "tokens": 2,
+   "firstRef": "Gen.41.6",
+   "surfaces": [
+    "oriebantur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "oro",
+   "tokens": 2,
+   "firstRef": "Gen.33.15",
+   "surfaces": [
+    "Oro"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pascebantur",
+   "tokens": 2,
+   "firstRef": "Gen.41.2",
+   "surfaces": [
+    "pascebantur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "pastu",
+   "tokens": 2,
+   "firstRef": "Gen.34.5",
+   "surfaces": [
+    "pastu"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "peccare",
+   "tokens": 2,
+   "firstRef": "Gen.39.9",
+   "surfaces": [
+    "peccare"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "peccavimus",
+   "tokens": 2,
+   "firstRef": "Gen.20.9",
+   "surfaces": [
+    "peccavimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "pepercisti",
+   "tokens": 2,
+   "firstRef": "Gen.22.12",
+   "surfaces": [
+    "pepercisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "pepererunt",
+   "tokens": 2,
+   "firstRef": "Gen.20.17",
+   "surfaces": [
+    "pepererunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "peperitque",
+   "tokens": 2,
+   "firstRef": "Gen.16.15",
+   "surfaces": [
+    "Peperitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "percusserunt",
+   "tokens": 2,
+   "firstRef": "Gen.14.7",
+   "surfaces": [
+    "percusserunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "percusseruntque",
+   "tokens": 2,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "percusseruntque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "perduxit",
+   "tokens": 2,
+   "firstRef": "Gen.24.27",
+   "surfaces": [
+    "perduxit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "pergebant",
+   "tokens": 2,
+   "firstRef": "Gen.22.8",
+   "surfaces": [
+    "Pergebant",
+    "pergebant"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "perrexeris",
+   "tokens": 2,
+   "firstRef": "Gen.20.16",
+   "surfaces": [
+    "perrexeris"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "perrexitque",
+   "tokens": 2,
+   "firstRef": "Gen.12.9",
+   "surfaces": [
+    "Perrexitque",
+    "perrexitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pertinent",
+   "tokens": 2,
+   "firstRef": "Gen.14.11",
+   "surfaces": [
+    "pertinent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "phanuel",
+   "tokens": 2,
+   "firstRef": "Gen.32.30",
+   "surfaces": [
+    "Phanuel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pharan",
+   "tokens": 2,
+   "firstRef": "Gen.14.6",
+   "surfaces": [
+    "Pharan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "philisthiim",
+   "tokens": 2,
+   "firstRef": "Gen.10.14",
+   "surfaces": [
+    "Philisthiim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "placet",
+   "tokens": 2,
+   "firstRef": "Gen.23.8",
+   "surfaces": [
+    "placet"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "placuerit",
+   "tokens": 2,
+   "firstRef": "Gen.19.8",
+   "surfaces": [
+    "placuerit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "placuit",
+   "tokens": 2,
+   "firstRef": "Gen.34.18",
+   "surfaces": [
+    "Placuit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "plantavit",
+   "tokens": 2,
+   "firstRef": "Gen.9.20",
+   "surfaces": [
+    "plantavit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "ponebat",
+   "tokens": 2,
+   "firstRef": "Gen.30.41",
+   "surfaces": [
+    "ponebat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "portabat",
+   "tokens": 2,
+   "firstRef": "Gen.22.6",
+   "surfaces": [
+    "portabat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "portandum",
+   "tokens": 2,
+   "firstRef": "Gen.46.5",
+   "surfaces": [
+    "portandum"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "portans",
+   "tokens": 2,
+   "firstRef": "Gen.8.11",
+   "surfaces": [
+    "portans"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "possederat",
+   "tokens": 2,
+   "firstRef": "Gen.25.5",
+   "surfaces": [
+    "possederat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "possident",
+   "tokens": 2,
+   "firstRef": "Gen.34.23",
+   "surfaces": [
+    "possident"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "possunt",
+   "tokens": 2,
+   "firstRef": "Gen.6.21",
+   "surfaces": [
+    "possunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "posuitque",
+   "tokens": 2,
+   "firstRef": "Gen.4.15",
+   "surfaces": [
+    "Posuitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "praedixerat",
+   "tokens": 2,
+   "firstRef": "Gen.21.2",
+   "surfaces": [
+    "prædixerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "praeerat",
+   "tokens": 2,
+   "firstRef": "Gen.24.2",
+   "surfaces": [
+    "præerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "profectusque",
+   "tokens": 2,
+   "firstRef": "Gen.24.10",
+   "surfaces": [
+    "profectusque",
+    "Profectusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "proficiscere",
+   "tokens": 2,
+   "firstRef": "Gen.24.51",
+   "surfaces": [
+    "proficiscere"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "progrediens",
+   "tokens": 2,
+   "firstRef": "Gen.12.9",
+   "surfaces": [
+    "progrediens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "provectaeque",
+   "tokens": 2,
+   "firstRef": "Gen.18.11",
+   "surfaces": [
+    "provectæque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "pullulabant",
+   "tokens": 2,
+   "firstRef": "Gen.41.5",
+   "surfaces": [
+    "pullulabant"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "putabam",
+   "tokens": 2,
+   "firstRef": "Gen.37.7",
+   "surfaces": [
+    "putabam",
+    "Putabam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "quaeque",
+   "tokens": 2,
+   "firstRef": "Gen.30.40",
+   "surfaces": [
+    "quæque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "raphaim",
+   "tokens": 2,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "Raphaim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "recesserunt",
+   "tokens": 2,
+   "firstRef": "Gen.14.4",
+   "surfaces": [
+    "recesserunt",
+    "Recesserunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "recessit",
+   "tokens": 2,
+   "firstRef": "Gen.13.11",
+   "surfaces": [
+    "recessit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "recordabor",
+   "tokens": 2,
+   "firstRef": "Gen.9.15",
+   "surfaces": [
+    "recordabor"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "regma",
+   "tokens": 2,
+   "firstRef": "Gen.10.7",
+   "surfaces": [
+    "Regma"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "rei",
+   "tokens": 2,
+   "firstRef": "Gen.41.13",
+   "surfaces": [
+    "rei"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "repererunt",
+   "tokens": 2,
+   "firstRef": "Gen.26.19",
+   "surfaces": [
+    "repererunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "reportavimus",
+   "tokens": 2,
+   "firstRef": "Gen.43.21",
+   "surfaces": [
+    "reportavimus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "respondente",
+   "tokens": 2,
+   "firstRef": "Gen.37.13",
+   "surfaces": [
+    "respondente"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "reus",
+   "tokens": 2,
+   "firstRef": "Gen.43.9",
+   "surfaces": [
+    "reus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "revertens",
+   "tokens": 2,
+   "firstRef": "Gen.18.10",
+   "surfaces": [
+    "Revertens",
+    "revertens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "revertimini",
+   "tokens": 2,
+   "firstRef": "Gen.43.2",
+   "surfaces": [
+    "Revertimini"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "samma",
+   "tokens": 2,
+   "firstRef": "Gen.36.13",
+   "surfaces": [
+    "Samma"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "save",
+   "tokens": 2,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "Save"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "seor",
+   "tokens": 2,
+   "firstRef": "Gen.23.8",
+   "surfaces": [
+    "Seor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sequebantur",
+   "tokens": 2,
+   "firstRef": "Gen.32.19",
+   "surfaces": [
+    "sequebantur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "serviens",
+   "tokens": 2,
+   "firstRef": "Gen.29.30",
+   "surfaces": [
+    "serviens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "servierim",
+   "tokens": 2,
+   "firstRef": "Gen.30.29",
+   "surfaces": [
+    "servierim"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "sexcentesimo",
+   "tokens": 2,
+   "firstRef": "Gen.7.11",
+   "surfaces": [
+    "sexcentesimo"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "sidonem",
+   "tokens": 2,
+   "firstRef": "Gen.10.15",
+   "surfaces": [
+    "Sidonem"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "socoth",
+   "tokens": 2,
+   "firstRef": "Gen.33.17",
+   "surfaces": [
+    "Socoth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "statuit",
+   "tokens": 2,
+   "firstRef": "Gen.21.28",
+   "surfaces": [
+    "statuit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "sto",
+   "tokens": 2,
+   "firstRef": "Gen.24.13",
+   "surfaces": [
+    "sto"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "subverteret",
+   "tokens": 2,
+   "firstRef": "Gen.13.10",
+   "surfaces": [
+    "subverteret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "sume",
+   "tokens": 2,
+   "firstRef": "Gen.15.9",
+   "surfaces": [
+    "Sume"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sumite",
+   "tokens": 2,
+   "firstRef": "Gen.42.33",
+   "surfaces": [
+    "sumite"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "surgite",
+   "tokens": 2,
+   "firstRef": "Gen.19.14",
+   "surfaces": [
+    "Surgite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "surrexisset",
+   "tokens": 2,
+   "firstRef": "Gen.23.3",
+   "surfaces": [
+    "surrexisset"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "tenebantur",
+   "tokens": 2,
+   "firstRef": "Gen.39.22",
+   "surfaces": [
+    "tenebantur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "tetigerit",
+   "tokens": 2,
+   "firstRef": "Gen.26.11",
+   "surfaces": [
+    "tetigerit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "thadal",
+   "tokens": 2,
+   "firstRef": "Gen.14.1",
+   "surfaces": [
+    "Thadal"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thamnas",
+   "tokens": 2,
+   "firstRef": "Gen.38.12",
+   "surfaces": [
+    "Thamnas"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "timuerat",
+   "tokens": 2,
+   "firstRef": "Gen.19.30",
+   "surfaces": [
+    "timuerat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "tondendas",
+   "tokens": 2,
+   "firstRef": "Gen.31.19",
+   "surfaces": [
+    "tondendas"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "tradiditque",
+   "tokens": 2,
+   "firstRef": "Gen.21.14",
+   "surfaces": [
+    "tradiditque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "transissent",
+   "tokens": 2,
+   "firstRef": "Gen.7.10",
+   "surfaces": [
+    "transissent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "tubalcain",
+   "tokens": 2,
+   "firstRef": "Gen.4.22",
+   "surfaces": [
+    "Tubalcain"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "turrim",
+   "tokens": 2,
+   "firstRef": "Gen.11.4",
+   "surfaces": [
+    "turrim"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "unusquisque",
+   "tokens": 2,
+   "firstRef": "Gen.10.5",
+   "surfaces": [
+    "unusquisque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "urbium",
+   "tokens": 2,
+   "firstRef": "Gen.19.25",
+   "surfaces": [
+    "urbium"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "uvas",
+   "tokens": 2,
+   "firstRef": "Gen.40.10",
+   "surfaces": [
+    "uvas"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vendiderunt",
+   "tokens": 2,
+   "firstRef": "Gen.37.28",
+   "surfaces": [
+    "vendiderunt"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vendidistis",
+   "tokens": 2,
+   "firstRef": "Gen.45.4",
+   "surfaces": [
+    "vendidistis"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vendidit",
+   "tokens": 2,
+   "firstRef": "Gen.25.33",
+   "surfaces": [
+    "vendidit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "veniebant",
+   "tokens": 2,
+   "firstRef": "Gen.34.7",
+   "surfaces": [
+    "veniebant"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "veniens",
+   "tokens": 2,
+   "firstRef": "Gen.24.45",
+   "surfaces": [
+    "veniens"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venient",
+   "tokens": 2,
+   "firstRef": "Gen.27.41",
+   "surfaces": [
+    "Venient",
+    "venient"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "venientes",
+   "tokens": 2,
+   "firstRef": "Gen.24.63",
+   "surfaces": [
+    "venientes"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venientibus",
+   "tokens": 2,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "venientibus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venirem",
+   "tokens": 2,
+   "firstRef": "Gen.30.30",
+   "surfaces": [
+    "venirem"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venissemus",
+   "tokens": 2,
+   "firstRef": "Gen.43.10",
+   "surfaces": [
+    "venissemus"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "venundetur",
+   "tokens": 2,
+   "firstRef": "Gen.37.27",
+   "surfaces": [
+    "venundetur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "videatur",
+   "tokens": 2,
+   "firstRef": "Gen.21.12",
+   "surfaces": [
+    "videatur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "viderat",
+   "tokens": 2,
+   "firstRef": "Gen.41.17",
+   "surfaces": [
+    "viderat"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "viderim",
+   "tokens": 2,
+   "firstRef": "Gen.33.10",
+   "surfaces": [
+    "viderim"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "videtur",
+   "tokens": 2,
+   "firstRef": "Gen.30.15",
+   "surfaces": [
+    "videtur"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vidissent",
+   "tokens": 2,
+   "firstRef": "Gen.37.18",
+   "surfaces": [
+    "vidissent"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vigesimo",
+   "tokens": 2,
+   "firstRef": "Gen.8.4",
+   "surfaces": [
+    "vigesimo"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "visitabit",
+   "tokens": 2,
+   "firstRef": "Gen.50.23",
+   "surfaces": [
+    "visitabit"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "viveret",
+   "tokens": 2,
+   "firstRef": "Gen.25.6",
+   "surfaces": [
+    "viveret"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vocabisque",
+   "tokens": 2,
+   "firstRef": "Gen.16.11",
+   "surfaces": [
+    "vocabisque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "vocatumque",
+   "tokens": 2,
+   "firstRef": "Gen.25.25",
+   "surfaces": [
+    "vocatumque"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "voluisti",
+   "tokens": 2,
+   "firstRef": "Gen.29.25",
+   "surfaces": [
+    "voluisti"
+   ],
+   "properNameLikely": false
+  },
+  {
+   "key": "zelpham",
+   "tokens": 2,
+   "firstRef": "Gen.29.24",
+   "surfaces": [
+    "Zelpham"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "abida",
+   "tokens": 1,
+   "firstRef": "Gen.25.4",
+   "surfaces": [
+    "Abida"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "abiitque",
+   "tokens": 1,
+   "firstRef": "Gen.18.33",
+   "surfaces": [
+    "Abiitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "abimael",
+   "tokens": 1,
+   "firstRef": "Gen.10.28",
+   "surfaces": [
+    "Abimaël"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "abjicite",
+   "tokens": 1,
+   "firstRef": "Gen.35.2",
+   "surfaces": [
+    "Abjicite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "accedens",
+   "tokens": 1,
+   "firstRef": "Gen.44.18",
+   "surfaces": [
+    "Accedens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "accedite",
+   "tokens": 1,
+   "firstRef": "Gen.45.4",
+   "surfaces": [
+    "Accedite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "achad",
+   "tokens": 1,
+   "firstRef": "Gen.10.10",
+   "surfaces": [
+    "Achad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "achobor",
+   "tokens": 1,
+   "firstRef": "Gen.36.38",
+   "surfaces": [
+    "Achobor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "acquieverunt",
+   "tokens": 1,
+   "firstRef": "Gen.37.27",
+   "surfaces": [
+    "Acquieverunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "acquievit",
+   "tokens": 1,
+   "firstRef": "Gen.29.28",
+   "surfaces": [
+    "Acquievit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "adbeel",
+   "tokens": 1,
+   "firstRef": "Gen.25.13",
+   "surfaces": [
+    "Adbeel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "addat",
+   "tokens": 1,
+   "firstRef": "Gen.30.24",
+   "surfaces": [
+    "Addat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "addiditque",
+   "tokens": 1,
+   "firstRef": "Gen.15.3",
+   "surfaces": [
+    "Addiditque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aelam",
+   "tokens": 1,
+   "firstRef": "Gen.10.22",
+   "surfaces": [
+    "Ælam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "afferte",
+   "tokens": 1,
+   "firstRef": "Gen.31.46",
+   "surfaces": [
+    "Afferte"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "affligente",
+   "tokens": 1,
+   "firstRef": "Gen.16.6",
+   "surfaces": [
+    "Affligente"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ahod",
+   "tokens": 1,
+   "firstRef": "Gen.46.10",
+   "surfaces": [
+    "Ahod"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aja",
+   "tokens": 1,
+   "firstRef": "Gen.36.24",
+   "surfaces": [
+    "Aja"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "alvan",
+   "tokens": 1,
+   "firstRef": "Gen.36.23",
+   "surfaces": [
+    "Alvan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "amalecitarum",
+   "tokens": 1,
+   "firstRef": "Gen.14.7",
+   "surfaces": [
+    "Amalecitarum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "amathaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.18",
+   "surfaces": [
+    "Amathæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ambulavitque",
+   "tokens": 1,
+   "firstRef": "Gen.5.24",
+   "surfaces": [
+    "Ambulavitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "amorrhaeorum",
+   "tokens": 1,
+   "firstRef": "Gen.15.16",
+   "surfaces": [
+    "Amorrhæorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "amorrhaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.21",
+   "surfaces": [
+    "Amorrhæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "anamim",
+   "tokens": 1,
+   "firstRef": "Gen.10.13",
+   "surfaces": [
+    "Anamim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "antecedite",
+   "tokens": 1,
+   "firstRef": "Gen.32.16",
+   "surfaces": [
+    "Antecedite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "apertoque",
+   "tokens": 1,
+   "firstRef": "Gen.42.27",
+   "surfaces": [
+    "Apertoque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "apparuitque",
+   "tokens": 1,
+   "firstRef": "Gen.26.2",
+   "surfaces": [
+    "Apparuitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "applicitosque",
+   "tokens": 1,
+   "firstRef": "Gen.48.10",
+   "surfaces": [
+    "Applicitosque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aracaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.17",
+   "surfaces": [
+    "Aracæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "arach",
+   "tokens": 1,
+   "firstRef": "Gen.10.10",
+   "surfaces": [
+    "Arach"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "aradium",
+   "tokens": 1,
+   "firstRef": "Gen.10.18",
+   "surfaces": [
+    "Aradium"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ared",
+   "tokens": 1,
+   "firstRef": "Gen.46.21",
+   "surfaces": [
+    "Ared"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "areli",
+   "tokens": 1,
+   "firstRef": "Gen.46.16",
+   "surfaces": [
+    "Areli"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "arodi",
+   "tokens": 1,
+   "firstRef": "Gen.46.16",
+   "surfaces": [
+    "Arodi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "asarmoth",
+   "tokens": 1,
+   "firstRef": "Gen.10.26",
+   "surfaces": [
+    "Asarmoth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "asasonthamar",
+   "tokens": 1,
+   "firstRef": "Gen.14.7",
+   "surfaces": [
+    "Asasonthamar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "asbel",
+   "tokens": 1,
+   "firstRef": "Gen.46.21",
+   "surfaces": [
+    "Asbel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ascenditque",
+   "tokens": 1,
+   "firstRef": "Gen.19.30",
+   "surfaces": [
+    "Ascenditque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ascenez",
+   "tokens": 1,
+   "firstRef": "Gen.10.3",
+   "surfaces": [
+    "Ascenez"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "assensique",
+   "tokens": 1,
+   "firstRef": "Gen.34.24",
+   "surfaces": [
+    "Assensique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "assurim",
+   "tokens": 1,
+   "firstRef": "Gen.25.3",
+   "surfaces": [
+    "Assurim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "astarothcarnaim",
+   "tokens": 1,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "Astarothcarnaim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "atad",
+   "tokens": 1,
+   "firstRef": "Gen.50.10",
+   "surfaces": [
+    "Atad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "attollens",
+   "tokens": 1,
+   "firstRef": "Gen.43.29",
+   "surfaces": [
+    "Attollens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "auditumque",
+   "tokens": 1,
+   "firstRef": "Gen.45.16",
+   "surfaces": [
+    "Auditumque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "avertitque",
+   "tokens": 1,
+   "firstRef": "Gen.42.24",
+   "surfaces": [
+    "Avertitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "avith",
+   "tokens": 1,
+   "firstRef": "Gen.36.35",
+   "surfaces": [
+    "Avith"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "azau",
+   "tokens": 1,
+   "firstRef": "Gen.22.22",
+   "surfaces": [
+    "Azau"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "babel",
+   "tokens": 1,
+   "firstRef": "Gen.11.9",
+   "surfaces": [
+    "Babel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "badad",
+   "tokens": 1,
+   "firstRef": "Gen.36.35",
+   "surfaces": [
+    "Badad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "balaan",
+   "tokens": 1,
+   "firstRef": "Gen.36.27",
+   "surfaces": [
+    "Balaan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "balanan",
+   "tokens": 1,
+   "firstRef": "Gen.36.38",
+   "surfaces": [
+    "Balanan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "barad",
+   "tokens": 1,
+   "firstRef": "Gen.16.14",
+   "surfaces": [
+    "Barad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bechor",
+   "tokens": 1,
+   "firstRef": "Gen.46.21",
+   "surfaces": [
+    "Bechor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "benomi",
+   "tokens": 1,
+   "firstRef": "Gen.35.18",
+   "surfaces": [
+    "Benomi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "beor",
+   "tokens": 1,
+   "firstRef": "Gen.36.32",
+   "surfaces": [
+    "Beor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bersa",
+   "tokens": 1,
+   "firstRef": "Gen.14.2",
+   "surfaces": [
+    "Bersa"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bibensque",
+   "tokens": 1,
+   "firstRef": "Gen.9.21",
+   "surfaces": [
+    "Bibensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "biberuntque",
+   "tokens": 1,
+   "firstRef": "Gen.43.34",
+   "surfaces": [
+    "Biberuntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "bosra",
+   "tokens": 1,
+   "firstRef": "Gen.36.33",
+   "surfaces": [
+    "Bosra"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "buz",
+   "tokens": 1,
+   "firstRef": "Gen.22.21",
+   "surfaces": [
+    "Buz"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "caath",
+   "tokens": 1,
+   "firstRef": "Gen.46.11",
+   "surfaces": [
+    "Caath"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "camuel",
+   "tokens": 1,
+   "firstRef": "Gen.22.21",
+   "surfaces": [
+    "Camuel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "caphtorim",
+   "tokens": 1,
+   "firstRef": "Gen.10.14",
+   "surfaces": [
+    "Caphtorim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cariathaim",
+   "tokens": 1,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "Cariathaim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cased",
+   "tokens": 1,
+   "firstRef": "Gen.22.22",
+   "surfaces": [
+    "Cased"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cedar",
+   "tokens": 1,
+   "firstRef": "Gen.25.13",
+   "surfaces": [
+    "Cedar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cedma",
+   "tokens": 1,
+   "firstRef": "Gen.25.15",
+   "surfaces": [
+    "Cedma"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cedmonaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.19",
+   "surfaces": [
+    "Cedmonæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cenezaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.19",
+   "surfaces": [
+    "Cenezæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cetthim",
+   "tokens": 1,
+   "firstRef": "Gen.10.4",
+   "surfaces": [
+    "Cetthim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ceturae",
+   "tokens": 1,
+   "firstRef": "Gen.25.4",
+   "surfaces": [
+    "Ceturæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ceturam",
+   "tokens": 1,
+   "firstRef": "Gen.25.1",
+   "surfaces": [
+    "Ceturam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chalanne",
+   "tokens": 1,
+   "firstRef": "Gen.10.10",
+   "surfaces": [
+    "Chalanne"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chanaanitidis",
+   "tokens": 1,
+   "firstRef": "Gen.46.10",
+   "surfaces": [
+    "Chanaanitidis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chananaei",
+   "tokens": 1,
+   "firstRef": "Gen.38.2",
+   "surfaces": [
+    "Chananæi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chananaeis",
+   "tokens": 1,
+   "firstRef": "Gen.34.30",
+   "surfaces": [
+    "Chananæis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chananaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.21",
+   "surfaces": [
+    "Chananæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "charan",
+   "tokens": 1,
+   "firstRef": "Gen.36.26",
+   "surfaces": [
+    "Charan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "charmi",
+   "tokens": 1,
+   "firstRef": "Gen.46.9",
+   "surfaces": [
+    "Charmi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chasluim",
+   "tokens": 1,
+   "firstRef": "Gen.10.14",
+   "surfaces": [
+    "Chasluim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "chorraeos",
+   "tokens": 1,
+   "firstRef": "Gen.14.6",
+   "surfaces": [
+    "Chorræos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "cinaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.19",
+   "surfaces": [
+    "Cinæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "coepitque",
+   "tokens": 1,
+   "firstRef": "Gen.9.20",
+   "surfaces": [
+    "Cœpitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "comparavit",
+   "tokens": 1,
+   "firstRef": "Gen.30.8",
+   "surfaces": [
+    "Comparavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "compulit",
+   "tokens": 1,
+   "firstRef": "Gen.19.3",
+   "surfaces": [
+    "Compulit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "conceperunt",
+   "tokens": 1,
+   "firstRef": "Gen.19.36",
+   "surfaces": [
+    "Conceperunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "confirmatusque",
+   "tokens": 1,
+   "firstRef": "Gen.23.17",
+   "surfaces": [
+    "Confirmatusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "confiteor",
+   "tokens": 1,
+   "firstRef": "Gen.41.9",
+   "surfaces": [
+    "Confiteor"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "constituitque",
+   "tokens": 1,
+   "firstRef": "Gen.48.20",
+   "surfaces": [
+    "Constituitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "consumptaque",
+   "tokens": 1,
+   "firstRef": "Gen.7.21",
+   "surfaces": [
+    "Consumptaque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "consumptisque",
+   "tokens": 1,
+   "firstRef": "Gen.43.2",
+   "surfaces": [
+    "Consumptisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "consumptusque",
+   "tokens": 1,
+   "firstRef": "Gen.35.29",
+   "surfaces": [
+    "Consumptusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "converteruntque",
+   "tokens": 1,
+   "firstRef": "Gen.18.22",
+   "surfaces": [
+    "Converteruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "credidit",
+   "tokens": 1,
+   "firstRef": "Gen.15.6",
+   "surfaces": [
+    "Credidit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "crescebat",
+   "tokens": 1,
+   "firstRef": "Gen.41.56",
+   "surfaces": [
+    "Crescebat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "debora",
+   "tokens": 1,
+   "firstRef": "Gen.35.8",
+   "surfaces": [
+    "Debora"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "denaba",
+   "tokens": 1,
+   "firstRef": "Gen.36.32",
+   "surfaces": [
+    "Denaba"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "deprecatusque",
+   "tokens": 1,
+   "firstRef": "Gen.25.21",
+   "surfaces": [
+    "Deprecatusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dilatet",
+   "tokens": 1,
+   "firstRef": "Gen.9.27",
+   "surfaces": [
+    "Dilatet"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dimiserunt",
+   "tokens": 1,
+   "firstRef": "Gen.24.59",
+   "surfaces": [
+    "Dimiserunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dissimulante",
+   "tokens": 1,
+   "firstRef": "Gen.19.16",
+   "surfaces": [
+    "Dissimulante"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ditatusque",
+   "tokens": 1,
+   "firstRef": "Gen.30.43",
+   "surfaces": [
+    "Ditatusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dixistique",
+   "tokens": 1,
+   "firstRef": "Gen.44.21",
+   "surfaces": [
+    "Dixistique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dodanim",
+   "tokens": 1,
+   "firstRef": "Gen.10.4",
+   "surfaces": [
+    "Dodanim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dormiat",
+   "tokens": 1,
+   "firstRef": "Gen.30.15",
+   "surfaces": [
+    "Dormiat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dotavit",
+   "tokens": 1,
+   "firstRef": "Gen.30.20",
+   "surfaces": [
+    "Dotavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "dumque",
+   "tokens": 1,
+   "firstRef": "Gen.24.45",
+   "surfaces": [
+    "Dumque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eamus",
+   "tokens": 1,
+   "firstRef": "Gen.37.17",
+   "surfaces": [
+    "Eamus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eden",
+   "tokens": 1,
+   "firstRef": "Gen.4.16",
+   "surfaces": [
+    "Eden"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eduxeruntque",
+   "tokens": 1,
+   "firstRef": "Gen.19.17",
+   "surfaces": [
+    "Eduxeruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "effundensque",
+   "tokens": 1,
+   "firstRef": "Gen.24.20",
+   "surfaces": [
+    "Effundensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "egrediamur",
+   "tokens": 1,
+   "firstRef": "Gen.4.8",
+   "surfaces": [
+    "Egrediamur"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "egrediente",
+   "tokens": 1,
+   "firstRef": "Gen.35.18",
+   "surfaces": [
+    "Egrediente"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "egressusque",
+   "tokens": 1,
+   "firstRef": "Gen.4.16",
+   "surfaces": [
+    "Egressusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ela",
+   "tokens": 1,
+   "firstRef": "Gen.36.41",
+   "surfaces": [
+    "Ela"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eldaa",
+   "tokens": 1,
+   "firstRef": "Gen.25.4",
+   "surfaces": [
+    "Eldaa"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "elegitque",
+   "tokens": 1,
+   "firstRef": "Gen.13.11",
+   "surfaces": [
+    "Elegitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "elevans",
+   "tokens": 1,
+   "firstRef": "Gen.33.1",
+   "surfaces": [
+    "Elevans"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "elevavitque",
+   "tokens": 1,
+   "firstRef": "Gen.45.2",
+   "surfaces": [
+    "Elevavitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eliezer",
+   "tokens": 1,
+   "firstRef": "Gen.15.2",
+   "surfaces": [
+    "Eliezer"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "elmodad",
+   "tokens": 1,
+   "firstRef": "Gen.10.26",
+   "surfaces": [
+    "Elmodad"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "emim",
+   "tokens": 1,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "Emim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "epha",
+   "tokens": 1,
+   "firstRef": "Gen.25.4",
+   "surfaces": [
+    "Epha"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ephratae",
+   "tokens": 1,
+   "firstRef": "Gen.48.7",
+   "surfaces": [
+    "Ephratæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ephronis",
+   "tokens": 1,
+   "firstRef": "Gen.23.17",
+   "surfaces": [
+    "Ephronis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "erexitque",
+   "tokens": 1,
+   "firstRef": "Gen.35.20",
+   "surfaces": [
+    "Erexitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "eseban",
+   "tokens": 1,
+   "firstRef": "Gen.36.26",
+   "surfaces": [
+    "Eseban"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "esebon",
+   "tokens": 1,
+   "firstRef": "Gen.46.16",
+   "surfaces": [
+    "Esebon"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "euphraten",
+   "tokens": 1,
+   "firstRef": "Gen.15.18",
+   "surfaces": [
+    "Euphraten"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "expavit",
+   "tokens": 1,
+   "firstRef": "Gen.27.33",
+   "surfaces": [
+    "Expavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "expectavitque",
+   "tokens": 1,
+   "firstRef": "Gen.8.12",
+   "surfaces": [
+    "Expectavitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "factaque",
+   "tokens": 1,
+   "firstRef": "Gen.30.42",
+   "surfaces": [
+    "Factaque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "feceruntque",
+   "tokens": 1,
+   "firstRef": "Gen.45.21",
+   "surfaces": [
+    "Feceruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "festinavitque",
+   "tokens": 1,
+   "firstRef": "Gen.43.30",
+   "surfaces": [
+    "Festinavitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "finitisque",
+   "tokens": 1,
+   "firstRef": "Gen.49.32",
+   "surfaces": [
+    "Finitisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "flagellavit",
+   "tokens": 1,
+   "firstRef": "Gen.12.17",
+   "surfaces": [
+    "Flagellavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "foderunt",
+   "tokens": 1,
+   "firstRef": "Gen.26.21",
+   "surfaces": [
+    "Foderunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "foderuntque",
+   "tokens": 1,
+   "firstRef": "Gen.26.19",
+   "surfaces": [
+    "Foderuntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "fuitque",
+   "tokens": 1,
+   "firstRef": "Gen.39.2",
+   "surfaces": [
+    "Fuitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gaham",
+   "tokens": 1,
+   "firstRef": "Gen.22.24",
+   "surfaces": [
+    "Gaham"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gatham",
+   "tokens": 1,
+   "firstRef": "Gen.36.11",
+   "surfaces": [
+    "Gatham"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gathan",
+   "tokens": 1,
+   "firstRef": "Gen.36.16",
+   "surfaces": [
+    "Gathan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gerara",
+   "tokens": 1,
+   "firstRef": "Gen.26.1",
+   "surfaces": [
+    "Gerara"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "geraram",
+   "tokens": 1,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "Geraram"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gergesaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.21",
+   "surfaces": [
+    "Gergesæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gergesaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.16",
+   "surfaces": [
+    "Gergesæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gerson",
+   "tokens": 1,
+   "firstRef": "Gen.46.11",
+   "surfaces": [
+    "Gerson"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gether",
+   "tokens": 1,
+   "firstRef": "Gen.10.23",
+   "surfaces": [
+    "Gether"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "gradiamur",
+   "tokens": 1,
+   "firstRef": "Gen.33.12",
+   "surfaces": [
+    "Gradiamur"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "guni",
+   "tokens": 1,
+   "firstRef": "Gen.46.24",
+   "surfaces": [
+    "Guni"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "habueruntque",
+   "tokens": 1,
+   "firstRef": "Gen.11.3",
+   "surfaces": [
+    "Habueruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hadar",
+   "tokens": 1,
+   "firstRef": "Gen.25.15",
+   "surfaces": [
+    "Hadar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "haggi",
+   "tokens": 1,
+   "firstRef": "Gen.46.16",
+   "surfaces": [
+    "Haggi"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hamdan",
+   "tokens": 1,
+   "firstRef": "Gen.36.26",
+   "surfaces": [
+    "Hamdan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "heman",
+   "tokens": 1,
+   "firstRef": "Gen.36.22",
+   "surfaces": [
+    "Heman"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hethaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.20",
+   "surfaces": [
+    "Hethæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hethaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.15",
+   "surfaces": [
+    "Hethæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hevaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.17",
+   "surfaces": [
+    "Hevæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hiras",
+   "tokens": 1,
+   "firstRef": "Gen.38.12",
+   "surfaces": [
+    "Hiras"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hoba",
+   "tokens": 1,
+   "firstRef": "Gen.14.15",
+   "surfaces": [
+    "Hoba"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "hul",
+   "tokens": 1,
+   "firstRef": "Gen.10.23",
+   "surfaces": [
+    "Hul"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "husam",
+   "tokens": 1,
+   "firstRef": "Gen.36.34",
+   "surfaces": [
+    "Husam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "husim",
+   "tokens": 1,
+   "firstRef": "Gen.46.23",
+   "surfaces": [
+    "Husim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "idumaeorum",
+   "tokens": 1,
+   "firstRef": "Gen.36.43",
+   "surfaces": [
+    "Idumæorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "iisdem",
+   "tokens": 1,
+   "firstRef": "Gen.32.19",
+   "surfaces": [
+    "Iisdem"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "inclinavit",
+   "tokens": 1,
+   "firstRef": "Gen.24.26",
+   "surfaces": [
+    "Inclinavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ingrediensque",
+   "tokens": 1,
+   "firstRef": "Gen.38.16",
+   "surfaces": [
+    "Ingrediensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ingressique",
+   "tokens": 1,
+   "firstRef": "Gen.34.20",
+   "surfaces": [
+    "Ingressique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "interrogasti",
+   "tokens": 1,
+   "firstRef": "Gen.44.19",
+   "surfaces": [
+    "Interrogasti"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "interrogavique",
+   "tokens": 1,
+   "firstRef": "Gen.24.47",
+   "surfaces": [
+    "Interrogavique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "intueatur",
+   "tokens": 1,
+   "firstRef": "Gen.31.49",
+   "surfaces": [
+    "Intueatur"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "invidebant",
+   "tokens": 1,
+   "firstRef": "Gen.37.11",
+   "surfaces": [
+    "Invidebant"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ismaelitarum",
+   "tokens": 1,
+   "firstRef": "Gen.39.1",
+   "surfaces": [
+    "Ismaëlitarum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ismaelitas",
+   "tokens": 1,
+   "firstRef": "Gen.37.25",
+   "surfaces": [
+    "Ismaëlitas"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jabel",
+   "tokens": 1,
+   "firstRef": "Gen.4.20",
+   "surfaces": [
+    "Jabel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jaboc",
+   "tokens": 1,
+   "firstRef": "Gen.32.22",
+   "surfaces": [
+    "Jaboc"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jachin",
+   "tokens": 1,
+   "firstRef": "Gen.46.10",
+   "surfaces": [
+    "Jachin"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jahelel",
+   "tokens": 1,
+   "firstRef": "Gen.46.14",
+   "surfaces": [
+    "Jahelel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jamin",
+   "tokens": 1,
+   "firstRef": "Gen.46.10",
+   "surfaces": [
+    "Jamin"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jamne",
+   "tokens": 1,
+   "firstRef": "Gen.46.17",
+   "surfaces": [
+    "Jamne"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jamuel",
+   "tokens": 1,
+   "firstRef": "Gen.46.10",
+   "surfaces": [
+    "Jamuel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jare",
+   "tokens": 1,
+   "firstRef": "Gen.10.26",
+   "surfaces": [
+    "Jare"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jasiel",
+   "tokens": 1,
+   "firstRef": "Gen.46.24",
+   "surfaces": [
+    "Jasiel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jebusaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.21",
+   "surfaces": [
+    "Jebusæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jebusaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.16",
+   "surfaces": [
+    "Jebusæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jedlaph",
+   "tokens": 1,
+   "firstRef": "Gen.22.22",
+   "surfaces": [
+    "Jedlaph"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jesboc",
+   "tokens": 1,
+   "firstRef": "Gen.25.2",
+   "surfaces": [
+    "Jesboc"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jeschae",
+   "tokens": 1,
+   "firstRef": "Gen.11.29",
+   "surfaces": [
+    "Jeschæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jeser",
+   "tokens": 1,
+   "firstRef": "Gen.46.24",
+   "surfaces": [
+    "Jeser"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jessui",
+   "tokens": 1,
+   "firstRef": "Gen.46.17",
+   "surfaces": [
+    "Jessui"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jesua",
+   "tokens": 1,
+   "firstRef": "Gen.46.17",
+   "surfaces": [
+    "Jesua"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jetheth",
+   "tokens": 1,
+   "firstRef": "Gen.36.40",
+   "surfaces": [
+    "Jetheth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jethram",
+   "tokens": 1,
+   "firstRef": "Gen.36.26",
+   "surfaces": [
+    "Jethram"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jethur",
+   "tokens": 1,
+   "firstRef": "Gen.25.15",
+   "surfaces": [
+    "Jethur"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "job",
+   "tokens": 1,
+   "firstRef": "Gen.46.13",
+   "surfaces": [
+    "Job"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jordanis",
+   "tokens": 1,
+   "firstRef": "Gen.13.10",
+   "surfaces": [
+    "Jordanis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "jubal",
+   "tokens": 1,
+   "firstRef": "Gen.4.21",
+   "surfaces": [
+    "Jubal"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "judicavit",
+   "tokens": 1,
+   "firstRef": "Gen.30.6",
+   "surfaces": [
+    "Judicavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "judith",
+   "tokens": 1,
+   "firstRef": "Gen.26.34",
+   "surfaces": [
+    "Judith"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "justior",
+   "tokens": 1,
+   "firstRef": "Gen.38.26",
+   "surfaces": [
+    "Justior"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "laabim",
+   "tokens": 1,
+   "firstRef": "Gen.10.13",
+   "surfaces": [
+    "Laabim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "latusim",
+   "tokens": 1,
+   "firstRef": "Gen.25.3",
+   "surfaces": [
+    "Latusim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "lesa",
+   "tokens": 1,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "Lesa"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "levatisque",
+   "tokens": 1,
+   "firstRef": "Gen.33.5",
+   "surfaces": [
+    "Levatisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "loomin",
+   "tokens": 1,
+   "firstRef": "Gen.25.3",
+   "surfaces": [
+    "Loomin"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "loquere",
+   "tokens": 1,
+   "firstRef": "Gen.24.33",
+   "surfaces": [
+    "Loquere"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ludim",
+   "tokens": 1,
+   "firstRef": "Gen.10.13",
+   "surfaces": [
+    "Ludim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "luzam",
+   "tokens": 1,
+   "firstRef": "Gen.35.6",
+   "surfaces": [
+    "Luzam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "maacha",
+   "tokens": 1,
+   "firstRef": "Gen.22.24",
+   "surfaces": [
+    "Maacha"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mabsam",
+   "tokens": 1,
+   "firstRef": "Gen.25.13",
+   "surfaces": [
+    "Mabsam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mabsar",
+   "tokens": 1,
+   "firstRef": "Gen.36.42",
+   "surfaces": [
+    "Mabsar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "machir",
+   "tokens": 1,
+   "firstRef": "Gen.50.22",
+   "surfaces": [
+    "Machir"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "madai",
+   "tokens": 1,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Madai"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "madan",
+   "tokens": 1,
+   "firstRef": "Gen.25.2",
+   "surfaces": [
+    "Madan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "magdiel",
+   "tokens": 1,
+   "firstRef": "Gen.36.43",
+   "surfaces": [
+    "Magdiel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "magog",
+   "tokens": 1,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Magog"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mahanaim",
+   "tokens": 1,
+   "firstRef": "Gen.32.2",
+   "surfaces": [
+    "Mahanaim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "manahat",
+   "tokens": 1,
+   "firstRef": "Gen.36.23",
+   "surfaces": [
+    "Manahat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "maneat",
+   "tokens": 1,
+   "firstRef": "Gen.24.55",
+   "surfaces": [
+    "Maneat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "manebo",
+   "tokens": 1,
+   "firstRef": "Gen.44.33",
+   "surfaces": [
+    "Manebo"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "masma",
+   "tokens": 1,
+   "firstRef": "Gen.25.14",
+   "surfaces": [
+    "Masma"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "masreca",
+   "tokens": 1,
+   "firstRef": "Gen.36.36",
+   "surfaces": [
+    "Masreca"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "matred",
+   "tokens": 1,
+   "firstRef": "Gen.36.39",
+   "surfaces": [
+    "Matred"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "meetabel",
+   "tokens": 1,
+   "firstRef": "Gen.36.39",
+   "surfaces": [
+    "Meetabel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "melchiel",
+   "tokens": 1,
+   "firstRef": "Gen.46.17",
+   "surfaces": [
+    "Melchiel"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "melchisedech",
+   "tokens": 1,
+   "firstRef": "Gen.14.18",
+   "surfaces": [
+    "Melchisedech"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "merari",
+   "tokens": 1,
+   "firstRef": "Gen.46.11",
+   "surfaces": [
+    "Merari"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mezaab",
+   "tokens": 1,
+   "firstRef": "Gen.36.39",
+   "surfaces": [
+    "Mezaab"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "misphat",
+   "tokens": 1,
+   "firstRef": "Gen.14.7",
+   "surfaces": [
+    "Misphat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mittite",
+   "tokens": 1,
+   "firstRef": "Gen.42.16",
+   "surfaces": [
+    "Mittite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mophim",
+   "tokens": 1,
+   "firstRef": "Gen.46.21",
+   "surfaces": [
+    "Mophim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "morisque",
+   "tokens": 1,
+   "firstRef": "Gen.29.3",
+   "surfaces": [
+    "Morisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mortuusque",
+   "tokens": 1,
+   "firstRef": "Gen.11.28",
+   "surfaces": [
+    "Mortuusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "mosoch",
+   "tokens": 1,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Mosoch"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "movens",
+   "tokens": 1,
+   "firstRef": "Gen.13.18",
+   "surfaces": [
+    "Movens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "multiplicans",
+   "tokens": 1,
+   "firstRef": "Gen.16.10",
+   "surfaces": [
+    "Multiplicans"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "naaman",
+   "tokens": 1,
+   "firstRef": "Gen.46.21",
+   "surfaces": [
+    "Naaman"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "naphis",
+   "tokens": 1,
+   "firstRef": "Gen.25.15",
+   "surfaces": [
+    "Naphis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "negavit",
+   "tokens": 1,
+   "firstRef": "Gen.18.15",
+   "surfaces": [
+    "Negavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "nephthuim",
+   "tokens": 1,
+   "firstRef": "Gen.10.13",
+   "surfaces": [
+    "Nephthuim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "nesciebant",
+   "tokens": 1,
+   "firstRef": "Gen.42.23",
+   "surfaces": [
+    "Nesciebant"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "noema",
+   "tokens": 1,
+   "firstRef": "Gen.4.22",
+   "surfaces": [
+    "Noëma"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "noluitque",
+   "tokens": 1,
+   "firstRef": "Gen.31.20",
+   "surfaces": [
+    "Noluitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "nuntiatumque",
+   "tokens": 1,
+   "firstRef": "Gen.38.13",
+   "surfaces": [
+    "Nuntiatumque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "obtinueruntque",
+   "tokens": 1,
+   "firstRef": "Gen.7.24",
+   "surfaces": [
+    "Obtinueruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "occurritque",
+   "tokens": 1,
+   "firstRef": "Gen.24.17",
+   "surfaces": [
+    "Occurritque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ochozath",
+   "tokens": 1,
+   "firstRef": "Gen.26.26",
+   "surfaces": [
+    "Ochozath"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "oderat",
+   "tokens": 1,
+   "firstRef": "Gen.27.41",
+   "surfaces": [
+    "Oderat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "odoratusque",
+   "tokens": 1,
+   "firstRef": "Gen.8.21",
+   "surfaces": [
+    "Odoratusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "omar",
+   "tokens": 1,
+   "firstRef": "Gen.36.11",
+   "surfaces": [
+    "Omar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "omra",
+   "tokens": 1,
+   "firstRef": "Gen.36.15",
+   "surfaces": [
+    "Omra"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "onam",
+   "tokens": 1,
+   "firstRef": "Gen.36.23",
+   "surfaces": [
+    "Onam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "onerantes",
+   "tokens": 1,
+   "firstRef": "Gen.45.17",
+   "surfaces": [
+    "Onerantes"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "opher",
+   "tokens": 1,
+   "firstRef": "Gen.25.4",
+   "surfaces": [
+    "Opher"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ophim",
+   "tokens": 1,
+   "firstRef": "Gen.46.21",
+   "surfaces": [
+    "Ophim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ophir",
+   "tokens": 1,
+   "firstRef": "Gen.10.29",
+   "surfaces": [
+    "Ophir"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "orante",
+   "tokens": 1,
+   "firstRef": "Gen.20.17",
+   "surfaces": [
+    "Orante"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ortusque",
+   "tokens": 1,
+   "firstRef": "Gen.32.31",
+   "surfaces": [
+    "Ortusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "osculatusque",
+   "tokens": 1,
+   "firstRef": "Gen.45.15",
+   "surfaces": [
+    "Osculatusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "palaestini",
+   "tokens": 1,
+   "firstRef": "Gen.26.14",
+   "surfaces": [
+    "Palæstini"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "paravit",
+   "tokens": 1,
+   "firstRef": "Gen.27.14",
+   "surfaces": [
+    "Paravit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "parumne",
+   "tokens": 1,
+   "firstRef": "Gen.30.15",
+   "surfaces": [
+    "Parumne"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "patiar",
+   "tokens": 1,
+   "firstRef": "Gen.38.17",
+   "surfaces": [
+    "Patiar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pavensque",
+   "tokens": 1,
+   "firstRef": "Gen.28.17",
+   "surfaces": [
+    "Pavensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phallu",
+   "tokens": 1,
+   "firstRef": "Gen.46.9",
+   "surfaces": [
+    "Phallu"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phau",
+   "tokens": 1,
+   "firstRef": "Gen.36.39",
+   "surfaces": [
+    "Phau"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pheldas",
+   "tokens": 1,
+   "firstRef": "Gen.22.22",
+   "surfaces": [
+    "Pheldas"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pherezaeis",
+   "tokens": 1,
+   "firstRef": "Gen.34.30",
+   "surfaces": [
+    "Pherezæis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pherezaeos",
+   "tokens": 1,
+   "firstRef": "Gen.15.20",
+   "surfaces": [
+    "Pherezæos"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pherezaeus",
+   "tokens": 1,
+   "firstRef": "Gen.13.7",
+   "surfaces": [
+    "Pherezæus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phetrusim",
+   "tokens": 1,
+   "firstRef": "Gen.10.14",
+   "surfaces": [
+    "Phetrusim"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phinon",
+   "tokens": 1,
+   "firstRef": "Gen.36.41",
+   "surfaces": [
+    "Phinon"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phua",
+   "tokens": 1,
+   "firstRef": "Gen.46.13",
+   "surfaces": [
+    "Phua"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "phuth",
+   "tokens": 1,
+   "firstRef": "Gen.10.6",
+   "surfaces": [
+    "Phuth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "placabo",
+   "tokens": 1,
+   "firstRef": "Gen.32.20",
+   "surfaces": [
+    "Placabo"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ponite",
+   "tokens": 1,
+   "firstRef": "Gen.43.31",
+   "surfaces": [
+    "Ponite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "praecedat",
+   "tokens": 1,
+   "firstRef": "Gen.33.14",
+   "surfaces": [
+    "Præcedat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "praecesserunt",
+   "tokens": 1,
+   "firstRef": "Gen.32.21",
+   "surfaces": [
+    "Præcesserunt"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "praemisitque",
+   "tokens": 1,
+   "firstRef": "Gen.45.7",
+   "surfaces": [
+    "Præmisitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "primusque",
+   "tokens": 1,
+   "firstRef": "Gen.44.14",
+   "surfaces": [
+    "Primusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "producite",
+   "tokens": 1,
+   "firstRef": "Gen.38.24",
+   "surfaces": [
+    "Producite"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "prolatisque",
+   "tokens": 1,
+   "firstRef": "Gen.24.53",
+   "surfaces": [
+    "Prolatisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pronusque",
+   "tokens": 1,
+   "firstRef": "Gen.24.48",
+   "surfaces": [
+    "Pronusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "pulchriores",
+   "tokens": 1,
+   "firstRef": "Gen.49.12",
+   "surfaces": [
+    "Pulchriores"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "putabat",
+   "tokens": 1,
+   "firstRef": "Gen.41.1",
+   "surfaces": [
+    "Putabat"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "putasne",
+   "tokens": 1,
+   "firstRef": "Gen.17.17",
+   "surfaces": [
+    "Putasne"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "putiphar",
+   "tokens": 1,
+   "firstRef": "Gen.39.1",
+   "surfaces": [
+    "Putiphar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "putiphari",
+   "tokens": 1,
+   "firstRef": "Gen.37.36",
+   "surfaces": [
+    "Putiphari"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "quaenam",
+   "tokens": 1,
+   "firstRef": "Gen.33.8",
+   "surfaces": [
+    "Quænam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "racheli",
+   "tokens": 1,
+   "firstRef": "Gen.46.25",
+   "surfaces": [
+    "Racheli"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "ramesses",
+   "tokens": 1,
+   "firstRef": "Gen.47.11",
+   "surfaces": [
+    "Ramesses"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "rebeccam",
+   "tokens": 1,
+   "firstRef": "Gen.25.20",
+   "surfaces": [
+    "Rebeccam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "recordatusque",
+   "tokens": 1,
+   "firstRef": "Gen.42.9",
+   "surfaces": [
+    "Recordatusque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "redeuntique",
+   "tokens": 1,
+   "firstRef": "Gen.30.16",
+   "surfaces": [
+    "Redeuntique"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "reduxitque",
+   "tokens": 1,
+   "firstRef": "Gen.14.16",
+   "surfaces": [
+    "Reduxitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "requievitque",
+   "tokens": 1,
+   "firstRef": "Gen.8.4",
+   "surfaces": [
+    "Requievitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "resen",
+   "tokens": 1,
+   "firstRef": "Gen.10.12",
+   "surfaces": [
+    "Resen"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "respiciensque",
+   "tokens": 1,
+   "firstRef": "Gen.19.26",
+   "surfaces": [
+    "Respiciensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "respondebitque",
+   "tokens": 1,
+   "firstRef": "Gen.30.33",
+   "surfaces": [
+    "Respondebitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "respondensque",
+   "tokens": 1,
+   "firstRef": "Gen.18.27",
+   "surfaces": [
+    "Respondensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "respondentibus",
+   "tokens": 1,
+   "firstRef": "Gen.38.21",
+   "surfaces": [
+    "Respondentibus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "restituitque",
+   "tokens": 1,
+   "firstRef": "Gen.40.21",
+   "surfaces": [
+    "Restituitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "reversaeque",
+   "tokens": 1,
+   "firstRef": "Gen.8.3",
+   "surfaces": [
+    "Reversæque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "riphath",
+   "tokens": 1,
+   "firstRef": "Gen.10.3",
+   "surfaces": [
+    "Riphath"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "rohoboth",
+   "tokens": 1,
+   "firstRef": "Gen.36.37",
+   "surfaces": [
+    "Rohoboth"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sabatacha",
+   "tokens": 1,
+   "firstRef": "Gen.10.7",
+   "surfaces": [
+    "Sabatacha"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "saleph",
+   "tokens": 1,
+   "firstRef": "Gen.10.26",
+   "surfaces": [
+    "Saleph"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "salvusne",
+   "tokens": 1,
+   "firstRef": "Gen.43.27",
+   "surfaces": [
+    "Salvusne"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "samaraeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.18",
+   "surfaces": [
+    "Samaræum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sanusne",
+   "tokens": 1,
+   "firstRef": "Gen.29.6",
+   "surfaces": [
+    "Sanusne"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sared",
+   "tokens": 1,
+   "firstRef": "Gen.46.14",
+   "surfaces": [
+    "Sared"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "scissisque",
+   "tokens": 1,
+   "firstRef": "Gen.37.34",
+   "surfaces": [
+    "Scissisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "semeber",
+   "tokens": 1,
+   "firstRef": "Gen.14.2",
+   "surfaces": [
+    "Semeber"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "semla",
+   "tokens": 1,
+   "firstRef": "Gen.36.36",
+   "surfaces": [
+    "Semla"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "semron",
+   "tokens": 1,
+   "firstRef": "Gen.46.13",
+   "surfaces": [
+    "Semron"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sennaab",
+   "tokens": 1,
+   "firstRef": "Gen.14.2",
+   "surfaces": [
+    "Sennaab"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sentiens",
+   "tokens": 1,
+   "firstRef": "Gen.30.9",
+   "surfaces": [
+    "Sentiens"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "senuit",
+   "tokens": 1,
+   "firstRef": "Gen.27.1",
+   "surfaces": [
+    "Senuit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sephar",
+   "tokens": 1,
+   "firstRef": "Gen.10.30",
+   "surfaces": [
+    "Sephar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sephion",
+   "tokens": 1,
+   "firstRef": "Gen.46.16",
+   "surfaces": [
+    "Sephion"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "servivit",
+   "tokens": 1,
+   "firstRef": "Gen.29.20",
+   "surfaces": [
+    "Servivit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sevit",
+   "tokens": 1,
+   "firstRef": "Gen.26.12",
+   "surfaces": [
+    "Sevit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sichimis",
+   "tokens": 1,
+   "firstRef": "Gen.37.13",
+   "surfaces": [
+    "Sichimis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sichimorum",
+   "tokens": 1,
+   "firstRef": "Gen.33.18",
+   "surfaces": [
+    "Sichimorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sicque",
+   "tokens": 1,
+   "firstRef": "Gen.31.41",
+   "surfaces": [
+    "Sicque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sidone",
+   "tokens": 1,
+   "firstRef": "Gen.10.19",
+   "surfaces": [
+    "Sidone"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sinaeum",
+   "tokens": 1,
+   "firstRef": "Gen.10.17",
+   "surfaces": [
+    "Sinæum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sodomitae",
+   "tokens": 1,
+   "firstRef": "Gen.13.13",
+   "surfaces": [
+    "Sodomitæ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "sohar",
+   "tokens": 1,
+   "firstRef": "Gen.46.10",
+   "surfaces": [
+    "Sohar"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "subjecitque",
+   "tokens": 1,
+   "firstRef": "Gen.47.20",
+   "surfaces": [
+    "Subjecitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "suggessimus",
+   "tokens": 1,
+   "firstRef": "Gen.44.22",
+   "surfaces": [
+    "Suggessimus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "suni",
+   "tokens": 1,
+   "firstRef": "Gen.46.16",
+   "surfaces": [
+    "Suni"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tabee",
+   "tokens": 1,
+   "firstRef": "Gen.22.24",
+   "surfaces": [
+    "Tabee"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "taedet",
+   "tokens": 1,
+   "firstRef": "Gen.27.46",
+   "surfaces": [
+    "Tædet"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tandemque",
+   "tokens": 1,
+   "firstRef": "Gen.29.30",
+   "surfaces": [
+    "Tandemque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tantaque",
+   "tokens": 1,
+   "firstRef": "Gen.41.49",
+   "surfaces": [
+    "Tantaque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thahas",
+   "tokens": 1,
+   "firstRef": "Gen.22.24",
+   "surfaces": [
+    "Thahas"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thamnam",
+   "tokens": 1,
+   "firstRef": "Gen.38.14",
+   "surfaces": [
+    "Thamnam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tharsis",
+   "tokens": 1,
+   "firstRef": "Gen.10.4",
+   "surfaces": [
+    "Tharsis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "themanorum",
+   "tokens": 1,
+   "firstRef": "Gen.36.34",
+   "surfaces": [
+    "Themanorum"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thiras",
+   "tokens": 1,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Thiras"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thogorma",
+   "tokens": 1,
+   "firstRef": "Gen.10.3",
+   "surfaces": [
+    "Thogorma"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "thubal",
+   "tokens": 1,
+   "firstRef": "Gen.10.2",
+   "surfaces": [
+    "Thubal"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "timuit",
+   "tokens": 1,
+   "firstRef": "Gen.32.7",
+   "surfaces": [
+    "Timuit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tollensque",
+   "tokens": 1,
+   "firstRef": "Gen.42.25",
+   "surfaces": [
+    "Tollensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "traductisque",
+   "tokens": 1,
+   "firstRef": "Gen.32.23",
+   "surfaces": [
+    "Traductisque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "transivitque",
+   "tokens": 1,
+   "firstRef": "Gen.33.18",
+   "surfaces": [
+    "Transivitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "tumensque",
+   "tokens": 1,
+   "firstRef": "Gen.31.36",
+   "surfaces": [
+    "Tumensque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "turbastis",
+   "tokens": 1,
+   "firstRef": "Gen.34.30",
+   "surfaces": [
+    "Turbastis"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "uzal",
+   "tokens": 1,
+   "firstRef": "Gen.10.27",
+   "surfaces": [
+    "Uzal"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "vertitque",
+   "tokens": 1,
+   "firstRef": "Gen.41.45",
+   "surfaces": [
+    "Vertitque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "videbam",
+   "tokens": 1,
+   "firstRef": "Gen.40.9",
+   "surfaces": [
+    "Videbam"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "video",
+   "tokens": 1,
+   "firstRef": "Gen.31.5",
+   "surfaces": [
+    "Video"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "videruntque",
+   "tokens": 1,
+   "firstRef": "Gen.40.5",
+   "surfaces": [
+    "Videruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "vimque",
+   "tokens": 1,
+   "firstRef": "Gen.19.9",
+   "surfaces": [
+    "Vimque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "visitavit",
+   "tokens": 1,
+   "firstRef": "Gen.21.1",
+   "surfaces": [
+    "Visitavit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "vocaveruntque",
+   "tokens": 1,
+   "firstRef": "Gen.19.5",
+   "surfaces": [
+    "Vocaveruntque"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "vocemus",
+   "tokens": 1,
+   "firstRef": "Gen.24.57",
+   "surfaces": [
+    "Vocemus"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "vovit",
+   "tokens": 1,
+   "firstRef": "Gen.28.20",
+   "surfaces": [
+    "Vovit"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zamran",
+   "tokens": 1,
+   "firstRef": "Gen.25.2",
+   "surfaces": [
+    "Zamran"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zarae",
+   "tokens": 1,
+   "firstRef": "Gen.36.33",
+   "surfaces": [
+    "Zaræ"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zavan",
+   "tokens": 1,
+   "firstRef": "Gen.36.27",
+   "surfaces": [
+    "Zavan"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zelpha",
+   "tokens": 1,
+   "firstRef": "Gen.30.12",
+   "surfaces": [
+    "Zelpha"
+   ],
+   "properNameLikely": true
+  },
+  {
+   "key": "zuzim",
+   "tokens": 1,
+   "firstRef": "Gen.14.5",
+   "surfaces": [
+    "Zuzim"
+   ],
+   "properNameLikely": true
+  }
+ ]
+}

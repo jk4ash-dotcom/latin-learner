@@ -20,6 +20,8 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
+import scriba_v0119
+
 ROOT = Path(__file__).resolve().parents[2]
 VENDOR = ROOT / "vendor"
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
@@ -29,7 +31,7 @@ VULGATE = VENDOR / "open-bibles" / "lat-clementine-genesis.usfx.xml"
 DOUAY = VENDOR / "open-bibles" / "eng-dra-genesis.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
-PACK_VERSION = "0.1.18-poc"
+PACK_VERSION = "0.1.20-poc"
 GENERATED_AT = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 # --- Ecclesiastical (Italianate) phonetics ---------------------------------
@@ -3306,20 +3308,39 @@ def ecclesiastical_phonetic(surface: str) -> tuple[str, bool]:
     if not letters:
         return ("", True)
 
-    # Diaeresis (Noë, Israël, Ismaël, …): skip ae/oe digraph merge via nxt_marked.
+    # Diaeresis (Noë, Israël, Ismaël, …): skip ae/oe digraph merge.
     # Wave 8: confirmed — emit split vowels; do NOT mark phoneticPending.
     _ = dia  # retained for clarity / future classical toggle
+
+    def is_digraph(j: int) -> bool:
+        return (
+            j + 1 < len(letters)
+            and letters[j][0] in ("a", "o")
+            and letters[j + 1][0] == "e"
+            and not letters[j][1]
+            and not letters[j + 1][1]
+        )
+
+    def front_at(j: int) -> bool:
+        return j < len(letters) and (letters[j][0] in FRONT or is_digraph(j))
 
     out: list[str] = []
     i = 0
     while i < len(letters):
         ch, marked = letters[i]
         nxt = letters[i + 1][0] if i + 1 < len(letters) else ""
-        nxt_marked = letters[i + 1][1] if i + 1 < len(letters) else False
 
         # ae/oe digraph → e UNLESS second vowel has diaeresis (Israël, Noë)
-        if ch in ("a", "o") and nxt == "e" and not nxt_marked and not marked:
+        if is_digraph(i):
             out.append("e")
+            i += 2
+            continue
+        if ch == "s" and nxt == "c" and front_at(i + 2):
+            out.append("sh")
+            i += 2
+            continue
+        if ch == "x" and nxt == "c" and front_at(i + 2):
+            out.append("ksh")
             i += 2
             continue
         if ch == "p" and nxt == "h":
@@ -3349,11 +3370,11 @@ def ecclesiastical_phonetic(surface: str) -> tuple[str, bool]:
             i += 2
             continue
         if ch == "c":
-            out.append("ch" if nxt in FRONT else "k")
+            out.append("ch" if front_at(i + 1) else "k")
             i += 1
             continue
         if ch == "g":
-            out.append("j" if nxt in FRONT else "g")
+            out.append("j" if front_at(i + 1) else "g")
             i += 1
             continue
         if ch == "x":
@@ -5912,8 +5933,12 @@ def build():
                     phonetic = "[pending Scriba]"
                     pending = True
             # Wave 7+: verse-context curated override (e.g. Gen.4.23 Adæ→Ada)
+            scriba = scriba_v0119.resolve(vid, key)
             vkey = VERSE_GLOSS_OVERRIDES.get((vid, key))
-            if vkey:
+            if scriba:
+                gid = scriba["id"]
+                gloss_ids.setdefault(gid, dict(scriba))
+            elif vkey:
                 gid = ensure_curated_gloss(vkey, gloss_ids)
             else:
                 gid = resolve_gloss(key, whitaker, gloss_ids)
@@ -5978,13 +6003,13 @@ def build():
             },
             "phonetics": {
                 "scheme": "ecclesiastical-italianate-v1",
-                "note": "Documented POC scheme; diaeresis (Noë/Israël/Ismaël) skips ae/oe merge (confirmed Wave 8; phoneticPending cleared). Classical toggle later. Scriba accuracy-gate required.",
+                "note": "Documented POC scheme; diaeresis (Noë/Israël/Ismaël) skips ae/oe merge (confirmed Wave 8; phoneticPending cleared). v0.1.20: æ/œ count as front vowels for c/g (cælum = chelum); sc/xc before a front vowel = sh/ksh. Classical toggle later. Scriba accuracy-gate required.",
             },
             "glosses": {
                 "source": "Whitaker WORDS DICTLINE.GEN + curated Biblical overrides",
                 "attribution": "William A. Whitaker (1936-2010); curated Genesis POC",
                 "license": "Permissive — see vendor/whitaker/LICENCE.txt",
-                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why. Wave12 Gen1–3 Scriba FULL residual: feminam→female≠thigh; caro→flesh≠dearly; costam/costis→rib(s)≠spice; Tigris→river≠tiger; vadit→goes/flows≠duel; auram→breeze≠gold; maledictus/a→cursed≠insult; os bone @Gen.2.23+29.14; spiraculum→breath; divisit→he divided; simile→like; optimum→best; agri→of the field; uni/una→one; aperti→opened; volatil*→birds; eo→from it/because; juxta→according to; quocumque→whichever; cumque→and when; omnia/omnis→all; cunct*→all; septimo→seventh; secundus/i→second; nostram→our; vestri→your; replete→fill; factum/a/us→was made/done≠happen; enim→for; carne→flesh; adjutor→helper; pulchrum→beautiful; generationes→generations/account; pro@2.21→in place of; dedi→I have given; nascitur→is produced/found; Formatis→having formed; lign*→tree(s); tunicas→garments; ne→lest/do not; soft inspiravit→breathed into; soft subjicite→subdue; mulier drop mistress; Virago Vulgate etym; Bela; venerit.",
+                "policy": "Possible sense(s); Gloss ≠ verse translation. Biblical N/V preference only for deus/dominus homographs; closed-class PREP/CONJ/PRON/ADV preferred otherwise; curated overrides beat Whitaker; meus-family never meiō/urinate; quis→who? not how?; illud/ille never illūdō/sexual; manus never maneō/sexual overnight; Adam never adamō/lust; Adæ/Adae never adar/plow; terra-family never terreō/frighten (earth/land only); Wave2 prefer-N: caeli never beer; dies never diesis; lucem light; aqua never fetch-water; tenebrae darkness not darken/teneō; faciem/facie/facies face (faciam stays make); anima soul not mind-only; imaginem image; species kind; stellas stars; Wave3 pronouns: tibi never flute/pipe; ei never Ah!/Woe!; eos never dawn; eis/ea/eas pronoun; suas never suadeō/urge; suum/eam/hoc/vobis pronoun; Wave4 sum leftovers: sit never allow/permit; erunt never pluck/dig; essem/esses/esset/essent never eat/make-real; sint never but if; sim/simus never flatnosed; sitis never thirst; ero never basket; eris never hedgehog; erit/erimus/eritis/fuerit/fuerint/fuisset esse futures/perfects; Wave5: Sara/Saram/Saræ/Sarai never hoe; Lot never wash; Edom never subdue; sex→six never sex; venit/Venite never go for sale; Adamam/Adamæ→Admah place never lust; Bala/Balam/Balæ never bleat; Her never stick/adhere; Sale/Salem never leap. Wave6 prefer-N: domus never subdue; locus never place-V; servus never serve-V; pactum never compose; peccatum sin N not V; vox never call; opus work not cover; genus never son-in-law; boves never bellow; ancilla maidservant not V; vestis garment not clothe; pars never forbear/bear; nomen/nomina name N not call-V; porta gate not carry; potum drink not be-able. Wave7 stubs: suus/tuus leftovers; quem/quid/haec/cui/nos/nobis/se/sibi/vos/his/eorum; dicens/respondit/tulit/appellavit/viventem/unus/duo + Gen1–3 verbs; Joseph/Abraham/Isaac/Esau/Noe + high-freq names; Gen.4.23 Adæ→Ada (Lamech wife) verse-context (Adam gen. elsewhere); Sella/Sellæ never chair. Wave8: phoneticPending cleared (Noë/Israël diaeresis confirmed); Gen1–3 stubs subjicite/dominamini/dii/requievit/sanctificavit/formavit/inspiravit/morieris/moriemini/decepit/conteret/relinquet/adhaerebit/induit/ejecitque/collocavit; Gen.6.14–16/18.29(+18.25/20.13/21.23/47.29) facies→faciō you will make verse-context (face N elsewhere); cheap high-freq names/verbs burn-down. Wave9 Gen1–3 ship-blocks: similis→like/similar ADJ never imitate; ornatus→adornment/array N never equip; qua/quae/quæ→which/that relative never where; quare/Quare→why. Wave12 Gen1–3 Scriba FULL residual: feminam→female≠thigh; caro→flesh≠dearly; costam/costis→rib(s)≠spice; Tigris→river≠tiger; vadit→goes/flows≠duel; auram→breeze≠gold; maledictus/a→cursed≠insult; os bone @Gen.2.23+29.14; spiraculum→breath; divisit→he divided; simile→like; optimum→best; agri→of the field; uni/una→one; aperti→opened; volatil*→birds; eo→from it/because; juxta→according to; quocumque→whichever; cumque→and when; omnia/omnis→all; cunct*→all; septimo→seventh; secundus/i→second; nostram→our; vestri→your; replete→fill; factum/a/us→was made/done≠happen; enim→for; carne→flesh; adjutor→helper; pulchrum→beautiful; generationes→generations/account; pro@2.21→in place of; dedi→I have given; nascitur→is produced/found; Formatis→having formed; lign*→tree(s); tunicas→garments; ne→lest/do not; soft inspiravit→breathed into; soft subjicite→subdue; mulier drop mistress; Virago Vulgate etym; Bela; venerit. v0.1.20 Scriba review v0.1.19: Wave A HIGH gloss fixes (section 1d) and the 89 Gen1–3 stubs (section 2), applied from tools/pipeline/scriba_v0119.py.",
             },
             "gaps": meta_gaps,
         },
@@ -6182,7 +6207,7 @@ def build():
         "metaGaps": len(meta_gaps),
         "mustListStillStub": must_still_stub,
     }
-    (ROOT / "reports" / "pack_genesis_0.1.18.json").write_text(
+    (ROOT / "reports" / "pack_genesis_0.1.20.json").write_text(
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
     # Keep legacy filename pointer updated
