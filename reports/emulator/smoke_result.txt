@@ -1,0 +1,12 @@
+PASS: kvm access
+PASS: emulator boot (35 sdk, 42s elapsed in script)
+PASS: apk install (versionName=0.1.20-poc)
+PASS: cold launch
+PASS: catalog loads, no error screen
+PASS: open Genesis 1:1
+PASS: phonetic renders (cælum shows chelum)
+PASS: gloss renders (cælum sheet shows heaven)
+crashes: app=0 all_processes=0; anrs: app=0 all_processes=0
+PASS: no FATAL EXCEPTION or ANR in logcat
+PASS: emulator shutdown
+failures: 0

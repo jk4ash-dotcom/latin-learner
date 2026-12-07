@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.latinpoc.learner/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.latinpoc.learner/.MainActivity
+TotalTime: 1882
+WaitTime: 1938
+Complete
