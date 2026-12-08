@@ -5934,13 +5934,32 @@ def token_phonetic(surface: str) -> tuple[str, bool]:
 EXODUS_STUB_NOTE = "Exodus form awaiting a reviewed gloss."
 
 
-def exodus_gloss_id(vid: str, key: str, whitaker: dict, genesis_glosses: dict[str, set[str]]) -> str:
-    """Reuse the gloss Genesis ships for this form only when Genesis has exactly that one sense."""
+def exodus_gloss(
+    vid: str, key: str, whitaker: dict, genesis_glosses: dict[str, set[str]],
+    wave1: dict[tuple[str, str], dict], wrong_in_genesis: frozenset[str], gloss_ids: dict,
+) -> tuple[str, str]:
+    """Return (glossId, how) with how in scriba, reused or stub.
+
+    A wave-1 row wins. A Scriba id that Genesis already ships with the same primary is shared; one that
+    Genesis ships with other text, or that corrects Genesis, gets an Exodus-only id so Genesis is untouched.
+    Otherwise a form reuses its Genesis gloss only when Genesis ships exactly that one sense and that
+    gloss is not known to be wrong; everything else is a stub.
+    """
+    row = wave1.get((key, vid.removeprefix("Exo.")))
+    if row:
+        suffix = row["glossKey"].split(":", 1)[1]
+        shared = row["glossKey"] if not row["glossKey"].startswith("stub:") else f"curated:{suffix}"
+        taken = gloss_ids.get(shared)
+        if row["section"] == "exo_w1_reuse_mismatch" or (taken and taken["primary"] != row["proposedPrimary"]):
+            shared = f"curated:exo_{suffix}"
+        if shared not in gloss_ids:
+            gloss_ids[shared] = scriba_v0119.exodus_row_gloss(row, shared)
+        return shared, "scriba"
     scriba = scriba_v0119.resolve(vid, key)
     candidate = scriba["id"] if scriba else resolve_gloss(key, whitaker, {})
-    if candidate and genesis_glosses.get(key) == {candidate}:
-        return candidate
-    return f"stub:{key}"
+    if candidate and key not in wrong_in_genesis and genesis_glosses.get(key) == {candidate}:
+        return candidate, "reused"
+    return f"stub:{key}", "stub"
 
 
 def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
@@ -5949,7 +5968,11 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     verses_out = []
     chapters_map: dict[int, list[str]] = defaultdict(list)
     gaps: list[dict] = []
-    tokens = stub_tokens = phonetic_pending = 0
+    wave1, wrong_in_genesis = scriba_v0119.exodus_wave1(lemma_key)
+    entries_before = len(gloss_ids)
+    how_tokens: dict[str, int] = defaultdict(int)
+    form_keys: dict[str, set[str]] = defaultdict(set)
+    tokens = phonetic_pending = 0
     for (c, v) in sorted(lat):
         eng_text, eng_source, gap_bits = resolve_english("Exo", c, v, eng, EXODUS_DOUAY_REMAP, {})
         gaps.extend(gap_bits)
@@ -5958,9 +5981,10 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
         for surface in tokenize_latin(lat[(c, v)]):
             key = lemma_key(surface)
             phonetic, pending = token_phonetic(surface)
-            gid = exodus_gloss_id(vid, key, whitaker, genesis_glosses)
-            if gid.startswith("stub:"):
-                stub_tokens += 1
+            gid, how = exodus_gloss(vid, key, whitaker, genesis_glosses, wave1, wrong_in_genesis, gloss_ids)
+            how_tokens[how] += 1
+            form_keys[how].add(key)
+            if how == "stub":
                 gloss_ids.setdefault(gid, {
                     "id": gid,
                     "primary": "[pending review]",
@@ -5989,7 +6013,8 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
             "words": words,
         })
         chapters_map[c].append(vid)
-    stub_forms = {w["glossId"] for verse in verses_out for w in verse["words"] if w["glossId"].startswith("stub:")}
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    stub_forms = {w["glossId"] for w in words_out if w["glossId"].startswith("stub:")}
     pack = {
         "meta": {
             **meta,
@@ -6010,11 +6035,14 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
         "chapters": len(chapters_map),
         "verses": len(verses_out),
         "tokens": tokens,
-        "glossStubTokens": stub_tokens,
+        "scribaTokens": how_tokens["scriba"],
+        "scribaForms": len(form_keys["scriba"]),
+        "glossStubTokens": how_tokens["stub"],
         "glossStubForms": len(stub_forms),
-        "reusedGenesisTokens": tokens - stub_tokens,
-        "reusedGenesisCuratedTokens": sum(w["glossId"].startswith("curated:") for verse in verses_out for w in verse["words"]),
-        "reusedGenesisForms": len({w["lemmaId"] for verse in verses_out for w in verse["words"]}) - len(stub_forms),
+        "reusedGenesisTokens": how_tokens["reused"],
+        "reusedGenesisForms": len(form_keys["reused"]),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
         "phoneticPending": phonetic_pending,
         "metaGaps": len(gaps),
     }
@@ -6183,8 +6211,8 @@ def build(out_root: Path = ROOT):
             "books": 2,
             "verses": len(verses_out) + exodus_stats["verses"],
             "glosses": len(gloss_ids),
-            "glossHits": gloss_hits + exodus_stats["reusedGenesisTokens"],
-            "glossCurated": gloss_curated + exodus_stats["reusedGenesisCuratedTokens"],
+            "glossHits": gloss_hits + exodus_stats["tokens"] - exodus_stats["glossStubTokens"],
+            "glossCurated": gloss_curated + exodus_stats["curatedTokens"],
             "glossStubs": gloss_stubs + exodus_stats["glossStubTokens"],
             "phoneticPending": phonetic_pending + exodus_stats["phoneticPending"],
             "englishGaps": len(meta_gaps) + exodus_stats["metaGaps"],
@@ -6342,7 +6370,7 @@ def build(out_root: Path = ROOT):
         "chapters": len(chapters),
         "verses": len(verses_out),
         "tokens": sum(len(v["words"]) for v in verses_out),
-        "glossEntries": len(gloss_ids) - exodus_stats["glossStubForms"],
+        "glossEntries": len(gloss_ids) - exodus_stats["newGlossEntries"],
         "glossHits": gloss_hits,
         "glossCurated": gloss_curated,
         "glossStubs": gloss_stubs,

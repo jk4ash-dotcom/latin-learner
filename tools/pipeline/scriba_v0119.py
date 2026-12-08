@@ -18,6 +18,9 @@ STUB_PROPOSALS = DATA / "scriba_gen1_3_stub_proposals_v0119.json"
 NEXT_BATCH = DATA / "scriba_round2_next_batch_v0119.json"
 WAVE_C = DATA / "scriba_round2_waveC_v0119.json"
 FINAL_STUBS = DATA / "scriba_round4_final_stubs_v0119.json"
+EXODUS_WAVE1 = DATA / "scriba_exodus_wave1_proposals.json"
+EXODUS_WAVE1_ROWS = 757
+EXODUS_FORM_FIX_MARK = "Genesis gloss also wrong"
 
 # (surface keys, primary). Surface keys are lemma_key() folds: lower-case, ae/oe expanded.
 WORDS: list[tuple[tuple[str, ...], str]] = [
@@ -334,6 +337,28 @@ def _row_gloss(key: str, row: dict) -> dict:
     detail = row["lemma"] + (f"; {row['parse']}" if row["parse"] else "")
     note = PROBABLE_NOTE if row["confidence"] == "probable" else NOTE
     return _gloss(f"curated:{key}", row["proposedPrimary"], detail, note)
+
+
+def exodus_wave1(form_key) -> tuple[dict[tuple[str, str], dict], frozenset[str]]:
+    """Wave-1 rows by (form, "chapter.verse"), plus the forms whose Genesis gloss is wrong."""
+    rows = _rows(EXODUS_WAVE1)
+    assert len(rows) == EXODUS_WAVE1_ROWS, len(rows)
+    by_ref: dict[tuple[str, str], dict] = {}
+    wrong: set[str] = set()
+    for row in rows:
+        key = form_key(row["surface"].split("|")[0])
+        for ref in row["allRefs"].split():
+            assert (key, ref) not in by_ref, (key, ref)
+            by_ref[(key, ref)] = row
+        if EXODUS_FORM_FIX_MARK in row["note"]:
+            wrong.add(key)
+    return by_ref, frozenset(wrong)
+
+
+def exodus_row_gloss(row: dict, gloss_id: str) -> dict:
+    gloss = _row_gloss(gloss_id.split(":", 1)[1], row)
+    gloss["id"] = gloss_id
+    return gloss
 
 
 def _build_table() -> tuple[dict[str, dict], dict[str, dict], dict[str, str]]:

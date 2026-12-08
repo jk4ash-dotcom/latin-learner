@@ -39,6 +39,10 @@ def leftovers(note: str) -> list[str]:
     return found
 
 
+def shipped_book(osis: str) -> dict:
+    return json.loads(gzip.decompress((ASSETS / "books" / f"{osis}.json.gz").read_bytes()))
+
+
 def shipped_glosses() -> dict:
     return json.loads(gzip.decompress((ASSETS / "glosses.json.gz").read_bytes()))
 
@@ -280,7 +284,9 @@ class ScribaRound5NoteTest(unittest.TestCase):
     def test_probable_entries_say_probable_sense(self):
         glosses = shipped_glosses()
         probable = [g for g in glosses.values() if g.get("note", "").startswith("Probable")]
-        self.assertEqual(6, len(probable))
+        genesis_ids = {w["glossId"] for v in shipped_book("Gen")["verses"] for w in v["words"]}
+        self.assertEqual(6, len([g for g in probable if g["id"] in genesis_ids]))
+        self.assertEqual(12, len(probable))
         self.assertEqual({"Probable sense."}, {g["note"] for g in probable})
 
 

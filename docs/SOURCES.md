@@ -81,7 +81,7 @@
 
 
 - Misses become `stub:*` glosses clearly labeled pending review.
-- **Exodus:** a form reuses its Genesis gloss only when Genesis ships exactly one gloss for that form and the pipeline picks that same gloss. Every other Exodus form ships as a `stub:*` gloss ("[pending review]") until reviewed rows land.
+- **Exodus:** a Scriba wave-1 row (`tools/pipeline/data/scriba_exodus_wave1_proposals.json`, 757 rows, 6 probable) wins at its own verse references in Exo 1–10, so no Exodus token in chapters 1–10 is a stub. Elsewhere a form reuses its Genesis gloss only when Genesis ships exactly one gloss for that form, the pipeline picks that same gloss, and the form is not one of the 61 whose Genesis gloss wave 1 found wrong. Every other form ships as a `stub:*` gloss ("[pending review]") until reviewed rows land. Wave-1 glosses that differ from the shipped Genesis gloss use Exodus-only ids `curated:exo_*`; Genesis glosses are untouched.
 
 ## Rebuild pack
 ```bash

@@ -27,22 +27,42 @@ class ExodusUiTest {
         compose.waitForIdle()
     }
 
+    private fun openExodusVerse(chapter: Int, verse: Int) {
+        compose.setContent { LatinNavGraph() }
+        compose.waitUntil(10_000) { compose.onAllNodesWithText("Exodus").fetchSemanticsNodes().isNotEmpty() }
+        tapWhenShown("Exodus")
+        compose.waitUntil(10_000) { compose.onAllNodesWithText("Exodus 1").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("Exodus $chapter"))
+        tapWhenShown("Exodus $chapter")
+        compose.waitUntil(10_000) { compose.onAllNodesWithText("$chapter:1").fetchSemanticsNodes().isNotEmpty() }
+        compose.onNode(hasScrollAction()).performScrollToNode(hasText("$chapter:$verse"))
+        tapWhenShown("$chapter:$verse")
+        compose.waitUntil(10_000) { compose.onAllNodesWithText("Exodus $chapter:$verse").fetchSemanticsNodes().isNotEmpty() }
+    }
+
     @Test
-    fun homeLetsTheReaderPickExodusAndItsUnreviewedFormsSayPendingReview() {
+    fun homeListsBothBooks() {
         compose.setContent { LatinNavGraph() }
 
         compose.waitUntil(10_000) { compose.onAllNodesWithText("Exodus").fetchSemanticsNodes().isNotEmpty() }
         compose.onNodeWithText("Genesis").assertExists()
         compose.onNodeWithText("40 chapters · 1211 verses").assertExists()
+    }
 
-        tapWhenShown("Exodus")
-        tapWhenShown("Exodus 1")
-        compose.waitUntil(10_000) { compose.onAllNodesWithText("1:1").fetchSemanticsNodes().isNotEmpty() }
-        compose.onNode(hasScrollAction()).performScrollToNode(hasText("1:7"))
-        tapWhenShown("1:7")
-        compose.waitUntil(10_000) { compose.onAllNodesWithText("Exodus 1:7").fetchSemanticsNodes().isNotEmpty() }
+    @Test
+    fun aReviewedWaveOneFormShowsItsGloss() {
+        openExodusVerse(1, 7)
 
         tapWhenShown("creverunt")
+        compose.onNodeWithText("increased / grew").assertExists()
+        compose.onNodeWithText("[pending review]").assertDoesNotExist()
+    }
+
+    @Test
+    fun anUnreviewedFormLaterInExodusSaysPendingReview() {
+        openExodusVerse(12, 24)
+
+        tapWhenShown("Custodi")
         compose.onNodeWithText("[pending review]").assertExists()
         compose.onNodeWithText("Stub — pending review.").assertExists()
     }
