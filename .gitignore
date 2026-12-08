@@ -21,3 +21,11 @@ reports/emulator/logcat.txt
 reports/emulator/emulator_stdout.log
 reports/emulator/smoke_result.failed.txt
 reports/emulator/*.new
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.password
+keystore.properties
+key.properties
+signing.properties

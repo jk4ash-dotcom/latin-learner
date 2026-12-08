@@ -37,7 +37,7 @@ python3 tools/pipeline/build_genesis_pack.py
 - `allowBackup=false`
 - Keep `androidx.emoji2` on classpath; `tools:node="remove"` **only** `EmojiCompatInitializer`
 - ProfileInstaller excluded
-- Release signing uses local debug keystore (POC sideload)
+- Release signing: set LATIN_KEYSTORE, LATIN_KEYSTORE_PASSWORD_FILE (optional LATIN_KEY_ALIAS, default latin-learner); keep them outside the repo. `tools/clean_release_build.sh COMMIT OUT_APK` builds from a fresh clone. Release builds fail without them.
 
 ## Disclaimer
 

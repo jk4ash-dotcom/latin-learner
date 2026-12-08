@@ -24,10 +24,26 @@ android {
         buildConfigField("String", "GIT_SHA", "\"$gitSha\"")
     }
 
+    val keystorePath = providers.environmentVariable("LATIN_KEYSTORE").orNull
+    val passwordFile = providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE").orNull
+    val aliasName = providers.environmentVariable("LATIN_KEY_ALIAS").orNull ?: "latin-learner"
+
+    signingConfigs {
+        if (keystorePath != null && passwordFile != null) {
+            create("release") {
+                val password = file(passwordFile).readText().trim()
+                storeFile = file(keystorePath)
+                storePassword = password
+                keyAlias = aliasName
+                keyPassword = password
+            }
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfigs.findByName("release")?.let { signingConfig = it }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -98,6 +114,25 @@ tasks.register<Exec>("pipelineTests") {
     workingDir = rootProject.projectDir
     commandLine("python3", "-m", "unittest", "discover", "-s", "tools/pipeline", "-p", "test_*.py")
 }
+
+val requireReleaseSigning by tasks.registering {
+    group = "verification"
+    description = "Fail packageRelease unless LATIN_KEYSTORE and LATIN_KEYSTORE_PASSWORD_FILE name readable files"
+    val keystore = providers.environmentVariable("LATIN_KEYSTORE")
+    val password = providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE")
+    doLast {
+        val missing = listOf("LATIN_KEYSTORE" to keystore, "LATIN_KEYSTORE_PASSWORD_FILE" to password)
+            .filter { (_, v) -> !v.isPresent || !file(v.get()).isFile }
+            .map { it.first }
+        require(missing.isEmpty()) {
+            "Release signing is not configured: ${missing.joinToString()} must name an existing file. " +
+                "Set LATIN_KEYSTORE and LATIN_KEYSTORE_PASSWORD_FILE (optional LATIN_KEY_ALIAS, default latin-learner). " +
+                "Release APKs are never signed with the debug key."
+        }
+    }
+}
+
+tasks.matching { it.name == "packageRelease" }.configureEach { dependsOn(requireReleaseSigning) }
 
 tasks.named("check") {
     dependsOn("verifyDebugApkAssets", "pipelineTests")
