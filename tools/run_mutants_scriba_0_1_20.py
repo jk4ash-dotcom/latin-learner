@@ -11,7 +11,7 @@ SCR = 'tools/pipeline/scriba_v0119.py'
 ABOUT_COPY = 'app/src/main/java/com/latinpoc/learner/ui/AboutCopy.kt'
 ABOUT_SCREEN = 'app/src/main/java/com/latinpoc/learner/ui/screens/AboutScreen.kt'
 GENERATED = ['app/src/main/assets/data', 'app/src/test/resources/data', 'reports/pack_genesis_0.1.0.json',
-             'reports/pack_genesis_0.1.20.json']
+             'reports/pack_genesis_0.1.20.json', 'reports/pack_exodus.json']
 
 MUTANTS = [
     ('Q01 ae/oe not a front vowel for c', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("ch" if nxt in FRONT else "k")'),

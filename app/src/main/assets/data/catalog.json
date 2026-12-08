@@ -2,8 +2,8 @@
   "name": "latin-learner",
   "version": "0.1.20-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis only (POC)",
-  "navOrder": "Catholic canon (Genesis)",
+  "scope": "Genesis and Exodus (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -15,18 +15,28 @@
       "verses": 1530,
       "asset": "data/books/Gen.json",
       "assetGz": "data/books/Gen.json.gz"
+    },
+    {
+      "osis": "Exo",
+      "title": "Exodus",
+      "division": "Pentateuch",
+      "order": 1,
+      "chapters": 40,
+      "verses": 1211,
+      "asset": "data/books/Exo.json",
+      "assetGz": "data/books/Exo.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 1,
-    "verses": 1530,
-    "glosses": 4791,
-    "glossHits": 25455,
-    "glossCurated": 16280,
-    "glossStubs": 0,
+    "books": 2,
+    "verses": 2741,
+    "glosses": 7699,
+    "glossHits": 40174,
+    "glossCurated": 25460,
+    "glossStubs": 5489,
     "phoneticPending": 0,
-    "englishGaps": 22
+    "englishGaps": 26
   }
 }

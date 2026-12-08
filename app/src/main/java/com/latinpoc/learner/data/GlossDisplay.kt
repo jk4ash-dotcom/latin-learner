@@ -34,7 +34,7 @@ object GlossDisplay {
             definition = gloss.definition,
             source = gloss.source,
             policyNote = when {
-                stub -> "Stub — pending review (Whitaker miss)."
+                stub -> "Stub — pending review."
                 token.phoneticPending -> "Phonetic marked pending for review."
                 else -> gloss.note
             }

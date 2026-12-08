@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Genesis offline pack for Latin Learner POC.
+"""Build the offline Genesis and Exodus packs for Latin Learner POC.
 
 Sources (see docs/SOURCES.md):
   - Clementine Vulgate USFX (seven1m/open-bibles)
@@ -36,6 +36,8 @@ DEFAULT_SOURCE_DATE_EPOCH = 1796644800
 
 VULGATE = VENDOR / "open-bibles" / "lat-clementine-genesis.usfx.xml"
 DOUAY = VENDOR / "open-bibles" / "eng-dra-genesis.zefania.xml"
+VULGATE_EXODUS = VENDOR / "open-bibles" / "lat-clementine-exodus.usfx.xml"
+DOUAY_EXODUS = VENDOR / "open-bibles" / "eng-dra-exodus.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
 PACK_VERSION = "0.1.20-poc"
@@ -57,6 +59,14 @@ DOUAY_REMAP: dict[tuple[int, int], tuple[int, int]] = {
     (40, 17): (40, 19),
     (41, 7): (41, 9),
     (49, 17): (49, 19),
+}
+
+# eng-dra Exodus has no text for Vulgate 9.21 (its 9.23 is a dummy) and numbers 28.43 as 28.44.
+EXODUS_DOUAY_REMAP: dict[tuple[int, int], tuple[int, int] | None] = {
+    (9, 21): None,
+    (9, 22): (9, 21),
+    (9, 23): (9, 22),
+    (28, 43): (28, 44),
 }
 
 # Clean Challoner (PD) for Vulgate ids where eng-dra is dummy/corrupt after remap.
@@ -3454,15 +3464,11 @@ def tokenize_latin(verse_text: str) -> list[str]:
 
 # --- Parse Vulgate USFX ------------------------------------------------------
 
-def parse_vulgate_genesis(path: Path) -> dict[tuple[int, int], str]:
+def parse_vulgate(path: Path, book_id: str) -> dict[tuple[int, int], str]:
     text = path.read_text(encoding="utf-8")
-    m = re.search(r'<book id="GEN">(.*?)</book>', text, re.S)
-    if not m:
-        m = re.search(r'(<c id="1"/>.*)', text, re.S)
-        assert m, "GEN not found"
-        body = m.group(1)
-    else:
-        body = m.group(1)
+    m = re.search(rf'<book id="{book_id}">(.*?)</book>', text, re.S)
+    assert m, f"{book_id} not found in {path}"
+    body = m.group(1)
 
     verses: dict[tuple[int, int], str] = {}
     cur_c = None
@@ -3499,7 +3505,7 @@ def parse_vulgate_genesis(path: Path) -> dict[tuple[int, int], str]:
     return verses
 
 
-def parse_douay_genesis(path: Path) -> dict[tuple[int, int], str]:
+def parse_douay(path: Path) -> dict[tuple[int, int], str]:
     text = path.read_text(encoding="utf-8")
     verses: dict[tuple[int, int], str] = {}
     for cm in re.finditer(
@@ -3517,42 +3523,41 @@ def parse_douay_genesis(path: Path) -> dict[tuple[int, int], str]:
 
 
 def resolve_english(
-    c: int, v: int, eng: dict[tuple[int, int], str]
+    book: str,
+    c: int,
+    v: int,
+    eng: dict[tuple[int, int], str],
+    remap: dict[tuple[int, int], tuple[int, int] | None],
+    curated: dict[tuple[int, int], str],
 ) -> tuple[str, str, list[dict]]:
     """Return (text, source_note, gap_meta_entries). Never show fake/dummy Challoner."""
     gaps: list[dict] = []
-    if (c, v) in CURATED_CHALLONER:
+    if (c, v) in curated:
         gaps.append(
             {
-                "vulgate": f"Gen.{c}.{v}",
+                "vulgate": f"{book}.{c}.{v}",
                 "reason": "eng-dra missing/dummy; curated Challoner PD",
                 "resolution": "curated_challoner",
             }
         )
-        return CURATED_CHALLONER[(c, v)], "Douay-Rheims Challoner (curated PD)", gaps
+        return curated[(c, v)], "Douay-Rheims Challoner (curated PD)", gaps
 
-    src_cv = DOUAY_REMAP.get((c, v), (c, v))
-    text = eng.get(src_cv, "")
-    if src_cv != (c, v):
+    src_cv = remap.get((c, v), (c, v))
+    text = eng.get(src_cv, "") if src_cv else ""
+    if src_cv and src_cv != (c, v):
         gaps.append(
             {
-                "vulgate": f"Gen.{c}.{v}",
-                "douay": f"Gen.{src_cv[0]}.{src_cv[1]}",
+                "vulgate": f"{book}.{c}.{v}",
+                "douay": f"{book}.{src_cv[0]}.{src_cv[1]}",
                 "reason": "versification remap (eng-dra drift)",
                 "resolution": "remap",
             }
         )
-        # Fix known eng-dra OCR slip for remapped 39.9→39.11 ("hot"→"not")
-        if (c, v) == (39, 9) and "which is hot in my power" in text:
-            text = text.replace("which is hot in my power", "which is not in my power")
-            # Prefer curated clean form if available
-            if (c, v) in CURATED_CHALLONER:
-                text = CURATED_CHALLONER[(c, v)]
 
     if not text or text.lower().startswith("dummy"):
         gaps.append(
             {
-                "vulgate": f"Gen.{c}.{v}",
+                "vulgate": f"{book}.{c}.{v}",
                 "reason": "English underlay missing or dummy — no fake Challoner shown",
                 "resolution": "missing",
             }
@@ -3563,7 +3568,7 @@ def resolve_english(
             gaps,
         )
     src = (
-        f"Douay-Rheims Challoner (eng-dra Gen.{src_cv[0]}.{src_cv[1]})"
+        f"Douay-Rheims Challoner (eng-dra {book}.{src_cv[0]}.{src_cv[1]})"
         if src_cv != (c, v)
         else "Douay-Rheims Challoner (eng-dra)"
     )
@@ -5916,6 +5921,106 @@ def resolve_gloss(key: str, whitaker: dict[str, list[dict]], gloss_ids: dict) ->
 
 # --- Build pack --------------------------------------------------------------
 
+def token_phonetic(surface: str) -> tuple[str, bool]:
+    phonetic, pending = ecclesiastical_phonetic(surface)
+    display_override = scriba_v0119.phonetic_override(surface)
+    if display_override:
+        phonetic, pending = display_override, False
+    if not phonetic:
+        return "[pending review]", True
+    return phonetic, pending
+
+
+EXODUS_STUB_NOTE = "Exodus form awaiting a reviewed gloss."
+
+
+def exodus_gloss_id(vid: str, key: str, whitaker: dict, genesis_glosses: dict[str, set[str]]) -> str:
+    """Reuse the gloss Genesis ships for this form only when Genesis has exactly that one sense."""
+    scriba = scriba_v0119.resolve(vid, key)
+    candidate = scriba["id"] if scriba else resolve_gloss(key, whitaker, {})
+    if candidate and genesis_glosses.get(key) == {candidate}:
+        return candidate
+    return f"stub:{key}"
+
+
+def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
+    lat = parse_vulgate(VULGATE_EXODUS, "EXO")
+    eng = parse_douay(DOUAY_EXODUS)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    tokens = stub_tokens = phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = resolve_english("Exo", c, v, eng, EXODUS_DOUAY_REMAP, {})
+        gaps.extend(gap_bits)
+        vid = f"Exo.{c}.{v}"
+        words = []
+        for surface in tokenize_latin(lat[(c, v)]):
+            key = lemma_key(surface)
+            phonetic, pending = token_phonetic(surface)
+            gid = exodus_gloss_id(vid, key, whitaker, genesis_glosses)
+            if gid.startswith("stub:"):
+                stub_tokens += 1
+                gloss_ids.setdefault(gid, {
+                    "id": gid,
+                    "primary": "[pending review]",
+                    "senses": [],
+                    "source": "stub",
+                    "definition": None,
+                    "note": EXODUS_STUB_NOTE,
+                })
+            tokens += 1
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": key or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Exo",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"},
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    stub_forms = {w["glossId"] for verse in verses_out for w in verse["words"] if w["glossId"].startswith("stub:")}
+    pack = {
+        "meta": {
+            **meta,
+            "scope": "Exodus (Clementine Vulgate)",
+            "book": "Exo",
+            "title": "Exodus",
+            "glosses": {
+                **meta["glosses"],
+                "policy": meta["glosses"]["policy"] + " Exodus forms without a reviewed gloss are marked pending review.",
+            },
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Exo", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": tokens,
+        "glossStubTokens": stub_tokens,
+        "glossStubForms": len(stub_forms),
+        "reusedGenesisTokens": tokens - stub_tokens,
+        "reusedGenesisCuratedTokens": sum(w["glossId"].startswith("curated:") for verse in verses_out for w in verse["words"]),
+        "reusedGenesisForms": len({w["lemmaId"] for verse in verses_out for w in verse["words"]}) - len(stub_forms),
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats
+
+
 def build(out_root: Path = ROOT):
     ASSETS = out_root / ASSETS_REL
     TEST_RES = out_root / TEST_RES_REL
@@ -5923,13 +6028,14 @@ def build(out_root: Path = ROOT):
     assert VULGATE.exists(), VULGATE
     assert DOUAY.exists(), DOUAY
 
-    lat = parse_vulgate_genesis(VULGATE)
-    eng = parse_douay_genesis(DOUAY)
+    lat = parse_vulgate(VULGATE, "GEN")
+    eng = parse_douay(DOUAY)
     print(f"Vulgate verses: {len(lat)}; Douay verses: {len(eng)}")
 
     whitaker = load_whitaker_index(DICTLINE)
 
     gloss_ids: dict[str, dict] = {}
+    genesis_glosses: dict[str, set[str]] = defaultdict(set)
     verses_out = []
     chapters_map: dict[int, list[str]] = defaultdict(list)
     phonetic_pending = 0
@@ -5941,7 +6047,7 @@ def build(out_root: Path = ROOT):
 
     for (c, v) in sorted(lat.keys()):
         latin_text = lat[(c, v)]
-        eng_text, eng_source, gap_bits = resolve_english(c, v, eng)
+        eng_text, eng_source, gap_bits = resolve_english("Gen", c, v, eng, DOUAY_REMAP, CURATED_CHALLONER)
         for g in gap_bits:
             gk = g.get("vulgate", "") + "|" + g.get("resolution", "")
             if gk not in seen_gap_keys:
@@ -5951,15 +6057,8 @@ def build(out_root: Path = ROOT):
         words = []
         for surface in tokenize_latin(latin_text):
             key = lemma_key(surface)
-            phonetic, pending = ecclesiastical_phonetic(surface)
-            display_override = scriba_v0119.phonetic_override(surface)
-            if display_override:
-                phonetic, pending = display_override, False
-            if pending or not phonetic:
-                phonetic_pending += 1
-                if not phonetic:
-                    phonetic = "[pending review]"
-                    pending = True
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
             # Wave 7+: verse-context curated override (e.g. Gen.4.23 Adæ→Ada)
             scriba = scriba_v0119.resolve(vid, key)
             vkey = VERSE_GLOSS_OVERRIDES.get((vid, key))
@@ -5977,13 +6076,14 @@ def build(out_root: Path = ROOT):
                 gloss_hits += 1
             else:
                 gloss_hits += 1
+            genesis_glosses[key].add(gid)
             words.append(
                 {
                     "la": surface,
                     "lemmaId": key or None,
                     "phonetic": phonetic,
                     "phoneticScheme": "ecclesiastical-italianate-v1",
-                    "phoneticPending": pending or phonetic == "[pending review]",
+                    "phoneticPending": pending,
                     "glossId": gid,
                 }
             )
@@ -6046,12 +6146,14 @@ def build(out_root: Path = ROOT):
         "glosses": {},
     }
 
+    exodus_pack, exodus_stats = build_exodus(whitaker, genesis_glosses, gloss_ids, pack["meta"])
+
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis only (POC)",
-        "navOrder": "Catholic canon (Genesis)",
+        "scope": "Genesis and Exodus (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -6063,19 +6165,29 @@ def build(out_root: Path = ROOT):
                 "verses": len(verses_out),
                 "asset": "data/books/Gen.json",
                 "assetGz": "data/books/Gen.json.gz",
-            }
+            },
+            {
+                "osis": "Exo",
+                "title": "Exodus",
+                "division": "Pentateuch",
+                "order": 1,
+                "chapters": exodus_stats["chapters"],
+                "verses": exodus_stats["verses"],
+                "asset": "data/books/Exo.json",
+                "assetGz": "data/books/Exo.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
         "totals": {
-            "books": 1,
-            "verses": len(verses_out),
+            "books": 2,
+            "verses": len(verses_out) + exodus_stats["verses"],
             "glosses": len(gloss_ids),
-            "glossHits": gloss_hits,
-            "glossCurated": gloss_curated,
-            "glossStubs": gloss_stubs,
-            "phoneticPending": phonetic_pending,
-            "englishGaps": len(meta_gaps),
+            "glossHits": gloss_hits + exodus_stats["reusedGenesisTokens"],
+            "glossCurated": gloss_curated + exodus_stats["reusedGenesisCuratedTokens"],
+            "glossStubs": gloss_stubs + exodus_stats["glossStubTokens"],
+            "phoneticPending": phonetic_pending + exodus_stats["phoneticPending"],
+            "englishGaps": len(meta_gaps) + exodus_stats["metaGaps"],
         },
     }
 
@@ -6094,6 +6206,7 @@ def build(out_root: Path = ROOT):
             gz.write(raw)
 
     write_json_gz(ASSETS / "books" / "Gen.json", pack)
+    write_json_gz(ASSETS / "books" / "Exo.json", exodus_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -6229,7 +6342,7 @@ def build(out_root: Path = ROOT):
         "chapters": len(chapters),
         "verses": len(verses_out),
         "tokens": sum(len(v["words"]) for v in verses_out),
-        "glossEntries": len(gloss_ids),
+        "glossEntries": len(gloss_ids) - exodus_stats["glossStubForms"],
         "glossHits": gloss_hits,
         "glossCurated": gloss_curated,
         "glossStubs": gloss_stubs,
@@ -6249,7 +6362,9 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_genesis_0.1.0.json").write_text(
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
+    (REPORTS / "pack_exodus.json").write_text(json.dumps(exodus_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
+    print(json.dumps(exodus_stats, indent=2))
     print("Assets written under", ASSETS)
 
 

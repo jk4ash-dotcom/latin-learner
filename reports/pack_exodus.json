@@ -1,0 +1,12 @@
+{
+  "chapters": 40,
+  "verses": 1211,
+  "tokens": 20208,
+  "glossStubTokens": 5489,
+  "glossStubForms": 2908,
+  "reusedGenesisTokens": 14719,
+  "reusedGenesisCuratedTokens": 9180,
+  "reusedGenesisForms": 1765,
+  "phoneticPending": 0,
+  "metaGaps": 4
+}

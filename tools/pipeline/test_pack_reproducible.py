@@ -14,6 +14,8 @@ GENERATED = [
     "app/src/test/resources/data/pack_genesis_samples.json",
     "reports/pack_genesis_0.1.20.json",
     "reports/pack_genesis_0.1.0.json",
+    "app/src/main/assets/data/books/Exo.json.gz",
+    "reports/pack_exodus.json",
 ]
 
 
@@ -49,7 +51,7 @@ class PackReproducibleTest(unittest.TestCase):
             self.assertIn('"generatedAt": "1970-01-02T00:00:00Z"', (Path(tmp) / GENERATED[2]).read_text())
 
     def test_gzip_header_carries_no_timestamp_or_name(self):
-        for rel in GENERATED[:2]:
+        for rel in [rel for rel in GENERATED if rel.endswith(".gz")]:
             head = (ROOT / rel).read_bytes()[:10]
             self.assertEqual(b"\x1f\x8b", head[:2], rel)
             self.assertEqual(0, head[3], f"{rel}: FNAME/FEXTRA flags set")

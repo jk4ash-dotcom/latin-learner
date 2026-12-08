@@ -11,7 +11,7 @@ class GlossDisplayCopyTest {
 
     private val token = Token(la = "terra", phonetic = "terra", glossId = "w:terra")
     private val curated = Gloss(id = "curated:terra", primary = "earth", note = "ok")
-    private val stub = Gloss(id = "stub:xyz", primary = "[pending review — Whitaker miss]")
+    private val stub = Gloss(id = "stub:xyz", primary = "[pending review]", source = "stub")
 
     @Test
     fun missingGloss_saysPendingReview() {
@@ -20,7 +20,7 @@ class GlossDisplayCopyTest {
 
     @Test
     fun stubGloss_saysPendingReview() {
-        assertEquals("Stub — pending review (Whitaker miss).", GlossDisplay.forToken(token, stub).policyNote)
+        assertEquals("Stub — pending review.", GlossDisplay.forToken(token, stub).policyNote)
     }
 
     @Test

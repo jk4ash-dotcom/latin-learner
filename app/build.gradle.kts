@@ -82,8 +82,9 @@ fun verifyApkAssets(taskName: String, apkRel: String, assembleTask: String) {
             require(has("assets/data/catalog.json")) { "APK missing assets/data/catalog.json" }
             val glossOk = has("assets/data/glosses.json.gz") || has("assets/data/glosses.json")
             require(glossOk) { "APK missing glosses" }
-            val genOk = has("assets/data/books/Gen.json.gz") || has("assets/data/books/Gen.json")
-            require(genOk) { "APK missing Genesis pack" }
+            for (book in listOf("Gen", "Exo")) {
+                require(has("assets/data/books/$book.json.gz") || has("assets/data/books/$book.json")) { "APK missing $book pack" }
+            }
             logger.lifecycle("$taskName OK")
         }
     }

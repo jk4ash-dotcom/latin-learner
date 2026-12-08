@@ -25,6 +25,7 @@ class ShippedCatalogPinTest {
                     file.inputStream()
                 }.also {
                     it.ensureBook("Gen")
+                    it.ensureBook("Exo")
                     it.ensureGlosses()
                 }
             }
@@ -32,7 +33,7 @@ class ShippedCatalogPinTest {
     }
 
     private val tokens
-        get() = repo.chaptersFor("Gen").flatMap { it.verseIds }.flatMap { repo.verse(it)!!.words }
+        get() = repo.bookSummaries.flatMap { repo.chaptersFor(it.osis) }.flatMap { it.verseIds }.flatMap { repo.verse(it)!!.words }
 
     @Test
     fun catalogVersionIsPinnedAndMatchesTheApp() {
@@ -44,12 +45,11 @@ class ShippedCatalogPinTest {
     @Test
     fun catalogTotalsMatchTheShippedData() {
         val totals = repo.catalog.totals
-        assertEquals(1, totals.books)
+        assertEquals(listOf("Gen" to 50, "Exo" to 40), repo.bookSummaries.map { it.osis to it.chapters })
         assertEquals(repo.bookSummaries.size, totals.books)
-        assertEquals(1530, totals.verses)
+        assertEquals(1530 + 1211, totals.verses)
         assertEquals(totals.verses, repo.bookSummaries.sumOf { it.verses })
-        assertEquals(totals.verses, repo.chaptersFor("Gen").sumOf { it.verseIds.size })
-        assertEquals(50, repo.bookSummaries.single().chapters)
+        assertEquals(totals.verses, repo.bookSummaries.sumOf { b -> repo.chaptersFor(b.osis).sumOf { it.verseIds.size } })
 
         val glossIdsUsed = tokens.mapNotNull { it.glossId }.toSet()
         val glossEntries = runBlocking { repo.ensureGlosses() }
@@ -59,6 +59,7 @@ class ShippedCatalogPinTest {
         val stubs = tokens.count { it.glossId!!.startsWith("stub:") }
         val curated = tokens.count { it.glossId!!.startsWith("curated:") }
         assertEquals(totals.glossStubs, stubs)
+        assertEquals(5489, stubs)
         assertEquals(totals.glossCurated, curated)
         assertEquals(tokens.size, totals.glossHits + totals.glossStubs)
         assertEquals(totals.phoneticPending, tokens.count { it.phoneticPending })
@@ -67,6 +68,6 @@ class ShippedCatalogPinTest {
     @Test
     fun aboutLineShowsTheShippedTotals() {
         val totals = repo.catalog.totals
-        assertEquals("1 book · 1530 verses · ${totals.glosses} gloss entries", AboutCopy.totalsLine(totals))
+        assertEquals("2 books · 2741 verses · ${totals.glosses} gloss entries", AboutCopy.totalsLine(totals))
     }
 }

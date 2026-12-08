@@ -2,6 +2,8 @@
 
 | Artifact | URL / path | Notes |
 |----------|------------|-------|
-| Vulgate USFX | https://raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml | Genesis extract committed; refetch full USFX from pin URL if needed |
-| Douay eng-dra | https://raw.githubusercontent.com/seven1m/open-bibles/master/eng-dra.zefania.xml | Genesis extract committed |
+| Vulgate USFX | https://raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml | sha256 5da5f3c07fa6896d4a2b45f5f309c3ece43e554fd059b31b8ae3688bbd182baf. Genesis and Exodus extracts committed |
+| Douay eng-dra | https://raw.githubusercontent.com/seven1m/open-bibles/579eaba256c674beb652991bd04ad941af829532/eng-dra.zefania.xml | sha256 01f54dbf2e626071324df220320cc19339a249fc7edd11b1567971ca90553e43. Upstream deleted this file on 2026-11-04 (commit 2a528f83); the pin is the commit before. Genesis and Exodus extracts committed |
 | Whitaker DICTLINE | https://raw.githubusercontent.com/mk270/whitakers-words/master/DICTLINE.GEN | Committed under `vendor/whitaker/` |
+
+`tools/pipeline/extract_book_sources.py LATIN DOUAY BOOK_ID BNUMBER NAME` checks both full files against these sha256 values and writes the extracts. It reproduces the Genesis extracts byte for byte (`GEN 1 Genesis`); the Exodus extracts come from `EXO 2 Exodus`.

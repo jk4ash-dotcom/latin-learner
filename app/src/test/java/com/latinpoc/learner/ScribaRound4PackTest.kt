@@ -47,12 +47,10 @@ class ScribaRound4PackTest {
         get() = repo.chaptersFor("Gen").flatMap { it.verseIds }.flatMap { id -> repo.verse(id)!!.words.map { id to it } }
 
     @Test
-    fun noStubIsLeftAnywhereInTheBook() {
+    fun noStubIsLeftAnywhereInGenesis() {
         assertEquals(0, tokens.count { (_, t) -> t.glossId?.startsWith("stub:") != false })
-        assertEquals(0, repo.catalog.totals.glossStubs)
-        val entries = runBlocking { repo.ensureGlosses() }
-        assertTrue(entries.keys.none { it.startsWith("stub:") })
-        assertEquals(0, entries.values.count { it.source == "stub" || it.primary.startsWith("[pending") })
+        val used = tokens.map { (_, t) -> repo.gloss(t.glossId)!! }
+        assertEquals(0, used.count { it.source == "stub" || it.primary.startsWith("[pending") })
     }
 
     @Test

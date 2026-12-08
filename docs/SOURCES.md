@@ -3,19 +3,19 @@
 ## Latin text
 - **Edition:** Clementine Vulgate
 - **Pin:** `https://raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml`
-- **Local extract:** `vendor/open-bibles/lat-clementine-genesis.usfx.xml`
+- **Local extracts:** `vendor/open-bibles/lat-clementine-genesis.usfx.xml`, `vendor/open-bibles/lat-clementine-exodus.usfx.xml` (sha256 of the full file in `vendor/SOURCE_PINS.md`)
 - **Attribution (About copy):** Latin text: Clementine Vulgate (PD; Clementine Vulgate Project / Michael Tweedale).
 - **License:** Public Domain
 
 ## English underlay
 - **Edition:** Douay–Rheims Challoner (eng-dra / DOUR) — **not KJV**
-- **Pin:** `https://raw.githubusercontent.com/seven1m/open-bibles/master/eng-dra.zefania.xml`
-- **Local extract:** `vendor/open-bibles/eng-dra-genesis.zefania.xml`
+- **Pin:** `https://raw.githubusercontent.com/seven1m/open-bibles/579eaba256c674beb652991bd04ad941af829532/eng-dra.zefania.xml` (deleted upstream on master on 2026-11-04)
+- **Local extracts:** `vendor/open-bibles/eng-dra-genesis.zefania.xml`, `vendor/open-bibles/eng-dra-exodus.zefania.xml`
 - **License:** Public Domain
 - **Alignment:** verse-level by `(chapter, verse)` against Vulgate USFX ids.
 - **Versification:** known eng-dra drifts are remapped in-pack (`meta.gaps`, resolution `remap`). Where eng-dra is dummy/corrupt (e.g. Gen.39.19, Gen.49.29), curated Challoner PD is used — **never** show “dummy verses” as Challoner. Remaining true misses stay flagged missing.
 
-### Remap table (Vulgate → eng-dra)
+### Remap table, Genesis (Vulgate → eng-dra)
 | Vulgate | eng-dra |
 |---------|---------|
 | 18.2 | 18.3 |
@@ -28,6 +28,14 @@
 | 41.7 | 41.9 |
 | 49.17 | 49.19 |
 | 49.29 | curated Challoner |
+
+### Remap table, Exodus (Vulgate → eng-dra)
+| Vulgate | eng-dra |
+|---------|---------|
+| 9.21 | missing (eng-dra has no text for it; its 9.23 is a dummy) |
+| 9.22 | 9.21 |
+| 9.23 | 9.22 |
+| 28.43 | 28.44 |
 
 ## Phonetics
 - **Scheme id:** `ecclesiastical-italianate-v1`
@@ -72,7 +80,8 @@
 
 
 
-- Misses become `stub:*` glosses clearly labeled for **Scriba**.
+- Misses become `stub:*` glosses clearly labeled pending review.
+- **Exodus:** a form reuses its Genesis gloss only when Genesis ships exactly one gloss for that form and the pipeline picks that same gloss. Every other Exodus form ships as a `stub:*` gloss ("[pending review]") until reviewed rows land.
 
 ## Rebuild pack
 ```bash
