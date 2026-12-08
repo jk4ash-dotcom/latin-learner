@@ -22929,10 +22929,10 @@
       "senses": [
         "hid",
         "has hidden",
-        "concealed (V)"
+        "concealed"
       ],
       "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "hid; has hidden; concealed (V)",
+      "definition": "hid; has hidden; concealed",
       "note": "abscondit — perfect of abscondō hid (verb)."
     },
     "curated:acceperant": {
@@ -23020,7 +23020,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Adam; Adam (first man); proper name",
-      "note": "All Genesis Adam — proper name Adam."
+      "note": "Adam — proper name."
     },
     "curated:adamae": {
       "id": "curated:adamae",
@@ -23286,7 +23286,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "soul; living being; life; breath",
-      "note": "Noun anima. living soul."
+      "note": "Noun anima — living soul."
     },
     "curated:animae": {
       "id": "curated:animae",
@@ -24170,10 +24170,10 @@
       "senses": [
         "conception",
         "conceptions",
-        "pregnancy (N)"
+        "pregnancy"
       ],
       "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "conception; conceptions; pregnancy (N)",
+      "definition": "conception; conceptions; pregnancy",
       "note": "conceptus — noun conception(s) (conceptus tuos)."
     },
     "curated:concidit": {
@@ -24366,7 +24366,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to whom; for whom; to which; whom (dat.)",
-      "note": "Relative/interrogative quī dat. — Cui."
+      "note": "Relative/interrogative quī, dat. sg."
     },
     "curated:cumque": {
       "id": "curated:cumque",
@@ -26193,7 +26193,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "kind; race; species; stock; offspring",
-      "note": "Noun genus — kind/race/stock. each after its kind."
+      "note": "Noun genus — kind/race/stock (juxta genus suum: after its kind)."
     },
     "curated:geraram": {
       "id": "curated:geraram",
@@ -27587,7 +27587,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "my; mine; with/from/to my (dat./abl. pl.)",
-      "note": "ossibus meis + all Genesis meis — meus-family dat./abl. pl."
+      "note": "meus-family, dat./abl. pl. (ossibus meis)."
     },
     "curated:melchisedech": {
       "id": "curated:melchisedech",
@@ -27884,7 +27884,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "lest; do not; that not",
-      "note": "ne — lest / do."
+      "note": "ne — lest / do not (ne comedas)."
     },
     "curated:nobis": {
       "id": "curated:nobis",
@@ -27943,7 +27943,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "name; title; reputation",
-      "note": "Noun nomen — name (noun)."
+      "note": "Noun nomen — name."
     },
     "curated:nomina": {
       "id": "curated:nomina",
@@ -28228,10 +28228,10 @@
         "adornment",
         "array",
         "ornament",
-        "host (N)"
+        "host"
       ],
       "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "adornment; array; ornament; host (N)",
+      "definition": "adornment; array; ornament; host",
       "note": "ornatus — noun adornment/array (omnis ornatus eorum)."
     },
     "curated:os_bone": {
@@ -28418,7 +28418,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "sin; offense; transgression; fault",
-      "note": "Noun peccatum — sin (noun)."
+      "note": "Noun peccatum — sin."
     },
     "curated:peperit": {
       "id": "curated:peperit",
@@ -28684,7 +28684,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "in place of; instead of; for (in exchange)",
-      "note": "in place of."
+      "note": "pro (+ abl.) — in place of (pro ea)."
     },
     "curated:producant": {
       "id": "curated:producant",
@@ -28839,7 +28839,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "why; wherefore; for what reason",
-      "note": "Quare/quare — why."
+      "note": "quare — why."
     },
     "curated:quartus": {
       "id": "curated:quartus",
@@ -30044,7 +30044,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "his own; her own; its own; their own; own (dat./abl.)",
-      "note": "Possessive suus — suo. pronoun/adj."
+      "note": "Possessive suus, m./n. dat./abl."
     },
     "curated:suorum": {
       "id": "curated:suorum",
@@ -30619,7 +30619,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "one; to/for one; a single",
-      "note": "uni — ūnus dat./… one."
+      "note": "ūnus, dat. sg.: one."
     },
     "curated:unius": {
       "id": "curated:unius",

@@ -26,8 +26,7 @@ MUTANTS = [
     ('G03 probable not marked', SCR, 'PROBABLE_NOTE if row["confidence"] == "probable" else NOTE', 'NOTE'),
     ('G04 proper names not applied', SCR, 'for keys, primary in NAMES:', 'for keys, primary in []:'),
     ('G05 Gen.4.13 major gets the elder gloss', SCR, '("Gen.4.13", "major"): "major_greater",', '("Gen.4.13", "major"): "major_greater_elder",'),
-    ('G06 generum override leaks to 30.36', SCR, '("Gen.19.12", "generum"): "generum_son_in_law",',
-     '("Gen.19.12", "generum"): "generum_son_in_law", ("Gen.30.36", "generum"): "generum_son_in_law",'),
+    ('G06 generum 30.36 override dropped', SCR, '    ("Gen.30.36", "generum"): "generum_son_in_law",\n', ''),
     ('G07 Wave A words not applied', SCR, 'for keys, primary in WORDS:', 'for keys, primary in []:'),
     ('G08 hic senses swapped', SCR, '"hic_this": "this (one)",', '"hic_this": "here",'),
     ('G09 scriba lookup not used by build', PIPE, 'scriba = scriba_v0119.resolve(vid, key)', 'scriba = None'),
@@ -55,7 +54,6 @@ MUTANTS = [
     ('J03 phonetic-pending copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '" · pending review"', '" · pending Scriba"'),
     ('J04 stub copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '"Stub — pending review (Whitaker miss)."', '"Stub — pending Scriba (Whitaker miss)."'),
     ('J05 About phonetics copy names the reviewer', ABOUT_SCREEN, 'Pronunciations are reviewed for accuracy.', 'Scriba accuracy-gates vocalizations.'),
-    ('J06 stub primary names the reviewer', PIPE, '"primary": "[pending review — Whitaker miss]",', '"primary": "[pending Scriba — Whitaker miss]",'),
     ('K01 final stubs not applied', SCR, 'for key, row in round4_final_stubs().items():', 'for key, row in {}.items():', 'jvm'),
     ('K02 duxit 26:34 loses its own gloss', SCR, '    ("Gen.26.34", "duxit"): "duxit_took_wives",\n', '', 'jvm'),
     ('K03 gloss notes not sanitized', PIPE, 'user_notes.sanitize(gloss_ids)\n    gloss_ids = dict(sorted', 'gloss_ids = dict(sorted', 'jvm'),
@@ -69,6 +67,15 @@ MUTANTS = [
     ('N07 notes never sanitized', 'tools/pipeline/user_notes.py', 'if gloss.get("note"):', 'if False:', 'jvm'),
     ('N08 verse-context clause kept', 'tools/pipeline/user_notes.py', 'verse-context|stays?|', 'stays?|', 'jvm'),
     ('N09 parenthesised disclaimers kept', 'tools/pipeline/user_notes.py', 'text = _drop_dev_parens(text)', 'text = text', 'jvm'),
+    ('W01 keep etym marker dropped', 'tools/pipeline/user_notes.py', '|keep etym|', '|'),
+    ('W02 default surface marker dropped', 'tools/pipeline/user_notes.py', 'default surface"', '"'),
+    ('W03 pos-preferred marker dropped', 'tools/pipeline/user_notes.py', 'dictline|pos-preferred|', 'dictline|'),
+    ('W04 whitaker marker dropped', 'tools/pipeline/user_notes.py', '|whitaker|', '|'),
+    ('W05 sole primary marker dropped', 'tools/pipeline/user_notes.py', '|sole primary|', '|'),
+    ('W06 unless surface marker dropped', 'tools/pipeline/user_notes.py', 'over bare|unless surface|etym', 'over bare|etym'),
+    ('A01 ne loses its not', 'tools/pipeline/user_notes.py', '    "curated:ne": "ne — lest / do not (ne comedas).",\n', '', 'jvm'),
+    ('A02 pro_inplace head lost', 'tools/pipeline/user_notes.py', '    "curated:pro_inplace": "pro (+ abl.) — in place of (pro ea).",\n', '', 'jvm'),
+    ('A03 POS tag back in a definition', PIPE, '["hid", "has hidden", "concealed"]', '["hid", "has hidden", "concealed (V)"]', 'jvm'),
     ('H01 Adae back to genitive', PIPE, '"primary": "to/for Adam (dat.)",', '"primary": "Adam (gen.)",', 'jvm'),
     ('H02 Esau Ada override dropped', PIPE, '    ("Gen.36.16", "ada"): "ada_esau",\n', '', 'jvm'),
     ('H03 Ada (Lamech) definition names Esau', PIPE, '"definition": "Ada (Adah), wife of Lamech",', '"definition": "Ada (Adah), wife of Esau",', 'jvm'),
@@ -171,18 +178,20 @@ def run_mutants(only, bk):
 if __name__ == '__main__':
     signal.signal(signal.SIGTERM, terminate)
     RUN_TMP = tempfile.mkdtemp(prefix='scriba_mut_tmp_')
-    bk = backup()
+    bk = None
     try:
+        bk = backup()
         run_mutants(sys.argv[1:], bk)
         restore(bk)
     except BaseException:
-        try:
-            restore(bk)
-        except BaseException:
-            print(f'restore failed; the backup is kept at {bk}', file=sys.stderr, flush=True)
-            shutil.rmtree(RUN_TMP, ignore_errors=True)
-            raise
-        shutil.rmtree(bk, ignore_errors=True)
+        if bk is not None:
+            try:
+                restore(bk)
+            except BaseException:
+                print(f'restore failed; the backup is kept at {bk}', file=sys.stderr, flush=True)
+                shutil.rmtree(RUN_TMP, ignore_errors=True)
+                raise
+            shutil.rmtree(bk, ignore_errors=True)
         shutil.rmtree(RUN_TMP, ignore_errors=True)
         raise
     shutil.rmtree(bk, ignore_errors=True)

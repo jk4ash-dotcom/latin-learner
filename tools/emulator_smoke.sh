@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # Emulator smoke test for the release APK. Hardware acceleration only; never falls back to software emulation.
 # Usage: tools/emulator_smoke.sh [APK]   (env: ANDROID_HOME, ANDROID_AVD_HOME, AVD_NAME, EMU_PORT)
-# Uses EMU_PORT if set, otherwise the first free even port from 5580, and refuses if that port or serial is already in use. Only the emulator this run started is killed. Committed evidence is replaced only when a run finishes its checks.
+# Uses EMU_PORT if set, otherwise the first free even port from 5580, and refuses if that port or serial is already in use. Only the emulator this run started is killed. Committed evidence is replaced only by a run whose checks all pass.
+# Env: SMOKE_OUT overrides the evidence directory (default reports/emulator).
 set -uo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 APK="${1:-$ROOT/app/build/outputs/apk/release/app-release.apk}"
-OUT="$ROOT/reports/emulator"
+OUT="${SMOKE_OUT:-$ROOT/reports/emulator}"
 export ANDROID_HOME="${ANDROID_HOME:-/workspace/android-sdk}"
 export ANDROID_AVD_HOME="${ANDROID_AVD_HOME:-/workspace/android-avd}"
 AVD_NAME="${AVD_NAME:-latin_smoke}"
@@ -21,7 +22,9 @@ RESULT="$WORK/smoke_result.txt"
 : > "$RESULT"
 FAILS=0
 EMU_PID=""
+OWNED=""
 COMPLETED=""
+PORT_LOCK="${TMPDIR:-/tmp}/emulator_smoke_ports.lock"
 
 port_free() {
     python3 - "$1" <<'PY'
@@ -60,7 +63,10 @@ adbd() { timeout 120 "$ADB" -s "$SERIAL" "$@"; }
 publish_evidence() {
     local f
     for f in "${EVIDENCE[@]}"; do
-        [ -f "$WORK/$f" ] && cp "$WORK/$f" "${OUT:?}/$f.new" && mv "${OUT:?}/$f.new" "${OUT:?}/$f"
+        [ -f "$WORK/$f" ] || return 1
+    done
+    for f in "${EVIDENCE[@]}"; do
+        cp "$WORK/$f" "${OUT:?}/$f.new" && mv "${OUT:?}/$f.new" "${OUT:?}/$f"
     done
 }
 
@@ -80,7 +86,7 @@ finish() {
 shutdown_emulator() {
     [ -n "$EMU_PID" ] || return 0
     kill -0 "$EMU_PID" 2>/dev/null || { EMU_PID=""; return 0; }
-    adbd emu kill >/dev/null 2>&1 || true
+    [ -n "$OWNED" ] && adbd emu kill >/dev/null 2>&1
     for _ in $(seq 1 30); do
         kill -0 "$EMU_PID" 2>/dev/null || break
         sleep 1
@@ -88,6 +94,7 @@ shutdown_emulator() {
     kill -0 "$EMU_PID" 2>/dev/null && kill "$EMU_PID" 2>/dev/null
     wait "$EMU_PID" 2>/dev/null
     EMU_PID=""
+    OWNED=""
 }
 trap finish EXIT
 trap "exit 143" TERM
@@ -100,7 +107,7 @@ fi
 record PASS "kvm access"
 
 [ -f "$APK" ] || { record FAIL "apk present" "$APK"; exit 2; }
-record PASS "apk identity" "sha256 $(sha256sum "$APK" | cut -c1-16), git $(git -C "$ROOT" rev-parse --short HEAD 2>/dev/null || echo unknown)"
+record PASS "apk identity" "sha256 $(sha256sum "$APK" | cut -c1-16), git $(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
 
 ui_dump() {
     local f="$WORK/.ui.xml"
@@ -145,6 +152,11 @@ tap_text() {
 text_present() { ui_dump && ui_find "$1" "${2:-exact}" >/dev/null; }
 
 "$ADB" start-server >/dev/null 2>&1
+exec 9>"$PORT_LOCK"
+if ! flock -w 120 9; then
+    record FAIL "port lock" "another smoke run held $PORT_LOCK for 120s"
+    exit 2
+fi
 if ! PORT="$(pick_port)"; then
     record FAIL "free emulator port" "${EMU_PORT:+emulator-$EMU_PORT is busy or already listed by adb; }refusing to touch a foreign emulator"
     exit 2
@@ -153,8 +165,14 @@ SERIAL="emulator-$PORT"
 record PASS "free emulator port" "$SERIAL"
 
 "$ANDROID_HOME/emulator/emulator" -avd "$AVD_NAME" -port "$PORT" -read-only -no-window -no-audio -no-snapshot -no-boot-anim \
-    -accel on -gpu swiftshader_indirect -no-metrics >"$WORK/emulator_stdout.log" 2>&1 &
+    -accel on -gpu swiftshader_indirect -no-metrics >"$WORK/emulator_stdout.log" 2>&1 9>&- &
 EMU_PID=$!
+for _ in $(seq 1 60); do
+    kill -0 "$EMU_PID" 2>/dev/null || break
+    port_free "$PORT" || break
+    sleep 1
+done
+flock -u 9
 
 end=$((SECONDS + BOOT_TIMEOUT))
 booted=""
@@ -164,7 +182,18 @@ while [ $SECONDS -lt $end ]; do
     sleep 3
 done
 if [ -z "$booted" ]; then
-    record FAIL "emulator boot" "no sys.boot_completed within ${BOOT_TIMEOUT}s; see reports/emulator/emulator_stdout.log"
+    if kill -0 "$EMU_PID" 2>/dev/null; then
+        record FAIL "emulator boot" "no sys.boot_completed within ${BOOT_TIMEOUT}s; see reports/emulator/emulator_stdout.log"
+    else
+        record FAIL "emulator boot" "emulator exited before boot; see reports/emulator/emulator_stdout.log"
+    fi
+    exit 1
+fi
+if kill -0 "$EMU_PID" 2>/dev/null && [ "$(adbd emu avd name 2>/dev/null | head -1 | tr -d '\r')" = "$AVD_NAME" ]; then
+    OWNED=1
+    record PASS "emulator ownership" "$SERIAL runs $AVD_NAME from pid $EMU_PID"
+else
+    record FAIL "emulator ownership" "$SERIAL does not answer as $AVD_NAME from our process"
     exit 1
 fi
 record PASS "emulator boot" "$(adbd shell getprop ro.build.version.sdk | tr -d '\r') sdk, $((SECONDS))s elapsed in script"
@@ -225,8 +254,8 @@ else
     record FAIL "phonetic renders" "chelum not on screen"
 fi
 
-if tap_text "cælum" && wait_for_text "Possible sense(s)" exact 20 && text_present "heaven" substring && ! text_present "[no gloss]" substring; then
-    record PASS "gloss renders" "cælum sheet shows heaven"
+if tap_text "cælum" && wait_for_text "Possible sense(s)" exact 20 && text_present "heaven / sky" exact && ! text_present "[no gloss]" substring; then
+    record PASS "gloss renders" "cælum sheet shows heaven / sky"
 else
     record FAIL "gloss renders" "gloss sheet for cælum missing or showed [no gloss]"
 fi
@@ -255,5 +284,5 @@ fi
 rm -f "${WORK:?}/.ui.xml"
 
 echo "failures: $FAILS" | tee -a "$RESULT"
-COMPLETED=1
+[ "$FAILS" -eq 0 ] && COMPLETED=1
 [ "$FAILS" -eq 0 ]

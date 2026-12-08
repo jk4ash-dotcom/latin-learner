@@ -47,6 +47,7 @@ class ScribaRound5NotesTest {
             Regex("""\.\."""),
             Regex("""\s[,;]"""),
             Regex("""\b(?:N|V|ADJ)\b"""),
+            Regex("""(?<!out )\b(?:do|to|of)\.$"""),
         )
 
         fun leftovers(note: String): List<String> =
@@ -74,7 +75,7 @@ class ScribaRound5NotesTest {
             "Relative quae/quæ ().", "Admah (, 40.7)", "terra gen./dat./nom.pl. (incl.", "Covers nomenque.", "High-freq deditque",
             "Elsewhere Adæ/Adae → Adam (gen.) curated:adae.", "Ada (Gen.4.23)", "Perfect pl..", "name N.", "best ADJ.", "hid (V).",
             "x w:adam", "Wave 7", "v0.1.11", "Pending Scriba", "Probable (reviewer confidence: probable)", "Mirror Ada pattern",
-            "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
+            "ne — lest / do.", "ūnus dat. to.", "kind of.", "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
         )
         for (note in bad) assertTrue(note, leftovers(note).isNotEmpty())
         val good = listOf(
@@ -129,9 +130,45 @@ class ScribaRound5NotesTest {
         val expected = mapOf(
             "tibi" to "Dative of tu.", "ero" to "esse 1sg future.", "mecum" to "mēcum = cum + mē.", "vobiscum" to "vōbīscum = cum + vōbīs.",
             "balam" to "Acc. of Bala/Bilhah.", "sarae" to "Gen./dat. of Sara (Saræ).", "dixerunt" to "Perfect pl. of dīcō.",
-            "terrae" to "terra gen./dat./nom.pl. (incl. terræ).", "nomen" to "Noun nomen — name (noun).",
+            "terrae" to "terra gen./dat./nom.pl. (incl. terræ).", "nomen" to "Noun nomen — name.",
         )
         for ((key, note) in expected) assertEquals(key, note, gloss(key).note)
+    }
+
+    @Test
+    fun theNeNoteKeepsItsNot() {
+        assertEquals("ne — lest / do not (ne comedas).", gloss("ne").note)
+        assertTrue(gloss("ne").note!!.contains("do not"))
+    }
+
+    @Test
+    fun noNoteEndsOnADanglingFunctionWord() {
+        val dangling = Regex("""(?<!out )\b(?:do|to|of)\.$""")
+        val offenders = runBlocking { repo.ensureGlosses() }.values.filter { g -> g.note?.let { dangling.containsMatchIn(it) } == true }
+        assertTrue(offenders.take(5).joinToString { "${it.id}: ${it.note}" }, offenders.isEmpty())
+    }
+
+    @Test
+    fun roundSixNotesUseScribasText() {
+        val expected = mapOf(
+            "meis" to "meus-family, dat./abl. pl. (ossibus meis).", "adam" to "Adam — proper name.",
+            "anima" to "Noun anima — living soul.", "genus" to "Noun genus — kind/race/stock (juxta genus suum: after its kind).",
+            "suo" to "Possessive suus, m./n. dat./abl.", "uni" to "ūnus, dat. sg.: one.",
+            "pro_inplace" to "pro (+ abl.) — in place of (pro ea).", "cui" to "Relative/interrogative quī, dat. sg.",
+            "nomen" to "Noun nomen — name.", "peccatum" to "Noun peccatum — sin.", "quare" to "quare — why.",
+        )
+        for ((key, note) in expected) assertEquals(key, note, gloss(key).note)
+    }
+
+    @Test
+    fun noGlossTextCarriesAPartOfSpeechTag() {
+        val tag = Regex("""\((?:V|N|ADJ)\)""")
+        for (g in runBlocking { repo.ensureGlosses() }.values) {
+            for (text in listOf(g.primary, g.definition.orEmpty()) + g.senses) assertFalse("${g.id}: $text", tag.containsMatchIn(text))
+        }
+        assertEquals("hid; has hidden; concealed", gloss("abscondit").definition)
+        assertEquals("conception; conceptions; pregnancy", gloss("conceptus").definition)
+        assertEquals("adornment; array; ornament; host", gloss("ornatus").definition)
     }
 
     @Test

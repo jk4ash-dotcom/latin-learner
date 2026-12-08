@@ -27,6 +27,7 @@ LEFTOVER_SHAPES = (
     re.compile(r"\.\."),
     re.compile(r"\s[,;]"),
     re.compile(r"\b(?:N|V|ADJ)\b"),
+    re.compile(r"(?<!out )\b(?:do|to|of)\.$"),
 )
 
 
@@ -91,6 +92,20 @@ class UserNotesTest(unittest.TestCase):
         self.assertEqual("optimum — best (adjective).", self.note("optimum — best ADJ. NEVER well ADV."))
         self.assertEqual("abscondit — perfect of abscondō hid (verb).", self.note("abscondit — perfect of abscondō hid (V). NEVER hidden-adj."))
 
+    def test_each_marker_word_is_enough_on_its_own(self):
+        head = "dicit — dīcō perfect"
+        for marker in ("Keep etym sense", "Default surface x", "POS-preferred (V) first", "Whitaker miss", "sole primary here", "unless surface Dan"):
+            with self.subTest(marker=marker):
+                self.assertEqual(f"{head}.", self.note(f"{head} — {marker}."))
+        for marker in ("Keep etym sense", "Default surface x"):
+            with self.subTest(marker=marker, joined=True):
+                self.assertEqual(f"{head}.", self.note(f"{head} {marker}."))
+
+    def test_a_real_not_survives_in_the_ne_note(self):
+        note = user_notes.user_note("curated:ne", "Gen.2.17+ ne — lest / do not (ne comedas).")
+        self.assertIn("do not", note)
+        self.assertEqual("ne — lest / do not (ne comedas).", note)
+
     def test_notes_with_nothing_left_fall_back(self):
         self.assertEqual(user_notes.CURATED_NOTE, self.note("NEVER x. Unshippable if x."))
         self.assertEqual(user_notes.GENERIC_NOTE, self.note("NEVER x.", "w:amo"))
@@ -121,6 +136,18 @@ class UserNotesTest(unittest.TestCase):
             "curated:da": "dō, 2 sg. imperative.",
             "curated:virago": "Vulgate wordplay: virago from vir (de viro sumpta est).",
             "curated:his": "hic, dat./abl. pl. (not English 'his').",
+            "curated:ne": "ne — lest / do not (ne comedas).",
+            "curated:meis": "meus-family, dat./abl. pl. (ossibus meis).",
+            "curated:adam": "Adam — proper name.",
+            "curated:anima": "Noun anima — living soul.",
+            "curated:genus": "Noun genus — kind/race/stock (juxta genus suum: after its kind).",
+            "curated:suo": "Possessive suus, m./n. dat./abl.",
+            "curated:uni": "ūnus, dat. sg.: one.",
+            "curated:pro_inplace": "pro (+ abl.) — in place of (pro ea).",
+            "curated:cui": "Relative/interrogative quī, dat. sg.",
+            "curated:nomen": "Noun nomen — name.",
+            "curated:peccatum": "Noun peccatum — sin.",
+            "curated:quare": "quare — why.",
         }
         glosses = shipped_glosses()
         for gid, text in expected.items():
@@ -135,7 +162,7 @@ class LeftoverGuardTest(unittest.TestCase):
         "Relative quae/quæ ().", "Admah (, 40.7)", "terra gen./dat./nom.pl. (incl.", "Covers nomenque.", "High-freq deditque",
         "Elsewhere Adæ/Adae → Adam (gen.) curated:adae.", "Ada (Gen.4.23)", "Perfect pl..", "name N.", "best ADJ.", "hid (V).",
         "x w:adam", "Wave 7", "v0.1.11", "Corrected per review v0.1.19", "Pending Scriba", "Probable (reviewer confidence: probable)",
-        "Mirror Ada pattern", "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
+        "Mirror Ada pattern", "ne — lest / do.", "ūnus dat. to.", "kind of.", "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
     )
     GOOD = (
         "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
@@ -167,6 +194,27 @@ class LeftoverGuardTest(unittest.TestCase):
             raw = path.read_bytes()
             text = gzip.decompress(raw) if path.suffix == ".gz" else raw
             self.assertNotIn(b"Scriba", text, str(path))
+
+
+class ScribaRound6NoteTest(unittest.TestCase):
+    def test_no_shipped_note_ends_on_a_dangling_function_word(self):
+        bad = [(g["id"], g["note"]) for g in shipped_glosses().values() if g.get("note") and re.search(r"(?<!out )\b(?:do|to|of)\.$", g["note"])]
+        self.assertEqual([], bad)
+
+    def test_the_ne_note_keeps_its_not(self):
+        self.assertIn("do not", shipped_glosses()["curated:ne"]["note"])
+
+    def test_no_curated_gloss_text_carries_a_part_of_speech_tag(self):
+        tag = re.compile(r"\((?:V|N|ADJ)\)")
+        for g in shipped_glosses().values():
+            for text in [g["primary"], g.get("definition") or "", *g["senses"]]:
+                self.assertIsNone(tag.search(text), g["id"])
+
+    def test_scriba_round_six_definitions(self):
+        glosses = shipped_glosses()
+        self.assertEqual("hid; has hidden; concealed", glosses["curated:abscondit"]["definition"])
+        self.assertEqual("conception; conceptions; pregnancy", glosses["curated:conceptus"]["definition"])
+        self.assertEqual("adornment; array; ornament; host", glosses["curated:ornatus"]["definition"])
 
 
 class ScribaRound5NoteTest(unittest.TestCase):

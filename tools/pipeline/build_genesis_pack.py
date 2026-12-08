@@ -2047,7 +2047,7 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
     ),
     "ornatus": _cur(
         "adornment / array",
-        ["adornment", "array", "ornament", "host (N)"],
+        ["adornment", "array", "ornament", "host"],
         "Gen.2.1 ornatus — noun adornment/array (omnis ornatus eorum). NEVER ornō equip V. Unshippable if equip.",
     ),
     "qua": _cur(
@@ -2226,7 +2226,7 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
     ),
     "abscondit": _cur(
         "hid",
-        ["hid", "has hidden", "concealed (V)"],
+        ["hid", "has hidden", "concealed"],
         "Gen.3.8 abscondit — perfect of abscondō hid (V). NEVER hidden-adj as sole primary. Unshippable if hidden-adj-only.",
     ),
     "dedit": _cur(
@@ -2236,7 +2236,7 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
     ),
     "conceptus": _cur(
         "conception(s)",
-        ["conception", "conceptions", "pregnancy (N)"],
+        ["conception", "conceptions", "pregnancy"],
         "Gen.3.16 conceptus — noun conception(s) (conceptus tuos). NEVER take-in/receive V. Unshippable if take in.",
     ),
     "paries": _cur(
