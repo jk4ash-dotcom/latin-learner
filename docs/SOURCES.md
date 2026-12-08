@@ -81,7 +81,7 @@
 
 
 - Misses become `stub:*` glosses clearly labeled pending review.
-- **Exodus:** a Scriba wave-1 row (`tools/pipeline/data/scriba_exodus_wave1_proposals.json`, 757 rows, 6 probable) wins at its own verse references in Exo 1–10, so no Exodus token in chapters 1–10 is a stub. Elsewhere a form reuses its Genesis gloss only when Genesis ships exactly one gloss for that form, the pipeline picks that same gloss, and the form is not one of the 61 whose Genesis gloss wave 1 found wrong. Every other form ships as a `stub:*` gloss ("[pending review]") until reviewed rows land. Wave-1 glosses that differ from the shipped Genesis gloss use Exodus-only ids `curated:exo_*`; Genesis glosses are untouched.
+- **Exodus:** Scriba's rows apply at their own verse references: wave 1 (`scriba_exodus_wave1_proposals.json`, 757 rows, 6 probable) for Exo 1–10 and wave 2 (`scriba_exodus_wave2_proposals.json`, 803 rows, 9 probable) for Exo 11–20. `scriba_exodus_wave2_w1_recurrence.json` extends wave-1 rows to the Exo 11–20 verses where the sense is unchanged, and wave-1 form fixes carry over to every Exo 11–20 occurrence of the form. `scriba_exodus_sofer_rows.json` holds Sofer's two Hebrew-checked glosses (occides 20:13, exaltatio 17:15) with his notes. Elsewhere a form reuses its Genesis gloss only when Genesis ships exactly one gloss for that form, the pipeline picks that same gloss, and the form is not one Scriba found wrong in Genesis (61 from wave 1, 53 from wave 2, listed in `scriba_exodus_wave2_genesis_errors.json`). Every other form ships as a `stub:*` gloss ("[pending review]") until reviewed rows land. Rows whose text differs from the shipped Genesis gloss use Exodus-only ids `curated:exo_*`; Genesis glosses are untouched.
 
 ## Rebuild pack
 ```bash

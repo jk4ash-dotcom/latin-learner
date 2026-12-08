@@ -72,6 +72,15 @@ def sanitize(glosses: dict[str, dict]) -> None:
 
 
 NOTE_OVERRIDES: dict[str, str] = {
+    "curated:exo_occides": (
+        "The Hebrew verb here (ratsach) means unlawful killing of a person, usually murder; Latin occido is broader "
+        "(\"kill, slay\"). Numbers 35 also uses ratsach for accidental killing, so it means wrongful taking of human "
+        "life, not every kind of killing."
+    ),
+    "curated:exo_exaltatio": (
+        "The Hebrew name is YHWH Nissi, \"YHWH is my banner\": nes is a standard raised as a rallying point. "
+        "The Latin \"exaltatio mea\" (my lifting-up) carries the \"raised up\" idea but not the sense of a banner."
+    ),
     "curated:facies": "Noun faciēs, face.",
     "curated:facies_make": "Here faciēs is the future of faciō: 'you will make / do'. Elsewhere faciēs means 'face'.",
     "curated:faciem": "faciēs, acc. sg.",

@@ -59,7 +59,7 @@ class ShippedCatalogPinTest {
         val stubs = tokens.count { it.glossId!!.startsWith("stub:") }
         val curated = tokens.count { it.glossId!!.startsWith("curated:") }
         assertEquals(totals.glossStubs, stubs)
-        assertEquals(4576, stubs)
+        assertEquals(3506, stubs)
         assertEquals(totals.glossCurated, curated)
         assertEquals(tokens.size, totals.glossHits + totals.glossStubs)
         assertEquals(totals.phoneticPending, tokens.count { it.phoneticPending })

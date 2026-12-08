@@ -1,0 +1,24 @@
+[
+  {
+    "section": "exo_w2_sofer",
+    "glossKey": "curated:occides",
+    "surface": "occides",
+    "allRefs": "20.13",
+    "lemma": "occido",
+    "parse": "fut. 2 sg.",
+    "proposedPrimary": "you shall murder",
+    "confidence": "sure",
+    "note": "Sofer, Hebrew sense: Latin occido is broader than the Hebrew ratsach"
+  },
+  {
+    "section": "exo_w2_sofer",
+    "glossKey": "curated:exaltatio",
+    "surface": "exaltatio",
+    "allRefs": "17.15",
+    "lemma": "exaltatio",
+    "parse": "noun f. nom. sg.",
+    "proposedPrimary": "lifting-up, exaltation",
+    "confidence": "sure",
+    "note": "Mahomes: faithful to the Latin; the Hebrew name is YHWH Nissi"
+  }
+]

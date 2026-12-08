@@ -187,7 +187,7 @@ class ScribaRound5NotesTest {
     fun theSixProbableEntriesSaySo() {
         val used = repo.chaptersFor("Gen").flatMap { it.verseIds }.flatMap { repo.verse(it)!!.words }.map { it.glossId }.toSet()
         val all = runBlocking { repo.ensureGlosses() }.values.filter { it.note?.startsWith("Probable") == true }
-        assertEquals(12, all.size)
+        assertEquals(20, all.size)
         val probable = all.filter { it.id in used }
         assertEquals(6, probable.size)
         assertTrue(probable.all { it.note == "Probable sense." })

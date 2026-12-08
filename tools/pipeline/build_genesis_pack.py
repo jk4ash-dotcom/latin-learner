@@ -22,6 +22,7 @@ import unicodedata
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import NamedTuple
 
 import scriba_v0119
 import user_notes
@@ -5934,30 +5935,43 @@ def token_phonetic(surface: str) -> tuple[str, bool]:
 EXODUS_STUB_NOTE = "Exodus form awaiting a reviewed gloss."
 
 
+class ExodusRows(NamedTuple):
+    by_ref: dict[tuple[str, str], dict]
+    genesis_sense: dict[tuple[str, str], str]
+    form_fix: dict[str, dict]
+    wrong_in_genesis: frozenset[str]
+
+
 def exodus_gloss(
-    vid: str, key: str, whitaker: dict, genesis_glosses: dict[str, set[str]],
-    wave1: dict[tuple[str, str], dict], wrong_in_genesis: frozenset[str], gloss_ids: dict,
+    vid: str, key: str, whitaker: dict, genesis_glosses: dict[str, set[str]], rows: ExodusRows, gloss_ids: dict,
 ) -> tuple[str, str]:
     """Return (glossId, how) with how in scriba, reused or stub.
 
-    A wave-1 row wins. A Scriba id that Genesis already ships with the same primary is shared; one that
-    Genesis ships with other text, or that corrects Genesis, gets an Exodus-only id so Genesis is untouched.
+    A Scriba row wins, and a wave-1 form fix carries over to Exo 11-20. A Scriba id that Genesis already ships with the
+    same primary is shared; one that Genesis ships with other text, or that corrects Genesis, gets an
+    Exodus-only id so Genesis is untouched. A reference Scriba points at an existing Genesis sense reuses it.
     Otherwise a form reuses its Genesis gloss only when Genesis ships exactly that one sense and that
     gloss is not known to be wrong; everything else is a stub.
     """
-    row = wave1.get((key, vid.removeprefix("Exo.")))
+    ref = vid.removeprefix("Exo.")
+    if (key, ref) in rows.genesis_sense:
+        return rows.genesis_sense[(key, ref)], "reused"
+    row = rows.by_ref.get((key, ref))
+    if row is None and int(ref.split(".")[0]) in scriba_v0119.EXODUS_WAVE2_CHAPTERS:
+        row = rows.form_fix.get(key)
     if row:
         suffix = row["glossKey"].split(":", 1)[1]
         shared = row["glossKey"] if not row["glossKey"].startswith("stub:") else f"curated:{suffix}"
         taken = gloss_ids.get(shared)
-        if row["section"] == "exo_w1_reuse_mismatch" or (taken and taken["primary"] != row["proposedPrimary"]):
+        if row["section"].endswith(("reuse_mismatch", "sofer")) or (taken and taken["primary"] != row["proposedPrimary"]):
             shared = f"curated:exo_{suffix}"
         if shared not in gloss_ids:
             gloss_ids[shared] = scriba_v0119.exodus_row_gloss(row, shared)
+        assert gloss_ids[shared]["primary"] == row["proposedPrimary"], (key, ref, shared)
         return shared, "scriba"
     scriba = scriba_v0119.resolve(vid, key)
     candidate = scriba["id"] if scriba else resolve_gloss(key, whitaker, {})
-    if candidate and key not in wrong_in_genesis and genesis_glosses.get(key) == {candidate}:
+    if candidate and key not in rows.wrong_in_genesis and genesis_glosses.get(key) == {candidate}:
         return candidate, "reused"
     return f"stub:{key}", "stub"
 
@@ -5968,7 +5982,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     verses_out = []
     chapters_map: dict[int, list[str]] = defaultdict(list)
     gaps: list[dict] = []
-    wave1, wrong_in_genesis = scriba_v0119.exodus_wave1(lemma_key)
+    rows = ExodusRows(*scriba_v0119.exodus_rows(lemma_key))
     entries_before = len(gloss_ids)
     how_tokens: dict[str, int] = defaultdict(int)
     form_keys: dict[str, set[str]] = defaultdict(set)
@@ -5981,7 +5995,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
         for surface in tokenize_latin(lat[(c, v)]):
             key = lemma_key(surface)
             phonetic, pending = token_phonetic(surface)
-            gid, how = exodus_gloss(vid, key, whitaker, genesis_glosses, wave1, wrong_in_genesis, gloss_ids)
+            gid, how = exodus_gloss(vid, key, whitaker, genesis_glosses, rows, gloss_ids)
             how_tokens[how] += 1
             form_keys[how].add(key)
             if how == "stub":

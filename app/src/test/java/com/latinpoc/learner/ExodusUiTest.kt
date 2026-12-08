@@ -60,10 +60,20 @@ class ExodusUiTest {
 
     @Test
     fun anUnreviewedFormLaterInExodusSaysPendingReview() {
-        openExodusVerse(12, 24)
+        openExodusVerse(22, 18)
 
-        tapWhenShown("Custodi")
+        tapWhenShown("Maleficos")
         compose.onNodeWithText("[pending review]").assertExists()
         compose.onNodeWithText("Stub — pending review.").assertExists()
+    }
+
+    @Test
+    fun occidesCarriesSofersHebrewSenseAndNote() {
+        openExodusVerse(20, 13)
+
+        tapWhenShown("occides")
+        compose.onNodeWithText("you shall murder").assertExists()
+        compose.onNode(hasText("ratsach", substring = true)).assertExists()
+        compose.onNodeWithText("[pending review]").assertDoesNotExist()
     }
 }
