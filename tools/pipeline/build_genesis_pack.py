@@ -997,7 +997,7 @@ CURATED_GLOSS_DEFS: dict[str, dict] = {
     ),
     # 5) peccatum → sin N (not sin-V peccō)
     "peccatum": _cur(
-        "sin (noun)",
+        "sin",
         ["sin", "offense", "transgression", "fault"],
         "Noun peccatum — sin N. NEVER peccō sin/err V as primary. Unshippable if verb-only.",
     ),

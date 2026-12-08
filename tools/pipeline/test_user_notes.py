@@ -118,7 +118,7 @@ class UserNotesTest(unittest.TestCase):
 
     def test_clean_notes_pass_through(self):
         for note in (
-            "Genitive of Deus.", "Corrected per review; Gloss ≠ verse translation.", "(satum = seah); Gloss ≠ verse translation.",
+            "Genitive of Deus.", "Gloss ≠ verse translation.", "(satum = seah); Gloss ≠ verse translation.",
             "Probable sense.", "Adæ — dative of Adam.", "Ada (Adah), wife of Esau.",
             "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.",
         ):
@@ -165,7 +165,7 @@ class LeftoverGuardTest(unittest.TestCase):
         "Mirror Ada pattern", "ne — lest / do.", "ūnus dat. to.", "kind of.", "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
     )
     GOOD = (
-        "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
+        "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Gloss ≠ verse translation.",
         "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.", "hic, dat./abl. pl. (not English 'his').",
     )
 
@@ -197,15 +197,40 @@ class LeftoverGuardTest(unittest.TestCase):
 
 
 class ScribaRound6NoteTest(unittest.TestCase):
-    def test_no_shipped_note_ends_on_a_dangling_function_word(self):
-        bad = [(g["id"], g["note"]) for g in shipped_glosses().values() if g.get("note") and re.search(r"(?<!out )\b(?:do|to|of)\.$", g["note"])]
+    def test_no_shipped_gloss_text_ends_on_a_dangling_function_word(self):
+        dangling = re.compile(r"(?<!out )\b(?:do|to|of)\.$")
+        bad = [
+            (g["id"], field, text)
+            for g in shipped_glosses().values()
+            for field, text in [("note", g.get("note")), ("primary", g["primary"]), ("definition", g.get("definition")),
+                                *(("sense", s) for s in g["senses"])]
+            if text and dangling.search(text)
+        ]
         self.assertEqual([], bad)
+
+    def test_the_dangling_check_flags_a_truncated_primary_definition_and_sense(self):
+        dangling = re.compile(r"(?<!out )\b(?:do|to|of)\.$")
+        for text in ("lest / do.", "ūnus dat. to.", "kind of."):
+            self.assertIsNotNone(dangling.search(text), text)
+        for text in ("to bow down to", "from / out of.", "I shall do"):
+            self.assertIsNone(dangling.search(text), text)
+
+    def test_no_gloss_text_says_it_was_corrected_per_review(self):
+        for g in shipped_glosses().values():
+            for text in [g["primary"], g.get("definition") or "", g.get("note") or "", *g["senses"]]:
+                self.assertNotIn("Corrected per review", text, g["id"])
+
+    def test_scriba_reviewed_glosses_carry_the_plain_note(self):
+        self.assertEqual("Gloss ≠ verse translation.", shipped_glosses()["curated:tenebo"]["note"])
+
+    def test_peccatum_primary_is_plain_sin(self):
+        self.assertEqual("sin", shipped_glosses()["curated:peccatum"]["primary"])
 
     def test_the_ne_note_keeps_its_not(self):
         self.assertIn("do not", shipped_glosses()["curated:ne"]["note"])
 
     def test_no_curated_gloss_text_carries_a_part_of_speech_tag(self):
-        tag = re.compile(r"\((?:V|N|ADJ)\)")
+        tag = re.compile(r"\((?:V|N|ADJ|noun|verb|adj|adjective)\)", re.I)
         for g in shipped_glosses().values():
             for text in [g["primary"], g.get("definition") or "", *g["senses"]]:
                 self.assertIsNone(tag.search(text), g["id"])

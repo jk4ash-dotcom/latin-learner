@@ -79,7 +79,7 @@ class ScribaRound5NotesTest {
         )
         for (note in bad) assertTrue(note, leftovers(note).isNotEmpty())
         val good = listOf(
-            "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
+            "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Gloss ≠ verse translation.",
             "hic, dat./abl. pl. (not English 'his').",
         )
         for (note in good) assertEquals(note, emptyList<String>(), leftovers(note))
@@ -141,11 +141,22 @@ class ScribaRound5NotesTest {
         assertTrue(gloss("ne").note!!.contains("do not"))
     }
 
+    private val dangling = Regex("""(?<!out )\b(?:do|to|of)\.$""")
+
     @Test
-    fun noNoteEndsOnADanglingFunctionWord() {
-        val dangling = Regex("""(?<!out )\b(?:do|to|of)\.$""")
-        val offenders = runBlocking { repo.ensureGlosses() }.values.filter { g -> g.note?.let { dangling.containsMatchIn(it) } == true }
-        assertTrue(offenders.take(5).joinToString { "${it.id}: ${it.note}" }, offenders.isEmpty())
+    fun noGlossTextEndsOnADanglingFunctionWord() {
+        val offenders = runBlocking { repo.ensureGlosses() }.values.flatMap { g ->
+            (listOf("note" to g.note, "primary" to g.primary, "definition" to g.definition) + g.senses.map { "sense" to it })
+                .filter { (_, text) -> text != null && dangling.containsMatchIn(text) }
+                .map { (field, text) -> "${g.id} $field: $text" }
+        }
+        assertTrue(offenders.take(5).joinToString(), offenders.isEmpty())
+    }
+
+    @Test
+    fun theDanglingCheckFlagsTruncatedTextAndSparesRealEndings() {
+        for (text in listOf("lest / do.", "ūnus dat. to.", "kind of.")) assertTrue(text, dangling.containsMatchIn(text))
+        for (text in listOf("to bow down to", "from / out of.", "I shall do")) assertFalse(text, dangling.containsMatchIn(text))
     }
 
     @Test
@@ -162,13 +173,14 @@ class ScribaRound5NotesTest {
 
     @Test
     fun noGlossTextCarriesAPartOfSpeechTag() {
-        val tag = Regex("""\((?:V|N|ADJ)\)""")
+        val tag = Regex("""\((?:V|N|ADJ|noun|verb|adj|adjective)\)""", RegexOption.IGNORE_CASE)
         for (g in runBlocking { repo.ensureGlosses() }.values) {
             for (text in listOf(g.primary, g.definition.orEmpty()) + g.senses) assertFalse("${g.id}: $text", tag.containsMatchIn(text))
         }
         assertEquals("hid; has hidden; concealed", gloss("abscondit").definition)
         assertEquals("conception; conceptions; pregnancy", gloss("conceptus").definition)
         assertEquals("adornment; array; ornament; host", gloss("ornatus").definition)
+        assertEquals("sin", gloss("peccatum").primary)
     }
 
     @Test
