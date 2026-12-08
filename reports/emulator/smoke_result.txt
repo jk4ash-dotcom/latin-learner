@@ -1,13 +1,14 @@
 PASS: kvm access
-PASS: apk identity (sha256 0ab7b7b57db9b018, git b001187)
+PASS: apk identity (sha256 2496a5d415f9032e, git 920e6961c1790a0054dfe989756b0e79c55ab801)
 PASS: free emulator port (emulator-5580)
-PASS: emulator boot (35 sdk, 33s elapsed in script)
+PASS: emulator ownership (emulator-5580 runs latin_smoke from pid 3021063)
+PASS: emulator boot (35 sdk, 59s elapsed in script)
 PASS: apk install (versionName=0.1.20-poc)
 PASS: cold launch
 PASS: catalog loads, no error screen
 PASS: open Genesis 1:1
 PASS: phonetic renders (cælum shows chelum)
-PASS: gloss renders (cælum sheet shows heaven)
+PASS: gloss renders (cælum sheet shows heaven / sky)
 crashes: app=0 all_processes=0; anrs: app=0 all_processes=0
 PASS: no FATAL EXCEPTION or ANR in logcat
 PASS: emulator shutdown
