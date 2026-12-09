@@ -118,7 +118,7 @@ class UserNotesTest(unittest.TestCase):
 
     def test_clean_notes_pass_through(self):
         for note in (
-            "Genitive of Deus.", "Corrected per review; Gloss ≠ verse translation.", "(satum = seah); Gloss ≠ verse translation.",
+            "Genitive of Deus.", "Gloss ≠ verse translation.", "(satum = seah); Gloss ≠ verse translation.",
             "Probable sense.", "Adæ — dative of Adam.", "Ada (Adah), wife of Esau.",
             "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.",
         ):
@@ -165,7 +165,7 @@ class LeftoverGuardTest(unittest.TestCase):
         "Mirror Ada pattern", "ne — lest / do.", "ūnus dat. to.", "kind of.", "dō ( , x)", "dō (/14.8)", "dō ,", "see Gen 3.17", "Align with suo",
     )
     GOOD = (
-        "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
+        "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Gloss ≠ verse translation.",
         "Ada (Adah), wife of Lamech. At 4:23 Adæ is dative: 'to his wives Ada and Sella'.", "hic, dat./abl. pl. (not English 'his').",
     )
 
@@ -255,7 +255,7 @@ class ScribaRound5NoteTest(unittest.TestCase):
     def test_probable_entries_say_probable_sense(self):
         glosses = shipped_glosses()
         probable = [g for g in glosses.values() if g.get("note", "").startswith("Probable")]
-        self.assertEqual(14, len(probable))
+        self.assertEqual(11, len(probable))
         self.assertEqual({"Probable sense."}, {g["note"] for g in probable})
 
 

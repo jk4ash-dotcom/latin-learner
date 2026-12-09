@@ -102,8 +102,8 @@ class ScribaRound4PackTest {
         val offenders = runBlocking { repo.ensureGlosses() }.values
             .filter { g -> listOfNotNull(g.note, g.source).any { Regex("""v0\.1\.\d+""").containsMatchIn(it) } }
         assertTrue(offenders.take(3).joinToString { it.id }, offenders.isEmpty())
-        assertEquals("Corrected per review; Gloss ≠ verse translation.", repo.gloss("curated:tenebo")!!.note)
-        assertTrue(repo.gloss("curated:pascit")!!.note!!.startsWith("Corrected per review;"))
+        assertEquals("Gloss ≠ verse translation.", repo.gloss("curated:tenebo")!!.note)
+        assertTrue(repo.gloss("curated:pascit")!!.note!!.startsWith("Gloss ≠ verse translation."))
     }
 
     @Test

@@ -53,7 +53,8 @@ class ScribaRound2PackTest {
             ),
             "direxerunt" to mapOf("14.8" to "drew up (battle line)", "18.16" to "directed (eyes)"),
             "recesserunt" to mapOf("14.4" to "withdrew (revolted)", "37.17" to "departed"),
-            "veniat" to mapOf("49.6" to "(let / may it) come")
+            "veniat" to mapOf("49.6" to "(let / may it) come"),
+            "veniret" to mapOf("41.50" to "(before / until it) came / should come", "49.26" to "(before / until it) came / should come")
         )
     }
 
@@ -203,10 +204,10 @@ class ScribaRound2PackTest {
         }
         val marked = allTokens().mapNotNull { (_, t) -> repo.gloss(t.glossId) }.filter { it.note?.startsWith("Probable") == true }
         assertEquals(setOf(
-                "curated:motabilem", "curated:visu", "curated:vesceris", "curated:quaeque",
+                "curated:motabilem", "curated:visu", "curated:quaeque",
                 "curated:dissimulante", "curated:accingetur",
                 "curated:consequens", "curated:consequenter", "curated:organo",
-                "curated:numquid", "curated:supra", "curated:venit", "curated:ergo", "curated:igitur"
+                "curated:numquid", "curated:supra", "curated:venit"
             ),
             marked.map { it.id }.toSet())
     }

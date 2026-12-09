@@ -1,7 +1,7 @@
 /.gradle/
 /build/
 /app/build/
-/local.properties
+/local.[pP][rR][oO][pP][eE][rR][tT][iI][eE][sS]
 /.idea/
 *.iml
 .DS_Store
@@ -10,7 +10,7 @@
 *.apk
 *.aab
 tools/pipeline/node_modules/
-local.properties
+local.[pP][rR][oO][pP][eE][rR][tT][iI][eE][sS]
 vendor/_fetch/
 reports/gradle-build*.log
 reports/build-*.log
@@ -31,6 +31,6 @@ reports/emulator/*.new
 *.[pP][kK]8
 *.[dD][eE][rR]
 *.[jJ][cC][eE][kK][sS]
-[kK][eE][yY][sS][tT][oO][rR][eE].properties
-[kK][eE][yY].properties
-[sS][iI][gG][nN][iI][nN][gG].properties
+[kK][eE][yY][sS][tT][oO][rR][eE].[pP][rR][oO][pP][eE][rR][tT][iI][eE][sS]
+[kK][eE][yY].[pP][rR][oO][pP][eE][rR][tT][iI][eE][sS]
+[sS][iI][gG][nN][iI][nN][gG].[pP][rR][oO][pP][eE][rR][tT][iI][eE][sS]

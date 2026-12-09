@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 
 SOURCE = "curated Biblical Latin (Genesis POC); reviewed"
-NOTE = "Corrected per review; Gloss ≠ verse translation."
+NOTE = "Gloss ≠ verse translation."
 NAME_DEFINITION = "proper name"
 PROBABLE_NOTE = "Probable sense."
 SATA_NOTE = "(satum = seah); Gloss ≠ verse translation."

@@ -79,7 +79,7 @@ class ScribaRound5NotesTest {
         )
         for (note in bad) assertTrue(note, leftovers(note).isNotEmpty())
         val good = listOf(
-            "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Corrected per review; Gloss ≠ verse translation.",
+            "Noun aqua.", "terra gen./dat./nom.pl. (incl. terræ).", "Probable sense.", "Gloss ≠ verse translation.",
             "hic, dat./abl. pl. (not English 'his').",
         )
         for (note in good) assertEquals(note, emptyList<String>(), leftovers(note))
@@ -172,9 +172,9 @@ class ScribaRound5NotesTest {
     }
 
     @Test
-    fun theFourteenProbableEntriesSaySo() {
+    fun theElevenProbableEntriesSaySo() {
         val probable = runBlocking { repo.ensureGlosses() }.values.filter { it.note?.startsWith("Probable") == true }
-        assertEquals(14, probable.size)
+        assertEquals(11, probable.size)
         assertTrue(probable.all { it.note == "Probable sense." })
         assertNotNull(probable.firstOrNull { it.id == "curated:accingetur" })
     }

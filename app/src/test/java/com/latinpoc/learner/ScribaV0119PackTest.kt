@@ -132,7 +132,7 @@ class ScribaV0119PackTest {
 
     @Test
     fun waveB_probableGlossesCarryScribasTag() {
-        for ((verse, surface) in listOf("Gen.1.21" to "motabilem", "Gen.2.9" to "visu", "Gen.3.19" to "vesceris")) {
+        for ((verse, surface) in listOf("Gen.1.21" to "motabilem", "Gen.2.9" to "visu")) {
             val g = gloss(verse, surface)
             assertNotNull(surface, g.note)
             assertTrue("$surface: ${g.note}", g.note!!.startsWith("Probable"))

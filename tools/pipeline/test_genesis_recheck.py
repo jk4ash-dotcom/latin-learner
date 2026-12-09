@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
 AUTO_SOURCE = "Whitaker WORDS (DICTLINE.GEN)"
 BASELINE = "30aa476"
+FINAL_ROWS = 946
 
 
 def load(path: Path):
@@ -45,6 +46,20 @@ class GenesisRecheckCoverageTest(unittest.TestCase):
         cls.form_fix, cls.token_fix, _ = genesis_recheck.plan(cls.fixes)
         cls.refs = genesis_recheck.occurrence_refs(cls.book["verses"])
 
+    def confirmed_superseded_by_amends(self):
+        """Confirmed automatic pairs that an amend row in the fix file later replaced."""
+        amends = self.fixes[FINAL_ROWS:]
+        ff, tf, _ = genesis_recheck.plan(amends)
+        superseded = set()
+        base_book = baseline("app/src/main/assets/data/books/Gen.json.gz")
+        refs = genesis_recheck.occurrence_refs(base_book["verses"])
+        for verse in base_book["verses"]:
+            for i, word in enumerate(verse["words"]):
+                pair = (word["lemmaId"], word["glossId"])
+                if pair in self.confirmed and genesis_recheck.expected_gloss(ff, tf, word["lemmaId"], refs[(verse["id"], i)]):
+                    superseded.add(pair)
+        return superseded
+
     def baseline_automatic(self):
         return pairs(
             baseline("app/src/main/assets/data/books/Gen.json.gz"),
@@ -69,9 +84,10 @@ class GenesisRecheckCoverageTest(unittest.TestCase):
         self.assertEqual([], wrong[:10])
 
     def test_scriba_primary_text_ships_unchanged(self):
+        latest = {r["glossKey"]: r for r in self.fixes}
         wrong = [
-            r["glossKey"] for r in self.fixes
-            if r["glossKey"] in self.glosses and self.glosses[r["glossKey"]]["primary"] != r["proposedPrimary"]
+            key for key, r in latest.items()
+            if key in self.glosses and self.glosses[key]["primary"] != r["proposedPrimary"]
         ]
         self.assertEqual([], wrong)
 
@@ -80,7 +96,9 @@ class GenesisRecheckCoverageTest(unittest.TestCase):
         reviewed_split_ids = {r["glossKey"] for r in self.fixes if r["section"] == "gen_sense_split"}
         unchecked = {p for p in shipped_auto - self.confirmed if p[1] not in reviewed_split_ids}
         self.assertEqual(set(), unchecked, "automatic gloss that Scriba neither confirmed nor fixed")
-        self.assertEqual(set(), self.confirmed - shipped_auto, "confirmed pair no longer ships as automatic")
+        amended = self.confirmed_superseded_by_amends()
+        self.assertEqual(set(), (self.confirmed - shipped_auto) - amended, "confirmed pair no longer ships as automatic")
+        self.assertEqual(amended, self.confirmed - shipped_auto, "amended confirmed pair still ships as automatic")
 
     def test_baseline_automatic_glosses_are_all_accounted_for(self):
         before = self.baseline_automatic()
@@ -96,22 +114,27 @@ class GenesisRecheckCoverageTest(unittest.TestCase):
                 if genesis_recheck.expected_gloss(self.form_fix, self.token_fix, word["lemmaId"], refs[(verse["id"], i)]):
                     fixed_or_split.add(pair)
         self.assertEqual(set(), before - self.confirmed - fixed_or_split, "baseline automatic gloss with no Scriba verdict")
-        self.assertEqual(set(), self.confirmed & fixed_or_split, "pair both confirmed and fixed")
-        self.assertEqual(len(before), len(self.confirmed) + len(fixed_or_split))
-        self.assertEqual((2653, 1773, 880), (len(before), len(self.confirmed), len(fixed_or_split)))
+        standing_confirmed = self.confirmed - fixed_or_split
+        self.assertEqual(self.confirmed_superseded_by_amends(), self.confirmed & fixed_or_split)
+        self.assertEqual(len(before), len(standing_confirmed) + len(fixed_or_split))
+        self.assertEqual((2653, 1757, 896), (len(before), len(standing_confirmed), len(fixed_or_split)))
 
-    def test_final_fix_file_row_counts(self):
-        sections = Counter(r["section"] for r in self.fixes)
-        self.assertEqual({"gen_auto_fix": 858, "gen_sense_split": 72, "gen_curated_fix": 16}, dict(sections))
-        self.assertEqual(946, len(self.fixes))
+    def test_fix_file_row_counts(self):
+        final, amends = self.fixes[:FINAL_ROWS], self.fixes[FINAL_ROWS:]
+        self.assertEqual({"gen_auto_fix": 858, "gen_sense_split": 72, "gen_curated_fix": 16}, dict(Counter(r["section"] for r in final)))
+        self.assertEqual({"gen_auto_fix": 10, "gen_sense_split": 10}, dict(Counter(r["section"] for r in amends)))
+        self.assertEqual((946, 20, 966), (len(final), len(amends), len(self.fixes)))
         self.assertEqual(9, sum(r["confidence"] == "probable" for r in self.fixes))
 
     def test_probable_glosses_shipped(self):
         probable = {k for k, g in self.glosses.items() if g.get("note", "").startswith("Probable")}
-        self.assertEqual(14, len(probable))
+        self.assertEqual(11, len(probable))
         used = {w["glossId"] for v in self.book["verses"] for w in v["words"]}
-        fixed_probable = {r["glossKey"] for r in self.fixes if r["confidence"] == "probable" and r["glossKey"] in used}
-        self.assertEqual(8, len(fixed_probable))
+        fixed_probable = {
+            r["glossKey"] for r in self.fixes
+            if r["confidence"] == "probable" and r["glossKey"] in used
+        } - genesis_recheck.PROBABLE_CLEARED
+        self.assertEqual(6, len(fixed_probable))
         self.assertLessEqual(fixed_probable, probable)
 
     def test_the_six_mixed_verses_ship_per_token_senses(self):
