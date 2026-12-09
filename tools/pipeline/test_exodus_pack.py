@@ -285,7 +285,9 @@ class ExodusPackTest(unittest.TestCase):
         for gid in ("curated:exo_occides", "curated:exo_exaltatio"):
             self.assertFalse(any(w["glossId"] == gid for _, w in words(GENESIS)))
 
-    def test_an_uncovered_form_reuses_the_gloss_genesis_ships_when_it_ships_exactly_one(self):
+    def test_an_uncovered_form_reuses_the_gloss_genesis_ships(self):
+        import build_genesis_pack
+        split_ids = {r["glossKey"] for r in FINAL_FIXES if r["section"] == "gen_sense_split"}
         shipped = defaultdict(set)
         for _, w in words(GENESIS):
             shipped[w["lemmaId"]].add(w["glossId"])
@@ -294,9 +296,29 @@ class ExodusPackTest(unittest.TestCase):
             form = w["lemmaId"]
             if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST:
                 continue
-            self.assertEqual({w["glossId"]}, shipped[form], (vid, w["la"]))
+            self.assertEqual({w["glossId"]}, shipped[form] - split_ids, (vid, w["la"]))
             reused += 1
         self.assertGreater(reused, 10000)
+
+    def test_reuse_takes_only_an_unambiguous_genesis_gloss_and_otherwise_stubs(self):
+        import build_genesis_pack as b
+        import scriba_v0119
+        rows = scriba_v0119.ExodusRows({}, {}, {})
+        final = ({}, {"curated:fixed": {}}, frozenset({"curated:fixed"}), frozenset({"curated:split"}))
+        gloss = lambda genesis, form="zzz": b.exodus_gloss("Exo.1.1", "1.1", form, {}, genesis, rows, final, {})
+        self.assertEqual(("stub:zzz", "stub"), gloss({"zzz": {"curated:a", "curated:b"}}))
+        self.assertEqual(("stub:zzz", "stub"), gloss({"zzz": {"curated:a"}}))
+        self.assertEqual(("curated:fixed", "reused"), gloss({"zzz": {"curated:fixed"}}))
+        self.assertEqual(("curated:base", "reused"), gloss({"zzz": {"curated:base", "curated:split"}}))
+        self.assertEqual(("stub:zzz", "stub"), gloss({"zzz": {"curated:base", "curated:other", "curated:split"}}))
+
+    def test_a_form_with_two_earliest_rows_has_no_default(self):
+        import build_genesis_pack as b
+        import scriba_v0119
+        defaults = scriba_v0119.exodus_rows(b.lemma_key).defaults
+        for form in ("hic", "pro", "sephora", "tabulas", "cum"):
+            self.assertNotIn(form, defaults)
+        self.assertIn("signum", defaults)
 
     def test_exodus_only_ids_never_take_a_genesis_id(self):
         genesis_ids = {w["glossId"] for _, w in words(GENESIS)}

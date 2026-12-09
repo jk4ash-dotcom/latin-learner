@@ -5936,35 +5936,44 @@ def token_phonetic(surface: str) -> tuple[str, bool]:
 EXODUS_STUB_NOTE = "Exodus form awaiting a reviewed gloss."
 
 
-def exodus_final_splits() -> tuple[dict[tuple[str, str], str], dict[str, dict], frozenset[str]]:
-    """Scriba's FINAL Genesis sense splits, restricted to their Exodus references, plus the FINAL gloss ids."""
+def exodus_final_splits() -> tuple[dict[tuple[str, str], str], dict[str, dict], frozenset[str], frozenset[str]]:
+    """Scriba's FINAL Genesis sense splits, restricted to their Exodus references, the FINAL gloss ids and the
+    ids that are sense splits.
+
+    Like genesis_recheck.plan, a later row for a gloss key replaces the earlier row's claims and a later row
+    takes over a token an earlier sense claimed.
+    """
     splits: dict[tuple[str, str], str] = {}
     fix_rows = genesis_recheck.rows()
     for row in fix_rows:
+        key = row["glossKey"]
+        splits = {t: g for t, g in splits.items() if g != key}
         if row["section"] != "gen_sense_split":
             continue
-        for ref in row["allRefs"].split():
-            if ref.startswith("Exo."):
-                key = (lemma_key(row["surface"].split("|")[0]), ref.removeprefix("Exo."))
-                assert splits.setdefault(key, row["glossKey"]) == row["glossKey"], key
+        for form in genesis_recheck.forms_of(row):
+            for ref in row["allRefs"].split():
+                if ref.startswith("Exo."):
+                    splits[(lemma_key(form), ref.removeprefix("Exo."))] = key
     entries = genesis_recheck.plan(fix_rows)[2]
-    return splits, entries, frozenset(entries)
+    split_ids = frozenset(row["glossKey"] for row in fix_rows if row["section"] == "gen_sense_split")
+    return splits, entries, frozenset(entries), split_ids
 
 
 def exodus_gloss(
     vid: str, label: str, key: str, whitaker: dict, genesis_glosses: dict[str, set[str]],
-    rows: scriba_v0119.ExodusRows, final: tuple[dict, dict, frozenset], gloss_ids: dict,
+    rows: scriba_v0119.ExodusRows, final: tuple[dict, dict, frozenset, frozenset], gloss_ids: dict,
 ) -> tuple[str, str]:
     """Return (glossId, how) with how in final, scriba, default, reused or stub.
 
     Precedence: Scriba's FINAL Genesis split at this verse reference; a recurrence that points at a gloss
     Genesis already ships; a Scriba row for this form at this verse; the form's earliest Scriba row;
     the gloss Genesis ships when it ships exactly one for the form and it is the pipeline's pick or one of
-    Scriba's FINAL fixes. Anything else is a stub. A Scriba id that Genesis already ships with the same
+    Scriba's FINAL fixes; the one Genesis gloss that is not a sense split when Genesis splits the form
+    by sense and no split claims this token. Anything else is a stub. A Scriba id that Genesis already ships with the same
     primary is shared; one that Genesis ships with other text, or that corrects Genesis, gets an
     Exodus-only id so Genesis is untouched.
     """
-    splits, entries, final_ids = final
+    splits, entries, final_ids, split_ids = final
     ref = vid.removeprefix("Exo.")
     split = splits.get((key, label)) or splits.get((key, ref))
     if split:
@@ -5994,6 +6003,8 @@ def exodus_gloss(
         only = next(iter(shipped))
         if only == candidate or only in final_ids:
             return only, "reused"
+    elif len(shipped - split_ids) == 1 and len(shipped) > 1:
+        return next(iter(shipped - split_ids)), "reused"
     return f"stub:{key}", "stub"
 
 

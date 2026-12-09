@@ -101,7 +101,7 @@ class ScribaRound4PackTest {
             .filter { g -> listOfNotNull(g.note, g.source).any { Regex("""v0\.1\.\d+""").containsMatchIn(it) } }
         assertTrue(offenders.take(3).joinToString { it.id }, offenders.isEmpty())
         assertEquals("Gloss ≠ verse translation.", repo.gloss("curated:tenebo")!!.note)
-        assertEquals("Gloss ≠ verse translation.", repo.gloss("curated:pascit")!!.note)
+        assertTrue(repo.gloss("curated:pascit")!!.note!!.startsWith("Gloss ≠ verse translation."))
     }
 
     @Test

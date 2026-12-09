@@ -41,7 +41,8 @@ class NoKeyMaterialTrackedTest {
             "a.password", "a.PASSWORD", "a.pem", "a.PEM", "a.key", "a.KEY", "a.pk8", "a.PK8",
             "a.der", "a.DER", "a.jceks", "a.JCEKS",
             "keystore.properties", "KEYSTORE.properties", "key.properties", "Key.properties",
-            "signing.properties", "SIGNING.properties"
+            "signing.properties", "SIGNING.properties", "KEYSTORE.PROPERTIES", "Key.Properties", "SIGNING.PROPERTIES",
+            "sub/dir/signing.Properties"
         )
         val notIgnored = samples.filter { sample ->
             val process = ProcessBuilder("git", "check-ignore", "-q", "--no-index", sample)

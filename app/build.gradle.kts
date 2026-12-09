@@ -29,8 +29,10 @@ android {
             val keystorePath = providers.environmentVariable("LATIN_KEYSTORE").orNull
             val passwordPath = providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE").orNull
             if (!keystorePath.isNullOrBlank()) storeFile = File(keystorePath)
-            if (!passwordPath.isNullOrBlank() && File(passwordPath).isFile) {
-                val password = File(passwordPath).readText().removeSuffix("\n").removeSuffix("\r")
+            val requested = gradle.startParameter.taskNames.map { it.substringAfterLast(':') }
+            val releaseRequested = requested.any { Regex("(build|assemble(Release)?|bundle(Release)?|(package|sign|signingConfigWriter)Release(Bundle|UniversalApk)?)").matches(it) }
+            if (releaseRequested && !passwordPath.isNullOrBlank() && File(passwordPath).isFile) {
+                val password = File(passwordPath).readText().replace(Regex("\r?\n$"), "")
                 storePassword = password
                 keyPassword = password
             }

@@ -6293,7 +6293,7 @@
           "phonetic": "ipso",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "cessaverat",
@@ -7549,7 +7549,7 @@
           "phonetic": "ipse",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "est",
@@ -7793,7 +7793,7 @@
           "phonetic": "ipse",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "est",
@@ -7903,7 +7903,7 @@
           "phonetic": "ipse",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "vadit",
@@ -7959,7 +7959,7 @@
           "phonetic": "ipse",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "est",
@@ -8741,7 +8741,7 @@
           "phonetic": "ipsum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "est",
@@ -12107,7 +12107,7 @@
           "phonetic": "ipsa",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "conteret",
@@ -12345,7 +12345,7 @@
           "phonetic": "ipse",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "dominabitur",
@@ -14265,7 +14265,7 @@
           "phonetic": "terriskwe",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "curated:terris"
+          "glossId": "curated:terrisque"
         },
         {
           "la": "et",
@@ -14643,7 +14643,7 @@
           "phonetic": "khanaan",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:chanaan"
+          "glossId": "curated:chanaan"
         },
         {
           "la": "venientibus",
@@ -15395,7 +15395,7 @@
           "phonetic": "ipsa",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "est",
@@ -15583,7 +15583,7 @@
           "phonetic": "annorum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ann"
+          "glossId": "curated:annis"
         },
         {
           "la": "erat",
@@ -16891,7 +16891,7 @@
           "phonetic": "khanaan",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:chanaan"
+          "glossId": "curated:chanaan"
         },
         {
           "la": "servus",
@@ -17421,7 +17421,7 @@
           "phonetic": "ipsa",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ips"
+          "glossId": "curated:ipse"
         },
         {
           "la": "est",
@@ -17579,7 +17579,7 @@
           "phonetic": "kwam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "curated:quam"
+          "glossId": "curated:quam_how"
         },
         {
           "la": "terribilis",
@@ -18537,7 +18537,7 @@
           "phonetic": "khanaan",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:chanaan"
+          "glossId": "curated:chanaan"
         },
         {
           "la": "Cumque",
@@ -19043,7 +19043,7 @@
           "phonetic": "annorum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ann"
+          "glossId": "curated:annis"
         },
         {
           "la": "pascebat",
@@ -22245,7 +22245,7 @@
           "phonetic": "khanaan",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:chanaan"
+          "glossId": "curated:chanaan"
         },
         {
           "la": "Ada",
@@ -23483,6 +23483,16 @@
       "definition": "soul; spirit; heart (acc.)",
       "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
     },
+    "curated:annis": {
+      "id": "curated:annis",
+      "primary": "year",
+      "senses": [
+        "year"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "annus; noun m. abl. pl. / gen. pl. / abl. sg.",
+      "note": "Gloss ≠ verse translation."
+    },
     "curated:annos": {
       "id": "curated:annos",
       "primary": "years",
@@ -24185,6 +24195,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "proper name",
+      "note": "Gloss ≠ verse translation."
+    },
+    "curated:chanaan": {
+      "id": "curated:chanaan",
+      "primary": "Canaan",
+      "senses": [
+        "Canaan"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Chanaan; proper name",
       "note": "Gloss ≠ verse translation."
     },
     "curated:clamat": {
@@ -25194,14 +25214,16 @@
     },
     "curated:domino": {
       "id": "curated:domino",
-      "primary": "to/for the Lord",
+      "primary": "to / for / by / from the Lord (dat./abl.)",
       "senses": [
-        "to the Lord",
-        "for/by the master"
+        "to",
+        "for",
+        "by",
+        "from the Lord (dat./abl.)"
       ],
-      "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "to the Lord; for/by the master",
-      "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "dominus; noun m. dat./abl. sg.",
+      "note": "Gloss ≠ verse translation."
     },
     "curated:dominum": {
       "id": "curated:dominum",
@@ -25572,10 +25594,10 @@
     },
     "curated:eo": {
       "id": "curated:eo",
-      "primary": "it / him (after a preposition)",
+      "primary": "it / him (abl.)",
       "senses": [
         "it",
-        "him (after a preposition)"
+        "him (abl.)"
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "is; pron. m./n. abl. sg.",
@@ -25693,7 +25715,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "ergo; adv./conj.",
-      "note": "Probable sense."
+      "note": "Gloss ≠ verse translation."
     },
     "curated:erimus": {
       "id": "curated:erimus",
@@ -26956,7 +26978,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "igitur; adv./conj. (postpositive)",
-      "note": "Probable sense."
+      "note": "Gloss ≠ verse translation."
     },
     "curated:igni": {
       "id": "curated:igni",
@@ -27358,6 +27380,21 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "invenio; perfect participle (passive) / used with sum",
+      "note": "Gloss ≠ verse translation."
+    },
+    "curated:ipse": {
+      "id": "curated:ipse",
+      "primary": "he / she / it; himself / herself / itself; the same / very",
+      "senses": [
+        "he",
+        "she",
+        "it; himself",
+        "herself",
+        "itself; the same",
+        "very"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ipse; pron./adj. intensive, all cases",
       "note": "Gloss ≠ verse translation."
     },
     "curated:irent": {
@@ -29567,6 +29604,16 @@
       "definition": "than; which; whom; how",
       "note": "quam — relative/conj than/which (also how)."
     },
+    "curated:quam_how": {
+      "id": "curated:quam_how",
+      "primary": "how (exclamation)",
+      "senses": [
+        "how (exclamation)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "quam; exclamatory adv.",
+      "note": "Gloss ≠ verse translation."
+    },
     "curated:quando": {
       "id": "curated:quando",
       "primary": "when",
@@ -31179,6 +31226,16 @@
       "definition": "lands; by/with/from lands; to lands",
       "note": "terra dat./abl. pl."
     },
+    "curated:terrisque": {
+      "id": "curated:terrisque",
+      "primary": "and lands",
+      "senses": [
+        "and lands"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "terra + -que; noun f. abl. pl. + enclitic",
+      "note": "Gloss ≠ verse translation."
+    },
     "curated:tertii": {
       "id": "curated:tertii",
       "primary": "of the third / third",
@@ -31870,7 +31927,7 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "vescor; fut. 2sg (or pres.)",
-      "note": "Probable sense."
+      "note": "Gloss ≠ verse translation."
     },
     "curated:vescimur": {
       "id": "curated:vescimur",
@@ -32566,19 +32623,6 @@
       "definition": "animate/living being/organism (not man), creature; animal/plant; (also N, OLD);",
       "note": "Gloss ≠ verse translation."
     },
-    "w:ann": {
-      "id": "w:ann",
-      "primary": "year (astronomical/civil)",
-      "senses": [
-        "year (astronomical/civil)",
-        "age, time of life",
-        "year's produce",
-        "circuit, course"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "year (astronomical/civil); age, time of life; year's produce; circuit, course;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:antequam": {
       "id": "w:antequam",
       "primary": "before, sooner than",
@@ -32900,16 +32944,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "whale; porpoise; dolphin; its flesh; sea monster (offered Andromeda);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:chanaan": {
-      "id": "w:chanaan",
-      "primary": "Canaan/Palestine",
-      "senses": [
-        "Canaan/Palestine"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "Canaan/Palestine;",
       "note": "Gloss ≠ verse translation."
     },
     "w:cherubim": {
@@ -33634,19 +33668,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "come upon; discover, find; invent, contrive; reach, manage to get;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ips": {
-      "id": "w:ips",
-      "primary": "himself/herself/itself",
-      "senses": [
-        "himself/herself/itself",
-        "the very/real/actual one",
-        "in person",
-        "themselves (pl.)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "himself/herself/itself; the very/real/actual one; in person; themselves (pl.);",
       "note": "Gloss ≠ verse translation."
     },
     "w:irat": {

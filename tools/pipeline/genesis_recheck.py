@@ -11,6 +11,7 @@ CONFIRMED = DATA / "genesis_auto_gloss_confirmed.json"
 SOURCE = "curated Biblical Latin (Genesis POC); reviewed"
 NOTE = "Gloss ≠ verse translation."
 PROBABLE_NOTE = "Probable sense."
+PROBABLE_CLEARED = {"curated:vesceris", "curated:ergo", "curated:igitur"}
 
 
 def rows() -> list[dict]:
@@ -21,8 +22,9 @@ def confirmed() -> list[dict]:
     return json.loads(CONFIRMED.read_text(encoding="utf-8"))
 
 
-def form_of(row: dict) -> str:
-    return row["surface"].split("|")[0].lower()
+def forms_of(row: dict) -> list[str]:
+    folded = (s.lower().replace("æ", "ae").replace("œ", "oe").replace("ë", "e") for s in row["surface"].split("|"))
+    return list(dict.fromkeys(folded))
 
 
 def occurrence_refs(verses: list[dict]) -> dict[tuple[str, int], str]:
@@ -54,21 +56,28 @@ def gloss_entry(row: dict) -> dict:
 
 
 def plan(fix_rows: list[dict]) -> tuple[dict[str, str], dict[tuple[str, str], str], dict[str, dict]]:
-    """Form fixes apply to every Genesis token of the form; split rows apply to the Genesis refs they list."""
+    """Form fixes apply to every Genesis token of every listed surface; split rows apply to the Genesis refs they list.
+
+    A later row for a gloss key (an amend) replaces the earlier row's entry and claims, and a later row
+    that claims a token another sense already claimed takes that token over.
+    """
     form_fix: dict[str, str] = {}
     token_fix: dict[tuple[str, str], str] = {}
     entries: dict[str, dict] = {}
     for row in fix_rows:
-        assert row["glossKey"] not in entries or entries[row["glossKey"]] == gloss_entry(row), row["glossKey"]
-        entries[row["glossKey"]] = gloss_entry(row)
+        key = row["glossKey"]
+        if key in entries:
+            form_fix = {f: g for f, g in form_fix.items() if g != key}
+            token_fix = {t: g for t, g in token_fix.items() if g != key}
+        entries[key] = gloss_entry(row)
         if row["section"] == "gen_sense_split":
-            for ref in row["allRefs"].split():
-                if not ref.startswith("Exo."):
-                    key = (form_of(row), ref)
-                    assert token_fix.get(key, row["glossKey"]) == row["glossKey"], f"two senses for {key}"
-                    token_fix[key] = row["glossKey"]
+            for form in forms_of(row):
+                for ref in row["allRefs"].split():
+                    if not ref.startswith("Exo."):
+                        token_fix[(form, ref)] = key
         else:
-            form_fix[row["glossKey"].split(":", 1)[1]] = row["glossKey"]
+            for form in forms_of(row):
+                form_fix[form] = key
     return form_fix, token_fix, entries
 
 
@@ -100,3 +109,6 @@ def apply(verses: list[dict], gloss_ids: dict[str, dict]) -> None:
             gloss_ids[gid] = entry
         elif existing["primary"] != entry["primary"]:
             existing.update(entry)
+    for gid in PROBABLE_CLEARED:
+        if gloss_ids.get(gid, {}).get("note") == PROBABLE_NOTE:
+            gloss_ids[gid]["note"] = NOTE
