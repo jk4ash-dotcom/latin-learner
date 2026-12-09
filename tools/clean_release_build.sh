@@ -20,11 +20,20 @@ trap 'rm -rf "${CLONE:?}"' EXIT
 
 git clone -q --no-hardlinks "$ROOT" "$CLONE/src"
 git -C "$CLONE/src" checkout -q "$COMMIT"
+python3 "$CLONE/src/tools/check_no_key_material.py" "$CLONE/src" || { echo "tracked key material check failed for $COMMIT" >&2; exit 3; }
 (cd "$CLONE/src" && ./gradlew --offline --no-daemon clean assembleRelease --console=plain >"$CLONE/build.log" 2>&1) || {
     tail -30 "$CLONE/build.log" >&2
     exit 1
 }
-cp -n "$CLONE/src/app/build/outputs/apk/release/app-release.apk" "$OUT_APK"
+OUT_DIR="$(dirname "$OUT_APK")"
+TMP_OUT="$(mktemp "$OUT_DIR/.clean_release_build.XXXXXX")"
+cp "$CLONE/src/app/build/outputs/apk/release/app-release.apk" "$TMP_OUT"
+if ! ln "$TMP_OUT" "$OUT_APK" 2>/dev/null; then
+    rm -f "$TMP_OUT"
+    echo "refusing to overwrite existing $OUT_APK" >&2
+    exit 2
+fi
+rm -f "$TMP_OUT"
 APKSIGNER="$(ls -d "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)"
 "$APKSIGNER" verify --print-certs "$OUT_APK" | grep -E "^Signer #1 certificate SHA-256"
 echo "commit $COMMIT"

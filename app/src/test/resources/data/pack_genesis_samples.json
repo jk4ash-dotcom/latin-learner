@@ -1317,7 +1317,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "erat",
@@ -1413,7 +1413,7 @@
           "phonetic": "spiritus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:spirit"
+          "glossId": "curated:spiritus"
         },
         {
           "la": "Dei",
@@ -1695,7 +1695,7 @@
           "phonetic": "noktem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:noct"
+          "glossId": "curated:noctem"
         },
         {
           "la": "factumque",
@@ -1735,7 +1735,7 @@
           "phonetic": "mane",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mane"
+          "glossId": "curated:mane"
         },
         {
           "la": "dies",
@@ -2137,7 +2137,7 @@
           "phonetic": "mane",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mane"
+          "glossId": "curated:mane"
         },
         {
           "la": "dies",
@@ -2611,7 +2611,7 @@
           "phonetic": "kuyus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cuj"
+          "glossId": "curated:cujus"
         },
         {
           "la": "semen",
@@ -2849,7 +2849,7 @@
           "phonetic": "sementem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:sement"
+          "glossId": "curated:sementem"
         },
         {
           "la": "secundum",
@@ -2983,7 +2983,7 @@
           "phonetic": "mane",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mane"
+          "glossId": "curated:mane"
         },
         {
           "la": "dies",
@@ -3029,7 +3029,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "Deus",
@@ -3117,7 +3117,7 @@
           "phonetic": "noktem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:noct"
+          "glossId": "curated:noctem"
         },
         {
           "la": "et",
@@ -3219,7 +3219,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "luceant",
@@ -3385,7 +3385,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "præesset",
@@ -3433,7 +3433,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "præesset",
@@ -3449,7 +3449,7 @@
           "phonetic": "nokti",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:noct"
+          "glossId": "curated:nocti"
         },
         {
           "la": "et",
@@ -3535,7 +3535,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "lucerent",
@@ -3613,7 +3613,7 @@
           "phonetic": "nokti",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:noct"
+          "glossId": "curated:nocti"
         },
         {
           "la": "et",
@@ -3763,7 +3763,7 @@
           "phonetic": "mane",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mane"
+          "glossId": "curated:mane"
         },
         {
           "la": "dies",
@@ -3975,7 +3975,7 @@
           "phonetic": "omnem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omn"
+          "glossId": "curated:omnem"
         },
         {
           "la": "animam",
@@ -4071,7 +4071,7 @@
           "phonetic": "omne",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omne"
+          "glossId": "curated:omne"
         },
         {
           "la": "volatile",
@@ -4339,7 +4339,7 @@
           "phonetic": "mane",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mane"
+          "glossId": "curated:mane"
         },
         {
           "la": "dies",
@@ -4655,7 +4655,7 @@
           "phonetic": "omne",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omne"
+          "glossId": "curated:omne"
         },
         {
           "la": "reptile",
@@ -5313,7 +5313,7 @@
           "phonetic": "universis",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universis"
         },
         {
           "la": "animantibus",
@@ -5391,7 +5391,7 @@
           "phonetic": "ekche",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ecce"
+          "glossId": "curated:ecce"
         },
         {
           "la": "dedi",
@@ -5415,7 +5415,7 @@
           "phonetic": "omnem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omn"
+          "glossId": "curated:omnem"
         },
         {
           "la": "herbam",
@@ -5471,7 +5471,7 @@
           "phonetic": "universa",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universa"
         },
         {
           "la": "ligna",
@@ -5519,7 +5519,7 @@
           "phonetic": "sementem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:sement"
+          "glossId": "curated:sementem"
         },
         {
           "la": "generis",
@@ -5543,7 +5543,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "sint",
@@ -5637,7 +5637,7 @@
           "phonetic": "volukri",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:volucr"
+          "glossId": "curated:volucri"
         },
         {
           "la": "cæli",
@@ -5661,7 +5661,7 @@
           "phonetic": "universis",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universis"
         },
         {
           "la": "quæ",
@@ -5749,7 +5749,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "habeant",
@@ -5939,7 +5939,7 @@
           "phonetic": "mane",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mane"
+          "glossId": "curated:mane"
         },
         {
           "la": "dies",
@@ -5977,7 +5977,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "perfecti",
@@ -5985,7 +5985,7 @@
           "phonetic": "perfekti",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:perfect"
+          "glossId": "curated:perfecti"
         },
         {
           "la": "sunt",
@@ -6365,7 +6365,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "faceret",
@@ -6395,7 +6395,7 @@
           "phonetic": "iste",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ist"
+          "glossId": "curated:istae"
         },
         {
           "la": "sunt",
@@ -6443,7 +6443,7 @@
           "phonetic": "kwando",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:quando"
+          "glossId": "curated:quando"
         },
         {
           "la": "creata",
@@ -6451,7 +6451,7 @@
           "phonetic": "kreata",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:creat"
+          "glossId": "curated:creata"
         },
         {
           "la": "sunt",
@@ -6561,7 +6561,7 @@
           "phonetic": "omne",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omne"
+          "glossId": "curated:omne"
         },
         {
           "la": "virgultum",
@@ -6831,7 +6831,7 @@
           "phonetic": "universam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universam"
         },
         {
           "la": "superficiem",
@@ -6877,7 +6877,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "Dominus",
@@ -7067,7 +7067,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "Dominus",
@@ -7225,7 +7225,7 @@
           "phonetic": "omne",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omne"
+          "glossId": "curated:omne"
         },
         {
           "la": "lignum",
@@ -7581,7 +7581,7 @@
           "phonetic": "omnem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omn"
+          "glossId": "curated:omnem"
         },
         {
           "la": "terram",
@@ -7825,7 +7825,7 @@
           "phonetic": "omnem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omn"
+          "glossId": "curated:omnem"
         },
         {
           "la": "terram",
@@ -7943,7 +7943,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "quartus",
@@ -8005,7 +8005,7 @@
           "phonetic": "ergo",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ergo"
+          "glossId": "curated:ergo"
         },
         {
           "la": "Dominus",
@@ -8085,7 +8085,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "operaretur",
@@ -8233,7 +8233,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "scientiæ",
@@ -8517,7 +8517,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "Dominus",
@@ -8589,7 +8589,7 @@
           "phonetic": "universis",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universis"
         },
         {
           "la": "volatilibus",
@@ -8645,7 +8645,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "videret",
@@ -8685,7 +8685,7 @@
           "phonetic": "omne",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omne"
+          "glossId": "curated:omne"
         },
         {
           "la": "enim",
@@ -8843,7 +8843,7 @@
           "phonetic": "universa",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universa"
         },
         {
           "la": "volatilia",
@@ -8875,7 +8875,7 @@
           "phonetic": "omnes",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omn"
+          "glossId": "curated:omnes"
         },
         {
           "la": "bestias",
@@ -8977,7 +8977,7 @@
           "phonetic": "ergo",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ergo"
+          "glossId": "curated:ergo"
         },
         {
           "la": "Dominus",
@@ -9633,7 +9633,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "uterque",
@@ -9665,7 +9665,7 @@
           "phonetic": "shilichet",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:scilicet"
+          "glossId": "curated:scilicet"
         },
         {
           "la": "et",
@@ -9895,7 +9895,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "non",
@@ -10257,7 +10257,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "serpens",
@@ -10517,7 +10517,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "mulier",
@@ -10889,7 +10889,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_when"
         },
         {
           "la": "audissent",
@@ -10977,7 +10977,7 @@
           "phonetic": "meridiem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:meridi"
+          "glossId": "curated:meridiem_midday"
         },
         {
           "la": "abscondit",
@@ -11261,7 +11261,7 @@
           "phonetic": "timui",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:timu"
+          "glossId": "curated:timui"
         },
         {
           "la": "eo",
@@ -11269,7 +11269,7 @@
           "phonetic": "eo",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "curated:eo"
+          "glossId": "curated:eo_because"
         },
         {
           "la": "quod",
@@ -11411,7 +11411,7 @@
           "phonetic": "nisi",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:nisi"
+          "glossId": "curated:nisi"
         },
         {
           "la": "quod",
@@ -12977,7 +12977,7 @@
           "phonetic": "eo",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "curated:eo"
+          "glossId": "curated:eo_because"
         },
         {
           "la": "quod",
@@ -13173,7 +13173,7 @@
           "phonetic": "ekche",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ecce"
+          "glossId": "curated:ecce"
         },
         {
           "la": "Adam",
@@ -13189,7 +13189,7 @@
           "phonetic": "kwasi",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:quasi"
+          "glossId": "curated:quasi"
         },
         {
           "la": "unus",
@@ -13277,7 +13277,7 @@
           "phonetic": "ergo",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ergo"
+          "glossId": "curated:ergo"
         },
         {
           "la": "ne",
@@ -13499,7 +13499,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "operaretur",
@@ -13601,7 +13601,7 @@
           "phonetic": "ante",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ante"
+          "glossId": "curated:ante_before"
         },
         {
           "la": "paradisum",
@@ -13871,7 +13871,7 @@
           "phonetic": "ego",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ego"
+          "glossId": "curated:ego"
         }
       ]
     },
@@ -13893,7 +13893,7 @@
           "phonetic": "ekche",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ecce"
+          "glossId": "curated:ecce"
         },
         {
           "la": "ejicis",
@@ -14053,7 +14053,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "qui",
@@ -14225,7 +14225,7 @@
           "phonetic": "kognatsionibus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cognation"
+          "glossId": "curated:cognationibus"
         },
         {
           "la": "et",
@@ -14281,7 +14281,7 @@
           "phonetic": "jentibus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:gent"
+          "glossId": "curated:gentibus"
         },
         {
           "la": "suis",
@@ -14311,7 +14311,7 @@
           "phonetic": "terramkwe",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "curated:terram"
+          "glossId": "curated:terramque"
         },
         {
           "la": "quam",
@@ -14461,7 +14461,7 @@
           "phonetic": "universe",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:univers"
+          "glossId": "curated:universae"
         },
         {
           "la": "carnis",
@@ -14485,7 +14485,7 @@
           "phonetic": "koram",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:coram"
+          "glossId": "curated:coram"
         },
         {
           "la": "me",
@@ -14501,7 +14501,7 @@
           "phonetic": "repleta",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:replet"
+          "glossId": "curated:repleta"
         },
         {
           "la": "est",
@@ -14525,7 +14525,7 @@
           "phonetic": "inikwitate",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:iniquitat"
+          "glossId": "curated:iniquitate"
         },
         {
           "la": "a",
@@ -14565,7 +14565,7 @@
           "phonetic": "ego",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ego"
+          "glossId": "curated:ego"
         },
         {
           "la": "disperdam",
@@ -14589,7 +14589,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "terra",
@@ -14683,7 +14683,7 @@
           "phonetic": "uskwe",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:usque"
+          "glossId": "curated:usque"
         },
         {
           "la": "Gazam",
@@ -14771,7 +14771,7 @@
           "phonetic": "uskwe",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:usque"
+          "glossId": "curated:usque"
         },
         {
           "la": "Lesa",
@@ -14857,7 +14857,7 @@
           "phonetic": "ortus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ort"
+          "glossId": "curated:ortus"
         },
         {
           "la": "est",
@@ -14903,7 +14903,7 @@
           "phonetic": "alter",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:alter"
+          "glossId": "curated:alter"
         },
         {
           "la": "ad",
@@ -14919,7 +14919,7 @@
           "phonetic": "proksimum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:proxim"
+          "glossId": "curated:proximum"
         },
         {
           "la": "suum",
@@ -14983,7 +14983,7 @@
           "phonetic": "igni",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igni"
+          "glossId": "curated:igni"
         },
         {
           "la": "Habueruntque",
@@ -15007,7 +15007,7 @@
           "phonetic": "pro",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:pro"
+          "glossId": "curated:pro_inplace"
         },
         {
           "la": "saxis",
@@ -15039,7 +15039,7 @@
           "phonetic": "pro",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:pro"
+          "glossId": "curated:pro_inplace"
         },
         {
           "la": "cæmento",
@@ -15085,7 +15085,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "generationes",
@@ -15157,7 +15157,7 @@
           "phonetic": "porro",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:porro"
+          "glossId": "curated:porro"
         },
         {
           "la": "Aran",
@@ -15607,7 +15607,7 @@
           "phonetic": "kwando",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:quando"
+          "glossId": "curated:quando"
         },
         {
           "la": "peperit",
@@ -15875,7 +15875,7 @@
           "phonetic": "chentenario",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:centenari"
+          "glossId": "curated:centenario"
         },
         {
           "la": "nascetur",
@@ -16049,7 +16049,7 @@
           "phonetic": "kausam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:caus"
+          "glossId": "curated:causam"
         },
         {
           "la": "vocatum",
@@ -16057,7 +16057,7 @@
           "phonetic": "vokatum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:vocat"
+          "glossId": "curated:vocatum"
         },
         {
           "la": "est",
@@ -16143,7 +16143,7 @@
           "phonetic": "alterum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:alter"
+          "glossId": "curated:alterum"
         }
       ]
     },
@@ -16291,7 +16291,7 @@
           "phonetic": "rechipies",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:recipi"
+          "glossId": "curated:recipies"
         },
         {
           "la": "sin",
@@ -16307,7 +16307,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "male",
@@ -16395,7 +16395,7 @@
           "phonetic": "appetitus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:appetit"
+          "glossId": "curated:appetitus"
         },
         {
           "la": "ejus",
@@ -16529,7 +16529,7 @@
           "phonetic": "klamat",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:clamat"
+          "glossId": "curated:clamat"
         },
         {
           "la": "ad",
@@ -16711,7 +16711,7 @@
           "phonetic": "koram",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:coram"
+          "glossId": "curated:coram"
         },
         {
           "la": "me",
@@ -16765,7 +16765,7 @@
           "phonetic": "ekche",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ecce"
+          "glossId": "curated:ecce"
         },
         {
           "la": "ego",
@@ -16773,7 +16773,7 @@
           "phonetic": "ego",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ego"
+          "glossId": "curated:ego"
         },
         {
           "la": "statuam",
@@ -16821,7 +16821,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "semine",
@@ -16837,7 +16837,7 @@
           "phonetic": "vestro",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:vestr"
+          "glossId": "curated:vestro"
         },
         {
           "la": "post",
@@ -16993,7 +16993,7 @@
           "phonetic": "propter",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:propter"
+          "glossId": "curated:propter"
         },
         {
           "la": "illam",
@@ -17089,7 +17089,7 @@
           "phonetic": "famule",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:famular"
+          "glossId": "curated:famulae"
         },
         {
           "la": "et",
@@ -17143,7 +17143,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "Sarai",
@@ -17261,7 +17261,7 @@
           "phonetic": "ijitur",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:igitur"
+          "glossId": "curated:igitur"
         },
         {
           "la": "puella",
@@ -17285,7 +17285,7 @@
           "phonetic": "ego",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ego"
+          "glossId": "curated:ego"
         },
         {
           "la": "dixero",
@@ -17325,7 +17325,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "bibam",
@@ -17373,7 +17373,7 @@
           "phonetic": "kwin",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:quin"
+          "glossId": "curated:quin_moreover"
         },
         {
           "la": "et",
@@ -17485,7 +17485,7 @@
           "phonetic": "per",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:per"
+          "glossId": "curated:per"
         },
         {
           "la": "hoc",
@@ -17525,7 +17525,7 @@
           "phonetic": "miserikordiam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:misericordi"
+          "glossId": "curated:misericordiam"
         },
         {
           "la": "cum",
@@ -17533,7 +17533,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "domino",
@@ -17603,7 +17603,7 @@
           "phonetic": "inkwit",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:inqui"
+          "glossId": "curated:inquit"
         },
         {
           "la": "locus",
@@ -17619,7 +17619,7 @@
           "phonetic": "iste",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ist"
+          "glossId": "curated:iste"
         },
         {
           "la": "non",
@@ -17659,7 +17659,7 @@
           "phonetic": "nisi",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:nisi"
+          "glossId": "curated:nisi"
         },
         {
           "la": "domus",
@@ -17801,7 +17801,7 @@
           "phonetic": "kontemptam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:contempt"
+          "glossId": "curated:contemptam"
         }
       ]
     },
@@ -17911,7 +17911,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "quinque",
@@ -17959,7 +17959,7 @@
           "phonetic": "inebriati",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:inebriat"
+          "glossId": "curated:inebriati"
         },
         {
           "la": "sunt",
@@ -17975,7 +17975,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "eo",
@@ -18077,7 +18077,7 @@
           "phonetic": "alteri",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:alter"
+          "glossId": "curated:alteri"
         },
         {
           "la": "Sella",
@@ -18211,7 +18211,7 @@
           "phonetic": "sermonem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:sermon"
+          "glossId": "curated:sermonem"
         },
         {
           "la": "meum",
@@ -18283,7 +18283,7 @@
           "phonetic": "adoleshentulum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:adolescentul"
+          "glossId": "curated:adolescentulum"
         },
         {
           "la": "in",
@@ -18409,7 +18409,7 @@
           "phonetic": "substantsiam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:substanti"
+          "glossId": "curated:substantiam_goods"
         },
         {
           "la": "quam",
@@ -18489,7 +18489,7 @@
           "phonetic": "egressi",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:egress"
+          "glossId": "curated:egressi"
         },
         {
           "la": "sunt",
@@ -18505,7 +18505,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "irent",
@@ -18599,7 +18599,7 @@
           "phonetic": "ultra",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ultra"
+          "glossId": "curated:ultra"
         },
         {
           "la": "vocabitur",
@@ -18695,7 +18695,7 @@
           "phonetic": "konstitui",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:constitu"
+          "glossId": "curated:constitui"
         },
         {
           "la": "te",
@@ -18733,7 +18733,7 @@
           "phonetic": "prior",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:prior"
+          "glossId": "curated:prior"
         },
         {
           "la": "egressus",
@@ -18741,7 +18741,7 @@
           "phonetic": "egressus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:egress"
+          "glossId": "curated:egressus"
         },
         {
           "la": "est",
@@ -18869,7 +18869,7 @@
           "phonetic": "alter",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:alter"
+          "glossId": "curated:alter"
         },
         {
           "la": "egrediens",
@@ -19019,7 +19019,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_when"
         },
         {
           "la": "sedecim",
@@ -19067,7 +19067,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "fratribus",
@@ -19091,7 +19091,7 @@
           "phonetic": "adhuk",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:adhuc"
+          "glossId": "curated:adhuc"
         },
         {
           "la": "puer",
@@ -19123,7 +19123,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "filiis",
@@ -19329,7 +19329,7 @@
           "phonetic": "mundi",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:mundi"
+          "glossId": "curated:mundi"
         },
         {
           "la": "Deditque",
@@ -19401,7 +19401,7 @@
           "phonetic": "egressus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:egress"
+          "glossId": "curated:egressus"
         },
         {
           "la": "est",
@@ -19449,7 +19449,7 @@
           "phonetic": "ejipti",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:aegypti"
+          "glossId": "curated:aegypti"
         }
       ]
     },
@@ -19527,7 +19527,7 @@
           "phonetic": "minor",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:minor"
+          "glossId": "curated:minor_younger"
         },
         {
           "la": "vero",
@@ -19661,7 +19661,7 @@
           "phonetic": "bitumine",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:bitumine"
+          "glossId": "curated:bitumine"
         },
         {
           "la": "linies",
@@ -19755,7 +19755,7 @@
           "phonetic": "kubitorum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cubit"
+          "glossId": "curated:cubitorum"
         },
         {
           "la": "erit",
@@ -19795,7 +19795,7 @@
           "phonetic": "kubitorum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cubit"
+          "glossId": "curated:cubitorum"
         },
         {
           "la": "latitudo",
@@ -19827,7 +19827,7 @@
           "phonetic": "kubitorum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cubit"
+          "glossId": "curated:cubitorum"
         },
         {
           "la": "altitudo",
@@ -19913,7 +19913,7 @@
           "phonetic": "kubito",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cubit"
+          "glossId": "curated:cubito"
         },
         {
           "la": "consummabis",
@@ -19929,7 +19929,7 @@
           "phonetic": "summitatem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:summitat"
+          "glossId": "curated:summitatem"
         },
         {
           "la": "ejus",
@@ -19953,7 +19953,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "arcæ",
@@ -20001,7 +20001,7 @@
           "phonetic": "chenakula",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:coenacul"
+          "glossId": "curated:coenacula"
         },
         {
           "la": "et",
@@ -20063,7 +20063,7 @@
           "phonetic": "absit",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:absit"
+          "glossId": "curated:absit"
         },
         {
           "la": "a",
@@ -20087,7 +20087,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "rem",
@@ -20143,7 +20143,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "impio",
@@ -20239,7 +20239,7 @@
           "phonetic": "omnem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:omn"
+          "glossId": "curated:omnem"
         },
         {
           "la": "terram",
@@ -20271,7 +20271,7 @@
           "phonetic": "yudichium",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:judici"
+          "glossId": "curated:judicium"
         },
         {
           "la": "hoc",
@@ -20309,7 +20309,7 @@
           "phonetic": "lokutus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:locut"
+          "glossId": "curated:locutus"
         },
         {
           "la": "est",
@@ -20349,7 +20349,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "quadraginta",
@@ -20373,7 +20373,7 @@
           "phonetic": "inventi",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:invent"
+          "glossId": "curated:inventi"
         },
         {
           "la": "fuerint",
@@ -20429,7 +20429,7 @@
           "phonetic": "propter",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:propter"
+          "glossId": "curated:propter"
         },
         {
           "la": "quadraginta",
@@ -20467,7 +20467,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "eduxit",
@@ -20563,7 +20563,7 @@
           "phonetic": "miserikordiam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:misericordi"
+          "glossId": "curated:misericordiam"
         },
         {
           "la": "facies",
@@ -20689,7 +20689,7 @@
           "phonetic": "yura",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:jur"
+          "glossId": "curated:jura"
         },
         {
           "la": "ergo",
@@ -20697,7 +20697,7 @@
           "phonetic": "ergo",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ergo"
+          "glossId": "curated:ergo"
         },
         {
           "la": "per",
@@ -20705,7 +20705,7 @@
           "phonetic": "per",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:per"
+          "glossId": "curated:per"
         },
         {
           "la": "Deum",
@@ -20753,7 +20753,7 @@
           "phonetic": "posteris",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:poster"
+          "glossId": "curated:posteris"
         },
         {
           "la": "meis",
@@ -20801,7 +20801,7 @@
           "phonetic": "miserikordiam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:misericordi"
+          "glossId": "curated:misericordiam"
         },
         {
           "la": "quam",
@@ -20881,7 +20881,7 @@
           "phonetic": "versatus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:versat"
+          "glossId": "curated:versatus"
         },
         {
           "la": "es",
@@ -20897,7 +20897,7 @@
           "phonetic": "advena",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:adven"
+          "glossId": "curated:advena"
         }
       ]
     },
@@ -21151,7 +21151,7 @@
           "phonetic": "miserikordiam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:misericordi"
+          "glossId": "curated:misericordiam"
         },
         {
           "la": "et",
@@ -21175,7 +21175,7 @@
           "phonetic": "ut",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ut"
+          "glossId": "curated:ut_that"
         },
         {
           "la": "non",
@@ -21237,7 +21237,7 @@
           "phonetic": "shishitatus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:sciscitat"
+          "glossId": "curated:sciscitatus"
         },
         {
           "la": "est",
@@ -21301,7 +21301,7 @@
           "phonetic": "solito",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:solit"
+          "glossId": "curated:solito"
         },
         {
           "la": "facies",
@@ -21317,7 +21317,7 @@
           "phonetic": "vestra",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:vestr"
+          "glossId": "curated:vestra"
         }
       ]
     },
@@ -21473,7 +21473,7 @@
           "phonetic": "ultra",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:ultra"
+          "glossId": "curated:ultra"
         },
         {
           "la": "Jacob",
@@ -21639,7 +21639,7 @@
           "phonetic": "perfektus",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:perfect"
+          "glossId": "curated:perfectus"
         },
         {
           "la": "fuit",
@@ -21679,7 +21679,7 @@
           "phonetic": "kum",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:cum"
+          "glossId": "curated:cum_with"
         },
         {
           "la": "Deo",
@@ -21773,7 +21773,7 @@
           "phonetic": "an",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:an"
+          "glossId": "curated:an"
         },
         {
           "la": "ignoratis",
@@ -21845,7 +21845,7 @@
           "phonetic": "shientsia",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:scienti"
+          "glossId": "curated:scientia"
         }
       ]
     },
@@ -21939,7 +21939,7 @@
           "phonetic": "impleti",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:implet"
+          "glossId": "curated:impleti"
         },
         {
           "la": "sunt",
@@ -22017,7 +22017,7 @@
           "phonetic": "nomenkwe",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "curated:nomen"
+          "glossId": "curated:nomenque"
         },
         {
           "la": "urbis",
@@ -22111,7 +22111,7 @@
           "phonetic": "turmam",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:turm"
+          "glossId": "curated:turmam"
         },
         {
           "la": "et",
@@ -22143,7 +22143,7 @@
           "phonetic": "alia",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:alia"
+          "glossId": "curated:alia"
         },
         {
           "la": "turma",
@@ -22151,7 +22151,7 @@
           "phonetic": "turma",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:turm"
+          "glossId": "curated:turma"
         },
         {
           "la": "quæ",
@@ -22167,7 +22167,7 @@
           "phonetic": "relikta",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:relict"
+          "glossId": "curated:relicta"
         },
         {
           "la": "est",
@@ -22363,7 +22363,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "Ada",
@@ -22575,7 +22575,7 @@
           "phonetic": "autem",
           "phoneticScheme": "ecclesiastical-italianate-v1",
           "phoneticPending": false,
-          "glossId": "w:autem"
+          "glossId": "curated:autem"
         },
         {
           "la": "Thamna",
@@ -22935,6 +22935,16 @@
       "definition": "hid; has hidden; concealed",
       "note": "abscondit — perfect of abscondō hid (verb)."
     },
+    "curated:absit": {
+      "id": "curated:absit",
+      "primary": "far be it",
+      "senses": [
+        "far be it"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "absum; pres. subj. 3 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:acceperant": {
       "id": "curated:acceperant",
       "primary": "had received",
@@ -23081,6 +23091,18 @@
       "definition": "will cling; will cleave; will adhere",
       "note": "adhærebit — adhaereō future."
     },
+    "curated:adhuc": {
+      "id": "curated:adhuc",
+      "primary": "still / yet / again",
+      "senses": [
+        "still",
+        "yet",
+        "again"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "adhuc; adv.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:adjutor": {
       "id": "curated:adjutor",
       "primary": "helper",
@@ -23092,6 +23114,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "helper; help-mate; assistant",
       "note": "adjutor — helper (adjutor similis)."
+    },
+    "curated:adolescentulum": {
+      "id": "curated:adolescentulum",
+      "primary": "young man / youth",
+      "senses": [
+        "young man",
+        "youth"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "adolescentulus; noun m. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:adoravit": {
       "id": "curated:adoravit",
@@ -23105,6 +23138,17 @@
       "definition": "worshipped; bowed down; adored",
       "note": "adoravit — adōrō perfect."
     },
+    "curated:advena": {
+      "id": "curated:advena",
+      "primary": "stranger / sojourner",
+      "senses": [
+        "stranger",
+        "sojourner"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "advena; noun m./f. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:aedificavit": {
       "id": "curated:aedificavit",
       "primary": "built",
@@ -23116,6 +23160,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "built; he built; aedificō perfect",
       "note": "ædificavit — aedificō perfect."
+    },
+    "curated:aegypti": {
+      "id": "curated:aegypti",
+      "primary": "of Egypt",
+      "senses": [
+        "of Egypt"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "Aegyptus; proper noun gen. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:afferentem": {
       "id": "curated:afferentem",
@@ -23174,6 +23228,17 @@
       "definition": "says; said; he/she says",
       "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
     },
+    "curated:alia": {
+      "id": "curated:alia",
+      "primary": "other / another",
+      "senses": [
+        "other",
+        "another"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "alius; adj. f. nom. sg. / n. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:aliud": {
       "id": "curated:aliud",
       "primary": "other / something else",
@@ -23183,6 +23248,42 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "alius; adj. n. nom./acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:alter": {
+      "id": "curated:alter",
+      "primary": "other / another / second",
+      "senses": [
+        "other",
+        "another",
+        "second"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "alter/alius; adj./pron. m. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:alteri": {
+      "id": "curated:alteri",
+      "primary": "other / another / second",
+      "senses": [
+        "other",
+        "another",
+        "second"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "alter/alius; adj./pron. dat. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:alterum": {
+      "id": "curated:alterum",
+      "primary": "other / another / second",
+      "senses": [
+        "other",
+        "another",
+        "second"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "alter/alius; adj./pron. m./n. acc. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:amalech": {
@@ -23215,6 +23316,17 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "ambulo; perf. 3 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:an": {
+      "id": "curated:an",
+      "primary": "whether / or",
+      "senses": [
+        "whether",
+        "or"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "an; conj.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:anae": {
@@ -23383,6 +23495,17 @@
       "definition": "years; years (acc.pl.)",
       "note": "annos — years (acc.pl. of annus)."
     },
+    "curated:ante_before": {
+      "id": "curated:ante_before",
+      "primary": "before / in front of",
+      "senses": [
+        "before",
+        "in front of"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ante; prep. + acc.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:aperientur": {
       "id": "curated:aperientur",
       "primary": "will be opened",
@@ -23469,6 +23592,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "and called; and named; and he called",
       "note": "appellō perfect + -que."
+    },
+    "curated:appetitus": {
+      "id": "curated:appetitus",
+      "primary": "desire / longing",
+      "senses": [
+        "desire",
+        "longing"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "appetitus; noun m. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:appropinquare": {
       "id": "curated:appropinquare",
@@ -23685,6 +23819,18 @@
       "definition": "breeze; air; breath of wind (acc.)",
       "note": "auram — breeze (ad auram post meridiem)."
     },
+    "curated:autem": {
+      "id": "curated:autem",
+      "primary": "and / now / but (postpositive)",
+      "senses": [
+        "and",
+        "now",
+        "but (postpositive)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "autem; conj. (postpositive)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:avesque": {
       "id": "curated:avesque",
       "primary": "and the birds",
@@ -23840,6 +23986,16 @@
       "definition": "bibo; perf. 3 pl. + -que",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:bitumine": {
+      "id": "curated:bitumine",
+      "primary": "(with) pitch",
+      "senses": [
+        "(with) pitch"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "bitumen; noun n. abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:boves": {
       "id": "curated:boves",
       "primary": "oxen / cattle",
@@ -23970,6 +24126,17 @@
       "definition": "flesh; meat; body (flesh)",
       "note": "caro — flesh."
     },
+    "curated:causam": {
+      "id": "curated:causam",
+      "primary": "cause / reason",
+      "senses": [
+        "cause",
+        "reason"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "causa; noun f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:cecidit": {
       "id": "curated:cecidit",
       "primary": "fell",
@@ -23978,6 +24145,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "cado; perf. 3 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:centenario": {
+      "id": "curated:centenario",
+      "primary": "a hundred years old",
+      "senses": [
+        "a hundred years old"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "centenarius; adj. m. dat./abl. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:cerneret": {
@@ -24011,6 +24188,16 @@
       "definition": "proper name",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:clamat": {
+      "id": "curated:clamat",
+      "primary": "cries (out)",
+      "senses": [
+        "cries (out)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "clamo; pres. 3 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:coctione": {
       "id": "curated:coctione",
       "primary": "cooked dish",
@@ -24019,6 +24206,28 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "cooked dish",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:coenacula": {
+      "id": "curated:coenacula",
+      "primary": "chambers / stories (of the ark)",
+      "senses": [
+        "chambers",
+        "stories (of the ark)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "coenaculum; noun n. acc. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:cognationibus": {
+      "id": "curated:cognationibus",
+      "primary": "families / clans",
+      "senses": [
+        "families",
+        "clans"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "cognatio; noun f. abl. pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:cognovissent": {
@@ -24238,6 +24447,17 @@
       "definition": "sight; presence; in the sight",
       "note": "Noun cōnspectus abl."
     },
+    "curated:constitui": {
+      "id": "curated:constitui",
+      "primary": "I have made / appointed",
+      "senses": [
+        "I have made",
+        "appointed"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "constituo; perf. 1 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:consuerunt": {
       "id": "curated:consuerunt",
       "primary": "sewed (together)",
@@ -24256,6 +24476,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "consummo; fut. 2 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:contemptam": {
+      "id": "curated:contemptam",
+      "primary": "despised",
+      "senses": [
+        "despised"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "contemno; perfect participle (passive)",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:conteret": {
@@ -24290,6 +24520,17 @@
       "definition": "coquo; pres. subj. 1 pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:coram": {
+      "id": "curated:coram",
+      "primary": "before / in the presence of",
+      "senses": [
+        "before",
+        "in the presence of"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "coram; prep. + abl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:core": {
       "id": "curated:core",
       "primary": "Core (Korah)",
@@ -24321,6 +24562,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "ribs; from the ribs (abl.pl.)",
       "note": "costis — ribs."
+    },
+    "curated:creata": {
+      "id": "curated:creata",
+      "primary": "created",
+      "senses": [
+        "created"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "creo; perfect participle (passive) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:creavit": {
       "id": "curated:creavit",
@@ -24355,6 +24606,26 @@
       "definition": "grow; increase; be fruitful",
       "note": "crēscō imperative pl."
     },
+    "curated:cubito": {
+      "id": "curated:cubito",
+      "primary": "cubit",
+      "senses": [
+        "cubit"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "cubitus; noun m. abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:cubitorum": {
+      "id": "curated:cubitorum",
+      "primary": "of cubits",
+      "senses": [
+        "of cubits"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "cubitus; noun m. gen. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:cui": {
       "id": "curated:cui",
       "primary": "to/for whom / to which",
@@ -24367,6 +24638,38 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to whom; for whom; to which; whom (dat.)",
       "note": "Relative/interrogative quī, dat. sg."
+    },
+    "curated:cujus": {
+      "id": "curated:cujus",
+      "primary": "whose / of whom",
+      "senses": [
+        "whose",
+        "of whom"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "qui / quis; rel. or interr. pron. gen. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:cum_when": {
+      "id": "curated:cum_when",
+      "primary": "when / since",
+      "senses": [
+        "when",
+        "since"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "cum; conj. (+ subj./indic.)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:cum_with": {
+      "id": "curated:cum_with",
+      "primary": "with",
+      "senses": [
+        "with"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "cum; prep. + abl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:cumque": {
       "id": "curated:cumque",
@@ -25066,6 +25369,18 @@
       "definition": "them; those (f. acc. pl.); them (f.)",
       "note": "Acc. pl. f. of is/ea/id — pronoun."
     },
+    "curated:ecce": {
+      "id": "curated:ecce",
+      "primary": "behold / see / here is",
+      "senses": [
+        "behold",
+        "see",
+        "here is"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ecce; interj.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:edom": {
       "id": "curated:edom",
       "primary": "Edom",
@@ -25098,6 +25413,16 @@
       "definition": "(if) you do",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:ego": {
+      "id": "curated:ego",
+      "primary": "I",
+      "senses": [
+        "I"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ego; pers. pron. 1 sg. nom.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:egrediebatur": {
       "id": "curated:egrediebatur",
       "primary": "was going out",
@@ -25116,6 +25441,28 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "egredior; pres. ptc.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:egressi": {
+      "id": "curated:egressi",
+      "primary": "gone out / went out",
+      "senses": [
+        "gone out",
+        "went out"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "egredior; perfect participle (deponent) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:egressus": {
+      "id": "curated:egressus",
+      "primary": "gone out / went out",
+      "senses": [
+        "gone out",
+        "went out"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "egredior; perfect participle (deponent) / used with sum",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:ei": {
@@ -25226,16 +25573,24 @@
     },
     "curated:eo": {
       "id": "curated:eo",
-      "primary": "from it / because",
+      "primary": "it / him (after a preposition)",
       "senses": [
-        "from it",
-        "because",
-        "thereby",
-        "by that"
+        "it",
+        "him (after a preposition)"
       ],
-      "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "from it; because; thereby; by that",
-      "note": "eo — ex eo from it; eo quod because."
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "is; pron. m./n. abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:eo_because": {
+      "id": "curated:eo_because",
+      "primary": "because (eo quod)",
+      "senses": [
+        "because (eo quod)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "is; abl. sg. in eo quod",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:eorum": {
       "id": "curated:eorum",
@@ -25328,6 +25683,18 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "was; there was; he/she/it was",
       "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+    },
+    "curated:ergo": {
+      "id": "curated:ergo",
+      "primary": "so / then / therefore",
+      "senses": [
+        "so",
+        "then",
+        "therefore"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ergo; adv./conj.",
+      "note": "Probable sense."
     },
     "curated:erimus": {
       "id": "curated:erimus",
@@ -25710,6 +26077,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "was made; became; made (m.)",
       "note": "factus — was made/became."
+    },
+    "curated:famulae": {
+      "id": "curated:famulae",
+      "primary": "handmaids",
+      "senses": [
+        "handmaids"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "famula; noun f. nom. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:fecerant": {
       "id": "curated:fecerant",
@@ -26149,6 +26526,16 @@
       "definition": "of kinds; of races; kinds (gen. pl.)",
       "note": "genus gen. pl."
     },
+    "curated:gentibus": {
+      "id": "curated:gentibus",
+      "primary": "nations",
+      "senses": [
+        "nations"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "gens; noun f. abl. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:gentium": {
       "id": "curated:gentium",
       "primary": "of the nations",
@@ -26560,6 +26947,28 @@
       "definition": "from the ground; from the soil; ground/soil (abl.)",
       "note": "humo — abl. of humus ground/soil."
     },
+    "curated:igitur": {
+      "id": "curated:igitur",
+      "primary": "so / then / now; therefore",
+      "senses": [
+        "so",
+        "then",
+        "now; therefore"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "igitur; adv./conj. (postpositive)",
+      "note": "Probable sense."
+    },
+    "curated:igni": {
+      "id": "curated:igni",
+      "primary": "(with) fire",
+      "senses": [
+        "(with) fire"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ignis; noun m. abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:illa": {
       "id": "curated:illa",
       "primary": "that (f./n.pl.)",
@@ -26780,6 +27189,17 @@
       "definition": "immittō; perf. 3sg",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:impleti": {
+      "id": "curated:impleti",
+      "primary": "fulfilled / filled",
+      "senses": [
+        "fulfilled",
+        "filled"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "impleo; perfect participle (passive) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:in": {
       "id": "curated:in",
       "primary": "in / into",
@@ -26816,6 +27236,17 @@
       "definition": "clothed; put on; dressed",
       "note": "induit — induō perfect."
     },
+    "curated:inebriati": {
+      "id": "curated:inebriati",
+      "primary": "made drunk / drunk",
+      "senses": [
+        "made drunk",
+        "drunk"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "inebrio; perfect participle (passive) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:ingredere": {
       "id": "curated:ingredere",
       "primary": "go in! / enter!",
@@ -26847,6 +27278,17 @@
       "definition": "ingredior; fut. 1 pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:iniquitate": {
+      "id": "curated:iniquitate",
+      "primary": "iniquity / wickedness",
+      "senses": [
+        "iniquity",
+        "wickedness"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "iniquitas; noun f. abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:inirent": {
       "id": "curated:inirent",
       "primary": "made (war)",
@@ -26855,6 +27297,17 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "ineo; impf. subj. 3 pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:inquit": {
+      "id": "curated:inquit",
+      "primary": "says / said",
+      "senses": [
+        "says",
+        "said"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "inquam; pres. 3 sg. (defective)",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:insidiaberis": {
@@ -26897,6 +27350,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "inveniō; impf. pass. 3sg",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:inventi": {
+      "id": "curated:inventi",
+      "primary": "found",
+      "senses": [
+        "found"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "invenio; perfect participle (passive) / used with sum",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:irent": {
@@ -26963,6 +27426,28 @@
       "definition": "Ismaël; proper noun, person, acc.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:istae": {
+      "id": "curated:istae",
+      "primary": "this / these",
+      "senses": [
+        "this",
+        "these"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "iste; dem. pron./adj. f. nom. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:iste": {
+      "id": "curated:iste",
+      "primary": "this / these",
+      "senses": [
+        "this",
+        "these"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "iste; dem. pron./adj. m. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:japheth": {
       "id": "curated:japheth",
       "primary": "Japheth",
@@ -26987,6 +27472,17 @@
       "definition": "Joseph; Joseph (son of Jacob); proper name",
       "note": "Genesis Joseph — proper name."
     },
+    "curated:judicium": {
+      "id": "curated:judicium",
+      "primary": "judgment / justice",
+      "senses": [
+        "judgment",
+        "justice"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "judicium; noun n. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:jumenta": {
       "id": "curated:jumenta",
       "primary": "cattle / beasts of burden",
@@ -26998,6 +27494,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "cattle; beasts of burden; draft animals",
       "note": "jumenta — cattle/beasts of burden."
+    },
+    "curated:jura": {
+      "id": "curated:jura",
+      "primary": "swear!",
+      "senses": [
+        "swear!"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "juro; pres. impv. 2 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:juxta": {
       "id": "curated:juxta",
@@ -27114,15 +27620,14 @@
     },
     "curated:lignis": {
       "id": "curated:lignis",
-      "primary": "trees / woods",
+      "primary": "wood / timbers",
       "senses": [
-        "trees",
-        "woods",
-        "with trees (abl.pl.)"
+        "wood",
+        "timbers"
       ],
-      "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "trees; woods; with trees (abl.pl.)",
-      "note": "lignis — trees/woods."
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "lignum; noun n. abl. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:ligno": {
       "id": "curated:ligno",
@@ -27232,6 +27737,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "place; spot; location; site",
       "note": "Noun locus."
+    },
+    "curated:locutus": {
+      "id": "curated:locutus",
+      "primary": "having spoken / spoke",
+      "senses": [
+        "having spoken",
+        "spoke"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "loquor; perfect participle (deponent) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:lot": {
       "id": "curated:lot",
@@ -27403,6 +27919,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "Mamre; Mambre; place / proper name",
       "note": "Genesis Mambre — Mamre."
+    },
+    "curated:mane": {
+      "id": "curated:mane",
+      "primary": "morning / in the morning",
+      "senses": [
+        "morning",
+        "in the morning"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "mane; noun n. / adv.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:manibus": {
       "id": "curated:manibus",
@@ -27634,6 +28161,16 @@
       "definition": "my (m. pl.); mine",
       "note": "meus-family."
     },
+    "curated:meridiem_midday": {
+      "id": "curated:meridiem_midday",
+      "primary": "midday (post meridiem = afternoon)",
+      "senses": [
+        "midday (post meridiem = afternoon)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "meridies; noun m. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:meum": {
       "id": "curated:meum",
       "primary": "my / mine (n./acc.)",
@@ -27681,6 +28218,27 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to me; for me; me (dat.)",
       "note": "Curated for Biblical Latin; Gloss ≠ verse translation."
+    },
+    "curated:minor_younger": {
+      "id": "curated:minor_younger",
+      "primary": "younger",
+      "senses": [
+        "younger"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "minor; adj. comp. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:misericordiam": {
+      "id": "curated:misericordiam",
+      "primary": "mercy / kindness",
+      "senses": [
+        "mercy",
+        "kindness"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "misericordia; noun f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:misit": {
       "id": "curated:misit",
@@ -27840,6 +28398,16 @@
       "definition": "multiplicō; pres. subj. pass. 3pl",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:mundi": {
+      "id": "curated:mundi",
+      "primary": "of the world",
+      "senses": [
+        "of the world"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "mundus; noun m. gen. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:nachor": {
       "id": "curated:nachor",
       "primary": "Nahor",
@@ -27886,6 +28454,17 @@
       "definition": "lest; do not; that not",
       "note": "ne — lest / do not (ne comedas)."
     },
+    "curated:nisi": {
+      "id": "curated:nisi",
+      "primary": "unless / except",
+      "senses": [
+        "unless",
+        "except"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "nisi; conj.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:nobis": {
       "id": "curated:nobis",
       "primary": "to/for us",
@@ -27907,6 +28486,26 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "noceo; pres. subj. 2 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:noctem": {
+      "id": "curated:noctem",
+      "primary": "night",
+      "senses": [
+        "night"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "nox; noun f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:nocti": {
+      "id": "curated:nocti",
+      "primary": "night",
+      "senses": [
+        "night"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "nox; noun f. dat. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:noe": {
@@ -27944,6 +28543,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "name; title; reputation",
       "note": "Noun nomen — name."
+    },
+    "curated:nomenque": {
+      "id": "curated:nomenque",
+      "primary": "and name",
+      "senses": [
+        "and name"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "nomen; noun n. nom./acc. sg. + -que",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:nomina": {
       "id": "curated:nomina",
@@ -28044,6 +28653,28 @@
       "definition": "occido; fut. 3 sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:omne": {
+      "id": "curated:omne",
+      "primary": "every / all",
+      "senses": [
+        "every",
+        "all"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "omnis; adj. n. nom./acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:omnem": {
+      "id": "curated:omnem",
+      "primary": "every / all",
+      "senses": [
+        "every",
+        "all"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "omnis; adj. m./f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:omnemque": {
       "id": "curated:omnemque",
       "primary": "and every",
@@ -28052,6 +28683,17 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "omnis + -que; acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:omnes": {
+      "id": "curated:omnes",
+      "primary": "all / every",
+      "senses": [
+        "all",
+        "every"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "omnis; adj. m./f. nom./acc. pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:omni": {
@@ -28233,6 +28875,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "adornment; array; ornament; host",
       "note": "ornatus — noun adornment/array (omnis ornatus eorum)."
+    },
+    "curated:ortus": {
+      "id": "curated:ortus",
+      "primary": "sprang / was born",
+      "senses": [
+        "sprang",
+        "was born"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "orior; perf. part. m. nom. sg. (ortus est)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:os_bone": {
       "id": "curated:os_bone",
@@ -28432,6 +29085,17 @@
       "definition": "bore; gave birth; she bore",
       "note": "Perfect of pariō."
     },
+    "curated:per": {
+      "id": "curated:per",
+      "primary": "through / by (means of)",
+      "senses": [
+        "through",
+        "by (means of)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "per; prep. + acc.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:percusserit": {
       "id": "curated:percusserit",
       "primary": "(if) he strikes",
@@ -28440,6 +29104,28 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "percutio; fut. perf. 3 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:perfecti": {
+      "id": "curated:perfecti",
+      "primary": "completed / finished",
+      "senses": [
+        "completed",
+        "finished"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "perficio; perfect participle (passive) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:perfectus": {
+      "id": "curated:perfectus",
+      "primary": "perfect / blameless",
+      "senses": [
+        "perfect",
+        "blameless"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "perfectus; adj. m. nom. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:pessimo": {
@@ -28504,6 +29190,17 @@
       "definition": "put!",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:porro": {
+      "id": "curated:porro",
+      "primary": "now / moreover",
+      "senses": [
+        "now",
+        "moreover"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "porro; adv. (transitional particle)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:porta": {
       "id": "curated:porta",
       "primary": "gate",
@@ -28547,6 +29244,17 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "possideo; plupf. 3 pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:posteris": {
+      "id": "curated:posteris",
+      "primary": "descendants / posterity",
+      "senses": [
+        "descendants",
+        "posterity"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "posterus; noun m. dat. pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:posuit": {
@@ -28674,16 +29382,26 @@
       "definition": "praesum; pres. subj. 3sg",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:prior": {
+      "id": "curated:prior",
+      "primary": "first / former",
+      "senses": [
+        "first",
+        "former"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "prior; adj. comp. m. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:pro_inplace": {
       "id": "curated:pro_inplace",
-      "primary": "in place of",
+      "primary": "in place of / instead of",
       "senses": [
         "in place of",
-        "instead of",
-        "for (in exchange)"
+        "instead of"
       ],
-      "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "in place of; instead of; for (in exchange)",
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "pro; prep. + abl.",
       "note": "pro (+ abl.) — in place of (pro ea)."
     },
     "curated:producant": {
@@ -28736,6 +29454,17 @@
       "definition": "profero; pres. ptc.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:propter": {
+      "id": "curated:propter",
+      "primary": "because of / for the sake of",
+      "senses": [
+        "because of",
+        "for the sake of"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "propter; prep. + acc.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:protulit": {
       "id": "curated:protulit",
       "primary": "brought forth / produced",
@@ -28747,6 +29476,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "brought forth; produced; put forth",
       "note": "Perfect of prōferō."
+    },
+    "curated:proximum": {
+      "id": "curated:proximum",
+      "primary": "neighbor / fellow",
+      "senses": [
+        "neighbor",
+        "fellow"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "proximus; noun m. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:puella": {
       "id": "curated:puella",
@@ -28829,6 +29569,16 @@
       "definition": "than; which; whom; how",
       "note": "quam — relative/conj than/which (also how)."
     },
+    "curated:quando": {
+      "id": "curated:quando",
+      "primary": "when",
+      "senses": [
+        "when"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "quando; conj./adv.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:quare": {
       "id": "curated:quare",
       "primary": "why",
@@ -28860,6 +29610,18 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "which (f. acc. pl.)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:quasi": {
+      "id": "curated:quasi",
+      "primary": "like / as / as if",
+      "senses": [
+        "like",
+        "as",
+        "as if"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "quasi; adv./conj.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:quem": {
@@ -28922,6 +29684,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "anything; something; at all",
       "note": "Indefinite quidquam."
+    },
+    "curated:quin_moreover": {
+      "id": "curated:quin_moreover",
+      "primary": "nay, also / moreover",
+      "senses": [
+        "nay, also",
+        "moreover"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "quin; adv.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:quintus": {
       "id": "curated:quintus",
@@ -29018,6 +29791,26 @@
       "definition": "Rebekah; Rebecca; proper name",
       "note": "Genesis Rebecca — proper name Rebekah."
     },
+    "curated:recipies": {
+      "id": "curated:recipies",
+      "primary": "you shall receive",
+      "senses": [
+        "you shall receive"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "recipio; fut. 2 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:relicta": {
+      "id": "curated:relicta",
+      "primary": "left (behind)",
+      "senses": [
+        "left (behind)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "relinquo; perfect participle (passive) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:relinquet": {
       "id": "curated:relinquet",
       "primary": "will leave",
@@ -29042,6 +29835,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "thing; matter; affair; res (acc.)",
       "note": "Quam ob rem — res acc. thing/matter."
+    },
+    "curated:repleta": {
+      "id": "curated:repleta",
+      "primary": "filled",
+      "senses": [
+        "filled"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "impleo/repleo; pf. pass. ptc. f. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:replete": {
       "id": "curated:replete",
@@ -29281,6 +30084,17 @@
       "definition": "knowing; aware; who know (pres. ppl.)",
       "note": "scientes — present participle of sciō knowing."
     },
+    "curated:scientia": {
+      "id": "curated:scientia",
+      "primary": "knowledge / skill",
+      "senses": [
+        "knowledge",
+        "skill"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "scientia; noun f. abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:scientiae": {
       "id": "curated:scientiae",
       "primary": "of knowledge",
@@ -29291,6 +30105,27 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "of knowledge; knowledge (gen.)",
       "note": "scientiæ — gen. of scientia of knowledge."
+    },
+    "curated:scilicet": {
+      "id": "curated:scilicet",
+      "primary": "namely / that is (to say)",
+      "senses": [
+        "namely",
+        "that is (to say)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "scilicet; adv.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:sciscitatus": {
+      "id": "curated:sciscitatus",
+      "primary": "having asked",
+      "senses": [
+        "having asked"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "sciscitor; perfect participle (deponent) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:se": {
       "id": "curated:se",
@@ -29431,6 +30266,17 @@
       "definition": "Semeber; proper noun, person",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:sementem": {
+      "id": "curated:sementem",
+      "primary": "seed / sowing",
+      "senses": [
+        "seed",
+        "sowing"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "semen/sementis; noun f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:sennaab": {
       "id": "curated:sennaab",
       "primary": "Sennaab (proper name: Shinab)",
@@ -29452,6 +30298,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "seventh; on the seventh; the seventh",
       "note": "septimo — seventh (ordinal)."
+    },
+    "curated:sermonem": {
+      "id": "curated:sermonem",
+      "primary": "word / speech",
+      "senses": [
+        "word",
+        "speech"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "sermo; noun m. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:servam": {
       "id": "curated:servam",
@@ -29746,6 +30603,16 @@
       "definition": "Sodoma (pl. Sodomi); proper noun, place, gen. pl. (of Sodom)",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:solito": {
+      "id": "curated:solito",
+      "primary": "than usual",
+      "senses": [
+        "than usual"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "solitum; noun n. abl. sg. (abl. of comparison)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:speciem": {
       "id": "curated:speciem",
       "primary": "kind / appearance (acc.)",
@@ -29782,6 +30649,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "breath; breath of life; spirit/breath",
       "note": "spiraculum — breath (spiraculum vitae)."
+    },
+    "curated:spiritus": {
+      "id": "curated:spiritus",
+      "primary": "spirit / breath",
+      "senses": [
+        "spirit",
+        "breath"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "spiritus; noun m. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:stella": {
       "id": "curated:stella",
@@ -29929,6 +30807,17 @@
       "definition": "subdue; bring under; subject (imperative pl.)",
       "note": "subjicite — subiciō imperative."
     },
+    "curated:substantiam_goods": {
+      "id": "curated:substantiam_goods",
+      "primary": "goods / possessions",
+      "senses": [
+        "goods",
+        "possessions"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "substantia; noun f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:sui": {
       "id": "curated:sui",
       "primary": "his/her/its/their own / of himself",
@@ -29976,6 +30865,16 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "sūmō; pres. subj. 3sg",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:summitatem": {
+      "id": "curated:summitatem",
+      "primary": "top",
+      "senses": [
+        "top"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "summitas; noun f. acc. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:sumpta": {
@@ -30073,16 +30972,15 @@
     },
     "curated:super": {
       "id": "curated:super",
-      "primary": "above / over",
+      "primary": "on / upon / over (also: against, concerning, besides, more than)",
       "senses": [
-        "above",
-        "over",
+        "on",
         "upon",
-        "concerning"
+        "over (also: against, concerning, besides, more than)"
       ],
-      "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "above; over; upon; concerning",
-      "note": "Prep/adv super."
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "super; prep. + acc./abl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:suum": {
       "id": "curated:suum",
@@ -30238,6 +31136,17 @@
       "definition": "earth (acc.); land (acc.); ground",
       "note": "cælum et terram — terra acc."
     },
+    "curated:terramque": {
+      "id": "curated:terramque",
+      "primary": "and earth / land (acc.)",
+      "senses": [
+        "and earth",
+        "land (acc.)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "terra; noun f. acc. sg. + -que",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:terrarum": {
       "id": "curated:terrarum",
       "primary": "of lands (gen. pl.)",
@@ -30352,6 +31261,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "to fear; to be afraid; timeō infinitive",
       "note": "timere — timeō infinitive."
+    },
+    "curated:timui": {
+      "id": "curated:timui",
+      "primary": "I feared / I was afraid",
+      "senses": [
+        "I feared",
+        "I was afraid"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "timeo; pf. 1 sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:totus": {
       "id": "curated:totus",
@@ -30551,6 +31471,28 @@
       "definition": "your; thy; yours (m. acc. pl.)",
       "note": "Possessive tuus m.acc.pl."
     },
+    "curated:turma": {
+      "id": "curated:turma",
+      "primary": "company / band",
+      "senses": [
+        "company",
+        "band"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "turma; noun f. nom. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:turmam": {
+      "id": "curated:turmam",
+      "primary": "company / band",
+      "senses": [
+        "company",
+        "band"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "turma; noun f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:tuum": {
       "id": "curated:tuum",
       "primary": "your (m./n. acc./nom.n.)",
@@ -30586,6 +31528,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "where; when; whenever",
       "note": "Adverb/conj ubi."
+    },
+    "curated:ultra": {
+      "id": "curated:ultra",
+      "primary": "beyond / further; (with non) no more",
+      "senses": [
+        "beyond",
+        "further; (with non) no more"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ultra; adv./prep.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:una": {
       "id": "curated:una",
@@ -30631,6 +31584,28 @@
       "definition": "of one",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:universa": {
+      "id": "curated:universa",
+      "primary": "all (things) / whole",
+      "senses": [
+        "all (things)",
+        "whole"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "universus; adj. n. nom./acc. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:universae": {
+      "id": "curated:universae",
+      "primary": "all / whole",
+      "senses": [
+        "all",
+        "whole"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "universus; adj. f. gen. sg./nom. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:universaeque": {
       "id": "curated:universaeque",
       "primary": "and (over) the whole",
@@ -30641,6 +31616,17 @@
       "definition": "ūniversus + -que; f. dat. sg.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:universam": {
+      "id": "curated:universam",
+      "primary": "whole / all",
+      "senses": [
+        "whole",
+        "all"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "universus; adj. f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:universamque": {
       "id": "curated:universamque",
       "primary": "and all",
@@ -30649,6 +31635,17 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "universus + -que; f. acc. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:universis": {
+      "id": "curated:universis",
+      "primary": "all / the whole",
+      "senses": [
+        "all",
+        "the whole"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "universus; adj. dat./abl. pl.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:unum": {
@@ -30694,6 +31691,30 @@
       ],
       "source": "curated Biblical Latin (Genesis POC); reviewed",
       "definition": "utor; perf. ptc. m. nom. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:usque": {
+      "id": "curated:usque",
+      "primary": "as far as / right up to / until",
+      "senses": [
+        "as far as",
+        "right up to",
+        "until"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "usque; adv. (often with ad)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
+    "curated:ut_that": {
+      "id": "curated:ut_that",
+      "primary": "that / so that / in order that",
+      "senses": [
+        "that",
+        "so that",
+        "in order that"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "ut; conj. + subj.",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:uterque": {
@@ -30776,16 +31797,14 @@
     },
     "curated:venit": {
       "id": "curated:venit",
-      "primary": "come / comes",
+      "primary": "came / comes",
       "senses": [
-        "come",
-        "comes",
-        "he/she/it comes",
-        "came (hist. present)"
+        "came",
+        "comes"
       ],
-      "source": "curated Biblical Latin (Genesis POC)",
-      "definition": "come; comes; he/she/it comes; came (hist. present)",
-      "note": "veniō 3sg."
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "venio; pf. 3 sg. (also pres.)",
+      "note": "Probable sense."
     },
     "curated:venite": {
       "id": "curated:venite",
@@ -30811,6 +31830,17 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "but; indeed; however; in truth",
       "note": "vero — but/indeed."
+    },
+    "curated:versatus": {
+      "id": "curated:versatus",
+      "primary": "sojourned / dwelt",
+      "senses": [
+        "sojourned",
+        "dwelt"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "versor; perf. part. m. nom. sg. (deponent)",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:vertitque": {
       "id": "curated:vertitque",
@@ -30903,6 +31933,16 @@
       "definition": "of garments; of clothes; garments (gen. pl.)",
       "note": "vestis gen. pl."
     },
+    "curated:vestra": {
+      "id": "curated:vestra",
+      "primary": "your (pl.)",
+      "senses": [
+        "your (pl.)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "vester; poss. adj. f. nom./abl. sg. / n. pl.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:vestri": {
       "id": "curated:vestri",
       "primary": "your (pl.)",
@@ -30914,6 +31954,16 @@
       "source": "curated Biblical Latin (Genesis POC)",
       "definition": "your; of you (pl.); yours",
       "note": "vestri — your (pl.)."
+    },
+    "curated:vestro": {
+      "id": "curated:vestro",
+      "primary": "your (pl.)",
+      "senses": [
+        "your (pl.)"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "vester; poss. adj. m./n. dat./abl. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "curated:viam": {
       "id": "curated:viam",
@@ -31172,6 +32222,17 @@
       "definition": "vocō; impf. subj. 3sg",
       "note": "Corrected per review; Gloss ≠ verse translation."
     },
+    "curated:vocatum": {
+      "id": "curated:vocatum",
+      "primary": "called / named",
+      "senses": [
+        "called",
+        "named"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "voco; perfect participle (passive) / used with sum",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:vocatumque": {
       "id": "curated:vocatumque",
       "primary": "and (was) called",
@@ -31277,6 +32338,17 @@
       "definition": "to the birds; for flying creatures; birds (dat./abl.pl.)",
       "note": "volatilibus — birds/flying creatures."
     },
+    "curated:volucri": {
+      "id": "curated:volucri",
+      "primary": "bird / fowl",
+      "senses": [
+        "bird",
+        "fowl"
+      ],
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "volucris; noun f. dat. sg.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
+    },
     "curated:voluistis": {
       "id": "curated:voluistis",
       "primary": "would you",
@@ -31356,16 +32428,6 @@
       "definition": "hide, conceal, secrete, \"shelter\"; leave behind; bury, engulf, swallow up; keep;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:absit": {
-      "id": "w:absit",
-      "primary": "\"god forbid\", \"let it be far from the hearts of the faithful\"",
-      "senses": [
-        "\"god forbid\", \"let it be far from the hearts of the faithful\""
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "\"god forbid\", \"let it be far from the hearts of the faithful\";",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:abyss": {
       "id": "w:abyss",
       "primary": "deep, sea",
@@ -31390,20 +32452,6 @@
       "definition": "and, and also, and besides;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:adhuc": {
-      "id": "w:adhuc",
-      "primary": "thus far, till now, to this point",
-      "senses": [
-        "thus far, till now, to this point",
-        "hitherto",
-        "yet, as yet",
-        "still",
-        "besides"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "thus far, till now, to this point; hitherto; yet, as yet; still; besides;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:adjutori": {
       "id": "w:adjutori",
       "primary": "help, assistance, support",
@@ -31413,28 +32461,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "help, assistance, support; argumentation;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:adolescentul": {
-      "id": "w:adolescentul",
-      "primary": "very youthful, quite young",
-      "senses": [
-        "very youthful, quite young"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "very youthful, quite young;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:adven": {
-      "id": "w:adven",
-      "primary": "come to, arrive",
-      "senses": [
-        "come to, arrive",
-        "arrive at, reach, be brought",
-        "develop, set in, arise"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "come to, arrive; arrive at, reach, be brought; develop, set in, arise;",
       "note": "Gloss ≠ verse translation."
     },
     "w:aegypt": {
@@ -31505,27 +32531,6 @@
       "definition": "Ethiopia; present day Sudan; inland central Africa;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:alia": {
-      "id": "w:alia",
-      "primary": "by another/different way/route",
-      "senses": [
-        "by another/different way/route"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "by another/different way/route;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:alter": {
-      "id": "w:alter",
-      "primary": "the_one ... the_other (alter ... alter)",
-      "senses": [
-        "the_one ... the_other (alter ... alter)",
-        "otherwise"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "the_one ... the_other (alter ... alter); otherwise;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:altissime": {
       "id": "w:altissime",
       "primary": "high, on high, from above, loftily",
@@ -31549,19 +32554,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "height, altitude; depth; loftiness, profundity, noblemindedness, secrecy;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:an": {
-      "id": "w:an",
-      "primary": "|whether",
-      "senses": [
-        "|whether",
-        "(utrum ... an = whether ... or)",
-        "or",
-        "either"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "|whether; (utrum ... an = whether ... or); or; either;",
       "note": "Gloss ≠ verse translation."
     },
     "w:animant": {
@@ -31589,18 +32581,6 @@
       "definition": "year (astronomical/civil); age, time of life; year's produce; circuit, course;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:ante": {
-      "id": "w:ante",
-      "primary": "in front/presence of, in view",
-      "senses": [
-        "in front/presence of, in view",
-        "before (space/time/degree)",
-        "over against, facing"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "in front/presence of, in view; before (space/time/degree); over against, facing;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:antequam": {
       "id": "w:antequam",
       "primary": "before, sooner than",
@@ -31610,19 +32590,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "before, sooner than; until;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:appetit": {
-      "id": "w:appetit",
-      "primary": "seek/grasp after, desire",
-      "senses": [
-        "seek/grasp after, desire",
-        "assail",
-        "strive eagerly/long for",
-        "approach, near"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "seek/grasp after, desire; assail; strive eagerly/long for; approach, near;",
       "note": "Gloss ≠ verse translation."
     },
     "w:apud": {
@@ -31750,18 +32717,6 @@
       "definition": "listen (to); overhear, listen secretly; heed, obey;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:autem": {
-      "id": "w:autem",
-      "primary": "but (postpositive), on the other hand/contrary",
-      "senses": [
-        "but (postpositive), on the other hand/contrary",
-        "while, however",
-        "moreover, also"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "but (postpositive), on the other hand/contrary; while, however; moreover, also;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:bdelli": {
       "id": "w:bdelli",
       "primary": "aromatic gum",
@@ -31832,16 +32787,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "bitumen, pitch, asphalt (generic name for various hydrocarbons);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:bitumine": {
-      "id": "w:bitumine",
-      "primary": "of/connected with bitumen (generic name for various hydrocarbons)",
-      "senses": [
-        "of/connected with bitumen (generic name for various hydrocarbons)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "of/connected with bitumen (generic name for various hydrocarbons);",
       "note": "Gloss ≠ verse translation."
     },
     "w:bon": {
@@ -31945,30 +32890,6 @@
       "definition": "meat/flesh; the_body; pulp/flesh of plants, sapwood; soft part; low passions;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:caus": {
-      "id": "w:caus",
-      "primary": "allege an excuse/reason, object",
-      "senses": [
-        "allege an excuse/reason, object",
-        "excuse oneself",
-        "plead a cause, bring action"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "allege an excuse/reason, object; excuse oneself; plead a cause, bring action;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:centenari": {
-      "id": "w:centenari",
-      "primary": "containing/consisting of/numbering/having/costing hundred",
-      "senses": [
-        "containing/consisting of/numbering/having/costing hundred",
-        "hundred",
-        "hundredfold"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "containing/consisting of/numbering/having/costing hundred; hundred; hundredfold;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:cet": {
       "id": "w:cet",
       "primary": "whale",
@@ -32033,44 +32954,6 @@
       "definition": "encircle, surround; border; skirt; circulate/wander through; go/measure round;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:clamat": {
-      "id": "w:clamat",
-      "primary": "proclaim, declare",
-      "senses": [
-        "proclaim, declare",
-        "cry/shout out",
-        "shout/call name of",
-        "accompany with shouts"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "proclaim, declare; cry/shout out; shout/call name of; accompany with shouts;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:coenacul": {
-      "id": "w:coenacul",
-      "primary": "attic, garret (often let as lodging)",
-      "senses": [
-        "attic, garret (often let as lodging)",
-        "upstairs dining room",
-        "top/upper story"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "attic, garret (often let as lodging); upstairs dining room; top/upper story;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:cognation": {
-      "id": "w:cognation",
-      "primary": "blood relation/relationship",
-      "senses": [
-        "blood relation/relationship",
-        "kinsmen/relatives, family",
-        "consanguinity",
-        "affinity"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "blood relation/relationship; kinsmen/relatives, family; consanguinity; affinity;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:comed": {
       "id": "w:comed",
       "primary": "eat up/away, chew up",
@@ -32085,31 +32968,6 @@
       "definition": "eat up/away, chew up; finish eating; fret, chafe; consume/devour; waste/squander",
       "note": "Gloss ≠ verse translation."
     },
-    "w:constitu": {
-      "id": "w:constitu",
-      "primary": "set up/in position, erect",
-      "senses": [
-        "set up/in position, erect",
-        "place/dispose/locate",
-        "(call a) halt",
-        "plant (trees)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "set up/in position, erect; place/dispose/locate; (call a) halt; plant (trees);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:contempt": {
-      "id": "w:contempt",
-      "primary": "think little of",
-      "senses": [
-        "think little of",
-        "look down on, take poor view of",
-        "pay no heed/disregard/slight"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "think little of; look down on, take poor view of; pay no heed/disregard/slight;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:contra": {
       "id": "w:contra",
       "primary": "against, facing, opposite",
@@ -32121,18 +32979,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "against, facing, opposite; weighed against; as against; in resistance/reply to;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:coram": {
-      "id": "w:coram",
-      "primary": "in person, face-to-face",
-      "senses": [
-        "in person, face-to-face",
-        "in one's presence, before one's eyes",
-        "publicly/openly"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "in person, face-to-face; in one's presence, before one's eyes; publicly/openly;",
       "note": "Gloss ≠ verse translation."
     },
     "w:cord": {
@@ -32149,19 +32995,6 @@
       "definition": "heart; mind/soul/spirit; intellect/judgment; sweetheart; souls/persons (pl.);",
       "note": "Gloss ≠ verse translation."
     },
-    "w:creat": {
-      "id": "w:creat",
-      "primary": "create/bring into being/make",
-      "senses": [
-        "create/bring into being/make",
-        "procreate",
-        "beget/sire",
-        "give birth to"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "create/bring into being/make; procreate; beget/sire; give birth to;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:crimin": {
       "id": "w:crimin",
       "primary": "indictment/charge/accusation",
@@ -32172,44 +33005,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "indictment/charge/accusation; blame/reproach/slander; verdict/judgment (L+S);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:cubit": {
-      "id": "w:cubit",
-      "primary": "elbow",
-      "senses": [
-        "elbow",
-        "forearm",
-        "ulna",
-        "cubit (length - 17.4 inches)",
-        "elbow bend/pipe"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "elbow; forearm; ulna; cubit (length - 17.4 inches); elbow bend/pipe;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:cuj": {
-      "id": "w:cuj",
-      "primary": "of whom?, whose?",
-      "senses": [
-        "of whom?, whose?",
-        "(interrogative)",
-        "of/to whom, whose (relative)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "of whom?, whose?; (interrogative); of/to whom, whose (relative);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:cum": {
-      "id": "w:cum",
-      "primary": "when, at the time/on each occasion/in the situation that",
-      "senses": [
-        "when, at the time/on each occasion/in the situation that",
-        "after",
-        "since/although"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "when, at the time/on each occasion/in the situation that; after; since/although;",
       "note": "Gloss ≠ verse translation."
     },
     "w:cur": {
@@ -32319,40 +33114,6 @@
       "definition": "while, as long as, until;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:ecce": {
-      "id": "w:ecce",
-      "primary": "behold! see! look! there! here! [ecce eum => here he is]",
-      "senses": [
-        "behold! see! look! there! here! [ecce eum => here he is]"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "behold! see! look! there! here! [ecce eum => here he is];",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ego": {
-      "id": "w:ego",
-      "primary": "I, me (PERS)",
-      "senses": [
-        "I, me (PERS)",
-        "myself (REFLEX)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "I, me (PERS); myself (REFLEX);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:egress": {
-      "id": "w:egress",
-      "primary": "go/march/come out",
-      "senses": [
-        "go/march/come out",
-        "set sail",
-        "land, disembark",
-        "surpass, go beyond"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "go/march/come out; set sail; land, disembark; surpass, go beyond;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:ejic": {
       "id": "w:ejic",
       "primary": "cast/throw/fling/drive out/up, extract, expel, discharge, vomit",
@@ -32362,17 +33123,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "cast/throw/fling/drive out/up, extract, expel, discharge, vomit; out (tongue);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ergo": {
-      "id": "w:ergo",
-      "primary": "therefore",
-      "senses": [
-        "therefore",
-        "well, then, now"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "therefore; well, then, now;",
       "note": "Gloss ≠ verse translation."
     },
     "w:esc": {
@@ -32461,16 +33211,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "make/build/construct/create/cause/do; have built/made; fashion; work (metal);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:famular": {
-      "id": "w:famular",
-      "primary": "of slaves, servile",
-      "senses": [
-        "of slaves, servile"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "of slaves, servile;",
       "note": "Gloss ≠ verse translation."
     },
     "w:fec": {
@@ -32654,18 +33394,6 @@
       "definition": "generation, action/process of procreating, begetting; generation of men/family;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:gent": {
-      "id": "w:gent",
-      "primary": "tribe, clan",
-      "senses": [
-        "tribe, clan",
-        "nation, people",
-        "Gentiles"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "tribe, clan; nation, people; Gentiles;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:gladi": {
       "id": "w:gladi",
       "primary": "sword",
@@ -32788,30 +33516,6 @@
       "definition": "on that account; therefore;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:igitur": {
-      "id": "w:igitur",
-      "primary": "therefore (postpositive), so/then",
-      "senses": [
-        "therefore (postpositive), so/then",
-        "consequently",
-        "accordingly",
-        "well/in that case"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "therefore (postpositive), so/then; consequently; accordingly; well/in that case;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:igni": {
-      "id": "w:igni",
-      "primary": "ignite",
-      "senses": [
-        "ignite",
-        "make red-hot"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "ignite; make red-hot;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:ignorat": {
       "id": "w:ignorat",
       "primary": "not know",
@@ -32835,19 +33539,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "wicked, impious, irreverent; showing no regard for divinely imposed moral duty;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:implet": {
-      "id": "w:implet",
-      "primary": "fill up",
-      "senses": [
-        "fill up",
-        "satisfy, fulfill",
-        "fill, finish, complete",
-        "spend (time)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "fill up; satisfy, fulfill; fill, finish, complete; spend (time);",
       "note": "Gloss ≠ verse translation."
     },
     "w:inan": {
@@ -32889,17 +33580,6 @@
       "definition": "thence, thenceforth; from that place/time/cause; thereupon;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:inebriat": {
-      "id": "w:inebriat",
-      "primary": "intoxicate, make drunk",
-      "senses": [
-        "intoxicate, make drunk",
-        "saturate/drench (with any liquid)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "intoxicate, make drunk; saturate/drench (with any liquid);",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:inimiciti": {
       "id": "w:inimiciti",
       "primary": "unfriendliness, enmity, hostility",
@@ -32908,28 +33588,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "unfriendliness, enmity, hostility;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:iniquitat": {
-      "id": "w:iniquitat",
-      "primary": "unfairness, inequality, unevenness (of terrain)",
-      "senses": [
-        "unfairness, inequality, unevenness (of terrain)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "unfairness, inequality, unevenness (of terrain);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:inqui": {
-      "id": "w:inqui",
-      "primary": "say (defective)",
-      "senses": [
-        "say (defective)",
-        "(postpositive - for direct quote)",
-        "[inquiens => saying]"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "say (defective); (postpositive - for direct quote); [inquiens => saying];",
       "note": "Gloss ≠ verse translation."
     },
     "w:intellig": {
@@ -32980,19 +33638,6 @@
       "definition": "come upon; discover, find; invent, contrive; reach, manage to get;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:invent": {
-      "id": "w:invent",
-      "primary": "come upon",
-      "senses": [
-        "come upon",
-        "discover, find",
-        "invent, contrive",
-        "reach, manage to get"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "come upon; discover, find; invent, contrive; reach, manage to get;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:ips": {
       "id": "w:ips",
       "primary": "himself/herself/itself",
@@ -33029,17 +33674,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "Israel/Jacob; Israelites, decedents of Israel; people of God;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ist": {
-      "id": "w:ist",
-      "primary": "that, that of yours, that which you refer to",
-      "senses": [
-        "that, that of yours, that which you refer to",
-        "such"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "that, that of yours, that which you refer to; such;",
       "note": "Gloss ≠ verse translation."
     },
     "w:ita": {
@@ -33083,34 +33717,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "judge; juror;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:judici": {
-      "id": "w:judici",
-      "primary": "trial, legal action/process",
-      "senses": [
-        "trial, legal action/process",
-        "court/tribunal",
-        "courts",
-        "administration of justice"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "trial, legal action/process; court/tribunal; courts; administration of justice;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:jur": {
-      "id": "w:jur",
-      "primary": "law",
-      "senses": [
-        "law",
-        "legal system",
-        "code",
-        "right",
-        "duty",
-        "justice"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "law; legal system; code; right; duty; justice; court; binding decision; oath;",
       "note": "Gloss ≠ verse translation."
     },
     "w:just": {
@@ -33245,20 +33851,6 @@
       "definition": "bluish discoloration (produced by bruising, etc); envy, spite;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:locut": {
-      "id": "w:locut",
-      "primary": "speak, tell",
-      "senses": [
-        "speak, tell",
-        "talk",
-        "mention",
-        "say, utter",
-        "phrase"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "speak, tell; talk; mention; say, utter; phrase;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:longitudo": {
       "id": "w:longitudo",
       "primary": "length",
@@ -33318,17 +33910,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "badly, ill, wrongly, wickedly, unfortunately; extremely;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:mane": {
-      "id": "w:mane",
-      "primary": "in the morning",
-      "senses": [
-        "in the morning",
-        "early in the morning"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "in the morning; early in the morning;",
       "note": "Gloss ≠ verse translation."
     },
     "w:mansiuncul": {
@@ -33411,29 +33992,6 @@
       "definition": "month;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:meridi": {
-      "id": "w:meridi",
-      "primary": "noon",
-      "senses": [
-        "noon",
-        "midday",
-        "south"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "noon; midday; south;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:minor": {
-      "id": "w:minor",
-      "primary": "those inferior in rank/grade/age, subordinate",
-      "senses": [
-        "those inferior in rank/grade/age, subordinate",
-        "descendants (pl.)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "those inferior in rank/grade/age, subordinate; descendants (pl.);",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:minus": {
       "id": "w:minus",
       "primary": "less",
@@ -33444,18 +34002,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "less; not so well; not quite;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:misericordi": {
-      "id": "w:misericordi",
-      "primary": "pity, sympathy",
-      "senses": [
-        "pity, sympathy",
-        "compassion, mercy",
-        "pathos"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "pity, sympathy; compassion, mercy; pathos;",
       "note": "Gloss ≠ verse translation."
     },
     "w:mor": {
@@ -33494,17 +34040,6 @@
       "definition": "much, many, great, many a; large, intense, assiduous; tedious;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:mundi": {
-      "id": "w:mundi",
-      "primary": "clean, cleanly, nice, neat, elegant, delicate",
-      "senses": [
-        "clean, cleanly, nice, neat, elegant, delicate",
-        "refined, pure"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "clean, cleanly, nice, neat, elegant, delicate; refined, pure;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:nec": {
       "id": "w:nec",
       "primary": "nor, and..not",
@@ -33535,28 +34070,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "not know (how); be ignorant/unfamiliar/unaware/unacquainted/unable/unwilling;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:nisi": {
-      "id": "w:nisi",
-      "primary": "if not",
-      "senses": [
-        "if not",
-        "except, unless"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "if not; except, unless;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:noct": {
-      "id": "w:noct",
-      "primary": "night [prima nocte => early in the night",
-      "senses": [
-        "night [prima nocte => early in the night",
-        "multa nocte => late at night]"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "night [prima nocte => early in the night; multa nocte => late at night];",
       "note": "Gloss ≠ verse translation."
     },
     "w:non": {
@@ -33645,30 +34158,6 @@
       "definition": "eye;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:omn": {
-      "id": "w:omn",
-      "primary": "each, every, every one (of a number)",
-      "senses": [
-        "each, every, every one (of a number)",
-        "all (pl.)",
-        "all/the whole of"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "each, every, every one (of a number); all (pl.); all/the whole of;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:omne": {
-      "id": "w:omne",
-      "primary": "all things (pl.)",
-      "senses": [
-        "all things (pl.)",
-        "everything",
-        "a/the whole, entity, unit"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "all things (pl.); everything; a/the whole, entity, unit;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:onychin": {
       "id": "w:onychin",
       "primary": "onyx-, made of onyx marble",
@@ -33688,20 +34177,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "exceedingly, utterly, altogether;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ort": {
-      "id": "w:ort",
-      "primary": "rise (sun/river)",
-      "senses": [
-        "rise (sun/river)",
-        "arise/emerge, crop up",
-        "get up (wake)",
-        "begin",
-        "originate from"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "rise (sun/river); arise/emerge, crop up; get up (wake); begin; originate from;",
       "note": "Gloss ≠ verse translation."
     },
     "w:oss": {
@@ -33809,18 +34284,6 @@
       "definition": "skin, hide; pelt;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:per": {
-      "id": "w:per",
-      "primary": "through (space)",
-      "senses": [
-        "through (space)",
-        "during (time)",
-        "by, by means of"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "through (space); during (time); by, by means of;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:percuti": {
       "id": "w:percuti",
       "primary": "beat, strike",
@@ -33830,19 +34293,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "beat, strike; pierce;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:perfect": {
-      "id": "w:perfect",
-      "primary": "complete, finish",
-      "senses": [
-        "complete, finish",
-        "execute",
-        "bring about, accomplish",
-        "do thoroughly"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "complete, finish; execute; bring about, accomplish; do thoroughly;",
       "note": "Gloss ≠ verse translation."
     },
     "w:perizomat": {
@@ -33890,18 +34340,6 @@
       "definition": "put/place/set; station/post (troops); pitch (camp); situate; set up; erect;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:porro": {
-      "id": "w:porro",
-      "primary": "at distance, further on, far off, onward",
-      "senses": [
-        "at distance, further on, far off, onward",
-        "of old, formerly, hereafter",
-        "again"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "at distance, further on, far off, onward; of old, formerly, hereafter; again;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:post": {
       "id": "w:post",
       "primary": "behind (space), after (time)",
@@ -33911,18 +34349,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "behind (space), after (time); subordinate to (rank);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:poster": {
-      "id": "w:poster",
-      "primary": "coming after, following, next",
-      "senses": [
-        "coming after, following, next",
-        "COMP next in order, latter",
-        "SUPER last/hindmost"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "coming after, following, next; COMP next in order, latter; SUPER last/hindmost;",
       "note": "Gloss ≠ verse translation."
     },
     "w:postquam": {
@@ -33957,16 +34383,6 @@
       "definition": "beginning;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:prior": {
-      "id": "w:prior",
-      "primary": "ancestors (pl.), forefathers, predecessors, people of an earlier time",
-      "senses": [
-        "ancestors (pl.), forefathers, predecessors, people of an earlier time"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "ancestors (pl.), forefathers, predecessors, people of an earlier time;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:priusquam": {
       "id": "w:priusquam",
       "primary": "before",
@@ -33977,21 +34393,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "before; until; sooner than;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:pro": {
-      "id": "w:pro",
-      "primary": "on behalf of",
-      "senses": [
-        "on behalf of",
-        "before",
-        "in front/instead of",
-        "for",
-        "about",
-        "according to"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "on behalf of; before; in front/instead of; for; about; according to; as, like;",
       "note": "Gloss ≠ verse translation."
     },
     "w:profug": {
@@ -34007,19 +34408,6 @@
       "definition": "fugitive/fleeing/escaping; exiled; shrinking (from task); P:eluding one's grasp;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:propter": {
-      "id": "w:propter",
-      "primary": "near",
-      "senses": [
-        "near",
-        "on account of",
-        "by means of",
-        "because of"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "near; on account of; by means of; because of;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:protinus": {
       "id": "w:protinus",
       "primary": "straight on, forward",
@@ -34031,17 +34419,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "straight on, forward; immediately; without pause; at once;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:proxim": {
-      "id": "w:proxim",
-      "primary": "come/draw near, approach",
-      "senses": [
-        "come/draw near, approach",
-        "be near"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "come/draw near, approach; be near;",
       "note": "Gloss ≠ verse translation."
     },
     "w:puer": {
@@ -34099,29 +34476,6 @@
       "definition": "beg, ask, ask for, seek;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:quando": {
-      "id": "w:quando",
-      "primary": "when (interog), at what time",
-      "senses": [
-        "when (interog), at what time",
-        "at any time (indef adv)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "when (interog), at what time; at any time (indef adv);",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:quasi": {
-      "id": "w:quasi",
-      "primary": "as if, just as if, as though",
-      "senses": [
-        "as if, just as if, as though",
-        "as it were",
-        "about"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "as if, just as if, as though; as it were; about;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:quatuor": {
       "id": "w:quatuor",
       "primary": "four",
@@ -34140,16 +34494,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "because;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:quin": {
-      "id": "w:quin",
-      "primary": "why not, in fact",
-      "senses": [
-        "why not, in fact"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "why not, in fact;",
       "note": "Gloss ≠ verse translation."
     },
     "w:quinquaginta": {
@@ -34195,21 +34539,6 @@
       "definition": "likewise/besides/also/too; not only; even/actually; (after word emphasized);",
       "note": "Gloss ≠ verse translation."
     },
-    "w:recipi": {
-      "id": "w:recipi",
-      "primary": "keep back",
-      "senses": [
-        "keep back",
-        "recover",
-        "undertake",
-        "guarantee",
-        "accept, take in",
-        "take back"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "keep back; recover; undertake; guarantee; accept, take in; take back;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:reg": {
       "id": "w:reg",
       "primary": "king",
@@ -34231,29 +34560,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "area, region; neighborhood; district, country; direction;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:relict": {
-      "id": "w:relict",
-      "primary": "leave behind, abandon",
-      "senses": [
-        "leave behind, abandon",
-        "(pass.) be left, remain",
-        "bequeath"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "leave behind, abandon; (pass.) be left, remain; bequeath;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:replet": {
-      "id": "w:replet",
-      "primary": "fill again",
-      "senses": [
-        "fill again",
-        "complete, fill"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "fill again; complete, fill;",
       "note": "Gloss ≠ verse translation."
     },
     "w:reptil": {
@@ -34352,41 +34658,6 @@
       "definition": "stone;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:scienti": {
-      "id": "w:scienti",
-      "primary": "conscious of (one's acts)",
-      "senses": [
-        "conscious of (one's acts)",
-        "aware/cognizant",
-        "knowledgeable/skilled, expert"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "conscious of (one's acts); aware/cognizant; knowledgeable/skilled, expert;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:scilicet": {
-      "id": "w:scilicet",
-      "primary": "one may know, certainly",
-      "senses": [
-        "one may know, certainly",
-        "of course"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "one may know, certainly; of course;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:sciscitat": {
-      "id": "w:sciscitat",
-      "primary": "ask",
-      "senses": [
-        "ask",
-        "question",
-        "consult"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "ask; question; consult;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:scit": {
       "id": "w:scit",
       "primary": "know, understand",
@@ -34431,16 +34702,6 @@
       "definition": "seed;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:sement": {
-      "id": "w:sement",
-      "primary": "sowing, planting",
-      "senses": [
-        "sowing, planting"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "sowing, planting;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:semetips": {
       "id": "w:semetips",
       "primary": "he himself, she herself, it itself",
@@ -34477,21 +34738,6 @@
       "definition": "bury/inter; (Romans cremate + inter ashes); submerge, overcome; suppress; ruin;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:sermon": {
-      "id": "w:sermon",
-      "primary": "conversation, discussion",
-      "senses": [
-        "conversation, discussion",
-        "rumor",
-        "diction",
-        "speech",
-        "talk",
-        "the word"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "conversation, discussion; rumor; diction; speech; talk; the word;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:serpens": {
       "id": "w:serpens",
       "primary": "serpent, snake",
@@ -34514,15 +34760,13 @@
     },
     "w:si": {
       "id": "w:si",
-      "primary": "if, if only",
+      "primary": "if",
       "senses": [
-        "if, if only",
-        "whether",
-        "[quod si/si quis or quid => but if/if anyone or anything]"
+        "if"
       ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "if, if only; whether; [quod si/si quis or quid => but if/if anyone or anything];",
-      "note": "Gloss ≠ verse translation."
+      "source": "curated Biblical Latin (Genesis POC); reviewed",
+      "definition": "si; conj.",
+      "note": "Corrected per review; Gloss ≠ verse translation."
     },
     "w:sic": {
       "id": "w:sic",
@@ -34587,17 +34831,6 @@
       "definition": "associate, companion; ally;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:solit": {
-      "id": "w:solit",
-      "primary": "be in the habit of",
-      "senses": [
-        "be in the habit of",
-        "become accustomed to"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "be in the habit of; become accustomed to;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:solum": {
       "id": "w:solum",
       "primary": "only/just/merely/barely/alone",
@@ -34627,16 +34860,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "thorn-bush; black-thorn, sloe-tree;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:spirit": {
-      "id": "w:spirit",
-      "primary": "breath, breathing, air, soul, life",
-      "senses": [
-        "breath, breathing, air, soul, life"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "breath, breathing, air, soul, life;",
       "note": "Gloss ≠ verse translation."
     },
     "w:statim": {
@@ -34683,18 +34906,6 @@
       "definition": "under; up to, up under, close to (of motion); until, before, up to, about;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:substanti": {
-      "id": "w:substanti",
-      "primary": "nature",
-      "senses": [
-        "nature",
-        "substance, resources, wealth",
-        "[omnem ~ => every living thing (Plater)]"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "nature; substance, resources, wealth; [omnem ~ => every living thing (Plater)];",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:sudor": {
       "id": "w:sudor",
       "primary": "sweat",
@@ -34704,18 +34915,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "sweat; hard labor;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:summitat": {
-      "id": "w:summitat",
-      "primary": "culminating state (philosophy)",
-      "senses": [
-        "culminating state (philosophy)",
-        "surface (geometry)",
-        "summit/top/highest part"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "culminating state (philosophy); surface (geometry); summit/top/highest part;",
       "note": "Gloss ≠ verse translation."
     },
     "w:superfici": {
@@ -34760,17 +34959,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "frightful, terrible;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:timu": {
-      "id": "w:timu",
-      "primary": "fear, dread, be afraid (ne + SUB = lest",
-      "senses": [
-        "fear, dread, be afraid (ne + SUB = lest",
-        "ut or ne non + SUB = that ... not)"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "fear, dread, be afraid (ne + SUB = lest; ut or ne non + SUB = that ... not);",
       "note": "Gloss ≠ verse translation."
     },
     "w:trecent": {
@@ -34828,28 +35016,6 @@
       "definition": "you (sing.); thou/thine/thee/thy (PERS); yourself/thyself (REFLEX);",
       "note": "Gloss ≠ verse translation."
     },
-    "w:turm": {
-      "id": "w:turm",
-      "primary": "troop (of 30 horsemen), squadron",
-      "senses": [
-        "troop (of 30 horsemen), squadron"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "troop (of 30 horsemen), squadron;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ultra": {
-      "id": "w:ultra",
-      "primary": "beyond, further",
-      "senses": [
-        "beyond, further",
-        "on the other side",
-        "more, more than, in addition, besides"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "beyond, further; on the other side; more, more than, in addition, besides;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:univers": {
       "id": "w:univers",
       "primary": "whole, entire",
@@ -34872,29 +35038,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "city; City of Rome;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:usque": {
-      "id": "w:usque",
-      "primary": "all the way, right on",
-      "senses": [
-        "all the way, right on",
-        "all the time, continuously, at every point, always"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "all the way, right on; all the time, continuously, at every point, always;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:ut": {
-      "id": "w:ut",
-      "primary": "to (+ subjunctive), in order that/to",
-      "senses": [
-        "to (+ subjunctive), in order that/to",
-        "how, as, when, while",
-        "even if"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "to (+ subjunctive), in order that/to; how, as, when, while; even if;",
       "note": "Gloss ≠ verse translation."
     },
     "w:uxor": {
@@ -34953,19 +35096,6 @@
       "definition": "truth, fact, accuracy; honesty, truthfulness, frankness; sincerity, uprightness;",
       "note": "Gloss ≠ verse translation."
     },
-    "w:versat": {
-      "id": "w:versat",
-      "primary": "keep turning/going round, spin, whirl",
-      "senses": [
-        "keep turning/going round, spin, whirl",
-        "turn over and over",
-        "stir",
-        "maneuver"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "keep turning/going round, spin, whirl; turn over and over; stir; maneuver;",
-      "note": "Gloss ≠ verse translation."
-    },
     "w:versatil": {
       "id": "w:versatil",
       "primary": "revolving",
@@ -34987,16 +35117,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "evening; evening star; west;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:vestr": {
-      "id": "w:vestr",
-      "primary": "you (pl.), ye",
-      "senses": [
-        "you (pl.), ye"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "you (pl.), ye;",
       "note": "Gloss ≠ verse translation."
     },
     "w:vid": {
@@ -35054,32 +35174,6 @@
       ],
       "source": "Whitaker WORDS (DICTLINE.GEN)",
       "definition": "brushwood;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:vocat": {
-      "id": "w:vocat",
-      "primary": "call, summon",
-      "senses": [
-        "call, summon",
-        "name",
-        "call upon"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "call, summon; name; call upon;",
-      "note": "Gloss ≠ verse translation."
-    },
-    "w:volucr": {
-      "id": "w:volucr",
-      "primary": "winged",
-      "senses": [
-        "winged",
-        "able to fly",
-        "flying",
-        "in rapid motion, fleet/swift",
-        "transient, fleeting"
-      ],
-      "source": "Whitaker WORDS (DICTLINE.GEN)",
-      "definition": "winged; able to fly; flying; in rapid motion, fleet/swift; transient, fleeting;",
       "note": "Gloss ≠ verse translation."
     },
     "w:voluptat": {

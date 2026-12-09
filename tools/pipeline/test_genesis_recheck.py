@@ -1,0 +1,147 @@
+import gzip
+import json
+import subprocess
+import unittest
+from collections import Counter
+from pathlib import Path
+
+import genesis_recheck
+
+ROOT = Path(__file__).resolve().parents[2]
+ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
+AUTO_SOURCE = "Whitaker WORDS (DICTLINE.GEN)"
+BASELINE = "30aa476"
+
+
+def load(path: Path):
+    with gzip.open(path) as f:
+        return json.load(f)
+
+
+def baseline(path: str):
+    return json.loads(gzip.decompress(subprocess.run(
+        ["git", "show", f"{BASELINE}:{path}"], cwd=ROOT, check=True, capture_output=True
+    ).stdout))
+
+
+def pairs(book, glosses, automatic_only):
+    return {
+        (w["lemmaId"], w["glossId"])
+        for v in book["verses"]
+        for w in v["words"]
+        if not automatic_only or glosses[w["glossId"]]["source"] == AUTO_SOURCE
+    }
+
+
+class GenesisRecheckCoverageTest(unittest.TestCase):
+    """Every Genesis gloss must be one Scriba checked: a fix row, a split row, or a confirmed row."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.glosses = load(ASSETS / "glosses.json.gz")
+        cls.book = load(ASSETS / "books" / "Gen.json.gz")
+        cls.fixes = genesis_recheck.rows()
+        cls.confirmed = {(r["formKey"], r["glossKey"]) for r in genesis_recheck.confirmed()}
+        cls.form_fix, cls.token_fix, _ = genesis_recheck.plan(cls.fixes)
+        cls.refs = genesis_recheck.occurrence_refs(cls.book["verses"])
+
+    def baseline_automatic(self):
+        return pairs(
+            baseline("app/src/main/assets/data/books/Gen.json.gz"),
+            baseline("app/src/main/assets/data/glosses.json.gz"),
+            True,
+        )
+
+    def token_expectations(self):
+        for verse in self.book["verses"]:
+            for i, word in enumerate(verse["words"]):
+                key = word["lemmaId"]
+                yield verse, word, genesis_recheck.expected_gloss(
+                    self.form_fix, self.token_fix, key, self.refs[(verse["id"], i)]
+                )
+
+    def test_every_fix_or_split_token_ships_scribas_gloss(self):
+        wrong = [
+            (v["id"], w["la"], w["glossId"], expected)
+            for v, w, expected in self.token_expectations()
+            if expected is not None and w["glossId"] != expected
+        ]
+        self.assertEqual([], wrong[:10])
+
+    def test_scriba_primary_text_ships_unchanged(self):
+        wrong = [
+            r["glossKey"] for r in self.fixes
+            if r["glossKey"] in self.glosses and self.glosses[r["glossKey"]]["primary"] != r["proposedPrimary"]
+        ]
+        self.assertEqual([], wrong)
+
+    def test_no_unchecked_automatic_gloss_ships(self):
+        shipped_auto = pairs(self.book, self.glosses, True)
+        reviewed_split_ids = {r["glossKey"] for r in self.fixes if r["section"] == "gen_sense_split"}
+        unchecked = {p for p in shipped_auto - self.confirmed if p[1] not in reviewed_split_ids}
+        self.assertEqual(set(), unchecked, "automatic gloss that Scriba neither confirmed nor fixed")
+        self.assertEqual(set(), self.confirmed - shipped_auto, "confirmed pair no longer ships as automatic")
+
+    def test_baseline_automatic_glosses_are_all_accounted_for(self):
+        before = self.baseline_automatic()
+        fixed_or_split = set()
+        base_book = baseline("app/src/main/assets/data/books/Gen.json.gz")
+        base_glosses = baseline("app/src/main/assets/data/glosses.json.gz")
+        refs = genesis_recheck.occurrence_refs(base_book["verses"])
+        for verse in base_book["verses"]:
+            for i, word in enumerate(verse["words"]):
+                pair = (word["lemmaId"], word["glossId"])
+                if pair not in before:
+                    continue
+                if genesis_recheck.expected_gloss(self.form_fix, self.token_fix, word["lemmaId"], refs[(verse["id"], i)]):
+                    fixed_or_split.add(pair)
+        self.assertEqual(set(), before - self.confirmed - fixed_or_split, "baseline automatic gloss with no Scriba verdict")
+        self.assertEqual(set(), self.confirmed & fixed_or_split, "pair both confirmed and fixed")
+        self.assertEqual(len(before), len(self.confirmed) + len(fixed_or_split))
+        self.assertEqual((2653, 1773, 880), (len(before), len(self.confirmed), len(fixed_or_split)))
+
+    def test_final_fix_file_row_counts(self):
+        sections = Counter(r["section"] for r in self.fixes)
+        self.assertEqual({"gen_auto_fix": 858, "gen_sense_split": 72, "gen_curated_fix": 16}, dict(sections))
+        self.assertEqual(946, len(self.fixes))
+        self.assertEqual(9, sum(r["confidence"] == "probable" for r in self.fixes))
+
+    def test_probable_glosses_shipped(self):
+        probable = {k for k, g in self.glosses.items() if g.get("note", "").startswith("Probable")}
+        self.assertEqual(14, len(probable))
+        used = {w["glossId"] for v in self.book["verses"] for w in v["words"]}
+        fixed_probable = {r["glossKey"] for r in self.fixes if r["confidence"] == "probable" and r["glossKey"] in used}
+        self.assertEqual(8, len(fixed_probable))
+        self.assertLessEqual(fixed_probable, probable)
+
+    def test_the_six_mixed_verses_ship_per_token_senses(self):
+        by_id = {v["id"]: v for v in self.book["verses"]}
+        expected = {
+            ("Gen.12.4", "cum"): ["curated:cum_with", "curated:cum_when"],
+            ("Gen.33.7", "cum"): ["curated:cum_with", "curated:cum_when"],
+            ("Gen.34.2", "cum"): ["curated:cum_when", "curated:cum_with"],
+            ("Gen.37.2", "cum"): ["curated:cum_when", "curated:cum_with", "curated:cum_with"],
+            ("Gen.19.9", "ut"): ["curated:ut_as", "curated:ut_that", "curated:ut_that"],
+            ("Gen.42.20", "ut"): ["curated:ut_that", "curated:ut_as"],
+        }
+        for (vid, form), senses in expected.items():
+            got = [w["glossId"] for w in by_id[vid]["words"] if w["lemmaId"] == form]
+            self.assertEqual(senses, got, f"{vid} {form}")
+
+    def test_verses_with_two_senses_of_one_form_are_split_by_token(self):
+        senses = {}
+        for (form, ref), gid in self.token_fix.items():
+            senses.setdefault((form, ref.split("#")[0]), set()).add(gid)
+        mixed = {k for k, v in senses.items() if len(v) > 1}
+        by_id = {f"{v['chapter']}.{v['verse']}": v for v in self.book["verses"]}
+        for form, ref in mixed:
+            verse = by_id[ref]
+            got = {
+                w["glossId"] for i, w in enumerate(verse["words"])
+                if w["lemmaId"] == form
+            }
+            self.assertGreater(len(got), 1, f"{ref} {form} ships one sense")
+
+
+if __name__ == "__main__":
+    unittest.main()

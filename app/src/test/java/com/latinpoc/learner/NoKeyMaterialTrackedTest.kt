@@ -2,7 +2,6 @@ package com.latinpoc.learner
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
-import org.junit.Assume.assumeTrue
 import org.junit.Test
 import java.io.File
 
@@ -10,41 +9,46 @@ class NoKeyMaterialTrackedTest {
 
     private val repoRoot = File("..").canonicalFile
 
-    private val keyMaterial = Regex(
-        """(^|/)([^/]*\.(jks|keystore|p12|pfx|password)|(keystore|key|signing)\.properties)$""",
-        RegexOption.IGNORE_CASE
-    )
-
-    private fun trackedFiles(): List<String> {
-        val process = ProcessBuilder("git", "ls-files")
-            .directory(repoRoot)
+    private fun runCheck(root: File): Pair<Int, String> {
+        val process = ProcessBuilder("python3", File(repoRoot, "tools/check_no_key_material.py").path, root.path)
             .redirectErrorStream(true)
             .start()
-        val lines = process.inputStream.bufferedReader().readLines()
-        assumeTrue("git ls-files unavailable", process.waitFor() == 0)
-        return lines
+        val output = process.inputStream.bufferedReader().readText()
+        return process.waitFor() to output
     }
 
     @Test
     fun noKeystoreOrPasswordFileIsTracked() {
-        assertEquals(emptyList<String>(), trackedFiles().filter(keyMaterial::containsMatchIn))
+        val (code, output) = runCheck(repoRoot)
+        assertEquals(output, 0, code)
     }
 
     @Test
-    fun gitignoreBlocksKeyMaterial() {
-        val ignored = File(repoRoot, ".gitignore").readLines().map(String::trim).toSet()
-        val required = listOf(
-            "*.jks", "*.keystore", "*.p12", "*.pfx", "*.password",
-            "keystore.properties", "key.properties", "signing.properties"
+    fun checkFailsOutsideAGitRepository() {
+        val empty = java.nio.file.Files.createTempDirectory("no-git").toFile()
+        try {
+            val (code, output) = runCheck(empty)
+            assertEquals(output, 2, code)
+        } finally {
+            empty.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun gitignoreBlocksKeyMaterialInAnyCase() {
+        val samples = listOf(
+            "a.jks", "a.JKS", "a.keystore", "a.KEYSTORE", "a.p12", "a.P12", "a.pfx", "a.PFX",
+            "a.password", "a.PASSWORD", "a.pem", "a.PEM", "a.key", "a.KEY", "a.pk8", "a.PK8",
+            "a.der", "a.DER", "a.jceks", "a.JCEKS",
+            "keystore.properties", "KEYSTORE.properties", "key.properties", "Key.properties",
+            "signing.properties", "SIGNING.properties"
         )
-        assertEquals(emptyList<String>(), required.filterNot(ignored::contains))
-    }
-
-    @Test
-    fun patternCatchesKeyMaterialNames() {
-        listOf("a.p12", "x/y/release.JKS", "key.properties", "app/signing.properties", "k.password")
-            .forEach { assertTrue(it, keyMaterial.containsMatchIn(it)) }
-        listOf("app/build.gradle.kts", "docs/keynote.md", "reports/password_policy.md")
-            .forEach { assertTrue(it, !keyMaterial.containsMatchIn(it)) }
+        val notIgnored = samples.filter { sample ->
+            val process = ProcessBuilder("git", "check-ignore", "-q", "--no-index", sample)
+                .directory(repoRoot)
+                .start()
+            process.waitFor() != 0
+        }
+        assertEquals(emptyList<String>(), notIgnored)
     }
 }

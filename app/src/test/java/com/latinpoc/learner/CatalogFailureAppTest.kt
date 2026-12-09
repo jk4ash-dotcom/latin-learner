@@ -1,6 +1,5 @@
 package com.latinpoc.learner
 
-import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import com.latinpoc.learner.data.PackRepository
@@ -22,7 +21,7 @@ class FailingLatinApp : LatinApp() {
 class CatalogFailureAppTest {
 
     @get:Rule
-    val compose = createComposeRule()
+    val compose = HostedComposeRule()
 
     @Test
     fun catalogFailureInTheRealApp_reachesTheErrorScreen_notAnEndlessSpinner() {

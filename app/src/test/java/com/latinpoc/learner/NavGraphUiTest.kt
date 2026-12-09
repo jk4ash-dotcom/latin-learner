@@ -1,6 +1,5 @@
 package com.latinpoc.learner
 
-import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import com.latinpoc.learner.TestPacks.fakeAssets
@@ -23,7 +22,7 @@ import org.robolectric.annotation.Config
 class NavGraphUiTest {
 
     @get:Rule
-    val compose = createComposeRule()
+    val compose = HostedComposeRule()
 
     private fun repoWhoseBookLoadThrowsWithoutMessage(): PackRepository = runBlocking {
         val assets = fakeAssets()

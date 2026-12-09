@@ -24,6 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import scriba_v0119
+import genesis_recheck
 import user_notes
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -6079,6 +6080,13 @@ def build(out_root: Path = ROOT):
         },
     }
 
+    genesis_recheck.apply(verses_out, gloss_ids)
+    shipped_ids = [w["glossId"] for v in verses_out for w in v["words"]]
+    gloss_stubs = sum(1 for gid in shipped_ids if gid and gid.startswith("stub:"))
+    gloss_curated = sum(1 for gid in shipped_ids if gid and gid.startswith("curated:"))
+    gloss_hits = len(shipped_ids) - gloss_stubs
+    catalog["totals"]["glosses"] = len(gloss_ids)
+    catalog["totals"]["glossCurated"] = gloss_curated
     user_notes.sanitize(gloss_ids)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)

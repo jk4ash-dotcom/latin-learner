@@ -2,7 +2,6 @@ package com.latinpoc.learner
 
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.hasText
-import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import com.latinpoc.learner.data.CatalogTotals
 import com.latinpoc.learner.ui.AboutCopy
@@ -19,7 +18,7 @@ import org.robolectric.annotation.Config
 class AboutCopyTest {
 
     @get:Rule
-    val compose = createComposeRule()
+    val compose = HostedComposeRule()
 
     @Test
     fun totalsLine_singularOnlyAtOne() {

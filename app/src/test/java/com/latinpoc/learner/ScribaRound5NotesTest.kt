@@ -172,9 +172,9 @@ class ScribaRound5NotesTest {
     }
 
     @Test
-    fun theSixProbableEntriesSaySo() {
+    fun theFourteenProbableEntriesSaySo() {
         val probable = runBlocking { repo.ensureGlosses() }.values.filter { it.note?.startsWith("Probable") == true }
-        assertEquals(6, probable.size)
+        assertEquals(14, probable.size)
         assertTrue(probable.all { it.note == "Probable sense." })
         assertNotNull(probable.firstOrNull { it.id == "curated:accingetur" })
     }

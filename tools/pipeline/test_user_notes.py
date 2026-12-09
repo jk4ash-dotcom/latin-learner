@@ -255,7 +255,7 @@ class ScribaRound5NoteTest(unittest.TestCase):
     def test_probable_entries_say_probable_sense(self):
         glosses = shipped_glosses()
         probable = [g for g in glosses.values() if g.get("note", "").startswith("Probable")]
-        self.assertEqual(6, len(probable))
+        self.assertEqual(14, len(probable))
         self.assertEqual({"Probable sense."}, {g["note"] for g in probable})
 
 
