@@ -5940,14 +5940,12 @@ def exodus_final_splits() -> tuple[dict[tuple[str, str], str], dict[str, dict], 
     """Scriba's FINAL Genesis sense splits, restricted to their Exodus references, the FINAL gloss ids and the
     ids that are sense splits.
 
-    Like genesis_recheck.plan, a later row for a gloss key replaces the earlier row's claims and a later row
-    takes over a token an earlier sense claimed.
+    A refining sense (genesis_recheck.REFINES) takes a token from the sense it refines, so a later row wins.
     """
     splits: dict[tuple[str, str], str] = {}
     fix_rows = genesis_recheck.rows()
     for row in fix_rows:
         key = row["glossKey"]
-        splits = {t: g for t, g in splits.items() if g != key}
         if row["section"] != "gen_sense_split":
             continue
         for form in genesis_recheck.forms_of(row):

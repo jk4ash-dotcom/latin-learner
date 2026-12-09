@@ -14086,21 +14086,6 @@
  },
  {
   "section": "gen_sense_split",
-  "glossKey": "curated:eo",
-  "surface": "Eo|eo",
-  "firstRef": "Gen.2.17",
-  "occurrencesGenesis": 50,
-  "allRefs": "2.17 3.5 7.7 7.23 8.1 8.18 9.8 11.2 12.4 13.1 13.14 14.4 14.5 14.17 17.16 17.22 18.24 19.30#1 19.30#2 19.32 19.34 19.35 21.20 23.11 23.13 23.20 24.32 26.9 27.22 27.44 28.11 32.24 33.1 35.6 35.13 36.33 36.34 36.35 36.36 36.37 36.39 38.7 39.2 39.3#1 39.3#2 40.17 41.43 43.33 43.34#1 43.34#2 47.7 47.8 50.7 Exo.2.21 Exo.10.1 Exo.12.9 Exo.12.10 Exo.12.22 Exo.12.43 Exo.12.45 Exo.12.48 Exo.14.19 Exo.15.26 Exo.16.16 Exo.16.19 Exo.16.24 Exo.16.32 Exo.18.12 Exo.19.18#2 Exo.20.10 Exo.20.24 Exo.20.25 Exo.22.7 Exo.23.5 Exo.24.2 Exo.28.17 Exo.28.41 Exo.29.30 Exo.30.7 Exo.30.9 Exo.30.10 Exo.30.20 Exo.30.26 Exo.30.32 Exo.30.33 Exo.30.36 Exo.31.14 Exo.32.5 Exo.32.20 Exo.34.5 Exo.34.6 Exo.34.20 Exo.34.31 Exo.34.34 Exo.35.2 Exo.39.10 Exo.40.3 Exo.40.25 Exo.40.27",
-  "lemma": "is",
-  "parse": "pron. m./n. abl. sg.",
-  "proposedPrimary": "it / him (after a preposition)",
-  "confidence": "sure",
-  "tradition": "Clementine Vulgate (Sixto-Clementine) as in pack",
-  "note": "Now curated:eo \"from it / because\"; 7:7 cum eo = with him; 11:2 in eo = in it; 36:33 pro eo = in his place; 41:43 coram eo = before him; 2:17 ex eo = from it; 13:14 ab eo = from him; 26:9 accersito eo = having summoned him",
-  "supersedes": ""
- },
- {
-  "section": "gen_sense_split",
   "glossKey": "curated:eo_because",
   "surface": "Eo|eo",
   "firstRef": "Gen.3.10",

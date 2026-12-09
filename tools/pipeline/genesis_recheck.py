@@ -12,6 +12,11 @@ SOURCE = "curated Biblical Latin (Genesis POC); reviewed"
 NOTE = "Gloss ≠ verse translation."
 PROBABLE_NOTE = "Probable sense."
 PROBABLE_CLEARED = {"curated:vesceris", "curated:ergo", "curated:igitur"}
+REFINES = {
+    "curated:quod_because": "curated:quod",
+    "curated:quod_since": "curated:quod",
+    "curated:quod_whereas": "curated:quod",
+}
 
 
 def rows() -> list[dict]:
@@ -58,22 +63,22 @@ def gloss_entry(row: dict) -> dict:
 def plan(fix_rows: list[dict]) -> tuple[dict[str, str], dict[tuple[str, str], str], dict[str, dict]]:
     """Form fixes apply to every Genesis token of every listed surface; split rows apply to the Genesis refs they list.
 
-    A later row for a gloss key (an amend) replaces the earlier row's entry and claims, and a later row
-    that claims a token another sense already claimed takes that token over.
+    A gloss key has one row. Two split rows never give one token two senses, except that a sense listed in
+    REFINES takes its tokens from the sense it refines.
     """
     form_fix: dict[str, str] = {}
     token_fix: dict[tuple[str, str], str] = {}
     entries: dict[str, dict] = {}
     for row in fix_rows:
         key = row["glossKey"]
-        if key in entries:
-            form_fix = {f: g for f, g in form_fix.items() if g != key}
-            token_fix = {t: g for t, g in token_fix.items() if g != key}
+        assert key not in entries, f"two rows for {key}"
         entries[key] = gloss_entry(row)
         if row["section"] == "gen_sense_split":
             for form in forms_of(row):
                 for ref in row["allRefs"].split():
                     if not ref.startswith("Exo."):
+                        held = token_fix.get((form, ref), key)
+                        assert held == key or REFINES.get(key) == held, f"two senses for {(form, ref)}: {held}, {key}"
                         token_fix[(form, ref)] = key
         else:
             for form in forms_of(row):

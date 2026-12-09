@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
 AUTO_SOURCE = "Whitaker WORDS (DICTLINE.GEN)"
 BASELINE = "30aa476"
-FINAL_ROWS = 946
+FINAL_ROWS = 945
 
 
 def load(path: Path):
@@ -121,10 +121,33 @@ class GenesisRecheckCoverageTest(unittest.TestCase):
 
     def test_fix_file_row_counts(self):
         final, amends = self.fixes[:FINAL_ROWS], self.fixes[FINAL_ROWS:]
-        self.assertEqual({"gen_auto_fix": 858, "gen_sense_split": 72, "gen_curated_fix": 16}, dict(Counter(r["section"] for r in final)))
+        self.assertEqual({"gen_auto_fix": 858, "gen_sense_split": 71, "gen_curated_fix": 16}, dict(Counter(r["section"] for r in final)))
         self.assertEqual({"gen_auto_fix": 10, "gen_sense_split": 10}, dict(Counter(r["section"] for r in amends)))
-        self.assertEqual((946, 20, 966), (len(final), len(amends), len(self.fixes)))
+        self.assertEqual((945, 20, 965), (len(final), len(amends), len(self.fixes)))
         self.assertEqual(9, sum(r["confidence"] == "probable" for r in self.fixes))
+
+    def test_no_gloss_key_has_two_rows(self):
+        repeated = [k for k, n in Counter(r["glossKey"] for r in self.fixes).items() if n > 1]
+        self.assertEqual([], repeated)
+
+    def test_the_eo_amend_is_the_only_eo_row_and_ships_on_all_53_tokens(self):
+        eo = [r for r in self.fixes if r["glossKey"] == "curated:eo"]
+        self.assertEqual(["it / him (abl.)"], [r["proposedPrimary"] for r in eo])
+        self.assertEqual(53, sum(w["glossId"] == "curated:eo" for v in self.book["verses"] for w in v["words"]))
+
+    def test_plan_rejects_a_repeated_gloss_key(self):
+        row = next(r for r in self.fixes if r["glossKey"] == "curated:eo")
+        with self.assertRaisesRegex(AssertionError, "two rows for curated:eo"):
+            genesis_recheck.plan([row, row])
+
+    def test_plan_rejects_two_senses_for_one_token_unless_one_refines_the_other(self):
+        by_key = {r["glossKey"]: r for r in self.fixes}
+        rival = dict(by_key["curated:quod_since"], glossKey="curated:quod_rival")
+        with self.assertRaisesRegex(AssertionError, "two senses for"):
+            genesis_recheck.plan([by_key["curated:quod_since"], rival])
+        with self.assertRaisesRegex(AssertionError, "two senses for"):
+            genesis_recheck.plan([by_key["curated:quod_since"], by_key["curated:quod"]])
+        genesis_recheck.plan([by_key["curated:quod"], by_key["curated:quod_since"]])
 
     def test_probable_glosses_shipped(self):
         used = {w["glossId"] for v in self.book["verses"] for w in v["words"]}
