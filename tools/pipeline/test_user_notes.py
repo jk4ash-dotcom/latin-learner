@@ -285,8 +285,8 @@ class ScribaRound5NoteTest(unittest.TestCase):
         glosses = shipped_glosses()
         probable = [g for g in glosses.values() if g.get("note", "").startswith("Probable")]
         genesis_ids = {w["glossId"] for v in shipped_book("Gen")["verses"] for w in v["words"]}
-        self.assertEqual(6, len([g for g in probable if g["id"] in genesis_ids]))
-        self.assertEqual(20, len(probable))
+        self.assertEqual(14, len([g for g in probable if g["id"] in genesis_ids]))
+        self.assertEqual(39, len(probable))
         self.assertEqual({"Probable sense."}, {g["note"] for g in probable})
 
 

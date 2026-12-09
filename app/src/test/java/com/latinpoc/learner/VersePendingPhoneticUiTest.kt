@@ -1,6 +1,5 @@
 package com.latinpoc.learner
 
-import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -22,7 +21,7 @@ import org.robolectric.annotation.Config
 class VersePendingPhoneticUiTest {
 
     @get:Rule
-    val compose = createComposeRule()
+    val compose = HostedComposeRule()
 
     @Test
     fun pendingPhonetic_showsPendingReviewInTheTokenSheet() {

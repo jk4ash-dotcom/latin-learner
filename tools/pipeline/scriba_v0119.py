@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from typing import NamedTuple
 
 SOURCE = "curated Biblical Latin (Genesis POC); reviewed"
 NOTE = "Gloss ≠ verse translation."
@@ -18,16 +19,15 @@ STUB_PROPOSALS = DATA / "scriba_gen1_3_stub_proposals_v0119.json"
 NEXT_BATCH = DATA / "scriba_round2_next_batch_v0119.json"
 WAVE_C = DATA / "scriba_round2_waveC_v0119.json"
 FINAL_STUBS = DATA / "scriba_round4_final_stubs_v0119.json"
-EXODUS_WAVE1 = DATA / "scriba_exodus_wave1_proposals.json"
-EXODUS_WAVE1_ROWS = 757
-EXODUS_WAVE2 = DATA / "scriba_exodus_wave2_proposals.json"
-EXODUS_WAVE2_ROWS = 803
-EXODUS_WAVE2_RECURRENCE = DATA / "scriba_exodus_wave2_w1_recurrence.json"
-EXODUS_WAVE2_GENESIS_ERRORS = DATA / "scriba_exodus_wave2_genesis_errors.json"
+EXODUS_WAVES = (
+    ("scriba_exodus_wave1_proposals.json", 757, None, None),
+    ("scriba_exodus_wave2_proposals.json", 803, "scriba_exodus_wave2_recurrence.json", "exo11_20"),
+    ("scriba_exodus_wave3_proposals.json", 1023, "scriba_exodus_wave3_recurrence.json", "exo21_30"),
+    ("scriba_exodus_wave4_proposals.json", 558, "scriba_exodus_wave4_recurrence.json", "exo31_40"),
+)
+EXODUS_SPLIT_BY_OCCURRENCE = frozenset({("cum", "34.15")})
 EXODUS_SOFER = DATA / "scriba_exodus_sofer_rows.json"
 EXODUS_SOFER_ROWS = 2
-EXODUS_WAVE2_CHAPTERS = range(11, 21)
-EXODUS_FORM_FIX_MARK = "Genesis gloss also wrong"
 
 # (surface keys, primary). Surface keys are lemma_key() folds: lower-case, ae/oe expanded.
 WORDS: list[tuple[tuple[str, ...], str]] = [
@@ -346,61 +346,75 @@ def _row_gloss(key: str, row: dict) -> dict:
     return _gloss(f"curated:{key}", row["proposedPrimary"], detail, note)
 
 
-def exodus_rows(form_key) -> tuple[dict[tuple[str, str], dict], dict[tuple[str, str], str], dict[str, dict], frozenset[str]]:
-    """Scriba rows by (form, "chapter.verse") for Exo 1-20, the references where Scriba's recurrence file
-    points at a gloss Genesis already ships, the wave-1 form fixes that wave 2 says apply unchanged to
-    Exo 11-20, and the forms whose Genesis gloss is wrong.
+class ExodusRows(NamedTuple):
+    by_ref: dict[tuple[str, str], dict]
+    genesis_sense: dict[tuple[str, str], str]
+    defaults: dict[str, dict]
 
-    Wave-1 rows recur in wave 2's chapters where its recurrence file says the sense is unchanged. Sofer's
-    two rows replace the wave-2 rows at their references.
+
+def exodus_wave_rows() -> list[list[dict]]:
+    waves = []
+    for name, count, _, _ in EXODUS_WAVES:
+        rows = _rows(DATA / name)
+        assert len(rows) == count, (name, len(rows))
+        waves.append(rows)
+    return waves
+
+
+def exodus_rows(form_key) -> ExodusRows:
+    """Scriba's Exodus rows by (form, "chapter.verse").
+
+    A wave's rows apply at the references they list. A recurrence file extends an earlier row to the verses
+    where its form recurs with the same sense; where the sense changes, the later wave carries its own split
+    row. A form's earliest row is its default for any other occurrence. Sofer's two rows replace the wave
+    rows at their references.
     """
-    wave1 = _rows(EXODUS_WAVE1)
-    wave2 = _rows(EXODUS_WAVE2)
-    assert len(wave1) == EXODUS_WAVE1_ROWS, len(wave1)
-    assert len(wave2) == EXODUS_WAVE2_ROWS, len(wave2)
-    by_ref: dict[tuple[str, str], dict] = {}
-    genesis_sense: dict[tuple[str, str], str] = {}
-    wrong: set[str] = set()
-
+    waves = exodus_wave_rows()
     sofer = _rows(EXODUS_SOFER)
     assert len(sofer) == EXODUS_SOFER_ROWS, len(sofer)
     sofer_refs = {(form_key(r["surface"]), ref) for r in sofer for ref in r["allRefs"].split()}
+    by_ref: dict[tuple[str, str], dict] = {}
+    genesis_sense: dict[tuple[str, str], str] = {}
 
     def add(key: str, ref: str, row: dict) -> None:
-        if (key, ref) in sofer_refs and row["section"] != "exo_w2_sofer":
+        if (key, ref) in EXODUS_SPLIT_BY_OCCURRENCE or (key, ref) in sofer_refs and row["section"] != "exo_w2_sofer":
             return
         assert (key, ref) not in by_ref and (key, ref) not in genesis_sense, (key, ref)
         by_ref[(key, ref)] = row
 
-    for row in wave1 + wave2 + sofer:
-        key = form_key(row["surface"].split("|")[0])
-        for ref in row["allRefs"].split():
-            add(key, ref, row)
-    wave1_by_id = {(form_key(r["surface"].split("|")[0]), r["glossKey"]): r for r in wave1}
-    for entry in _rows(EXODUS_WAVE2_RECURRENCE):
-        key = form_key(entry["form"])
-        ids = {r["glossKey"] for r in entry["wave1Rows"]}
-        for ref, verdict in entry["exo11_20"].items():
-            if verdict["verdict"] != "same_sense_as_wave1":
-                continue
-            gloss_key = verdict["glossKey"]
-            if gloss_key is None:
-                assert len(ids) == 1, (key, ids)
-                gloss_key = next(iter(ids))
-            if (key, gloss_key) in wave1_by_id:
-                add(key, ref, wave1_by_id[(key, gloss_key)])
-            else:
-                assert (key, ref) not in by_ref, (key, ref)
-                genesis_sense[(key, ref)] = gloss_key
-    form_fix: dict[str, dict] = {}
-    for row in wave1:
-        if EXODUS_FORM_FIX_MARK in row["note"]:
+    earlier: dict[tuple[str, str], dict] = {}
+    earliest: dict[str, tuple[int, list[dict]]] = {}
+    for number, (rows, (_, _, recurrence, chapters)) in enumerate(zip(waves, EXODUS_WAVES), start=1):
+        for row in rows:
             key = form_key(row["surface"].split("|")[0])
-            wrong.add(key)
-            assert form_fix.setdefault(key, row)["proposedPrimary"] == row["proposedPrimary"], key
-    for item in json.loads(EXODUS_WAVE2_GENESIS_ERRORS.read_text(encoding="utf-8"))["items"]:
-        wrong.add(form_key(item["form"]))
-    return by_ref, genesis_sense, form_fix, frozenset(wrong)
+            for ref in row["allRefs"].split():
+                add(key, ref, row)
+            if earliest.setdefault(key, (number, []))[0] == number:
+                earliest[key][1].append(row)
+        if recurrence:
+            for entry in _rows(DATA / recurrence):
+                key = form_key(entry["form"])
+                for ref, verdict in entry[chapters].items():
+                    if not verdict["verdict"].startswith("same_sense"):
+                        continue
+                    gloss_key = verdict["glossKey"]
+                    if gloss_key is None:
+                        keys = {r["glossKey"] for r in earliest[key][1]}
+                        assert len(keys) == 1, (key, keys)
+                        gloss_key = next(iter(keys))
+                    row = earlier.get((key, gloss_key))
+                    if row is not None:
+                        add(key, ref, row)
+                    else:
+                        assert (key, ref) not in by_ref, (key, ref)
+                        genesis_sense[(key, ref)] = gloss_key
+        for row in rows:
+            earlier.setdefault((form_key(row["surface"].split("|")[0]), row["glossKey"]), row)
+    for row in sofer:
+        for ref in row["allRefs"].split():
+            add(form_key(row["surface"].split("|")[0]), ref, row)
+    defaults = {k: rows[0] for k, (_, rows) in earliest.items() if len({r["glossKey"] for r in rows}) == 1}
+    return ExodusRows(by_ref, genesis_sense, defaults)
 
 
 def exodus_row_gloss(row: dict, gloss_id: str) -> dict:

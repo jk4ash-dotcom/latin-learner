@@ -2,7 +2,7 @@ import gzip
 import json
 import sys
 import unittest
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -20,11 +20,20 @@ EXODUS = load("books/Exo.json.gz")
 
 
 PIPE_DATA = ROOT / "tools" / "pipeline" / "data"
-WAVE1 = json.loads((PIPE_DATA / "scriba_exodus_wave1_proposals.json").read_text(encoding="utf-8"))
-WAVE2 = json.loads((PIPE_DATA / "scriba_exodus_wave2_proposals.json").read_text(encoding="utf-8"))
-SOFER = json.loads((PIPE_DATA / "scriba_exodus_sofer_rows.json").read_text(encoding="utf-8"))
-RECURRENCE = json.loads((PIPE_DATA / "scriba_exodus_wave2_w1_recurrence.json").read_text(encoding="utf-8"))
-GENESIS_ERRORS = json.loads((PIPE_DATA / "scriba_exodus_wave2_genesis_errors.json").read_text(encoding="utf-8"))["items"]
+
+
+def data(name: str):
+    return json.loads((PIPE_DATA / name).read_text(encoding="utf-8"))
+
+
+WAVES = [data(f"scriba_exodus_wave{n}_proposals.json") for n in (1, 2, 3, 4)]
+SOFER = data("scriba_exodus_sofer_rows.json")
+RECURRENCE = [
+    (data("scriba_exodus_wave2_recurrence.json"), "exo11_20"),
+    (data("scriba_exodus_wave3_recurrence.json"), "exo21_30"),
+    (data("scriba_exodus_wave4_recurrence.json"), "exo31_40"),
+]
+FINAL_FIXES = data("genesis_auto_gloss_fixes.json")
 SOFER_NOTES = {
     "occides": (
         "The Hebrew verb here (ratsach) means unlawful killing of a person, usually murder; Latin occido is broader "
@@ -36,6 +45,8 @@ SOFER_NOTES = {
         "The Latin \"exaltatio mea\" (my lifting-up) carries the \"raised up\" idea but not the sense of a banner."
     ),
 }
+PLAIN_NOTE = "Gloss ≠ verse translation."
+PROBABLE_NOTE = "Probable sense."
 
 
 def _form(surface: str) -> str:
@@ -43,128 +54,196 @@ def _form(surface: str) -> str:
     return build_genesis_pack.lemma_key(surface.split("|")[0])
 
 
-SOFER_REFS = {(_form(r["surface"]), ref) for r in SOFER for ref in r["allRefs"].split()}
-WAVE1_REFS = {(_form(r["surface"]), ref): r for r in WAVE1 for ref in r["allRefs"].split()}
-ROW_REFS = {
-    (_form(r["surface"]), ref): r
-    for r in WAVE1 + WAVE2 + SOFER
-    for ref in r["allRefs"].split()
-    if r["section"] == "exo_w2_sofer" or (_form(r["surface"]), ref) not in SOFER_REFS
-}
-FORM_FIXES = {_form(r["surface"]): r for r in WAVE1 if "Genesis gloss also wrong" in r["note"]}
-RECURRENCE_REFS = {
-    (_form(e["form"]), ref)
-    for e in RECURRENCE for ref, v in e["exo11_20"].items() if v["verdict"] == "same_sense_as_wave1"
-}
-WRONG_FORMS = set(FORM_FIXES) | {_form(i["form"]) for i in GENESIS_ERRORS}
+def words(pack):
+    return [(verse["id"], word) for verse in pack["verses"] for word in verse["words"]]
 
 
 def chapter(vid: str) -> int:
     return int(vid.split(".")[1])
 
 
-def covered_by_scriba(vid: str, form: str) -> bool:
-    ref = vid.removeprefix("Exo.")
-    return (form, ref) in ROW_REFS or (form, ref) in RECURRENCE_REFS or (form in FORM_FIXES and 11 <= chapter(vid) <= 20)
+def labelled_tokens():
+    """Every Exodus token with its Scriba reference: 'c.v' or 'c.v#n' for the nth occurrence of the form in the verse."""
+    for verse in EXODUS["verses"]:
+        counts = Counter(w["lemmaId"] for w in verse["words"])
+        seen = Counter()
+        for word in verse["words"]:
+            seen[word["lemmaId"]] += 1
+            base = f"{verse['chapter']}.{verse['verse']}"
+            yield verse["id"], base, base if counts[word["lemmaId"]] == 1 else f"{base}#{seen[word['lemmaId']]}", word
 
 
-def words(pack):
-    return [(verse["id"], word) for verse in pack["verses"] for word in verse["words"]]
+FINAL_REFS: dict[tuple[str, str], str] = {}
+for _row in FINAL_FIXES:
+    if _row["section"] == "gen_sense_split":
+        for _ref in _row["allRefs"].split():
+            if _ref.startswith("Exo."):
+                FINAL_REFS[(_form(_row["surface"]), _ref.removeprefix("Exo."))] = _row["glossKey"]
 
 
-def genesis_senses() -> dict[str, set[str]]:
-    senses = defaultdict(set)
-    for _, word in words(GENESIS):
-        senses[word["lemmaId"]].add(word["glossId"])
-    return senses
+def final_in_verse(form: str, base: str) -> bool:
+    return any(f == form and (r == base or r.startswith(base + "#")) for (f, r) in FINAL_REFS)
+
+
+def final_gloss(form: str, base: str, label: str):
+    return FINAL_REFS.get((form, label)) or FINAL_REFS.get((form, base))
+
+
+SOFER_REFS = {(_form(r["surface"]), ref) for r in SOFER for ref in r["allRefs"].split()}
+ROW_REFS = {}
+for _wave in WAVES + [SOFER]:
+    for _row in _wave:
+        for _ref in _row["allRefs"].split():
+            _key = (_form(_row["surface"]), _ref)
+            if _row["section"] == "exo_w2_sofer" or _key not in SOFER_REFS:
+                ROW_REFS.setdefault(_key, _row) if _key != ("cum", "34.15") else None
+ROW_PRIMARY = {}
+for _wave in WAVES:
+    for _row in _wave:
+        ROW_PRIMARY.setdefault((_form(_row["surface"]), _row["glossKey"]), _row["proposedPrimary"])
+EARLIEST = {}
+for _n, _wave in enumerate(WAVES):
+    for _row in _wave:
+        EARLIEST.setdefault(_form(_row["surface"]), (_n, set()))
+        if EARLIEST[_form(_row["surface"])][0] == _n:
+            EARLIEST[_form(_row["surface"])][1].add(_row["proposedPrimary"])
+RECURRENCE_REFS = {}
+for _file, _chapters in RECURRENCE:
+    for _entry in _file:
+        _form_key = _form(_entry["form"])
+        for _ref, _verdict in _entry[_chapters].items():
+            if _verdict["verdict"].startswith("same_sense"):
+                RECURRENCE_REFS[(_form_key, _ref)] = _verdict["glossKey"]
+
+
+def scriba_primary(form: str, ref: str):
+    if (form, ref) in ROW_REFS:
+        return ROW_REFS[(form, ref)]["proposedPrimary"]
+    if (form, ref) in RECURRENCE_REFS:
+        gloss_key = RECURRENCE_REFS[(form, ref)]
+        if gloss_key is None:
+            (only,) = EARLIEST[form][1]
+            return only
+        return ROW_PRIMARY.get((form, gloss_key)) or GLOSSES[gloss_key]["primary"]
+    return None
+
+
+def covered(form: str, ref: str) -> bool:
+    return (form, ref) in ROW_REFS or (form, ref) in RECURRENCE_REFS
 
 
 class ExodusPackTest(unittest.TestCase):
-    def test_stub_reuse_and_scriba_counts_are_pinned_until_more_rows_land(self):
+    def test_exodus_has_no_stub_anywhere(self):
         exodus = words(EXODUS)
-        stubs = [(vid, w) for vid, w in exodus if w["glossId"].startswith("stub:")]
         self.assertEqual((1211, 20208), (len(EXODUS["verses"]), len(exodus)))
-        self.assertEqual(3506, len(stubs))
-        self.assertEqual(1730, len({w["glossId"] for _, w in stubs}))
-        self.assertEqual(44, sum(chapter(vid) <= 20 for vid, _ in stubs))
-        self.assertEqual(2477, sum(covered_by_scriba(vid, w["lemmaId"]) for vid, w in exodus))
-        self.assertEqual(1549, len({w["lemmaId"] for vid, w in exodus if covered_by_scriba(vid, w["lemmaId"])}))
+        self.assertEqual([], [(vid, w["la"]) for vid, w in exodus if w["glossId"].startswith("stub:")])
+        self.assertEqual([], [gid for gid in GLOSSES if gid.startswith("stub:")])
+        self.assertEqual(0, json.loads((ROOT / "reports" / "pack_exodus.json").read_text())["glossStubTokens"])
 
-    def test_chapters_one_to_twenty_hold_only_the_three_forms_wave_two_found_wrong_in_genesis(self):
-        left = [(vid, w["la"].lower()) for vid, w in words(EXODUS) if chapter(vid) <= 20 and w["glossId"].startswith("stub:")]
-        self.assertEqual({"ægypti", "omne", "turmas"}, {la for _, la in left})
-        self.assertEqual([], [x for x in left if chapter(x[0]) > 10])
-        self.assertEqual({"aegypti", "omne", "turmas"}, WRONG_FORMS & {_form(la) for _, la in left})
+    def test_how_each_token_was_glossed_is_pinned(self):
+        report = json.loads((ROOT / "reports" / "pack_exodus.json").read_text())
+        self.assertEqual(
+            (6131, 3084, 354, 80, 781, 29, 14077, 1590, 0, 0),
+            tuple(report[k] for k in (
+                "scribaTokens", "scribaForms", "scribaDefaultTokens", "scribaDefaultForms", "finalSplitTokens",
+                "finalSplitForms", "reusedGenesisTokens", "reusedGenesisForms", "glossStubTokens", "glossStubForms")),
+        )
+        self.assertEqual(20208, report["scribaTokens"] + report["reusedGenesisTokens"] + report["glossStubTokens"])
+
+    def test_wave_row_counts_and_probables(self):
+        self.assertEqual([757, 803, 1023, 558], [len(w) for w in WAVES])
+        self.assertEqual(3141, sum(len(w) for w in WAVES))
+        self.assertEqual([6, 9, 9, 3], [sum(r["confidence"] == "probable" for r in w) for w in WAVES])
+        self.assertEqual({"sure"}, {r["confidence"] for r in SOFER})
 
     def test_every_scriba_row_is_applied_at_its_refs(self):
-        self.assertEqual((757, 803, 2), (len(WAVE1), len(WAVE2), len(SOFER)))
         verses = {v["id"]: v for v in EXODUS["verses"]}
+        checked = 0
         for (form, ref), row in ROW_REFS.items():
-            hit = [w for w in verses[f"Exo.{ref}"]["words"] if w["lemmaId"] == form]
-            self.assertTrue(hit, (form, ref))
-            for w in hit:
+            for w in verses[f"Exo.{ref}"]["words"]:
+                if w["lemmaId"] != form:
+                    continue
+                if final_in_verse(form, ref):
+                    continue
                 gloss = GLOSSES[w["glossId"]]
                 self.assertEqual(row["proposedPrimary"], gloss["primary"], (form, ref))
                 if row["section"] == "exo_w2_sofer":
                     expect = SOFER_NOTES[form]
                 else:
-                    expect = "Probable sense." if row["confidence"] == "probable" else "Gloss ≠ verse translation."
+                    expect = PROBABLE_NOTE if row["confidence"] == "probable" else PLAIN_NOTE
                 self.assertEqual(expect, gloss["note"], (form, ref))
+                checked += 1
+        self.assertEqual(4367, checked)
 
-    def test_probable_rows_are_six_in_wave_one_and_nine_in_wave_two(self):
-        self.assertEqual(6, sum(r["confidence"] == "probable" for r in WAVE1))
-        self.assertEqual(9, sum(r["confidence"] == "probable" for r in WAVE2))
-        self.assertEqual({"sure"}, {r["confidence"] for r in SOFER})
-
-    def test_wave_one_forms_recur_with_their_wave_one_gloss_where_wave_two_says_so(self):
+    def test_recurrence_extends_the_earlier_gloss_to_the_verses_scriba_lists(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
-        wave1_primary = {_form(r["surface"]): r["proposedPrimary"] for r in WAVE1 if r["glossKey"] in ("curated:signum", "curated:solitudinem")}
-        for form, primary in wave1_primary.items():
-            for vid, w in words(EXODUS):
-                if w["lemmaId"] == form and 11 <= chapter(vid) <= 20:
-                    self.assertEqual(primary, GLOSSES[w["glossId"]]["primary"], (vid, form))
-        self.assertEqual("this (one)", GLOSSES[next(w for w in verses["Exo.16.16"]["words"] if w["lemmaId"] == "hic")["glossId"]]["primary"])
-        self.assertEqual("bone", GLOSSES[next(w for w in verses["Exo.12.46"]["words"] if w["lemmaId"] == "os")["glossId"]]["primary"])
-        self.assertEqual(7, sum(
-            1 for e in RECURRENCE for v in e["exo11_20"].values() if v["verdict"] == "sense_split"))
+        for (form, ref) in RECURRENCE_REFS:
+            expect = scriba_primary(form, ref)
+            for w in verses[f"Exo.{ref}"]["words"]:
+                if w["lemmaId"] == form and not final_in_verse(form, ref):
+                    self.assertEqual(expect, GLOSSES[w["glossId"]]["primary"], (form, ref))
 
-    def test_the_seven_wave_one_forms_that_change_sense_are_split_per_verse(self):
-        verses = {v["id"]: v for v in EXODUS["verses"]}
-        expect = {
-            ("exposuit", "19.7"): "set forth / laid out (to them)", ("judicem", "18.16"): "(that) I may judge",
-            ("petram", "17.6"): "rock", ("pro", "14.29"): "as / like (for)", ("usquequo", "16.35"): "until",
-            ("vicina", "13.17"): "near / neighboring", ("visitans", "20.5"): "visiting (with punishment)",
-        }
-        for (form, ref), primary in expect.items():
-            ids = {w["glossId"] for w in verses[f"Exo.{ref}"]["words"] if w["lemmaId"] == form}
-            self.assertEqual({primary}, {GLOSSES[i]["primary"] for i in ids}, (form, ref))
-        wave_one_sense = {"exposuit": "put out / laid (him)", "judicem": "judge", "petram": "stone / flint", "usquequo": "how long?"}
-        for form, primary in wave_one_sense.items():
-            ids = {w["glossId"] for vid, w in words(EXODUS) if w["lemmaId"] == form and chapter(vid) <= 10}
-            self.assertTrue(all(primary in GLOSSES[i]["primary"] for i in ids), form)
+    def test_scribas_final_genesis_splits_apply_to_their_exodus_verses(self):
+        tokens = list(labelled_tokens())
+        hits = 0
+        for vid, base, label, w in tokens:
+            gid = final_gloss(w["lemmaId"], base, label)
+            if gid:
+                self.assertEqual(gid, w["glossId"], (vid, label, w["la"]))
+                hits += 1
+        self.assertEqual(781, hits)
+        self.assertEqual(29, len({w["lemmaId"] for _, base, label, w in tokens if final_gloss(w["lemmaId"], base, label)}))
+        glosses = {w["glossId"] for _, base, label, w in tokens if w["lemmaId"] == "cum"}
+        self.assertEqual({"curated:cum_with", "curated:cum_when"}, glosses)
+        self.assertEqual(115, sum(1 for _, _, _, w in tokens if w["lemmaId"] == "cum"))
 
-    def test_wave_two_traps(self):
+    def test_final_wins_over_a_wave_row_at_the_same_token_and_there_are_forty_such_tokens(self):
+        differing = [
+            (vid, w["la"]) for vid, base, label, w in labelled_tokens()
+            if final_gloss(w["lemmaId"], base, label) and covered(w["lemmaId"], base)
+            and GLOSSES[w["glossId"]]["primary"] != scriba_primary(w["lemmaId"], base)
+        ]
+        self.assertEqual(40, len(differing))
+
+    def test_a_form_without_a_row_for_its_verse_takes_its_earliest_row(self):
+        defaults = 0
+        for vid, base, label, w in labelled_tokens():
+            form = w["lemmaId"]
+            if covered(form, base) or final_gloss(form, base, label) or form not in EARLIEST:
+                continue
+            primaries = EARLIEST[form][1]
+            if len(primaries) != 1:
+                continue
+            self.assertEqual(next(iter(primaries)), GLOSSES[w["glossId"]]["primary"], (vid, w["la"]))
+            defaults += 1
+        self.assertGreaterEqual(defaults, 354)
+
+    def test_the_only_multi_sense_form_that_falls_back_to_a_default_is_tectum(self):
+        multi = set()
+        for vid, base, label, w in labelled_tokens():
+            form = w["lemmaId"]
+            if covered(form, base) or final_gloss(form, base, label) or form not in EARLIEST:
+                continue
+            every = {r["proposedPrimary"] for wave in WAVES for r in wave if _form(r["surface"]) == form}
+            if len(EARLIEST[form][1]) == 1 and len(every) > 1:
+                multi.add((form, vid))
+        self.assertEqual({"tectum"}, {f for f, _ in multi})
+        self.assertEqual(5, len(multi))
+
+    def test_later_splits_win_per_verse_over_the_earlier_default(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
         gloss = lambda ref, form: GLOSSES[next(w for w in verses[f"Exo.{ref}"]["words"] if w["lemmaId"] == form)["glossId"]]["primary"]
-        self.assertTrue(gloss("15.20", "maria").startswith("Miriam"))
-        self.assertEqual("dew", gloss("16.13", "ros"))
-        self.assertEqual("manna", gloss("16.31", "man"))
-        self.assertEqual("manna", gloss("16.33", "man"))
-        self.assertEqual("you sit", gloss("18.14", "sedes"))
-        self.assertEqual("Ros (proper name: Rosh)", GLOSSES["curated:ros"]["primary"])
-        self.assertEqual("seas", GLOSSES[next(w for _, w in words(GENESIS) if w["lemmaId"] == "maria")["glossId"]]["primary"].split(",")[0].split(" /")[0].lower().rstrip("."))
-
-    def test_sofer_glosses_for_the_two_held_words(self):
-        verses = {v["id"]: v for v in EXODUS["verses"]}
-        token = lambda vid, form: next(w for w in verses[vid]["words"] if w["lemmaId"] == form)
-        occides = GLOSSES[token("Exo.20.13", "occides")["glossId"]]
-        self.assertEqual(("you shall murder", SOFER_NOTES["occides"]), (occides["primary"], occides["note"]))
-        self.assertEqual("not, by no means, no", GLOSSES[token("Exo.20.13", "non")["glossId"]]["primary"])
-        exaltatio = GLOSSES[token("Exo.17.15", "exaltatio")["glossId"]]
-        self.assertEqual(("lifting-up, exaltation", SOFER_NOTES["exaltatio"]), (exaltatio["primary"], exaltatio["note"]))
-        for gid in ("curated:exo_occides", "curated:exo_exaltatio"):
-            self.assertFalse(any(w["glossId"] == gid for _, w in words(GENESIS)))
-        self.assertEqual([], [vid for vid, w in words(EXODUS) if w["glossId"].startswith("stub:") and (w["lemmaId"], vid.removeprefix("Exo.")) in SOFER_REFS])
+        self.assertEqual("observance / worship", gloss("12.14", "cultu"))
+        self.assertIn("dress", gloss("33.4", "cultu"))
+        self.assertIn("poured", gloss("24.6", "fudit"))
+        self.assertIn("cast", gloss("36.13", "fudit"))
+        expect = {
+            ("exposuit", "19.7"): "set forth / laid out (to them)", ("judicem", "18.16"): "(that) I may judge",
+            ("petram", "17.6"): "rock", ("usquequo", "16.35"): "until", ("vicina", "13.17"): "near / neighboring",
+            ("visitans", "20.5"): "visiting (with punishment)",
+        }
+        for (form, ref), primary in expect.items():
+            self.assertEqual(primary, gloss(ref, form), (form, ref))
 
     def test_vis_means_you_want_in_chapters_one_to_ten(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
@@ -179,39 +258,51 @@ class ExodusPackTest(unittest.TestCase):
         self.assertIn("wife of Moses", gloss("4.25", "sephora"))
         self.assertIn("wife of Moses", gloss("2.21", "sephoram"))
 
-    def test_a_reviewed_gloss_outside_wave_one_is_used_only_where_genesis_ships_that_one_sense(self):
-        senses = genesis_senses()
-        wrong = [(vid, w["la"], w["glossId"]) for vid, w in words(EXODUS)
-                 if not w["glossId"].startswith("stub:") and not covered_by_scriba(vid, w["lemmaId"])
-                 and senses.get(w["lemmaId"]) != {w["glossId"]}]
-        self.assertEqual([], wrong)
+    def test_wave_two_traps(self):
+        verses = {v["id"]: v for v in EXODUS["verses"]}
+        gloss = lambda ref, form: GLOSSES[next(w for w in verses[f"Exo.{ref}"]["words"] if w["lemmaId"] == form)["glossId"]]["primary"]
+        self.assertTrue(gloss("15.20", "maria").startswith("Miriam"))
+        self.assertEqual("dew", gloss("16.13", "ros"))
+        self.assertEqual("manna", gloss("16.31", "man"))
+        self.assertEqual("you sit", gloss("18.14", "sedes"))
+        self.assertEqual("Ros (proper name: Rosh)", GLOSSES["curated:ros"]["primary"])
 
-    def test_forms_whose_genesis_gloss_is_wrong_are_stubs_outside_scribas_rows(self):
-        self.assertEqual(61, len(FORM_FIXES))
-        self.assertEqual(53, len({_form(i["form"]) for i in GENESIS_ERRORS}))
-        leaked = [(vid, w["la"]) for vid, w in words(EXODUS)
-                  if w["lemmaId"] in WRONG_FORMS and not w["glossId"].startswith("stub:") and not covered_by_scriba(vid, w["lemmaId"])]
-        self.assertEqual([], leaked)
+    def test_arcum_at_30_6_keeps_the_base_text_and_its_scriba_gloss(self):
+        verses = {v["id"]: v for v in EXODUS["verses"]}
+        self.assertIn("arcum", verses["Exo.30.6"]["latin"])
+        token = next(w for w in verses["Exo.30.6"]["words"] if w["lemmaId"] == "arcum")
+        self.assertEqual(ROW_REFS[("arcum", "30.6")]["proposedPrimary"], GLOSSES[token["glossId"]]["primary"])
+        self.assertEqual("ark", GLOSSES[token["glossId"]]["primary"].split(" ")[0])
 
-    def test_forms_with_several_genesis_senses_outside_wave_one_wait_for_review(self):
-        for vid, w in words(EXODUS):
-            if w["lemmaId"] in ("facies", "pro", "os", "hic", "tribus", "duxit", "recesserunt", "vis") and not covered_by_scriba(vid, w["lemmaId"]):
-                self.assertTrue(w["glossId"].startswith("stub:"), (vid, w["la"]))
+    def test_sofer_glosses_for_the_two_held_words(self):
+        verses = {v["id"]: v for v in EXODUS["verses"]}
+        token = lambda vid, form: next(w for w in verses[vid]["words"] if w["lemmaId"] == form)
+        occides = GLOSSES[token("Exo.20.13", "occides")["glossId"]]
+        self.assertEqual(("you shall murder", SOFER_NOTES["occides"]), (occides["primary"], occides["note"]))
+        self.assertEqual("not, by no means, no", GLOSSES[token("Exo.20.13", "non")["glossId"]]["primary"])
+        exaltatio = GLOSSES[token("Exo.17.15", "exaltatio")["glossId"]]
+        self.assertEqual(("lifting-up, exaltation", SOFER_NOTES["exaltatio"]), (exaltatio["primary"], exaltatio["note"]))
+        for gid in ("curated:exo_occides", "curated:exo_exaltatio"):
+            self.assertFalse(any(w["glossId"] == gid for _, w in words(GENESIS)))
+
+    def test_an_uncovered_form_reuses_the_gloss_genesis_ships_when_it_ships_exactly_one(self):
+        shipped = defaultdict(set)
+        for _, w in words(GENESIS):
+            shipped[w["lemmaId"]].add(w["glossId"])
+        reused = 0
+        for vid, base, label, w in labelled_tokens():
+            form = w["lemmaId"]
+            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST:
+                continue
+            self.assertEqual({w["glossId"]}, shipped[form], (vid, w["la"]))
+            reused += 1
+        self.assertGreater(reused, 10000)
 
     def test_exodus_only_ids_never_take_a_genesis_id(self):
         genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
         for gid in GLOSSES:
             if gid.startswith("curated:exo_"):
                 self.assertNotIn(gid, genesis_ids)
-        for gid, gloss in GLOSSES.items():
-            if gid in genesis_ids:
-                self.assertFalse(gloss["note"] and "Probable" in gloss["note"] and gid.startswith("curated:exo_"), gid)
-
-    def test_stub_glosses_say_pending_review_and_carry_no_sense(self):
-        stubs = {gid: g for gid, g in GLOSSES.items() if gid.startswith("stub:")}
-        self.assertEqual(1730, len(stubs))
-        for gid, gloss in stubs.items():
-            self.assertEqual(("[pending review]", [], "stub", None), (gloss["primary"], gloss["senses"], gloss["source"], gloss["definition"]), gid)
 
     def test_every_gloss_id_resolves_and_none_is_unused(self):
         used = {w["glossId"] for _, w in words(GENESIS) + words(EXODUS)}

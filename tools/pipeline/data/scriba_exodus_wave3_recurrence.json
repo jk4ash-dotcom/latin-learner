@@ -1,0 +1,2710 @@
+[
+ {
+  "form": "aaron",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:aaron",
+    "proposedPrimary": "Aaron — proper name (brother of Moses)"
+   }
+  ],
+  "exo21_30": {
+   "24.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "24.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "24.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "27.21": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.2": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.29": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.30": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.38": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.40": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.41": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "28.43": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.19": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.20": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.21": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.24": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.28": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.29": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "29.44": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "30.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "30.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "30.19": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   },
+   "30.30": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:aaron"
+   }
+  }
+ },
+ {
+  "form": "abiu",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:abiu",
+    "proposedPrimary": "Abiu — proper name (Abihu, son of Aaron)"
+   }
+  ],
+  "exo21_30": {
+   "24.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:abiu"
+   },
+   "24.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:abiu"
+   },
+   "28.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:abiu"
+   }
+  }
+ },
+ {
+  "form": "adorabis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:adorabis",
+    "proposedPrimary": "you shall (not) bow down to / worship"
+   }
+  ],
+  "exo21_30": {
+   "23.24": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:adorabis"
+   }
+  }
+ },
+ {
+  "form": "advenae",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:advenae",
+    "proposedPrimary": "strangers / sojourners"
+   }
+  ],
+  "exo21_30": {
+   "22.21": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:advenae"
+   }
+  }
+ },
+ {
+  "form": "adverso",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:adverso",
+    "proposedPrimary": "(ex adverso) opposite / facing"
+   }
+  ],
+  "exo21_30": {
+   "25.37": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:adverso"
+   }
+  }
+ },
+ {
+  "form": "agnum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:agnum",
+    "proposedPrimary": "lamb"
+   }
+  ],
+  "exo21_30": {
+   "29.39": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:agnum"
+   },
+   "29.41": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:agnum"
+   }
+  }
+ },
+ {
+  "form": "alas",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:alas",
+    "proposedPrimary": "wings"
+   }
+  ],
+  "exo21_30": {
+   "25.20": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:alas"
+   }
+  }
+ },
+ {
+  "form": "aliena",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:aliena",
+    "proposedPrimary": "foreign / strange"
+   }
+  ],
+  "exo21_30": {
+   "22.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aliena"
+   }
+  }
+ },
+ {
+  "form": "alienigena",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:alienigena",
+    "proposedPrimary": "foreigner / one of another nation"
+   }
+  ],
+  "exo21_30": {
+   "29.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:alienigena"
+   }
+  }
+ },
+ {
+  "form": "amico",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:amico",
+    "proposedPrimary": "friend"
+   }
+  ],
+  "exo21_30": {
+   "22.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:amico"
+   }
+  }
+ },
+ {
+  "form": "arboribus",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:arboribus",
+    "proposedPrimary": "trees / on the trees"
+   }
+  ],
+  "exo21_30": {
+   "27.20": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:arboribus"
+   }
+  }
+ },
+ {
+  "form": "argentea",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:argentea",
+    "proposedPrimary": "of silver"
+   }
+  ],
+  "exo21_30": {
+   "27.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:argentea"
+   },
+   "27.11": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:argentea"
+   }
+  }
+ },
+ {
+  "form": "ascendisset",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:ascendisset",
+    "proposedPrimary": "had gone up"
+   }
+  ],
+  "exo21_30": {
+   "24.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:ascendisset"
+   }
+  }
+ },
+ {
+  "form": "audiam",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:audiam",
+    "proposedPrimary": "(that) I should hear / obey"
+   }
+  ],
+  "exo21_30": {
+   "22.23": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:audiam"
+   }
+  }
+ },
+ {
+  "form": "audieris",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:audieris",
+    "proposedPrimary": "(if) you hear / obey"
+   }
+  ],
+  "exo21_30": {
+   "23.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:audieris"
+   }
+  }
+ },
+ {
+  "form": "aurea",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:aurea",
+    "proposedPrimary": "of gold"
+   }
+  ],
+  "exo21_30": {
+   "26.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aurea"
+   },
+   "26.37": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aurea"
+   }
+  }
+ },
+ {
+  "form": "aureos",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:aureos",
+    "proposedPrimary": "of gold"
+   }
+  ],
+  "exo21_30": {
+   "25.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "25.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "25.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "26.6": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "26.29": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "28.23": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "28.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "28.27": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   },
+   "30.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:aureos"
+   }
+  }
+ },
+ {
+  "form": "azymos",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:azymos",
+    "proposedPrimary": "unleavened"
+   }
+  ],
+  "exo21_30": {
+   "29.2": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:azymos"
+   }
+  }
+ },
+ {
+  "form": "bovem",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:bovem",
+    "proposedPrimary": "ox"
+   }
+  ],
+  "exo21_30": {
+   "21.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:bovem"
+   },
+   "21.36": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:bovem"
+   },
+   "22.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:bovem"
+   },
+   "22.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:bovem"
+   }
+  }
+ },
+ {
+  "form": "caudam",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:caudam",
+    "proposedPrimary": "tail"
+   }
+  ],
+  "exo21_30": {
+   "29.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:caudam"
+   }
+  }
+ },
+ {
+  "form": "cecideritque",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:cecideritque",
+    "proposedPrimary": "and (when it) has fallen"
+   }
+  ],
+  "exo21_30": {
+   "21.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:cecideritque"
+   }
+  }
+ },
+ {
+  "form": "celebrabitis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:celebrabitis",
+    "proposedPrimary": "you shall keep (celebrate)"
+   }
+  ],
+  "exo21_30": {
+   "23.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:celebrabitis"
+   }
+  }
+ },
+ {
+  "form": "coles",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:coles",
+    "proposedPrimary": "you shall (not) worship / serve"
+   }
+  ],
+  "exo21_30": {
+   "23.24": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:coles"
+   }
+  }
+ },
+ {
+  "form": "comedent",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:comedent",
+    "proposedPrimary": "they will eat"
+   }
+  ],
+  "exo21_30": {
+   "29.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:comedent"
+   }
+  }
+ },
+ {
+  "form": "consecrabis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:consecrabis",
+    "proposedPrimary": "you shall consecrate"
+   }
+  ],
+  "exo21_30": {
+   "28.41": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:consecrabis"
+   },
+   "29.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:consecrabis"
+   }
+  }
+ },
+ {
+  "form": "conspersam",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:conspersam",
+    "proposedPrimary": "moistened / mixed (with water)"
+   }
+  ],
+  "exo21_30": {
+   "29.23": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:conspersam"
+   }
+  }
+ },
+ {
+  "form": "cultum",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:cultum",
+    "proposedPrimary": "worship / service"
+   }
+  ],
+  "exo21_30": {
+   "25.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:cultum"
+   },
+   "30.28": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:cultum"
+   }
+  }
+ },
+ {
+  "form": "debeat",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:debeat",
+    "proposedPrimary": "(what) ought / must"
+   }
+  ],
+  "exo21_30": {
+   "21.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:debeat"
+   }
+  }
+ },
+ {
+  "form": "debeatis",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:debeatis",
+    "proposedPrimary": "(what) you ought / must"
+   }
+  ],
+  "exo21_30": {
+   "25.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:debeatis"
+   }
+  }
+ },
+ {
+  "form": "diis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:diis",
+    "proposedPrimary": "gods"
+   }
+  ],
+  "exo21_30": {
+   "21.6": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:diis"
+   },
+   "22.20": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:diis"
+   },
+   "22.28": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:diis"
+   },
+   "23.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:diis"
+   },
+   "23.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:diis"
+   }
+  }
+ },
+ {
+  "form": "dimittet",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:dimittet",
+    "proposedPrimary": "will let go"
+   }
+  ],
+  "exo21_30": {
+   "21.8": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:dimittet"
+   },
+   "21.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:dimittet"
+   },
+   "21.27": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:dimittet"
+   },
+   "23.21": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:dimittet"
+   }
+  }
+ },
+ {
+  "form": "duplices",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:duplices",
+    "proposedPrimary": "double"
+   }
+  ],
+  "exo21_30": {
+   "26.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:duplices"
+   }
+  }
+ },
+ {
+  "form": "duplum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:duplum",
+    "proposedPrimary": "double"
+   }
+  ],
+  "exo21_30": {
+   "22.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:duplum"
+   },
+   "22.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:duplum"
+   },
+   "22.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:duplum"
+   }
+  }
+ },
+ {
+  "form": "egrediar",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:egrediar",
+    "proposedPrimary": "I will go out"
+   }
+  ],
+  "exo21_30": {
+   "21.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:egrediar"
+   }
+  }
+ },
+ {
+  "form": "egreditur",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:egreditur",
+    "proposedPrimary": "is coming out"
+   }
+  ],
+  "exo21_30": {
+   "28.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:egreditur"
+   }
+  }
+ },
+ {
+  "form": "eleazar",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:eleazar",
+    "proposedPrimary": "Eleazar — proper name (son of Aaron)"
+   }
+  ],
+  "exo21_30": {
+   "28.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:eleazar"
+   }
+  }
+ },
+ {
+  "form": "exibit",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:exibit",
+    "proposedPrimary": "will go out / come out"
+   }
+  ],
+  "exo21_30": {
+   "21.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:exibit"
+   }
+  }
+ },
+ {
+  "form": "exire",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:exire",
+    "proposedPrimary": "to go out"
+   }
+  ],
+  "exo21_30": {
+   "21.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:exire"
+   }
+  }
+ },
+ {
+  "form": "extremis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:extremis",
+    "proposedPrimary": "outermost / farthest"
+   }
+  ],
+  "exo21_30": {
+   "28.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:extremis"
+   }
+  }
+ },
+ {
+  "form": "faciemus",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:faciemus",
+    "proposedPrimary": "we will do"
+   }
+  ],
+  "exo21_30": {
+   "24.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:faciemus"
+   },
+   "24.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:faciemus"
+   }
+  }
+ },
+ {
+  "form": "facies",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:facies_make",
+    "proposedPrimary": "you shall make / do"
+   }
+  ],
+  "exo21_30": {
+   "22.30": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "23.11": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "23.24": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.17": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.23": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.28": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "25.37": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.6": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.11": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "26.36": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "27.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "27.6": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "27.8": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "27.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "27.19": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.36": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.39": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "28.42": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "29.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "29.2": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "29.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "29.38": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "30.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "30.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   },
+   "30.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:facies_make"
+   }
+  }
+ },
+ {
+  "form": "facietis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:facietis",
+    "proposedPrimary": "you shall make / do"
+   }
+  ],
+  "exo21_30": {
+   "25.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:facietis"
+   },
+   "30.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:facietis"
+   },
+   "30.37": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:facietis"
+   }
+  }
+ },
+ {
+  "form": "falsum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:falsum",
+    "proposedPrimary": "false"
+   }
+  ],
+  "exo21_30": {
+   "23.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:falsum"
+   }
+  }
+ },
+ {
+  "form": "frustra",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:frustra",
+    "proposedPrimary": "in vain"
+   }
+  ],
+  "exo21_30": {
+   "29.17": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:frustra"
+   }
+  }
+ },
+ {
+  "form": "gloriae",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:gloriae",
+    "proposedPrimary": "of glory"
+   }
+  ],
+  "exo21_30": {
+   "24.17": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:gloriae"
+   }
+  }
+ },
+ {
+  "form": "hic",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:hic_here",
+    "proposedPrimary": "here"
+   },
+   {
+    "wave": "w1",
+    "glossKey": "curated:hic_this",
+    "proposedPrimary": "this (one)"
+   }
+  ],
+  "exo21_30": {
+   "24.8": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:hic_this"
+   },
+   "24.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:hic_here"
+   }
+  }
+ },
+ {
+  "form": "hur",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:hur",
+    "proposedPrimary": "Hur — proper name (companion of Moses)"
+   }
+  ],
+  "exo21_30": {
+   "24.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:hur"
+   }
+  }
+ },
+ {
+  "form": "immolabis",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:immolabis",
+    "proposedPrimary": "you will sacrifice"
+   }
+  ],
+  "exo21_30": {
+   "23.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:immolabis"
+   }
+  }
+ },
+ {
+  "form": "inimicis",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:inimicis",
+    "proposedPrimary": "enemies"
+   }
+  ],
+  "exo21_30": {
+   "23.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:inimicis"
+   }
+  }
+ },
+ {
+  "form": "inimicus",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:inimicus",
+    "proposedPrimary": "enemy"
+   }
+  ],
+  "exo21_30": {
+   "23.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:inimicus"
+   }
+  }
+ },
+ {
+  "form": "insontem",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:insontem",
+    "proposedPrimary": "guiltless"
+   }
+  ],
+  "exo21_30": {
+   "23.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:insontem"
+   }
+  }
+ },
+ {
+  "form": "instar",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:instar",
+    "proposedPrimary": "like / as"
+   }
+  ],
+  "exo21_30": {
+   "25.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:instar"
+   }
+  }
+ },
+ {
+  "form": "intus",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:intus",
+    "proposedPrimary": "inside"
+   }
+  ],
+  "exo21_30": {
+   "25.11": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:intus"
+   }
+  }
+ },
+ {
+  "form": "ithamar",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:ithamar",
+    "proposedPrimary": "Ithamar — proper name (son of Aaron)"
+   }
+  ],
+  "exo21_30": {
+   "28.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:ithamar"
+   }
+  }
+ },
+ {
+  "form": "josue",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:josue",
+    "proposedPrimary": "Josue — proper name (Joshua)"
+   }
+  ],
+  "exo21_30": {
+   "24.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:josue"
+   }
+  }
+ },
+ {
+  "form": "judicia",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:judicia",
+    "proposedPrimary": "judgments"
+   }
+  ],
+  "exo21_30": {
+   "21.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:judicia"
+   },
+   "24.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:judicia"
+   }
+  }
+ },
+ {
+  "form": "jumentum",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:jumentum",
+    "proposedPrimary": "beast (livestock)"
+   }
+  ],
+  "exo21_30": {
+   "22.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:jumentum"
+   },
+   "22.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:jumentum"
+   }
+  }
+ },
+ {
+  "form": "lateribus",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:lateribus",
+    "proposedPrimary": "bricks"
+   }
+  ],
+  "exo21_30": {
+   "25.14": {
+    "verdict": "sense_split",
+    "glossKey": "curated:lateribus_sides"
+   },
+   "25.32": {
+    "verdict": "sense_split",
+    "glossKey": "curated:lateribus_sides"
+   },
+   "26.4": {
+    "verdict": "sense_split",
+    "glossKey": "curated:lateribus_sides"
+   },
+   "26.17": {
+    "verdict": "sense_split",
+    "glossKey": "curated:lateribus_sides"
+   }
+  }
+ },
+ {
+  "form": "legitimum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:legitimum",
+    "proposedPrimary": "lawful / as an ordinance"
+   }
+  ],
+  "exo21_30": {
+   "28.43": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:legitimum"
+   },
+   "30.21": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:legitimum"
+   }
+  }
+ },
+ {
+  "form": "loca",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:loca",
+    "proposedPrimary": "places / regions"
+   }
+  ],
+  "exo21_30": {
+   "25.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:loca"
+   }
+  }
+ },
+ {
+  "form": "loqueris",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:loqueris",
+    "proposedPrimary": "you shall speak"
+   }
+  ],
+  "exo21_30": {
+   "28.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:loqueris"
+   }
+  }
+ },
+ {
+  "form": "maleficos",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:maleficos",
+    "proposedPrimary": "sorcerers / magicians"
+   }
+  ],
+  "exo21_30": {
+   "22.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:maleficos"
+   }
+  }
+ },
+ {
+  "form": "mari",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:mari",
+    "proposedPrimary": "sea"
+   }
+  ],
+  "exo21_30": {
+   "23.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:mari"
+   }
+  }
+ },
+ {
+  "form": "media",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:media",
+    "proposedPrimary": "middle (of)"
+   }
+  ],
+  "exo21_30": {
+   "30.13": {
+    "verdict": "sense_split",
+    "glossKey": "curated:media_half"
+   }
+  }
+ },
+ {
+  "form": "memoriale",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:memoriale",
+    "proposedPrimary": "memorial"
+   }
+  ],
+  "exo21_30": {
+   "28.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:memoriale"
+   },
+   "28.29": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:memoriale"
+   }
+  }
+ },
+ {
+  "form": "misitque",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:misitque",
+    "proposedPrimary": "and sent"
+   }
+  ],
+  "exo21_30": {
+   "24.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:misitque"
+   }
+  }
+ },
+ {
+  "form": "monimentum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:monimentum",
+    "proposedPrimary": "memorial / reminder"
+   }
+  ],
+  "exo21_30": {
+   "30.16": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:monimentum"
+   }
+  }
+ },
+ {
+  "form": "montis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:montis",
+    "proposedPrimary": "of the mountain"
+   }
+  ],
+  "exo21_30": {
+   "24.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:montis"
+   },
+   "24.17": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:montis"
+   }
+  }
+ },
+ {
+  "form": "moysen",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:moysen",
+    "proposedPrimary": "Moses — proper name"
+   }
+  ],
+  "exo21_30": {
+   "24.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:moysen"
+   },
+   "25.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:moysen"
+   },
+   "30.11": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:moysen"
+   },
+   "30.17": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:moysen"
+   },
+   "30.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:moysen"
+   },
+   "30.34": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:moysen"
+   }
+  }
+ },
+ {
+  "form": "moyses",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:moyses",
+    "proposedPrimary": "Moses — proper name"
+   }
+  ],
+  "exo21_30": {
+   "24.2": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.6": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   },
+   "24.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moyses"
+   }
+  }
+ },
+ {
+  "form": "moysi",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:moysi",
+    "proposedPrimary": "Moses — proper name"
+   }
+  ],
+  "exo21_30": {
+   "24.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:moysi"
+   }
+  }
+ },
+ {
+  "form": "nadab",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:nadab",
+    "proposedPrimary": "Nadab — proper name (son of Aaron)"
+   }
+  ],
+  "exo21_30": {
+   "24.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:nadab"
+   },
+   "24.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:nadab"
+   },
+   "28.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:nadab"
+   }
+  }
+ },
+ {
+  "form": "nube",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:nube",
+    "proposedPrimary": "cloud"
+   }
+  ],
+  "exo21_30": {
+   "24.16": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:nube"
+   }
+  }
+ },
+ {
+  "form": "nubes",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:nubes",
+    "proposedPrimary": "cloud"
+   }
+  ],
+  "exo21_30": {
+   "24.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:nubes"
+   }
+  }
+ },
+ {
+  "form": "numerum",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:numerum",
+    "proposedPrimary": "number"
+   }
+  ],
+  "exo21_30": {
+   "23.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:numerum"
+   },
+   "30.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:numerum"
+   }
+  }
+ },
+ {
+  "form": "occasum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:occasum",
+    "proposedPrimary": "setting"
+   }
+  ],
+  "exo21_30": {
+   "22.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:occasum"
+   }
+  }
+ },
+ {
+  "form": "occides",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:occides",
+    "proposedPrimary": "you shall (not) kill"
+   }
+  ],
+  "exo21_30": {
+   "23.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:occides"
+   }
+  }
+ },
+ {
+  "form": "offeretis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:offeretis",
+    "proposedPrimary": "you shall offer"
+   }
+  ],
+  "exo21_30": {
+   "30.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:offeretis"
+   }
+  }
+ },
+ {
+  "form": "onere",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:onere",
+    "proposedPrimary": "burden"
+   }
+  ],
+  "exo21_30": {
+   "23.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:onere"
+   }
+  }
+ },
+ {
+  "form": "operaberis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:operaberis",
+    "proposedPrimary": "you shall work"
+   }
+  ],
+  "exo21_30": {
+   "23.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:operaberis"
+   }
+  }
+ },
+ {
+  "form": "opprimetur",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:opprimetur",
+    "proposedPrimary": "shall be crushed"
+   }
+  ],
+  "exo21_30": {
+   "21.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:opprimetur"
+   }
+  }
+ },
+ {
+  "form": "ostendam",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:ostendam",
+    "proposedPrimary": "I will show / (that) I may show"
+   }
+  ],
+  "exo21_30": {
+   "25.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:ostendam"
+   }
+  }
+ },
+ {
+  "form": "ove",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:ove",
+    "proposedPrimary": "sheep"
+   }
+  ],
+  "exo21_30": {
+   "22.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:ove"
+   },
+   "22.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:ove"
+   }
+  }
+ },
+ {
+  "form": "pacificis",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:pacificis",
+    "proposedPrimary": "of peace / peaceful"
+   }
+  ],
+  "exo21_30": {
+   "29.28": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pacificis"
+   }
+  }
+ },
+ {
+  "form": "panibus",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:panibus",
+    "proposedPrimary": "loaves / bread"
+   }
+  ],
+  "exo21_30": {
+   "23.25": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:panibus"
+   },
+   "29.34": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:panibus"
+   }
+  }
+ },
+ {
+  "form": "pedibus",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:pedibus",
+    "proposedPrimary": "feet"
+   }
+  ],
+  "exo21_30": {
+   "24.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pedibus"
+   }
+  }
+ },
+ {
+  "form": "percutiamque",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:percutiamque",
+    "proposedPrimary": "and I will strike"
+   }
+  ],
+  "exo21_30": {
+   "22.24": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:percutiamque"
+   }
+  }
+ },
+ {
+  "form": "peribit",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:peribit",
+    "proposedPrimary": "will perish"
+   }
+  ],
+  "exo21_30": {
+   "30.38": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:peribit"
+   }
+  }
+ },
+ {
+  "form": "perpetuo",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:perpetuo",
+    "proposedPrimary": "perpetual / everlasting"
+   }
+  ],
+  "exo21_30": {
+   "29.28": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:perpetuo"
+   }
+  }
+ },
+ {
+  "form": "plaga",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:plaga",
+    "proposedPrimary": "plague / blow"
+   }
+  ],
+  "exo21_30": {
+   "27.9": {
+    "verdict": "sense_split",
+    "glossKey": "curated:plaga_quarter"
+   },
+   "30.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:plaga"
+   }
+  }
+ },
+ {
+  "form": "plebi",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:plebi",
+    "proposedPrimary": "(to the) people"
+   }
+  ],
+  "exo21_30": {
+   "24.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:plebi"
+   }
+  }
+ },
+ {
+  "form": "ponent",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:ponent",
+    "proposedPrimary": "they will put"
+   }
+  ],
+  "exo21_30": {
+   "29.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:ponent"
+   },
+   "29.19": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:ponent"
+   }
+  }
+ },
+ {
+  "form": "pro",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:pro_concerning",
+    "proposedPrimary": "for / concerning"
+   },
+   {
+    "wave": "w1",
+    "glossKey": "curated:pro_inplace",
+    "proposedPrimary": "in place of / for"
+   },
+   {
+    "wave": "w1",
+    "glossKey": "w:pro",
+    "proposedPrimary": "on behalf of / for"
+   },
+   {
+    "wave": "w2",
+    "glossKey": "curated:pro_as",
+    "proposedPrimary": "as / like (for)"
+   }
+  ],
+  "exo21_30": {
+   "21.23": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "21.24": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "21.25": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "21.26": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "21.30": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "21.36": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "22.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "22.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "22.5": {
+    "verdict": "sense_split",
+    "glossKey": "curated:pro_according"
+   },
+   "22.15": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "23.1": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "w:pro"
+   },
+   "29.14": {
+    "verdict": "sense_split",
+    "glossKey": "curated:pro_sin_offering"
+   },
+   "29.30": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   },
+   "29.36": {
+    "verdict": "sense_split",
+    "glossKey": "curated:pro_sin_offering"
+   },
+   "30.10": {
+    "verdict": "sense_split",
+    "glossKey": "curated:pro_sin_offering"
+   },
+   "30.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:pro_inplace"
+   }
+  }
+ },
+ {
+  "form": "quartam",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:quartam",
+    "proposedPrimary": "fourth"
+   }
+  ],
+  "exo21_30": {
+   "29.40": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:quartam"
+   }
+  }
+ },
+ {
+  "form": "recordationem",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:recordationem",
+    "proposedPrimary": "remembrance"
+   }
+  ],
+  "exo21_30": {
+   "28.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:recordationem"
+   }
+  }
+ },
+ {
+  "form": "reliquias",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:reliquias",
+    "proposedPrimary": "remains / leftovers"
+   }
+  ],
+  "exo21_30": {
+   "29.34": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:reliquias"
+   }
+  }
+ },
+ {
+  "form": "reliquum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:reliquum",
+    "proposedPrimary": "remaining"
+   }
+  ],
+  "exo21_30": {
+   "23.11": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:reliquum"
+   },
+   "29.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:reliquum"
+   }
+  }
+ },
+ {
+  "form": "remanebit",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "stub:remanebit",
+    "proposedPrimary": "will remain"
+   }
+  ],
+  "exo21_30": {
+   "23.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:remanebit"
+   }
+  }
+ },
+ {
+  "form": "renes",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:renes",
+    "proposedPrimary": "loins / kidneys"
+   }
+  ],
+  "exo21_30": {
+   "29.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:renes"
+   },
+   "29.22": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:renes"
+   }
+  }
+ },
+ {
+  "form": "ritu",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:ritu",
+    "proposedPrimary": "rite / custom"
+   }
+  ],
+  "exo21_30": {
+   "29.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:ritu"
+   }
+  }
+ },
+ {
+  "form": "rubro",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:rubro",
+    "proposedPrimary": "Red (Sea)"
+   }
+  ],
+  "exo21_30": {
+   "23.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:rubro"
+   }
+  }
+ },
+ {
+  "form": "sacerdotes",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:sacerdotes",
+    "proposedPrimary": "priests"
+   }
+  ],
+  "exo21_30": {
+   "29.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sacerdotes"
+   }
+  }
+ },
+ {
+  "form": "sancta",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:sancta",
+    "proposedPrimary": "holy"
+   }
+  ],
+  "exo21_30": {
+   "28.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sancta"
+   },
+   "30.29": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sancta"
+   }
+  }
+ },
+ {
+  "form": "sanctificata",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:sanctificata",
+    "proposedPrimary": "made holy"
+   }
+  ],
+  "exo21_30": {
+   "29.34": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctificata"
+   }
+  }
+ },
+ {
+  "form": "sanctificentur",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:sanctificentur",
+    "proposedPrimary": "(let them) be consecrated"
+   }
+  ],
+  "exo21_30": {
+   "29.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:sanctificentur"
+   }
+  }
+ },
+ {
+  "form": "sanctuarium",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:sanctuarium",
+    "proposedPrimary": "sanctuary"
+   }
+  ],
+  "exo21_30": {
+   "25.8": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctuarium"
+   },
+   "26.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctuarium"
+   },
+   "28.29": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctuarium"
+   },
+   "28.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctuarium"
+   }
+  }
+ },
+ {
+  "form": "sanctum",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:sanctum",
+    "proposedPrimary": "holy"
+   }
+  ],
+  "exo21_30": {
+   "28.36": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "29.37": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "30.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "30.25": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "30.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "30.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "30.36": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   },
+   "30.37": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sanctum"
+   }
+  }
+ },
+ {
+  "form": "scandalum",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:scandalum",
+    "proposedPrimary": "stumbling-block / snare"
+   }
+  ],
+  "exo21_30": {
+   "23.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:scandalum"
+   }
+  }
+ },
+ {
+  "form": "scient",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:scient",
+    "proposedPrimary": "will know"
+   }
+  ],
+  "exo21_30": {
+   "29.46": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:scient"
+   }
+  }
+ },
+ {
+  "form": "senioribus",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:senioribus",
+    "proposedPrimary": "elders (old men)"
+   }
+  ],
+  "exo21_30": {
+   "24.9": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:senioribus"
+   },
+   "24.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:senioribus"
+   }
+  }
+ },
+ {
+  "form": "sinai",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:sinai",
+    "proposedPrimary": "Sinai — proper name (mountain / desert)"
+   }
+  ],
+  "exo21_30": {
+   "24.16": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:sinai"
+   }
+  }
+ },
+ {
+  "form": "singula",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:singula",
+    "proposedPrimary": "each / apiece"
+   }
+  ],
+  "exo21_30": {
+   "30.4": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:singula"
+   }
+  }
+ },
+ {
+  "form": "sonitus",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:sonitus",
+    "proposedPrimary": "sound"
+   }
+  ],
+  "exo21_30": {
+   "28.35": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:sonitus"
+   }
+  }
+ },
+ {
+  "form": "tentoria",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:tentoria",
+    "proposedPrimary": "tents"
+   }
+  ],
+  "exo21_30": {
+   "26.2": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tentoria_hangings"
+   },
+   "27.9": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tentoria_hangings"
+   },
+   "27.11": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tentoria_hangings"
+   },
+   "27.12": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tentoria_hangings"
+   },
+   "27.14": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tentoria_hangings"
+   },
+   "27.15": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tentoria_hangings"
+   }
+  }
+ },
+ {
+  "form": "totam",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:totam",
+    "proposedPrimary": "whole / all"
+   }
+  ],
+  "exo21_30": {
+   "28.31": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:totam"
+   }
+  }
+ },
+ {
+  "form": "tribus",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:tribus_three",
+    "proposedPrimary": "three"
+   }
+  ],
+  "exo21_30": {
+   "23.14": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:tribus_three"
+   },
+   "24.4": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tribus_tribes"
+   },
+   "28.21": {
+    "verdict": "sense_split",
+    "glossKey": "curated:tribus_tribes"
+   }
+  }
+ },
+ {
+  "form": "utraque",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:utraque",
+    "proposedPrimary": "each / both"
+   }
+  ],
+  "exo21_30": {
+   "25.18": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:utraque"
+   },
+   "26.5": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:utraque"
+   },
+   "28.23": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:utraque"
+   }
+  }
+ },
+ {
+  "form": "utrumque",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:utrumque",
+    "proposedPrimary": "each / both"
+   }
+  ],
+  "exo21_30": {
+   "25.20": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:utrumque"
+   },
+   "26.13": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:utrumque"
+   },
+   "28.12": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:utrumque"
+   }
+  }
+ },
+ {
+  "form": "vas",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:vas",
+    "proposedPrimary": "vessel / jar"
+   }
+  ],
+  "exo21_30": {
+   "22.7": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:vas"
+   }
+  }
+ },
+ {
+  "form": "verticem",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "curated:verticem",
+    "proposedPrimary": "top / summit"
+   }
+  ],
+  "exo21_30": {
+   "24.17": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:verticem"
+   }
+  }
+ },
+ {
+  "form": "vescetur",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:vescetur",
+    "proposedPrimary": "will eat"
+   }
+  ],
+  "exo21_30": {
+   "29.32": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:vescetur"
+   },
+   "29.33": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:vescetur"
+   }
+  }
+ },
+ {
+  "form": "vestes",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:vestes",
+    "proposedPrimary": "clothing / garments"
+   }
+  ],
+  "exo21_30": {
+   "28.3": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:vestes"
+   },
+   "29.21": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:vestes"
+   }
+  }
+ },
+ {
+  "form": "viderit",
+  "earlierRows": [
+   {
+    "wave": "w2",
+    "glossKey": "stub:viderit",
+    "proposedPrimary": "(when) he sees"
+   }
+  ],
+  "exo21_30": {
+   "22.10": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "stub:viderit"
+   }
+  }
+ },
+ {
+  "form": "virga",
+  "earlierRows": [
+   {
+    "wave": "w1",
+    "glossKey": "curated:virga",
+    "proposedPrimary": "rod / staff"
+   }
+  ],
+  "exo21_30": {
+   "21.20": {
+    "verdict": "same_sense_as_earlier_wave",
+    "glossKey": "curated:virga"
+   }
+  }
+ }
+]

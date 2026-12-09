@@ -52,7 +52,8 @@ class ScribaRound2PackTest {
                 "28.9" to "took (a wife)", "29.28" to "took (a wife)", "29.13" to "led (him into his house)"
             ),
             "direxerunt" to mapOf("14.8" to "drew up (battle line)", "18.16" to "directed (eyes)"),
-            "recesserunt" to mapOf("14.4" to "withdrew (revolted)", "37.17" to "departed")
+            "recesserunt" to mapOf("14.4" to "withdrew (revolted)", "37.17" to "departed"),
+            "veniat" to mapOf("49.6" to "(let / may it) come")
         )
     }
 
@@ -203,7 +204,9 @@ class ScribaRound2PackTest {
         val marked = allTokens().mapNotNull { (_, t) -> repo.gloss(t.glossId) }.filter { it.note?.startsWith("Probable") == true }
         assertEquals(setOf(
                 "curated:motabilem", "curated:visu", "curated:vesceris", "curated:quaeque",
-                "curated:dissimulante", "curated:accingetur"
+                "curated:dissimulante", "curated:accingetur",
+                "curated:consequens", "curated:consequenter", "curated:organo",
+                "curated:numquid", "curated:supra", "curated:venit", "curated:ergo", "curated:igitur"
             ),
             marked.map { it.id }.toSet())
     }

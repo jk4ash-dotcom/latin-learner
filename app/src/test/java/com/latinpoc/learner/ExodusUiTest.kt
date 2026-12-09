@@ -59,12 +59,12 @@ class ExodusUiTest {
     }
 
     @Test
-    fun anUnreviewedFormLaterInExodusSaysPendingReview() {
+    fun noExodusFormSaysPendingReview() {
         openExodusVerse(22, 18)
 
         tapWhenShown("Maleficos")
-        compose.onNodeWithText("[pending review]").assertExists()
-        compose.onNodeWithText("Stub — pending review.").assertExists()
+        compose.onNodeWithText("[pending review]").assertDoesNotExist()
+        compose.onNodeWithText("Stub — pending review.").assertDoesNotExist()
     }
 
     @Test

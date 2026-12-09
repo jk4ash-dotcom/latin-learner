@@ -21,3 +21,16 @@ reports/emulator/logcat.txt
 reports/emulator/emulator_stdout.log
 reports/emulator/smoke_result.failed.txt
 reports/emulator/*.new
+*.[jJ][kK][sS]
+*.[kK][eE][yY][sS][tT][oO][rR][eE]
+*.[pP]12
+*.[pP][fF][xX]
+*.[pP][aA][sS][sS][wW][oO][rR][dD]
+*.[pP][eE][mM]
+*.[kK][eE][yY]
+*.[pP][kK]8
+*.[dD][eE][rR]
+*.[jJ][cC][eE][kK][sS]
+[kK][eE][yY][sS][tT][oO][rR][eE].properties
+[kK][eE][yY].properties
+[sS][iI][gG][nN][iI][nN][gG].properties

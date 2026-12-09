@@ -24,15 +24,34 @@ android {
         buildConfigField("String", "GIT_SHA", "\"$gitSha\"")
     }
 
+    signingConfigs {
+        create("release") {
+            val keystorePath = providers.environmentVariable("LATIN_KEYSTORE").orNull
+            val passwordPath = providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE").orNull
+            if (!keystorePath.isNullOrBlank()) storeFile = File(keystorePath)
+            if (!passwordPath.isNullOrBlank() && File(passwordPath).isFile) {
+                val password = File(passwordPath).readText().removeSuffix("\n").removeSuffix("\r")
+                storePassword = password
+                keyPassword = password
+            }
+            keyAlias = providers.environmentVariable("LATIN_KEY_ALIAS").orNull?.ifBlank { null } ?: "latin-learner"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
         }
+    }
+
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
     }
 
     compileOptions {
@@ -100,8 +119,48 @@ tasks.register<Exec>("pipelineTests") {
     commandLine("python3", "-m", "unittest", "discover", "-s", "tools/pipeline", "-p", "test_*.py")
 }
 
+abstract class RequireReleaseSigning : DefaultTask() {
+    @get:Internal
+    abstract val keystore: Property<String>
+
+    @get:Internal
+    abstract val passwordFile: Property<String>
+
+    @TaskAction
+    fun check() {
+        val missing = listOf("LATIN_KEYSTORE" to keystore, "LATIN_KEYSTORE_PASSWORD_FILE" to passwordFile)
+            .filter { (_, v) -> !v.isPresent || v.get().isBlank() || !File(v.get()).isFile }
+            .map { it.first }
+        require(missing.isEmpty()) {
+            "Release signing is not configured: ${missing.joinToString()} must name an existing file. " +
+                "Set LATIN_KEYSTORE and LATIN_KEYSTORE_PASSWORD_FILE (optional LATIN_KEY_ALIAS, default latin-learner). " +
+                "Release artifacts are never signed with the debug key."
+        }
+    }
+}
+
+val requireReleaseSigning = tasks.register<RequireReleaseSigning>("requireReleaseSigning") {
+    group = "verification"
+    description = "Fail release packaging and signing unless LATIN_KEYSTORE and LATIN_KEYSTORE_PASSWORD_FILE name readable files"
+    keystore.set(providers.environmentVariable("LATIN_KEYSTORE"))
+    passwordFile.set(providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE"))
+}
+
+val releaseArtifactTask = Regex("(package|bundle|sign|signingConfigWriter)Release(Bundle|UniversalApk)?")
+tasks.matching { releaseArtifactTask.matches(it.name) }.configureEach {
+    dependsOn(requireReleaseSigning)
+}
+
+val checkNoKeyMaterial = tasks.register<Exec>("checkNoKeyMaterial") {
+    group = "verification"
+    description = "Fail if git tracks a keystore, private key or password file; fails when git cannot list files"
+    workingDir = rootProject.projectDir
+    commandLine("python3", "tools/check_no_key_material.py")
+    outputs.upToDateWhen { false }
+}
+
 tasks.named("check") {
-    dependsOn("verifyDebugApkAssets", "pipelineTests")
+    dependsOn("verifyDebugApkAssets", "pipelineTests", checkNoKeyMaterial)
 }
 
 configurations.configureEach {
@@ -135,3 +194,4 @@ dependencies {
     testImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
+
