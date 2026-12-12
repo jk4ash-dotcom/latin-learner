@@ -2,7 +2,6 @@ package com.latinpoc.learner
 
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
-import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -19,7 +18,7 @@ import org.robolectric.annotation.Config
 class ExodusUiTest {
 
     @get:Rule
-    val compose = createComposeRule()
+    val compose = HostedComposeRule()
 
     private fun tapWhenShown(text: String) {
         compose.waitUntil(10_000) { compose.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
@@ -74,6 +73,15 @@ class ExodusUiTest {
         tapWhenShown("occides")
         compose.onNodeWithText("you shall (not) murder").assertExists()
         compose.onNode(hasText("ratsach", substring = true)).assertExists()
+        compose.onNodeWithText("[pending review]").assertDoesNotExist()
+    }
+
+    @Test
+    fun dominusAtThreeTwoShowsSofersDivineNameGloss() {
+        openExodusVerse(3, 2)
+
+        tapWhenShown("Dominus")
+        compose.onNodeWithText("the LORD (YHWH)").assertExists()
         compose.onNodeWithText("[pending review]").assertDoesNotExist()
     }
 }

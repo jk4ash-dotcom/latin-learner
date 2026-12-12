@@ -5934,7 +5934,10 @@ def token_phonetic(surface: str) -> tuple[str, bool]:
 
 
 EXODUS_STUB_NOTE = "Exodus form awaiting a reviewed gloss."
-SOFER_KEPT_PRIMARY = frozenset({"R03"})
+SOFER_OLD_GLOSS_DRIFT = frozenset({
+    ("owner / master (to the owner)", "to/for the Lord"),
+    ("you shall (not) kill", "you shall (not) kill (same text; 23.7 had no explicit row)"),
+})
 
 
 def exodus_final_splits() -> tuple[dict[tuple[str, str], str], dict[str, dict], frozenset[str], frozenset[str]]:
@@ -5989,7 +5992,7 @@ def exodus_gloss(
         suffix = row["glossKey"].split(":", 1)[1]
         shared = row["glossKey"] if not row["glossKey"].startswith("stub:") else f"curated:{suffix}"
         taken = gloss_ids.get(shared)
-        if row["section"].endswith(("reuse_mismatch", "sofer")) or (taken and taken["primary"] != row["proposedPrimary"]):
+        if row["section"].endswith("reuse_mismatch") or (taken and taken["primary"] != row["proposedPrimary"]):
             shared = f"curated:exo_{suffix}"
         if shared not in gloss_ids:
             gloss_ids[shared] = scriba_v0119.exodus_row_gloss(row, shared)
@@ -6013,22 +6016,22 @@ def exodus_sofer_gloss(
 ) -> str:
     """Return the gloss id after Sofer's per-verse fix for this token, if one lists it.
 
-    A CHANGE row ships its new gloss under Scriba's key, or under curated:exo_<suffix>_<row> when a wave row
-    or a shipped gloss already uses that key. A row that keeps the gloss copies the token's gloss under a new id with Sofer's note. A row without a
-    note keeps the old note.
+    A change row ships its new gloss under Scriba's key when it has one that no wave row or shipped gloss uses,
+    otherwise under curated:exo_<form>_<row>. A keep row ships a copy of the token's gloss with Sofer's note.
+    A row without a note keeps the old note.
     """
     key, label, ref = token
     row = fixes.get((key, label)) or fixes.get((key, ref))
     if row is None:
         return gid
     base = gloss_ids[gid]
-    changes = row["role"] != "keep_gloss"
-    primary = row["newGloss"] if changes else base["primary"]
-    assert changes or base["primary"] == row["oldGloss"] or row["rowId"] in SOFER_KEPT_PRIMARY, (row["rowId"], base["primary"])
+    primary = row["newGloss"] if row["role"] == "change" else base["primary"]
+    assert base["primary"] == row["oldGloss"] or (base["primary"], row["oldGloss"]) in SOFER_OLD_GLOSS_DRIFT, (
+        row["rowId"], base["primary"], row["oldGloss"])
     if row["rowId"] not in made:
-        wanted = row["glossKey"].replace("stub:", "curated:", 1) if changes else None
-        if wanted is None or wanted in reserved or wanted in gloss_ids:
-            wanted = f"curated:exo_{gid.split(':', 1)[1].removeprefix('exo_')}_{row['rowId'].lower()}"
+        wanted = (row["key"] or "").replace("stub:", "curated:", 1) if row["role"] == "change" else ""
+        if not wanted or wanted in reserved or wanted in gloss_ids:
+            wanted = f"curated:exo_{key}_{row['rowId'].lower()}"
         assert wanted not in gloss_ids, wanted
         made[row["rowId"]] = wanted
         gloss_ids[wanted] = {

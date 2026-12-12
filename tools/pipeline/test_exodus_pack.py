@@ -27,16 +27,15 @@ def data(name: str):
 
 
 WAVES = [data(f"scriba_exodus_wave{n}_proposals.json") for n in (1, 2, 3, 4)]
-SOFER = data("scriba_exodus_sofer_rows.json")
 RECURRENCE = [
     (data("scriba_exodus_wave2_recurrence.json"), "exo11_20"),
     (data("scriba_exodus_wave3_recurrence.json"), "exo21_30"),
     (data("scriba_exodus_wave4_recurrence.json"), "exo31_40"),
 ]
 FINAL_FIXES = data("genesis_auto_gloss_fixes.json")
-SOFER_FIX_DOC = data("exodus_sofer_gloss_fixes.json")
-SOFER_HELD_ROWS = {"R11"}
-SOFER_FIXES = [r for r in SOFER_FIX_DOC["rows"] if r["rowId"] not in SOFER_HELD_ROWS and r["type"] != "FITS_NONE"]
+SOFER_BASE = data("exodus_sofer_gloss_fixes.json")["rows"]
+SOFER_ADDON = data("exodus_sofer_sweep_addon.json")["rows"]
+SOFER_SUPERSEDED = {r["supersedesBaseRow"] for r in SOFER_ADDON if r["supersedesBaseRow"]}
 PLAIN_NOTE = "Gloss ≠ verse translation."
 PROBABLE_NOTE = "Probable sense."
 
@@ -46,7 +45,15 @@ def _form(surface: str) -> str:
     return build_genesis_pack.lemma_key(surface.split("|")[0])
 
 
-SOFER_FIX_REFS = {(_form(r["form"]), ref): r for r in SOFER_FIXES for ref in r["latinRefs"]}
+SOFER_FIX_REFS = {}
+for _row in SOFER_BASE:
+    if _row["type"] != "FITS_NONE" and _row["rowId"] not in SOFER_SUPERSEDED:
+        for _ref in _row["latinRefs"]:
+            SOFER_FIX_REFS[(_form(_row["form"]), _ref)] = {**_row, "changes": _row["role"] != "keep_gloss"}
+for _row in SOFER_ADDON:
+    if _row["action"] in ("apply", "keep_gloss_note"):
+        SOFER_FIX_REFS[(_form(_row["form"]), _row["latinRef"])] = {**_row, "latinRefs": [_row["latinRef"]], "changes": _row["action"] == "apply"}
+SOFER_FIX_ROWS = {r["rowId"] for r in SOFER_FIX_REFS.values()}
 
 
 def sofer_fixed(form: str, base: str) -> bool:
@@ -88,14 +95,13 @@ def final_gloss(form: str, base: str, label: str):
     return FINAL_REFS.get((form, label)) or FINAL_REFS.get((form, base))
 
 
-SOFER_REFS = {(_form(r["surface"]), ref) for r in SOFER for ref in r["allRefs"].split()}
 ROW_REFS = {}
-for _wave in WAVES + [SOFER]:
+for _wave in WAVES:
     for _row in _wave:
         for _ref in _row["allRefs"].split():
             _key = (_form(_row["surface"]), _ref)
-            if _row["section"] == "exo_w2_sofer" or _key not in SOFER_REFS:
-                ROW_REFS.setdefault(_key, _row) if _key != ("cum", "34.15") else None
+            if _key != ("cum", "34.15"):
+                ROW_REFS.setdefault(_key, _row)
 ROW_PRIMARY = {}
 for _wave in WAVES:
     for _row in _wave:
@@ -153,7 +159,6 @@ class ExodusPackTest(unittest.TestCase):
         self.assertEqual([757, 803, 1023, 558], [len(w) for w in WAVES])
         self.assertEqual(3141, sum(len(w) for w in WAVES))
         self.assertEqual([6, 9, 9, 3], [sum(r["confidence"] == "probable" for r in w) for w in WAVES])
-        self.assertEqual({"sure"}, {r["confidence"] for r in SOFER})
 
     def test_every_scriba_row_is_applied_at_its_refs(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
@@ -169,7 +174,7 @@ class ExodusPackTest(unittest.TestCase):
                 expect = PROBABLE_NOTE if row["confidence"] == "probable" else PLAIN_NOTE
                 self.assertEqual(expect, gloss["note"], (form, ref))
                 checked += 1
-        self.assertEqual(4316, checked)
+        self.assertEqual(4287, checked)
 
     def test_recurrence_extends_the_earlier_gloss_to_the_verses_scriba_lists(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
@@ -205,20 +210,20 @@ class ExodusPackTest(unittest.TestCase):
         defaults = 0
         for vid, base, label, w in labelled_tokens():
             form = w["lemmaId"]
-            if covered(form, base) or final_gloss(form, base, label) or form not in EARLIEST:
+            if covered(form, base) or final_gloss(form, base, label) or form not in EARLIEST or sofer_fixed(form, base):
                 continue
             primaries = EARLIEST[form][1]
             if len(primaries) != 1:
                 continue
             self.assertEqual(next(iter(primaries)), GLOSSES[w["glossId"]]["primary"], (vid, w["la"]))
             defaults += 1
-        self.assertGreaterEqual(defaults, 354)
+        self.assertEqual(286, defaults)
 
     def test_the_only_multi_sense_form_that_falls_back_to_a_default_is_tectum(self):
         multi = set()
         for vid, base, label, w in labelled_tokens():
             form = w["lemmaId"]
-            if covered(form, base) or final_gloss(form, base, label) or form not in EARLIEST:
+            if covered(form, base) or final_gloss(form, base, label) or form not in EARLIEST or sofer_fixed(form, base):
                 continue
             every = {r["proposedPrimary"] for wave in WAVES for r in wave if _form(r["surface"]) == form}
             if len(EARLIEST[form][1]) == 1 and len(every) > 1:
@@ -271,30 +276,45 @@ class ExodusPackTest(unittest.TestCase):
         self.assertEqual("ark", GLOSSES[token["glossId"]]["primary"].split(" ")[0])
 
     def test_sofer_fix_rows_are_applied_per_verse_with_his_exact_text(self):
-        self.assertEqual((53, 1, 5, 47), (
-            len(SOFER_FIX_DOC["rows"]), len(SOFER_HELD_ROWS),
-            sum(r["type"] == "FITS_NONE" for r in SOFER_FIX_DOC["rows"]), len(SOFER_FIXES)))
+        self.assertEqual((54, 526, {"R03", "R08"}), (len(SOFER_BASE), len(SOFER_ADDON), SOFER_SUPERSEDED))
+        self.assertEqual(
+            {"FITS_NONE": 5, "SWEEP_NO_CHANGE": 4, "DECISION_EVIDENCE_ONLY": 1},
+            dict(Counter(r["type"] for r in SOFER_BASE + SOFER_ADDON if r["type"] in ("FITS_NONE", "SWEEP_NO_CHANGE", "DECISION_EVIDENCE_ONLY"))),
+        )
         applied = Counter()
         for vid, base, label, w in labelled_tokens():
             row = SOFER_FIX_REFS.get((w["lemmaId"], label)) or SOFER_FIX_REFS.get((w["lemmaId"], base))
             if row is None:
                 continue
             gloss = GLOSSES[w["glossId"]]
-            primary = gloss["primary"] if row["role"] == "keep_gloss" else row["newGloss"]
-            self.assertEqual(primary, gloss["primary"], (vid, w["la"]))
+            if row["changes"]:
+                self.assertEqual(row["newGloss"], gloss["primary"], (vid, w["la"]))
             if row["note"]:
                 self.assertEqual(row["note"], gloss["note"], (vid, w["la"]))
-            if row["role"] == "keep_gloss" and row["rowId"] != "R03":
-                self.assertEqual(row["oldGloss"], gloss["primary"], (vid, w["la"]))
             applied[row["rowId"]] += 1
-        self.assertEqual({r["rowId"] for r in SOFER_FIXES}, set(applied))
-        self.assertEqual(83, sum(applied.values()))
+        self.assertEqual(SOFER_FIX_ROWS, set(applied))
+        self.assertEqual((568, 568, 604), (len(SOFER_FIX_ROWS), len(applied), sum(applied.values())))
+
+    def test_every_dominus_vectis_tabernaculum_consecr_malefic_and_initia_token_is_covered_by_a_row(self):
+        import re
+        pattern = re.compile(r"^(dominus|domini|domino|dominum|domine|vectes|vectibus|vectem|vecte|tabernacul\w*|consecr\w*|malefic\w*|initia\w*)$")
+        no_change = {(_form(r["form"]), r["latinRef"]) for r in SOFER_ADDON if r["action"] == "no_change"}
+        no_change |= {(_form(r["form"]), ref) for r in SOFER_BASE if r["type"] == "FITS_NONE" for ref in r["latinRefs"]}
+        uncovered = []
+        total = 0
+        for vid, base, label, w in labelled_tokens():
+            form = w["lemmaId"]
+            if not pattern.match(form):
+                continue
+            total += 1
+            if not any(k in SOFER_FIX_REFS or k in no_change for k in ((form, label), (form, base))):
+                uncovered.append((vid, w["la"]))
+        self.assertEqual((544, []), (total, uncovered))
 
     def test_sofer_fix_glosses_are_exodus_only_and_never_a_genesis_id(self):
         genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
-        fixed = {w["glossId"] for vid, base, label, w in labelled_tokens() if sofer_fixed(w["lemmaId"], base)}
-        sofer_ids = {gid for gid in fixed if GLOSSES[gid]["source"] == "curated Biblical Latin (Exodus); Hebrew check by Sofer"}
-        self.assertEqual(47, len(sofer_ids))
+        sofer_ids = {gid for gid, g in GLOSSES.items() if g["source"] == "curated Biblical Latin (Exodus); Hebrew check by Sofer"}
+        self.assertEqual(len(SOFER_FIX_ROWS), len(sofer_ids))
         self.assertEqual(set(), sofer_ids & genesis_ids)
 
     def test_sofers_per_verse_senses(self):
@@ -307,17 +327,18 @@ class ExodusPackTest(unittest.TestCase):
         self.assertEqual("you shall (not) kill", gloss("Exo.23.7", "occides")["primary"])
         self.assertEqual("not, by no means, no", gloss("Exo.20.13", "non")["primary"])
         self.assertEqual("lifting-up, exaltation", gloss("Exo.17.15", "exaltatio")["primary"])
+        self.assertTrue(gloss("Exo.17.15", "exaltatio")["note"].startswith("In Hebrew this altar name is YHWH-nissi"))
         self.assertEqual("the LORD (YHWH)", gloss("Exo.3.15", "dominus")["primary"])
         self.assertEqual("his master", gloss("Exo.21.6", "dominus")["primary"])
-        self.assertEqual("Lord / master", gloss("Exo.17.15", "dominus")["primary"])
-        poles = [f"Exo.{r}" for r in ("25.13", "25.27", "25.28", "27.6", "30.4", "30.5")]
+        poles = [f"Exo.{r}" for r in ("25.13", "25.27", "25.28", "27.6", "30.4", "30.5", "39.34", "39.39")]
         self.assertEqual({"carrying poles"}, {gloss(v, "vectes")["primary"] for v in poles})
-        self.assertEqual({"frame bars / crossbars"}, {gloss(v, "vectes")["primary"] for v in ("Exo.26.26", "Exo.26.29")})
-        self.assertEqual({"poles / bars"}, {gloss(v, "vectes")["primary"] for v in ("Exo.39.34", "Exo.39.39")})
+        self.assertEqual({"(frame) bars"}, {gloss(v, "vectes")["primary"] for v in ("Exo.26.26", "Exo.26.29")})
         self.assertEqual({"dwelling (the tabernacle)"}, {gloss(v, "tabernaculum")["primary"] for v in ("Exo.26.1", "Exo.26.6", "Exo.26.30")})
-        self.assertIn("tent", {GLOSSES[w["glossId"]]["primary"] for _, w in words(EXODUS) if w["lemmaId"] == "tabernaculum"})
-        self.assertEqual({"sorcerers"}, {gloss(v, "maleficos")["primary"] for v in ("Exo.7.11", "Exo.22.18")})
+        self.assertEqual("sorcerers", gloss("Exo.7.11", "maleficos")["primary"])
+        self.assertEqual("sorcerers (Heb. a sorceress)", gloss("Exo.22.18", "maleficos")["primary"])
+        self.assertEqual({"magicians"}, {w and GLOSSES[w["glossId"]]["primary"] for _, w in words(EXODUS) if w["lemmaId"] == "malefici"})
         self.assertEqual({"you shall install / ordain (lit. fill the hand)"}, {gloss(v, "consecrabis")["primary"] for v in ("Exo.28.41", "Exo.29.35")})
+        self.assertEqual("you shall consecrate", gloss("Exo.40.11", "consecrabis")["primary"])
         self.assertEqual("pillars / standing stones", gloss("Exo.23.24", "statuas")["primary"])
         self.assertEqual("of the sanctuary (holy place)", gloss("Exo.30.13", "templi")["primary"])
         self.assertEqual("obols (= Hebrew gerah, a small weight, 1/20 shekel)", gloss("Exo.30.13", "obolos")["primary"])
@@ -326,11 +347,11 @@ class ExodusPackTest(unittest.TestCase):
         self.assertNotEqual(gloss("Exo.33.9", "foederis")["note"], gloss("Exo.33.7", "foederis")["note"])
         self.assertNotEqual(gloss("Exo.40.21", "propositionis")["note"], gloss("Exo.35.13", "propositionis")["note"])
 
-    def test_the_held_vectes_rows_and_arcum_at_30_6_are_untouched(self):
+    def test_arcum_at_30_6_is_untouched_by_the_sofer_fixes(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
-        self.assertEqual({"Exo.39.34", "Exo.39.39"}, {vid for vid, w in words(EXODUS) if w["lemmaId"] == "vectes" and GLOSSES[w["glossId"]]["primary"] == "poles / bars"} & {"Exo.39.34", "Exo.39.39"})
         token = next(w for w in verses["Exo.30.6"]["words"] if w["lemmaId"] == "arcum")
         self.assertEqual(("curated:exo_arcum_ark", "ark (the ark of the Testimony)"), (token["glossId"], GLOSSES[token["glossId"]]["primary"]))
+        self.assertNotIn(("arcum", "30.6"), SOFER_FIX_REFS)
 
     def test_an_uncovered_form_reuses_the_gloss_genesis_ships(self):
         import build_genesis_pack

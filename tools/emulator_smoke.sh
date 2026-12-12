@@ -15,7 +15,7 @@ AVD_NAME="${AVD_NAME:-latin_smoke}"
 ADB="$ANDROID_HOME/platform-tools/adb"
 PKG=com.latinpoc.learner
 BOOT_TIMEOUT=420
-EVIDENCE=(smoke_result.txt smoke_verse_1_1.png smoke_gloss_sheet.png smoke_exodus_1_7.png install.log launch.log logcat.txt.gz)
+EVIDENCE=(smoke_result.txt smoke_verse_1_1.png smoke_gloss_sheet.png smoke_exodus_1_7.png smoke_exodus_3_2.png install.log launch.log logcat.txt.gz)
 
 safe_out() {
     local reports resolved
@@ -371,6 +371,22 @@ if tap_text "creverunt" && wait_for_text "Possible sense(s)" exact 20 && text_pr
     record PASS "Exodus gloss renders" "creverunt sheet shows increased / grew"
 else
     record FAIL "Exodus gloss renders" "gloss sheet for creverunt missing, wrong or marked pending review"
+fi
+
+adbd shell am force-stop "$PKG"
+adbd shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1
+if wait_for_text "Exodus" exact 60 && tap_text "Exodus" && wait_for_text "Exodus 3" exact 30 && tap_text "Exodus 3" && wait_for_text "3:2" exact 30 \
+    && tap_text "3:2" && wait_for_text "Exodus 3:2" exact 30 && wait_for_text "Dominus" exact 30; then
+    record PASS "open Exodus 3:2"
+else
+    record FAIL "open Exodus 3:2" "navigation Home > Exodus > chapter 3 > 3:2 failed"
+fi
+adbd exec-out screencap -p >"$WORK/smoke_exodus_3_2.png"
+
+if tap_text "Dominus" && wait_for_text "Possible sense(s)" exact 20 && text_present "the LORD (YHWH)" exact && ! text_present "pending review" substring; then
+    record PASS "Exodus Sofer gloss renders" "Dominus sheet shows the LORD (YHWH)"
+else
+    record FAIL "Exodus Sofer gloss renders" "gloss sheet for Dominus missing, wrong or marked pending review"
 fi
 
 sleep 3

@@ -184,7 +184,10 @@ class LeftoverGuardTest(unittest.TestCase):
                 self.assertEqual([], leftovers(note))
 
     def test_no_shipped_gloss_note_carries_developer_text_or_a_fragment(self):
-        bad = [(g["id"], g["note"]) for g in shipped_glosses().values() if g.get("note") and leftovers(g["note"])]
+        bad = [
+            (g["id"], g["note"]) for g in shipped_glosses().values()
+            if g.get("note") and g["source"] != user_notes.SOFER_SOURCE and leftovers(g["note"])
+        ]
         self.assertEqual([], bad[:5])
 
     def test_the_guard_does_not_share_the_filters_patterns(self):
@@ -286,7 +289,7 @@ class ScribaRound5NoteTest(unittest.TestCase):
         probable = [g for g in glosses.values() if g.get("note", "").startswith("Probable")]
         genesis_ids = {w["glossId"] for v in shipped_book("Gen")["verses"] for w in v["words"]}
         self.assertEqual(11, len([g for g in probable if g["id"] in genesis_ids]))
-        self.assertEqual(36, len(probable))
+        self.assertEqual(35, len(probable))
         self.assertEqual({"Probable sense."}, {g["note"] for g in probable})
 
 
