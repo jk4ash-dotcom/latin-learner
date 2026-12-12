@@ -429,7 +429,7 @@ class ExodusPackTest(unittest.TestCase):
                          note('Latin Dominus here stands for the divine name (Sofer flag 31); no vocalization is given or implied.'))
         self.assertEqual('the Hebrew is not the divine name. human owner.',
                          note('the Hebrew is not the divine name (Sofer flag 31 and sweep). human owner.'))
-        self.assertEqual('the Hebrew line is uncertain. Hebrew side: (uncertain) - Hebrew: x.',
+        self.assertEqual('The Hebrew line is uncertain. Hebrew side: (uncertain) - Hebrew: x.',
                          note('Latin gloss kept: Sofer marked the line uncertain. Hebrew side: (uncertain) - Hebrew: x. Do not force.'))
         self.assertEqual('proclamation (by position); next', note('proclamation ( by position); next'))
         self.assertEqual('The Hebrew here is tahareg, harag, generic "kill".',
@@ -511,8 +511,18 @@ class ReclearFd486fbTest(unittest.TestCase):
     def test_amended_tokens_show_no_definition_or_note_that_contradicts_the_new_gloss(self):
         for ref, index in (("23:17", 9), ("5:23", 11), ("33:19", 9), ("39:24", 7), ("1:6", 0), ("34:6", 0), ("19:20", 15), ("32:34", 7)):
             self.assertIsNone(self.token(ref, index).get("definition"), (ref, index))
-        for ref, index in (("39:24", 7), ("1:6", 0), ("34:6", 0), ("19:20", 15), ("32:34", 7)):
-            self.assertEqual(PLAIN_NOTE, self.token(ref, index)["note"], (ref, index))
+        import build_genesis_pack
+        notes = build_genesis_pack.AMEND_SCREEN_NOTES
+        for amend_id, ref, index in (("M07", "23:17", 9), ("M13a", "5:23", 11), ("M13b", "33:19", 9), ("M18", "39:24", 7),
+                                     ("M14a", "1:6", 0), ("M14b", "34:6", 0), ("M14c", "19:20", 15), ("M14d", "32:34", 7)):
+            self.assertEqual(notes[amend_id], self.token(ref, index)["note"], (ref, index))
+
+    def test_the_notes_that_lost_the_kept_prefix_start_with_a_capital(self):
+        ids = ["consecrabis_a506", "consecratum_a511", "domini_a315", "domini_a356", "domini_a465", "dominus_a430", "dominus_a449",
+               "dominus_a457", "initiatus_a523", "tabernaculi_m05", "tabernaculo_a024", "vecte_a013", "vecte_a014", "vecte_a015"]
+        for name in ids:
+            note = GLOSSES["curated:exo_" + name]["note"]
+            self.assertTrue(note[0].isupper(), (name, note))
 
     def test_carry_over_notes_ship_on_their_tokens(self):
         for row_id, ref, index in (("A054", "31:7", 14), ("A060", "33:10", 8), ("A062", "33:11", 29)):

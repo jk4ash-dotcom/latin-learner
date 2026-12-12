@@ -542,7 +542,7 @@
   },
   {
    "id": "P2",
-   "what": "reports/pack_genesis_0.1.0.json was rewritten to say 0.1.21-poc. An old-version report should probably stay historical.",
+   "what": "reports/pack_genesis.json was rewritten to say 0.1.21-poc. An old-version report should probably stay historical.",
    "fix": "Andy to confirm whether it is intended."
   },
   {

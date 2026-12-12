@@ -22,7 +22,7 @@ LEARNER_WORDING: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"Sofer marked the line uncertain"), "the Hebrew line is uncertain"),
     (re.compile(r"\s*Do not force\.(?=\s|$)"), ""),
     (re.compile(r"\(Sofer: uncertain\)"), "(uncertain)"),
-    (re.compile(r"^Latin gloss kept: "), ""),
+    (re.compile(r"^Latin gloss kept: (.)"), lambda m: m.group(1).upper()),
     (re.compile(r"\( by position\)"), "(by position)"),
     (re.compile(r"\(Sofer: inferred, low\)"), "(inferred, low)"),
     (

@@ -42,7 +42,7 @@ class ScribaRound5NotesTest {
         )
         private val leftoverWords = Regex(
             "stub|whitaker|dictline|unshippable|never|covers|high-freq|mirror|verse-context|align with|" +
-                "curated:|\\bw:|wave\\s*\\d|v0\\.1|override|scriba|reviewer|sole primary|keep etym|over bare|unless surface|default surface",
+                "curated:|\\bw:|wave\\s*\\d|v0\\.1|override|\\bscriba\\b|reviewer|sole primary|keep etym|over bare|unless surface|default surface",
             RegexOption.IGNORE_CASE,
         )
         private val leftoverShapes = listOf(

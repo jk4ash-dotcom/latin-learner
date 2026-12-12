@@ -14,7 +14,7 @@ ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
 
 LEFTOVER_WORDS = re.compile(
     r"stub|whitaker|dictline|unshippable|never|covers|high-freq|mirror|verse-context|align with|"
-    r"curated:|\bw:|wave\s*\d|v0\.1|override|scriba|reviewer|sole primary|keep etym|over bare|unless surface|default surface",
+    r"curated:|\bw:|wave\s*\d|v0\.1|override|\bscriba\b|reviewer|sole primary|keep etym|over bare|unless surface|default surface",
     re.I,
 )
 LEFTOVER_SHAPES = (

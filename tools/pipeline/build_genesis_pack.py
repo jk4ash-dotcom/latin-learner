@@ -6097,8 +6097,7 @@ def exodus_token_amend(
             gloss_ids[wanted]["note"] = note
         if amend["id"] in AMEND_SCREEN_TEXT:
             gloss_ids[wanted].pop("definition", None)
-            if AMEND_SCREEN_TEXT[amend["id"]]:
-                gloss_ids[wanted]["note"] = user_notes.GENERIC_NOTE
+            gloss_ids[wanted]["note"] = AMEND_SCREEN_NOTES[amend["id"]]
         if drop or amend.get("note") or gid in reviewed or gloss_ids[wanted].get("note") == user_notes.GENERIC_NOTE:
             reviewed[wanted] = gloss_ids[wanted].get("note")
     applied.add(amend["id"])
@@ -6106,8 +6105,17 @@ def exodus_token_amend(
 
 
 CARRY_OVER_NOTE_ROWS = frozenset({"A054", "A060", "A062"})
-AMEND_SCREEN_TEXT = {"M07": False, "M13a": False, "M13b": False, "M18": True,
-                     "M14a": True, "M14b": True, "M14c": True, "M14d": True}
+AMEND_SCREEN_TEXT = frozenset({"M07", "M13a", "M13b", "M18", "M14a", "M14b", "M14c", "M14d"})
+AMEND_SCREEN_NOTES = {
+    "M07": "Deo: ablative singular after coram.",
+    "M13a": "nomine: ablative singular after in.",
+    "M13b": "nomine: ablative singular after in.",
+    "M18": "ornatus: perfect passive participle of ornare, 'adorned', here agreeing with pontifex.",
+    "M14a": "Quo: 'he', in the ablative absolute 'Quo mortuo' = 'when he had died'. It links back to Joseph in the previous verse.",
+    "M14b": "Quo: 'he', in the ablative absolute 'Quo transeunte' = 'as he passed by'. It refers to the LORD, who said he would pass by (34:5-6).",
+    "M14c": "Quo: 'whither, to which place', referring back to the top of the mountain; 'Quo cum ascendisset' = 'and when he had gone up there'.",
+    "M14d": "quo: 'whither, to where', the place to which the people are to be led.",
+}
 
 
 def exodus_carry_over_notes() -> dict[tuple[str, str], dict]:
