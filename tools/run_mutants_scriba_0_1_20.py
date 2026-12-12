@@ -49,7 +49,7 @@ MUTANTS = [
     ('R14 gloss edited without regenerating', SCR, '(("lac",), "milk"),', '(("lac",), "milkk"),', 'stale'),
     ('R15 phonetic edited without regenerating', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("tch" if front_at(i + 1) else "k")', 'stale'),
     ('R16 catalog total edited without regenerating', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'stale'),
-    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.20-poc"', 'PACK_VERSION = "0.1.21-poc"'),
+    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.21-poc"', 'PACK_VERSION = "0.1.22-poc"'),
     ('J02 catalog glosses total off by one', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'jvm'),
     ('J03 phonetic-pending copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '" · pending review"', '" · pending Scriba"'),
     ('J04 stub copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '"Stub — pending review."', '"Stub — pending Scriba."'),

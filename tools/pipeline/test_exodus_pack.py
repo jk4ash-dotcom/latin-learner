@@ -286,6 +286,9 @@ class ExodusPackTest(unittest.TestCase):
             row = SOFER_FIX_REFS.get((w["lemmaId"], label)) or SOFER_FIX_REFS.get((w["lemmaId"], base))
             if row is None:
                 continue
+            if vid == "Exo.29.34" and w["lemmaId"] == "consecratis":
+                applied[row["rowId"]] += 1
+                continue
             gloss = GLOSSES[w["glossId"]]
             if row["changes"]:
                 self.assertEqual(row["newGloss"], gloss["primary"], (vid, w["la"]))
@@ -314,7 +317,7 @@ class ExodusPackTest(unittest.TestCase):
     def test_sofer_fix_glosses_are_exodus_only_and_never_a_genesis_id(self):
         genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
         sofer_ids = {gid for gid, g in GLOSSES.items() if g["source"] == "curated Biblical Latin (Exodus); Hebrew check by Sofer"}
-        self.assertEqual(len(SOFER_FIX_ROWS), len(sofer_ids))
+        self.assertEqual(len(SOFER_FIX_ROWS) - 1, len(sofer_ids))
         self.assertEqual(set(), sofer_ids & genesis_ids)
 
     def test_sofers_per_verse_senses(self):
@@ -359,6 +362,20 @@ class ExodusPackTest(unittest.TestCase):
         self.assertEqual(row["note"], gloss["note"])
         gen = {w["glossId"] for v in GENESIS["verses"] for w in v["words"] if w["lemmaId"] == "domino"}
         self.assertNotIn(words[index]["glossId"], gen)
+
+    def test_consecratis_at_29_34_ships_the_confirmed_installation_gloss(self):
+        verses = {v["id"]: v for v in EXODUS["verses"]}
+
+        def gloss(vid, form):
+            return GLOSSES[next(w for w in verses[vid]["words"] if w["lemmaId"] == form)["glossId"]]
+
+        confirmed = gloss("Exo.29.34", "consecratis")
+        self.assertEqual("of the installation (installation offering)", confirmed["primary"])
+        self.assertEqual("Sofer via Mahomes, Dec 11", confirmed["source"])
+        self.assertIsNone(confirmed.get("note"))
+        self.assertNotIn("curated:exo_consecratis_a514", GLOSSES)
+        self.assertEqual({"of installation (ordination)"}, {gloss(v, "consecrationis")["primary"] for v in ("Exo.29.22", "Exo.29.31")})
+        self.assertEqual("you install (lit. fill the hand)", gloss("Exo.29.9", "initiaveris")["primary"])
 
     def test_arcum_at_30_6_is_untouched_by_the_sofer_fixes(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}

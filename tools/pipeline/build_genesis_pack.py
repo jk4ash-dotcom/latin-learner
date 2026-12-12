@@ -41,7 +41,7 @@ VULGATE_EXODUS = VENDOR / "open-bibles" / "lat-clementine-exodus.usfx.xml"
 DOUAY_EXODUS = VENDOR / "open-bibles" / "eng-dra-exodus.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
-PACK_VERSION = "0.1.20-poc"
+PACK_VERSION = "0.1.21-poc"
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -6050,6 +6050,27 @@ def exodus_sofer_gloss(
     return made[row["rowId"]]
 
 
+CONFIRMED_EXODUS_GLOSSES = {
+    ("consecratis", "29.34"): {
+        "id": "curated:exo_consecratis_29_34",
+        "primary": "of the installation (installation offering)",
+        "source": "Sofer via Mahomes, Dec 11",
+    },
+}
+
+
+def confirmed_exodus_gloss(gid: str, key: str, ref: str, gloss_ids: dict) -> str:
+    """Return the gloss id after a later confirmed per-verse gloss, if one lists this token."""
+    row = CONFIRMED_EXODUS_GLOSSES.get((key, ref))
+    if row is None:
+        return gid
+    gloss_ids.setdefault(row["id"], {
+        **{k: v for k, v in gloss_ids[gid].items() if k != "note"},
+        "id": row["id"], "primary": row["primary"], "senses": [row["primary"]], "source": row["source"],
+    })
+    return row["id"]
+
+
 def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
     lat = parse_vulgate(VULGATE_EXODUS, "EXO")
     eng = parse_douay(DOUAY_EXODUS)
@@ -6081,6 +6102,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
             phonetic, pending = token_phonetic(surface)
             gid, how = exodus_gloss(vid, label, key, whitaker, genesis_glosses, rows, final, gloss_ids)
             gid = exodus_sofer_gloss(gid, (key, label, f"{c}.{v}"), sofer, gloss_ids, sofer_made, reserved)
+            gid = confirmed_exodus_gloss(gid, key, f"{c}.{v}", gloss_ids)
             how_tokens[how] += 1
             form_keys[how].add(key)
             if how == "stub":
