@@ -34,17 +34,9 @@ RECURRENCE = [
     (data("scriba_exodus_wave4_recurrence.json"), "exo31_40"),
 ]
 FINAL_FIXES = data("genesis_auto_gloss_fixes.json")
-SOFER_NOTES = {
-    "occides": (
-        "The Hebrew verb here (ratsach) means unlawful killing of a person, usually murder; Latin occido is broader "
-        "(\"kill, slay\"). Numbers 35 also uses ratsach for accidental killing, so it means wrongful taking of human "
-        "life, not every kind of killing."
-    ),
-    "exaltatio": (
-        "The Hebrew name is YHWH Nissi, \"YHWH is my banner\": nes is a standard raised as a rallying point. "
-        "The Latin \"exaltatio mea\" (my lifting-up) carries the \"raised up\" idea but not the sense of a banner."
-    ),
-}
+SOFER_FIX_DOC = data("exodus_sofer_gloss_fixes.json")
+SOFER_HELD_ROWS = {"R11"}
+SOFER_FIXES = [r for r in SOFER_FIX_DOC["rows"] if r["rowId"] not in SOFER_HELD_ROWS and r["type"] != "FITS_NONE"]
 PLAIN_NOTE = "Gloss ≠ verse translation."
 PROBABLE_NOTE = "Probable sense."
 
@@ -52,6 +44,13 @@ PROBABLE_NOTE = "Probable sense."
 def _form(surface: str) -> str:
     import build_genesis_pack
     return build_genesis_pack.lemma_key(surface.split("|")[0])
+
+
+SOFER_FIX_REFS = {(_form(r["form"]), ref): r for r in SOFER_FIXES for ref in r["latinRefs"]}
+
+
+def sofer_fixed(form: str, base: str) -> bool:
+    return any(f == form and (r == base or r.startswith(base + "#")) for (f, r) in SOFER_FIX_REFS)
 
 
 def words(pack):
@@ -163,24 +162,21 @@ class ExodusPackTest(unittest.TestCase):
             for w in verses[f"Exo.{ref}"]["words"]:
                 if w["lemmaId"] != form:
                     continue
-                if final_in_verse(form, ref):
+                if final_in_verse(form, ref) or sofer_fixed(form, ref):
                     continue
                 gloss = GLOSSES[w["glossId"]]
                 self.assertEqual(row["proposedPrimary"], gloss["primary"], (form, ref))
-                if row["section"] == "exo_w2_sofer":
-                    expect = SOFER_NOTES[form]
-                else:
-                    expect = PROBABLE_NOTE if row["confidence"] == "probable" else PLAIN_NOTE
+                expect = PROBABLE_NOTE if row["confidence"] == "probable" else PLAIN_NOTE
                 self.assertEqual(expect, gloss["note"], (form, ref))
                 checked += 1
-        self.assertEqual(4367, checked)
+        self.assertEqual(4316, checked)
 
     def test_recurrence_extends_the_earlier_gloss_to_the_verses_scriba_lists(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
         for (form, ref) in RECURRENCE_REFS:
             expect = scriba_primary(form, ref)
             for w in verses[f"Exo.{ref}"]["words"]:
-                if w["lemmaId"] == form and not final_in_verse(form, ref):
+                if w["lemmaId"] == form and not final_in_verse(form, ref) and not sofer_fixed(form, ref):
                     self.assertEqual(expect, GLOSSES[w["glossId"]]["primary"], (form, ref))
 
     def test_scribas_final_genesis_splits_apply_to_their_exodus_verses(self):
@@ -188,10 +184,10 @@ class ExodusPackTest(unittest.TestCase):
         hits = 0
         for vid, base, label, w in tokens:
             gid = final_gloss(w["lemmaId"], base, label)
-            if gid:
+            if gid and not sofer_fixed(w["lemmaId"], base):
                 self.assertEqual(gid, w["glossId"], (vid, label, w["la"]))
                 hits += 1
-        self.assertEqual(781, hits)
+        self.assertEqual(778, hits)
         self.assertEqual(29, len({w["lemmaId"] for _, base, label, w in tokens if final_gloss(w["lemmaId"], base, label)}))
         glosses = {w["glossId"] for _, base, label, w in tokens if w["lemmaId"] == "cum"}
         self.assertEqual({"curated:cum_with", "curated:cum_when"}, glosses)
@@ -274,16 +270,67 @@ class ExodusPackTest(unittest.TestCase):
         self.assertEqual(ROW_REFS[("arcum", "30.6")]["proposedPrimary"], GLOSSES[token["glossId"]]["primary"])
         self.assertEqual("ark", GLOSSES[token["glossId"]]["primary"].split(" ")[0])
 
-    def test_sofer_glosses_for_the_two_held_words(self):
+    def test_sofer_fix_rows_are_applied_per_verse_with_his_exact_text(self):
+        self.assertEqual((53, 1, 5, 47), (
+            len(SOFER_FIX_DOC["rows"]), len(SOFER_HELD_ROWS),
+            sum(r["type"] == "FITS_NONE" for r in SOFER_FIX_DOC["rows"]), len(SOFER_FIXES)))
+        applied = Counter()
+        for vid, base, label, w in labelled_tokens():
+            row = SOFER_FIX_REFS.get((w["lemmaId"], label)) or SOFER_FIX_REFS.get((w["lemmaId"], base))
+            if row is None:
+                continue
+            gloss = GLOSSES[w["glossId"]]
+            primary = gloss["primary"] if row["role"] == "keep_gloss" else row["newGloss"]
+            self.assertEqual(primary, gloss["primary"], (vid, w["la"]))
+            if row["note"]:
+                self.assertEqual(row["note"], gloss["note"], (vid, w["la"]))
+            if row["role"] == "keep_gloss" and row["rowId"] != "R03":
+                self.assertEqual(row["oldGloss"], gloss["primary"], (vid, w["la"]))
+            applied[row["rowId"]] += 1
+        self.assertEqual({r["rowId"] for r in SOFER_FIXES}, set(applied))
+        self.assertEqual(83, sum(applied.values()))
+
+    def test_sofer_fix_glosses_are_exodus_only_and_never_a_genesis_id(self):
+        genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
+        fixed = {w["glossId"] for vid, base, label, w in labelled_tokens() if sofer_fixed(w["lemmaId"], base)}
+        sofer_ids = {gid for gid in fixed if GLOSSES[gid]["source"] == "curated Biblical Latin (Exodus); Hebrew check by Sofer"}
+        self.assertEqual(47, len(sofer_ids))
+        self.assertEqual(set(), sofer_ids & genesis_ids)
+
+    def test_sofers_per_verse_senses(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
-        token = lambda vid, form: next(w for w in verses[vid]["words"] if w["lemmaId"] == form)
-        occides = GLOSSES[token("Exo.20.13", "occides")["glossId"]]
-        self.assertEqual(("you shall murder", SOFER_NOTES["occides"]), (occides["primary"], occides["note"]))
-        self.assertEqual("not, by no means, no", GLOSSES[token("Exo.20.13", "non")["glossId"]]["primary"])
-        exaltatio = GLOSSES[token("Exo.17.15", "exaltatio")["glossId"]]
-        self.assertEqual(("lifting-up, exaltation", SOFER_NOTES["exaltatio"]), (exaltatio["primary"], exaltatio["note"]))
-        for gid in ("curated:exo_occides", "curated:exo_exaltatio"):
-            self.assertFalse(any(w["glossId"] == gid for _, w in words(GENESIS)))
+
+        def gloss(vid, form, nth=0):
+            return GLOSSES[[w for w in verses[vid]["words"] if w["lemmaId"] == form][nth]["glossId"]]
+
+        self.assertEqual("you shall (not) murder", gloss("Exo.20.13", "occides")["primary"])
+        self.assertEqual("you shall (not) kill", gloss("Exo.23.7", "occides")["primary"])
+        self.assertEqual("not, by no means, no", gloss("Exo.20.13", "non")["primary"])
+        self.assertEqual("lifting-up, exaltation", gloss("Exo.17.15", "exaltatio")["primary"])
+        self.assertEqual("the LORD (YHWH)", gloss("Exo.3.15", "dominus")["primary"])
+        self.assertEqual("his master", gloss("Exo.21.6", "dominus")["primary"])
+        self.assertEqual("Lord / master", gloss("Exo.17.15", "dominus")["primary"])
+        poles = [f"Exo.{r}" for r in ("25.13", "25.27", "25.28", "27.6", "30.4", "30.5")]
+        self.assertEqual({"carrying poles"}, {gloss(v, "vectes")["primary"] for v in poles})
+        self.assertEqual({"frame bars / crossbars"}, {gloss(v, "vectes")["primary"] for v in ("Exo.26.26", "Exo.26.29")})
+        self.assertEqual({"poles / bars"}, {gloss(v, "vectes")["primary"] for v in ("Exo.39.34", "Exo.39.39")})
+        self.assertEqual({"dwelling (the tabernacle)"}, {gloss(v, "tabernaculum")["primary"] for v in ("Exo.26.1", "Exo.26.6", "Exo.26.30")})
+        self.assertIn("tent", {GLOSSES[w["glossId"]]["primary"] for _, w in words(EXODUS) if w["lemmaId"] == "tabernaculum"})
+        self.assertEqual({"sorcerers"}, {gloss(v, "maleficos")["primary"] for v in ("Exo.7.11", "Exo.22.18")})
+        self.assertEqual({"you shall install / ordain (lit. fill the hand)"}, {gloss(v, "consecrabis")["primary"] for v in ("Exo.28.41", "Exo.29.35")})
+        self.assertEqual("pillars / standing stones", gloss("Exo.23.24", "statuas")["primary"])
+        self.assertEqual("of the sanctuary (holy place)", gloss("Exo.30.13", "templi")["primary"])
+        self.assertEqual("obols (= Hebrew gerah, a small weight, 1/20 shekel)", gloss("Exo.30.13", "obolos")["primary"])
+        self.assertEqual("jealous (zealous) one", gloss("Exo.34.14", "aemulator")["primary"])
+        self.assertEqual("and Asherah-poles (sacred wooden posts; Latin: groves)", gloss("Exo.34.13", "lucosque")["primary"])
+        self.assertNotEqual(gloss("Exo.33.9", "foederis")["note"], gloss("Exo.33.7", "foederis")["note"])
+        self.assertNotEqual(gloss("Exo.40.21", "propositionis")["note"], gloss("Exo.35.13", "propositionis")["note"])
+
+    def test_the_held_vectes_rows_and_arcum_at_30_6_are_untouched(self):
+        verses = {v["id"]: v for v in EXODUS["verses"]}
+        self.assertEqual({"Exo.39.34", "Exo.39.39"}, {vid for vid, w in words(EXODUS) if w["lemmaId"] == "vectes" and GLOSSES[w["glossId"]]["primary"] == "poles / bars"} & {"Exo.39.34", "Exo.39.39"})
+        token = next(w for w in verses["Exo.30.6"]["words"] if w["lemmaId"] == "arcum")
+        self.assertEqual(("curated:exo_arcum_ark", "ark (the ark of the Testimony)"), (token["glossId"], GLOSSES[token["glossId"]]["primary"]))
 
     def test_an_uncovered_form_reuses_the_gloss_genesis_ships(self):
         import build_genesis_pack
@@ -294,7 +341,7 @@ class ExodusPackTest(unittest.TestCase):
         reused = 0
         for vid, base, label, w in labelled_tokens():
             form = w["lemmaId"]
-            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST:
+            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST or sofer_fixed(form, base):
                 continue
             self.assertEqual({w["glossId"]}, shipped[form] - split_ids, (vid, w["la"]))
             reused += 1

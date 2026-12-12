@@ -5,6 +5,7 @@ import re
 
 CURATED_NOTE = "Curated for Biblical Latin; Gloss ≠ verse translation."
 GENERIC_NOTE = "Gloss ≠ verse translation."
+SOFER_SOURCE = "curated Biblical Latin (Exodus); Hebrew check by Sofer"
 
 SPLIT_BEFORE = r"never|not|unshippable|fill stub|prefer|kill|mirror|covers|align with|keep etym|default surface"
 DEV_SEGMENT = re.compile(
@@ -67,20 +68,11 @@ def user_note(gloss_id: str, note: str | None) -> str | None:
 
 def sanitize(glosses: dict[str, dict]) -> None:
     for gid, gloss in glosses.items():
-        if gloss.get("note"):
+        if gloss.get("note") and gloss.get("source") != SOFER_SOURCE:
             gloss["note"] = user_note(gid, gloss["note"])
 
 
 NOTE_OVERRIDES: dict[str, str] = {
-    "curated:exo_occides": (
-        "The Hebrew verb here (ratsach) means unlawful killing of a person, usually murder; Latin occido is broader "
-        "(\"kill, slay\"). Numbers 35 also uses ratsach for accidental killing, so it means wrongful taking of human "
-        "life, not every kind of killing."
-    ),
-    "curated:exo_exaltatio": (
-        "The Hebrew name is YHWH Nissi, \"YHWH is my banner\": nes is a standard raised as a rallying point. "
-        "The Latin \"exaltatio mea\" (my lifting-up) carries the \"raised up\" idea but not the sense of a banner."
-    ),
     "curated:facies": "Noun faciēs, face.",
     "curated:facies_make": "Here faciēs is the future of faciō: 'you will make / do'. Elsewhere faciēs means 'face'.",
     "curated:faciem": "faciēs, acc. sg.",

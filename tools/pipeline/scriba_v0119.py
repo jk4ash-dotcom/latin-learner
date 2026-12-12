@@ -28,6 +28,9 @@ EXODUS_WAVES = (
 EXODUS_SPLIT_BY_OCCURRENCE = frozenset({("cum", "34.15")})
 EXODUS_SOFER = DATA / "scriba_exodus_sofer_rows.json"
 EXODUS_SOFER_ROWS = 2
+EXODUS_SOFER_FIXES = DATA / "exodus_sofer_gloss_fixes.json"
+EXODUS_SOFER_FIX_ROWS = 53
+EXODUS_SOFER_HELD = frozenset({"R11"})
 
 # (surface keys, primary). Surface keys are lemma_key() folds: lower-case, ae/oe expanded.
 WORDS: list[tuple[tuple[str, ...], str]] = [
@@ -415,6 +418,21 @@ def exodus_rows(form_key) -> ExodusRows:
             add(form_key(row["surface"].split("|")[0]), ref, row)
     defaults = {k: rows[0] for k, (_, rows) in earliest.items() if len({r["glossKey"] for r in rows}) == 1}
     return ExodusRows(by_ref, genesis_sense, defaults)
+
+
+def exodus_sofer_fixes(form_key) -> dict[tuple[str, str], dict]:
+    """Sofer's per-verse Exodus gloss fixes by (form, ref); a ref is "c.v" or "c.v#n". Held rows and rows that change nothing are left out."""
+    doc = json.loads(EXODUS_SOFER_FIXES.read_text(encoding="utf-8"))
+    assert len(doc["rows"]) == EXODUS_SOFER_FIX_ROWS, len(doc["rows"])
+    by_token: dict[tuple[str, str], dict] = {}
+    for row in doc["rows"]:
+        if row["rowId"] in EXODUS_SOFER_HELD or row["type"] == "FITS_NONE":
+            continue
+        for ref in row["latinRefs"]:
+            token = (form_key(row["form"]), ref)
+            assert token not in by_token, token
+            by_token[token] = row
+    return by_token
 
 
 def exodus_row_gloss(row: dict, gloss_id: str) -> dict:

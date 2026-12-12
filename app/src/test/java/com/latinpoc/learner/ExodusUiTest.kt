@@ -72,7 +72,7 @@ class ExodusUiTest {
         openExodusVerse(20, 13)
 
         tapWhenShown("occides")
-        compose.onNodeWithText("you shall murder").assertExists()
+        compose.onNodeWithText("you shall (not) murder").assertExists()
         compose.onNode(hasText("ratsach", substring = true)).assertExists()
         compose.onNodeWithText("[pending review]").assertDoesNotExist()
     }

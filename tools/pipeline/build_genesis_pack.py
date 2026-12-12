@@ -5934,6 +5934,7 @@ def token_phonetic(surface: str) -> tuple[str, bool]:
 
 
 EXODUS_STUB_NOTE = "Exodus form awaiting a reviewed gloss."
+SOFER_KEPT_PRIMARY = frozenset({"R03"})
 
 
 def exodus_final_splits() -> tuple[dict[tuple[str, str], str], dict[str, dict], frozenset[str], frozenset[str]]:
@@ -6006,6 +6007,41 @@ def exodus_gloss(
     return f"stub:{key}", "stub"
 
 
+def exodus_sofer_gloss(
+    gid: str, token: tuple[str, str, str], fixes: dict[tuple[str, str], dict], gloss_ids: dict, made: dict[str, str],
+    reserved: frozenset[str],
+) -> str:
+    """Return the gloss id after Sofer's per-verse fix for this token, if one lists it.
+
+    A CHANGE row ships its new gloss under Scriba's key, or under curated:exo_<suffix>_<row> when a wave row
+    or a shipped gloss already uses that key. A row that keeps the gloss copies the token's gloss under a new id with Sofer's note. A row without a
+    note keeps the old note.
+    """
+    key, label, ref = token
+    row = fixes.get((key, label)) or fixes.get((key, ref))
+    if row is None:
+        return gid
+    base = gloss_ids[gid]
+    changes = row["role"] != "keep_gloss"
+    primary = row["newGloss"] if changes else base["primary"]
+    assert changes or base["primary"] == row["oldGloss"] or row["rowId"] in SOFER_KEPT_PRIMARY, (row["rowId"], base["primary"])
+    if row["rowId"] not in made:
+        wanted = row["glossKey"].replace("stub:", "curated:", 1) if changes else None
+        if wanted is None or wanted in reserved or wanted in gloss_ids:
+            wanted = f"curated:exo_{gid.split(':', 1)[1].removeprefix('exo_')}_{row['rowId'].lower()}"
+        assert wanted not in gloss_ids, wanted
+        made[row["rowId"]] = wanted
+        gloss_ids[wanted] = {
+            **base,
+            "id": wanted,
+            "primary": primary,
+            "senses": primary.split(" / "),
+            "source": user_notes.SOFER_SOURCE,
+            "note": row["note"] or base["note"],
+        }
+    return made[row["rowId"]]
+
+
 def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
     lat = parse_vulgate(VULGATE_EXODUS, "EXO")
     eng = parse_douay(DOUAY_EXODUS)
@@ -6014,7 +6050,11 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     gaps: list[dict] = []
     rows = scriba_v0119.exodus_rows(lemma_key)
     final = exodus_final_splits()
+    sofer = scriba_v0119.exodus_sofer_fixes(lemma_key)
+    sofer_made: dict[str, str] = {}
+    reserved = frozenset(r["glossKey"].replace("stub:", "curated:", 1) for wave in scriba_v0119.exodus_wave_rows() for r in wave) | frozenset(gloss_ids)
     entries_before = len(gloss_ids)
+    ids_before = set(gloss_ids)
     how_tokens: dict[str, int] = defaultdict(int)
     form_keys: dict[str, set[str]] = defaultdict(set)
     tokens = phonetic_pending = 0
@@ -6032,6 +6072,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
             label = f"{c}.{v}" if occurrences[key] == 1 else f"{c}.{v}#{seen[key]}"
             phonetic, pending = token_phonetic(surface)
             gid, how = exodus_gloss(vid, label, key, whitaker, genesis_glosses, rows, final, gloss_ids)
+            gid = exodus_sofer_gloss(gid, (key, label, f"{c}.{v}"), sofer, gloss_ids, sofer_made, reserved)
             how_tokens[how] += 1
             form_keys[how].add(key)
             if how == "stub":
@@ -6064,6 +6105,9 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
         })
         chapters_map[c].append(vid)
     words_out = [w for verse in verses_out for w in verse["words"]]
+    assert set(sofer_made) == {row["rowId"] for row in sofer.values()}, set(sofer_made) ^ {row["rowId"] for row in sofer.values()}
+    for gid in set(gloss_ids) - ids_before - {w["glossId"] for w in words_out}:
+        del gloss_ids[gid]
     stub_forms = {w["glossId"] for w in words_out if w["glossId"].startswith("stub:")}
     pack = {
         "meta": {
