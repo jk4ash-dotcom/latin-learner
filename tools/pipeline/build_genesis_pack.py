@@ -6112,7 +6112,7 @@ AMEND_SCREEN_NOTES = {
     "M13b": "nomine: ablative singular after in.",
     "M18": "ornatus: perfect passive participle of ornare, 'adorned', here agreeing with pontifex.",
     "M14a": "Quo: 'he', in the ablative absolute 'Quo mortuo' = 'when he had died'. It links back to Joseph in the previous verse.",
-    "M14b": "Quo: 'he', in the ablative absolute 'Quo transeunte' = 'as he passed by'. It refers to the LORD, who said he would pass by (34:5-6).",
+    "M14b": "Quo: 'he' (the LORD), in the ablative absolute 'Quo transeunte', 'as he passed by'.",
     "M14c": "Quo: 'whither, to which place', referring back to the top of the mountain; 'Quo cum ascendisset' = 'and when he had gone up there'.",
     "M14d": "quo: 'whither, to where', the place to which the people are to be led.",
 }
