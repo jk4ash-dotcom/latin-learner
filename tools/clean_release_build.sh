@@ -16,12 +16,13 @@ done
 [ -d "$(dirname "$OUT_APK")" ] || { echo "output directory $(dirname "$OUT_APK") does not exist" >&2; exit 2; }
 
 CLONE="$(mktemp -d "${TMPDIR:-/tmp}/clean_release_build.XXXXXX")"
-trap 'rm -rf "${CLONE:?}"' EXIT
+TMP_OUT=""
+trap 'rm -rf "${CLONE:?}"; [ -z "$TMP_OUT" ] || rm -f "$TMP_OUT"' EXIT
 
 git clone -q --no-hardlinks "$ROOT" "$CLONE/src"
 git -C "$CLONE/src" checkout -q "$COMMIT"
 python3 "$ROOT/tools/check_no_key_material.py" "$CLONE/src" || { echo "tracked key material check failed for $COMMIT" >&2; exit 3; }
-(cd "$CLONE/src" && ./gradlew --offline --no-daemon clean assembleRelease --console=plain >"$CLONE/build.log" 2>&1) || {
+(cd "$CLONE/src" && ./gradlew --offline --no-daemon --no-configuration-cache clean assembleRelease --console=plain >"$CLONE/build.log" 2>&1) || {
     tail -30 "$CLONE/build.log" >&2
     exit 1
 }

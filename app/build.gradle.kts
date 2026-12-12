@@ -5,6 +5,17 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
+val releaseSigningTasks = listOf(
+    "build", "assemble", "assembleRelease", "bundle", "bundleRelease", "packageRelease",
+    "packageReleaseBundle", "packageReleaseUniversalApk", "signReleaseBundle", "signingConfigWriterRelease",
+)
+
+fun releaseSigningRequested(typedNames: List<String>): Boolean = typedNames.any { typed ->
+    val humps = typed.substringAfterLast(':').split(Regex("(?=[A-Z])")).filter { it.isNotEmpty() }
+    val abbreviation = Regex(humps.joinToString("[a-z0-9]*") { Regex.escape(it) } + "[a-zA-Z0-9]*")
+    releaseSigningTasks.any { abbreviation.matches(it) }
+}
+
 android {
     namespace = "com.latinpoc.learner"
     compileSdk = 35
@@ -27,14 +38,14 @@ android {
     signingConfigs {
         create("release") {
             val keystorePath = providers.environmentVariable("LATIN_KEYSTORE").orNull
-            val passwordPath = providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE").orNull
             if (!keystorePath.isNullOrBlank()) storeFile = File(keystorePath)
-            val requested = gradle.startParameter.taskNames.map { it.substringAfterLast(':') }
-            val releaseRequested = requested.any { Regex("(build|assemble(Release)?|bundle(Release)?|(package|sign|signingConfigWriter)Release(Bundle|UniversalApk)?)").matches(it) }
-            if (releaseRequested && !passwordPath.isNullOrBlank() && File(passwordPath).isFile) {
-                val password = File(passwordPath).readText().replace(Regex("\r?\n$"), "")
-                storePassword = password
-                keyPassword = password
+            if (releaseSigningRequested(gradle.startParameter.taskNames)) {
+                val passwordFile = providers.environmentVariable("LATIN_KEYSTORE_PASSWORD_FILE").orNull?.let(::File)
+                if (passwordFile != null && passwordFile.canRead()) {
+                    val password = passwordFile.readText().replace(Regex("\r?\n$"), "")
+                    storePassword = password
+                    keyPassword = password
+                }
             }
             keyAlias = providers.environmentVariable("LATIN_KEY_ALIAS").orNull?.ifBlank { null } ?: "latin-learner"
         }
@@ -131,10 +142,10 @@ abstract class RequireReleaseSigning : DefaultTask() {
     @TaskAction
     fun check() {
         val missing = listOf("LATIN_KEYSTORE" to keystore, "LATIN_KEYSTORE_PASSWORD_FILE" to passwordFile)
-            .filter { (_, v) -> !v.isPresent || v.get().isBlank() || !File(v.get()).isFile }
+            .filter { (_, v) -> !v.isPresent || v.get().isBlank() || !File(v.get()).let { f -> f.isFile && f.canRead() } }
             .map { it.first }
         require(missing.isEmpty()) {
-            "Release signing is not configured: ${missing.joinToString()} must name an existing file. " +
+            "Release signing is not configured: ${missing.joinToString()} must name a readable file. " +
                 "Set LATIN_KEYSTORE and LATIN_KEYSTORE_PASSWORD_FILE (optional LATIN_KEY_ALIAS, default latin-learner). " +
                 "Release artifacts are never signed with the debug key."
         }
@@ -151,6 +162,15 @@ val requireReleaseSigning = tasks.register<RequireReleaseSigning>("requireReleas
 val releaseArtifactTask = Regex("(package|bundle|sign|signingConfigWriter)Release(Bundle|UniversalApk)?")
 tasks.matching { releaseArtifactTask.matches(it.name) }.configureEach {
     dependsOn(requireReleaseSigning)
+    notCompatibleWithConfigurationCache("a reused configuration cache entry would keep the signing password")
+}
+
+gradle.taskGraph.whenReady {
+    val signs = allTasks.any { it.project == project && releaseArtifactTask.matches(it.name) }
+    check(!signs || releaseSigningRequested(gradle.startParameter.taskNames)) {
+        "Release signing was requested through a task name this build cannot resolve before the task graph. " +
+            "Type the full task name, for example assembleRelease."
+    }
 }
 
 val checkNoKeyMaterial = tasks.register<Exec>("checkNoKeyMaterial") {
