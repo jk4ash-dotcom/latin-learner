@@ -56,6 +56,8 @@ for _row in SOFER_ADDON:
     if _row["action"] in ("apply", "keep_gloss_note"):
         SOFER_FIX_REFS[(_form(_row["form"]), _row["latinRef"])] = {**_row, "latinRefs": [_row["latinRef"]], "changes": _row["action"] == "apply"}
 SOFER_FIX_ROWS = {r["rowId"] for r in SOFER_FIX_REFS.values()}
+CARRY_OVER_ROWS = {r["rowId"]: r for r in SOFER_ADDON if r["rowId"] in ("A054", "A060", "A062")}
+CARRY_OVER_REFS = {(_form(r["form"]), r["latinRef"]) for r in CARRY_OVER_ROWS.values()}
 
 
 def sofer_fixed(form: str, base: str) -> bool:
@@ -326,7 +328,7 @@ class ExodusPackTest(unittest.TestCase):
     def test_sofer_fix_glosses_are_exodus_only_and_never_a_genesis_id(self):
         genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
         sofer_ids = {gid for gid, g in GLOSSES.items() if g["source"] == user_notes.HEBREW_CHECK_SOURCE}
-        self.assertEqual(len(SOFER_FIX_ROWS), len(sofer_ids))
+        self.assertEqual(len(SOFER_FIX_ROWS) + len(CARRY_OVER_ROWS), len(sofer_ids))
         self.assertEqual(set(), sofer_ids & genesis_ids)
 
     def test_sofers_per_verse_senses(self):
@@ -405,7 +407,8 @@ class ExodusPackTest(unittest.TestCase):
                 continue
             self.assertEqual(amend["proposed"], gloss["primary"], amend["id"])
             if amend.get("note"):
-                self.assertEqual(amend["note"], gloss["note"], amend["id"])
+                broader = " Latin initiare is broader (begin / initiate / install) than this Hebrew word." if amend["id"] == "M02" else ""
+                self.assertEqual(amend["note"] + broader, gloss["note"], amend["id"])
         for key, primary in {
             "curated:moriatur": "(before he) dies", "curated:aquae": "of water / waters", "curated:illi": "to that / those (m.)",
             "curated:anni": "of the year / years", "curated:nomine": "by name / named", "curated:quo": "in/from which",
@@ -426,8 +429,9 @@ class ExodusPackTest(unittest.TestCase):
                          note('Latin Dominus here stands for the divine name (Sofer flag 31); no vocalization is given or implied.'))
         self.assertEqual('the Hebrew is not the divine name. human owner.',
                          note('the Hebrew is not the divine name (Sofer flag 31 and sweep). human owner.'))
-        self.assertEqual('Latin gloss kept: the Hebrew line is uncertain. Hebrew side: (uncertain) - Hebrew: x.',
+        self.assertEqual('the Hebrew line is uncertain. Hebrew side: (uncertain) - Hebrew: x.',
                          note('Latin gloss kept: Sofer marked the line uncertain. Hebrew side: (uncertain) - Hebrew: x. Do not force.'))
+        self.assertEqual('proclamation (by position); next', note('proclamation ( by position); next'))
         self.assertEqual('The Hebrew here is tahareg, harag, generic "kill".',
                          note('No note suggested by Sofer. Companion row so that 23:7 does not inherit the 20:13 change (the Hebrew there is tahareg, harag, generic "kill").'))
         self.assertEqual('Hebrew word.', note('Hebrew word. flag 7.'))
@@ -448,7 +452,7 @@ class ExodusPackTest(unittest.TestCase):
         reused = 0
         for vid, base, label, w in labelled_tokens():
             form = w["lemmaId"]
-            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST or sofer_fixed(form, base) or amended(w):
+            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST or sofer_fixed(form, base) or amended(w) or (form, base) in CARRY_OVER_REFS:
                 continue
             self.assertEqual({w["glossId"]}, shipped[form] - split_ids, (vid, w["la"]))
             reused += 1
@@ -497,3 +501,28 @@ class ExodusPackTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReclearFd486fbTest(unittest.TestCase):
+    def token(self, ref: str, index: int) -> dict:
+        verse = next(v for v in EXODUS["verses"] if (v["chapter"], v["verse"]) == tuple(map(int, ref.split(":"))))
+        return GLOSSES[verse["words"][index]["glossId"]]
+
+    def test_amended_tokens_show_no_definition_or_note_that_contradicts_the_new_gloss(self):
+        for ref, index in (("23:17", 9), ("5:23", 11), ("33:19", 9), ("39:24", 7), ("1:6", 0), ("34:6", 0), ("19:20", 15), ("32:34", 7)):
+            self.assertIsNone(self.token(ref, index).get("definition"), (ref, index))
+        for ref, index in (("39:24", 7), ("1:6", 0), ("34:6", 0), ("19:20", 15), ("32:34", 7)):
+            self.assertEqual(PLAIN_NOTE, self.token(ref, index)["note"], (ref, index))
+
+    def test_carry_over_notes_ship_on_their_tokens(self):
+        for row_id, ref, index in (("A054", "31:7", 14), ("A060", "33:10", 8), ("A062", "33:11", 29)):
+            gloss = self.token(ref, index)
+            self.assertEqual(CARRY_OVER_ROWS[row_id]["note"], gloss["note"], row_id)
+            self.assertEqual(user_notes.HEBREW_CHECK_SOURCE, gloss["source"], row_id)
+        self.assertEqual("of the tent", self.token("31:7", 14)["primary"])
+
+    def test_no_shipped_note_is_empty_and_hebrew_check_notes_are_present(self):
+        hebrew = [g for g in GLOSSES.values() if g["source"] == user_notes.HEBREW_CHECK_SOURCE]
+        self.assertEqual(571, len(hebrew))
+        self.assertEqual([], [g["id"] for g in GLOSSES.values() if "note" in g and not (g["note"] or "").strip()])
+        self.assertEqual([], [g["id"] for g in hebrew if not (g.get("note") or "").strip()])

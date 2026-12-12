@@ -6,7 +6,10 @@ import re
 CURATED_NOTE = "Curated for Biblical Latin; Gloss ≠ verse translation."
 GENERIC_NOTE = "Gloss ≠ verse translation."
 HEBREW_CHECK_SOURCE = "curated Biblical Latin (Exodus); Hebrew check"
-AGENT_NAMES = re.compile(r"(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus)\b")
+AGENT_NAMES = re.compile(
+    r"(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|"
+    r"designer|systems|eggbot|balance and qa)\b|(?-i:\bTerrain\b)"
+)
 PROCESS_WORDING = re.compile(
     r"(?i)\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:"
 )
@@ -19,6 +22,8 @@ LEARNER_WORDING: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"Sofer marked the line uncertain"), "the Hebrew line is uncertain"),
     (re.compile(r"\s*Do not force\.(?=\s|$)"), ""),
     (re.compile(r"\(Sofer: uncertain\)"), "(uncertain)"),
+    (re.compile(r"^Latin gloss kept: "), ""),
+    (re.compile(r"\( by position\)"), "(by position)"),
     (re.compile(r"\(Sofer: inferred, low\)"), "(inferred, low)"),
     (
         re.compile(
@@ -97,7 +102,7 @@ def learner_note(note: str) -> str:
 def agent_text_in(gloss: dict) -> list[str]:
     learner_text = [gloss.get("primary"), gloss.get("definition"), gloss.get("note"), gloss.get("source"), *gloss.get("senses", [])]
     named = [t for t in learner_text if t and AGENT_NAMES.search(t)]
-    process = [t for t in (gloss.get("note"), gloss.get("source")) if t and PROCESS_WORDING.search(t)]
+    process = [t for t in learner_text if t and PROCESS_WORDING.search(t)]
     return named + process
 
 

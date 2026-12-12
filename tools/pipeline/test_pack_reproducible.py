@@ -12,8 +12,7 @@ GENERATED = [
     "app/src/main/assets/data/glosses.json.gz",
     "app/src/main/assets/data/catalog.json",
     "app/src/test/resources/data/pack_genesis_samples.json",
-    "reports/pack_genesis_0.1.20.json",
-    "reports/pack_genesis_0.1.0.json",
+    "reports/pack_genesis.json",
     "app/src/main/assets/data/books/Exo.json.gz",
     "reports/pack_exodus.json",
 ]

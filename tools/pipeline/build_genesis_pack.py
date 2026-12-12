@@ -6090,11 +6090,46 @@ def exodus_token_amend(
         assert wanted not in gloss_ids, wanted
         made[variant] = wanted
         gloss_ids[wanted] = {**base, "id": wanted, "primary": primary, "senses": primary.split(" / ")}
+        if amend["id"] == "M02":
+            note = f"{note} Latin initiare is broader (begin / initiate / install) than this Hebrew word."
         if note is not None:
+            note = user_notes.learner_note(note)
             gloss_ids[wanted]["note"] = note
-        if drop or amend.get("note") or gid in reviewed:
-            reviewed[wanted] = note
+        if amend["id"] in AMEND_SCREEN_TEXT:
+            gloss_ids[wanted].pop("definition", None)
+            if AMEND_SCREEN_TEXT[amend["id"]]:
+                gloss_ids[wanted]["note"] = user_notes.GENERIC_NOTE
+        if drop or amend.get("note") or gid in reviewed or gloss_ids[wanted].get("note") == user_notes.GENERIC_NOTE:
+            reviewed[wanted] = gloss_ids[wanted].get("note")
     applied.add(amend["id"])
+    return made[variant]
+
+
+CARRY_OVER_NOTE_ROWS = frozenset({"A054", "A060", "A062"})
+AMEND_SCREEN_TEXT = {"M07": False, "M13a": False, "M13b": False, "M18": True,
+                     "M14a": True, "M14b": True, "M14c": True, "M14d": True}
+
+
+def exodus_carry_over_notes() -> dict[tuple[str, str], dict]:
+    rows = json.loads((scriba_v0119.DATA / "exodus_sofer_sweep_addon.json").read_text(encoding="utf-8"))["rows"]
+    return {(lemma_key(r["form"]), r["latinRef"]): r for r in rows if r["rowId"] in CARRY_OVER_NOTE_ROWS}
+
+
+def exodus_carry_over_note(
+    gid: str, key: str, ref: str, rows: dict, gloss_ids: dict, made: dict[tuple[str, str], str], reviewed: dict[str, str],
+) -> str:
+    """Ship the note of a no-change Hebrew-check row on its token, as an Exodus-only copy of the token's gloss."""
+    row = rows.get((key, ref))
+    if row is None:
+        return gid
+    note = user_notes.learner_note(row["note"])
+    variant = (gid, note)
+    if variant not in made:
+        wanted = f"curated:exo_{key}_{row['rowId'].lower()}"
+        assert wanted not in gloss_ids, wanted
+        made[variant] = wanted
+        gloss_ids[wanted] = {**gloss_ids[gid], "id": wanted, "note": note, "source": user_notes.HEBREW_CHECK_SOURCE}
+        reviewed[wanted] = note
     return made[variant]
 
 
@@ -6112,6 +6147,8 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     amend_made: dict[tuple, str] = {}
     amends_applied: set[str] = set()
     reviewed: dict[str, str] = {}
+    carry_over = exodus_carry_over_notes()
+    carry_made: dict[tuple[str, str], str] = {}
     reserved = frozenset(r["glossKey"].replace("stub:", "curated:", 1) for wave in scriba_v0119.exodus_wave_rows() for r in wave) | frozenset(gloss_ids)
     entries_before = len(gloss_ids)
     ids_before = set(gloss_ids)
@@ -6134,6 +6171,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
             gid, how = exodus_gloss(vid, label, key, whitaker, genesis_glosses, rows, final, gloss_ids)
             gid = exodus_sofer_gloss(gid, (key, label, f"{c}.{v}"), sofer, gloss_ids, sofer_made, reserved, reviewed)
             gid = exodus_token_amend(gid, key, f"{c}.{v}", len(words), amends, gloss_ids, amend_made, amends_applied, reviewed)
+            gid = exodus_carry_over_note(gid, key, f"{c}.{v}", carry_over, gloss_ids, carry_made, reviewed)
             how_tokens[how] += 1
             form_keys[how].add(key)
             if how == "stub":
@@ -6555,11 +6593,7 @@ def build(out_root: Path = ROOT):
         "metaGaps": len(meta_gaps),
         "mustListStillStub": must_still_stub,
     }
-    (REPORTS / "pack_genesis_0.1.20.json").write_text(
-        json.dumps(stats, indent=2) + "\n", encoding="utf-8"
-    )
-    # Keep legacy filename pointer updated
-    (REPORTS / "pack_genesis_0.1.0.json").write_text(
+    (REPORTS / "pack_genesis.json").write_text(
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
     (REPORTS / "pack_exodus.json").write_text(json.dumps(exodus_stats, indent=2) + "\n", encoding="utf-8")

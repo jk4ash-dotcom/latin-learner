@@ -10,8 +10,8 @@ PIPE = 'tools/pipeline/build_genesis_pack.py'
 SCR = 'tools/pipeline/scriba_v0119.py'
 ABOUT_COPY = 'app/src/main/java/com/latinpoc/learner/ui/AboutCopy.kt'
 ABOUT_SCREEN = 'app/src/main/java/com/latinpoc/learner/ui/screens/AboutScreen.kt'
-GENERATED = ['app/src/main/assets/data', 'app/src/test/resources/data', 'reports/pack_genesis_0.1.0.json',
-             'reports/pack_genesis_0.1.20.json', 'reports/pack_exodus.json']
+GENERATED = ['app/src/main/assets/data', 'app/src/test/resources/data', 
+             'reports/pack_genesis.json', 'reports/pack_exodus.json']
 
 MUTANTS = [
     ('Q01 ae/oe not a front vowel for c', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("ch" if nxt in FRONT else "k")'),
@@ -103,6 +103,9 @@ MUTANTS = [
     ('T01 token amends not applied and the amend-applied assert dropped', PIPE,
      [('    amend = amends.get((ref, index))', '    amend = None'),
       ('    assert amends_applied == {a["id"] for a in amends.values()}, amends_applied ^ {a["id"] for a in amends.values()}\n', '')], None),
+    ('T04 name guard drops the later team bot names', 'tools/pipeline/user_notes.py', '|producer|profiler|sleuth|scenery|narrative|"', '|"'),
+    ('T05 process wording checked only in note and source', 'tools/pipeline/user_notes.py', 'process = [t for t in learner_text if t', 'process = [t for t in (gloss.get("note"), gloss.get("source")) if t'),
+    ('T06 a Hebrew-check note ships emptied', 'tools/pipeline/user_notes.py', '            gloss["note"] = reviewed[gid]\n', '            gloss["note"] = ""\n', 'jvm'),
     ('T02 name guard ignores the source field', 'tools/pipeline/user_notes.py', 'gloss.get("note"), gloss.get("source"), *gloss.get("senses"', 'gloss.get("note"), *gloss.get("senses"'),
     ('T03 learner_note drops Hebrew explanations to nothing', 'tools/pipeline/user_notes.py', '        note = pattern.sub(replacement, note)\n    return note', '        note = pattern.sub(replacement, note)\n    return ""'),
     ('V08 exaltatio gets a banner gloss', 'tools/pipeline/data/exodus_sofer_sweep_addon.json', '"newGloss": "lifting-up, exaltation"', '"newGloss": "banner"'),

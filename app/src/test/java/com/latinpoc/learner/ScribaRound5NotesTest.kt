@@ -32,7 +32,10 @@ class ScribaRound5NotesTest {
             }
         }
 
-        private val agentNames = Regex("""\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus)\b""", RegexOption.IGNORE_CASE)
+        private val agentNames = Regex(
+            """(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|""" +
+                """designer|systems|eggbot|balance and qa)\b|(?-i:\bTerrain\b)""",
+        )
         private val processWording = Regex(
             """\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:""",
             RegexOption.IGNORE_CASE,
@@ -77,7 +80,7 @@ class ScribaRound5NotesTest {
     fun noShippedGlossNamesAnAgentOrCarriesProcessWording() {
         val offenders = runBlocking { repo.ensureGlosses() }.values.filter { g ->
             val named = listOfNotNull(g.primary, g.definition, g.note, g.source) + g.senses
-            val process = listOfNotNull(g.note, g.source)
+            val process = named
             named.any { agentNames.containsMatchIn(it) } || process.any { processWording.containsMatchIn(it) }
         }
         assertTrue(offenders.take(5).joinToString { "${it.id}: ${it.source} / ${it.note}" }, offenders.isEmpty())
@@ -85,15 +88,25 @@ class ScribaRound5NotesTest {
 
     @Test
     fun theNameGuardFlagsEachAgentNameAndProcessPhrase() {
-        for (text in listOf("Sofer via Mahomes", "Hebrew check by Sofer", "Andy", "Critic note", "Argus", "Scriba", "Grammateus")) {
+        for (text in listOf("Sofer via Mahomes", "Hebrew check by Sofer", "Andy", "Critic note", "Argus", "Scriba", "Grammateus",
+                "Producer", "profiler", "Sleuth", "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA")) {
             assertTrue(text, agentNames.containsMatchIn(text))
         }
         for (text in listOf("(Sofer flag 31 and sweep)", "Do not force.", "Sofer marked the line uncertain", "curated:domino", "Wave-2 stub")) {
             assertTrue(text, agentNames.containsMatchIn(text) || processWording.containsMatchIn(text))
         }
-        for (text in listOf("dexterous/handy", "bear/carry/take/fetch/sweep/snatch away", "curated Biblical Latin (Exodus); Hebrew check")) {
+        for (text in listOf("dexterous/handy", "bear/carry/take/fetch/sweep/snatch away", "curated Biblical Latin (Exodus); Hebrew check", "terrain", "systematic")) {
             assertFalse(text, agentNames.containsMatchIn(text) || processWording.containsMatchIn(text))
         }
+    }
+
+    @Test
+    fun everyHebrewCheckGlossKeepsANote() {
+        val glosses = runBlocking { repo.ensureGlosses() }.values
+        val hebrew = glosses.filter { it.source.endsWith("Hebrew check") }
+        assertEquals(571, hebrew.size)
+        val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
+        assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }
 
     @Test

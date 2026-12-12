@@ -206,11 +206,17 @@ class LeftoverGuardTest(unittest.TestCase):
         self.assertEqual({}, {gid: user_notes.agent_text_in(g) for gid, g in shipped_glosses().items() if user_notes.agent_text_in(g)})
 
     def test_the_name_guard_covers_every_agent_and_the_source_field(self):
-        for name in ("Sofer", "Scriba", "Mahomes", "Andy", "Critic", "Argus", "Grammateus"):
+        for name in ("Sofer", "Scriba", "Mahomes", "Andy", "Critic", "Argus", "Grammateus", "Producer", "Profiler", "Sleuth",
+                     "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA"):
             self.assertEqual([f"x {name} y"], user_notes.agent_text_in({"primary": "p", "senses": [], "source": f"x {name} y"}), name)
-            self.assertEqual([name.lower()], user_notes.agent_text_in({"primary": "p", "senses": [], "note": name.lower()}), name)
+            if name != "Terrain":
+                self.assertEqual([name.lower()], user_notes.agent_text_in({"primary": "p", "senses": [], "note": name.lower()}), name)
         self.assertEqual([], user_notes.agent_text_in({"primary": "dexterous/handy", "senses": ["handy"], "definition": "sweep away"}))
         self.assertEqual(["(flag 3)"], user_notes.agent_text_in({"primary": "p", "senses": [], "note": "(flag 3)"}))
+        self.assertEqual([], user_notes.agent_text_in({"primary": "terrain", "senses": ["terrain"], "definition": "systematic"}))
+        for field in ("primary", "definition", "note", "source"):
+            self.assertEqual(["Do not force."], user_notes.agent_text_in({"senses": [], field: "Do not force."}), field)
+        self.assertEqual(["(flag 3)"], user_notes.agent_text_in({"primary": "p", "senses": ["(flag 3)"]}))
 
 
 class ScribaRound6NoteTest(unittest.TestCase):
