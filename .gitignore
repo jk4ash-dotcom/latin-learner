@@ -21,6 +21,7 @@ reports/emulator/logcat.txt
 reports/emulator/emulator_stdout.log
 reports/emulator/smoke_result.failed.txt
 reports/emulator/*.new
+reports/.smoke-lock/
 *.[jJ][kK][sS]
 *.[kK][eE][yY][sS][tT][oO][rR][eE]
 *.[pP]12

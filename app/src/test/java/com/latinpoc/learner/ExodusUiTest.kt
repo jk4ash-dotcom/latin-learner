@@ -67,7 +67,7 @@ class ExodusUiTest {
     }
 
     @Test
-    fun occidesCarriesSofersHebrewSenseAndNote() {
+    fun occidesCarriesTheHebrewSenseAndNote() {
         openExodusVerse(20, 13)
 
         tapWhenShown("occides")
@@ -77,7 +77,7 @@ class ExodusUiTest {
     }
 
     @Test
-    fun dominusAtThreeTwoShowsSofersDivineNameGloss() {
+    fun dominusAtThreeTwoShowsTheDivineNameGloss() {
         openExodusVerse(3, 2)
 
         tapWhenShown("Dominus")

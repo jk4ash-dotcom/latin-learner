@@ -30,6 +30,8 @@ EXODUS_SOFER_FIXES = DATA / "exodus_sofer_gloss_fixes.json"
 EXODUS_SOFER_ADDON = DATA / "exodus_sofer_sweep_addon.json"
 EXODUS_SOFER_FIX_ROWS = 54
 EXODUS_SOFER_ADDON_ROWS = 526
+EXODUS_TOKEN_AMENDS = DATA / "exodus_token_amends.json"
+EXODUS_TOKEN_AMEND_ROWS = 39
 
 # (surface keys, primary). Surface keys are lemma_key() folds: lower-case, ae/oe expanded.
 WORDS: list[tuple[tuple[str, ...], str]] = [
@@ -437,6 +439,19 @@ def exodus_sofer_fixes(form_key) -> dict[tuple[str, str], dict]:
             token = (form_key(row["form"]), ref)
             assert token not in by_token, token
             by_token[token] = row
+    return by_token
+
+
+def exodus_token_amends() -> dict[tuple[str, int], dict]:
+    """Scriba's per-token Exodus amends by ("chapter.verse", index into the verse's words)."""
+    amends = json.loads(EXODUS_TOKEN_AMENDS.read_text(encoding="utf-8"))["amends"]
+    assert len(amends) == EXODUS_TOKEN_AMEND_ROWS, len(amends)
+    by_token: dict[tuple[str, int], dict] = {}
+    for amend in amends:
+        token = (amend["ref"].removeprefix("Exo "), amend["token"])
+        token = (token[0].replace(":", "."), token[1])
+        assert token not in by_token, token
+        by_token[token] = amend
     return by_token
 
 

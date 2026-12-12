@@ -5,7 +5,29 @@ import re
 
 CURATED_NOTE = "Curated for Biblical Latin; Gloss ≠ verse translation."
 GENERIC_NOTE = "Gloss ≠ verse translation."
-SOFER_SOURCE = "curated Biblical Latin (Exodus); Hebrew check by Sofer"
+HEBREW_CHECK_SOURCE = "curated Biblical Latin (Exodus); Hebrew check"
+AGENT_NAMES = re.compile(r"(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus)\b")
+PROCESS_WORDING = re.compile(
+    r"(?i)\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:"
+)
+LEARNER_WORDING: tuple[tuple[re.Pattern[str], str], ...] = (
+    (re.compile(r"\s*Wave-\d+ stub; no change from flag \d+\."), ""),
+    (re.compile(r"\s*\((?:see )?(?:Sofer )?flag \d+(?: and sweep)?\)"), ""),
+    (re.compile(r"\s*\(; flag \d+\)"), ""),
+    (re.compile(r";\s+flag \d+\."), "."),
+    (re.compile(r"\s+flag \d+\.(?=\s|$)"), ""),
+    (re.compile(r"Sofer marked the line uncertain"), "the Hebrew line is uncertain"),
+    (re.compile(r"\s*Do not force\.(?=\s|$)"), ""),
+    (re.compile(r"\(Sofer: uncertain\)"), "(uncertain)"),
+    (re.compile(r"\(Sofer: inferred, low\)"), "(inferred, low)"),
+    (
+        re.compile(
+            r'No note suggested by Sofer\. Companion row so that 23:7 does not inherit the 20:13 change '
+            r'\(the Hebrew there is (tahareg, harag, generic "kill")\)\.'
+        ),
+        r"The Hebrew here is \1.",
+    ),
+)
 
 SPLIT_BEFORE = r"never|not|unshippable|fill stub|prefer|kill|mirror|covers|align with|keep etym|default surface"
 DEV_SEGMENT = re.compile(
@@ -66,9 +88,25 @@ def user_note(gloss_id: str, note: str | None) -> str | None:
     return text
 
 
-def sanitize(glosses: dict[str, dict]) -> None:
+def learner_note(note: str) -> str:
+    for pattern, replacement in LEARNER_WORDING:
+        note = pattern.sub(replacement, note)
+    return note
+
+
+def agent_text_in(gloss: dict) -> list[str]:
+    learner_text = [gloss.get("primary"), gloss.get("definition"), gloss.get("note"), gloss.get("source"), *gloss.get("senses", [])]
+    named = [t for t in learner_text if t and AGENT_NAMES.search(t)]
+    process = [t for t in (gloss.get("note"), gloss.get("source")) if t and PROCESS_WORDING.search(t)]
+    return named + process
+
+
+def sanitize(glosses: dict[str, dict], reviewed: dict[str, str] | None = None) -> None:
+    reviewed = reviewed or {}
     for gid, gloss in glosses.items():
-        if gloss.get("note") and gloss.get("source") != SOFER_SOURCE:
+        if gid in reviewed:
+            gloss["note"] = reviewed[gid]
+        elif gloss.get("note"):
             gloss["note"] = user_note(gid, gloss["note"])
 
 

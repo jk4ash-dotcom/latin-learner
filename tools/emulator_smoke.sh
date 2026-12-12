@@ -3,7 +3,7 @@
 # Usage: tools/emulator_smoke.sh [APK]   (env: ANDROID_HOME, ANDROID_AVD_HOME, AVD_NAME, EMU_PORT)
 # Uses EMU_PORT if set, otherwise the first free even port from 5580, and refuses if that port or serial is already in use. Only the emulator this run started is killed. Committed evidence is replaced only by a run whose checks all pass.
 # Env: SMOKE_OUT overrides the evidence directory (default reports/emulator); it must be a real directory under reports/ inside the repo.
-# The port lock lives in a private per-user directory ($XDG_RUNTIME_DIR or ~/.cache), never in shared /tmp.
+# The port lock lives in reports/.smoke-lock inside the repo (git-ignored), never in shared /tmp or outside the repo.
 set -uo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -35,7 +35,7 @@ FAILS=0
 EMU_PID=""
 OWNED=""
 COMPLETED=""
-LOCK_DIR="${XDG_RUNTIME_DIR:-$HOME/.cache}/latin-emulator-smoke"
+LOCK_DIR="$ROOT/reports/.smoke-lock"
 PORT_LOCK="$LOCK_DIR/ports.lock"
 LOCK_WAIT=120
 
@@ -88,14 +88,14 @@ publish_evidence() {
         [ -f "$WORK/$f" ] || return 1
     done
     stage="$(mktemp -d "$OUT.stage.XXXXXX")" || return 1
-    cp -a "$OUT/." "$stage/" || { rm -rf "$stage"; return 1; }
+    cp -a "$OUT/." "$stage/" || { rm -rf "${stage:?}"; return 1; }
     for f in "${EVIDENCE[@]}"; do
-        cp "$WORK/$f" "$stage/$f" || { rm -rf "$stage"; return 1; }
+        cp "$WORK/$f" "$stage/$f" || { rm -rf "${stage:?}"; return 1; }
     done
     if swap_dirs "$stage" "$OUT"; then
-        rm -rf "$stage"
+        rm -rf "${stage:?}"
     else
-        rm -rf "$stage"
+        rm -rf "${stage:?}"
         return 1
     fi
 }

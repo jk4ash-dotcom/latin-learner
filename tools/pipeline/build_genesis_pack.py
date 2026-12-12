@@ -6012,17 +6012,17 @@ def exodus_gloss(
 
 def exodus_sofer_gloss(
     gid: str, token: tuple[str, str, str], fixes: dict[tuple[str, str], dict], gloss_ids: dict, made: dict[str, str],
-    reserved: frozenset[str],
+    reserved: frozenset[str], reviewed: dict[str, str],
 ) -> str:
     """Return the gloss id after Sofer's per-verse fix for this token, if one lists it.
 
     A change row ships its new gloss under Scriba's key when it has one that no wave row or shipped gloss uses,
-    otherwise under curated:exo_<form>_<row>. A keep row ships a copy of the token's gloss with Sofer's note,
+    otherwise under curated:exo_<form>_<row>. A keep row ships a copy of the token's gloss with the row's note,
     except A379 (23:17 Domino), whose newGloss "the Lord" replaces the Genesis curated:domino gloss at that verse.
     The domino rows record oldGloss "to/for the Lord", while the Exodus pack had Scriba's wave gloss
     "owner / master (to the owner)" there; the other 58 such rows are change rows that ship their own newGloss,
-    so that drift is intended.
-    A row without a note keeps the old note.
+    so that drift is intended. A row's note ships in learner wording (user_notes.learner_note); a row without a
+    note keeps the old note.
     """
     key, label, ref = token
     row = fixes.get((key, label)) or fixes.get((key, ref))
@@ -6044,34 +6044,61 @@ def exodus_sofer_gloss(
             "id": wanted,
             "primary": primary,
             "senses": primary.split(" / "),
-            "source": user_notes.SOFER_SOURCE,
-            "note": row["note"] or base["note"],
+            "source": user_notes.HEBREW_CHECK_SOURCE,
+            "note": user_notes.learner_note(row["note"]) if row["note"] else base["note"],
         }
+        if row["note"]:
+            reviewed[wanted] = gloss_ids[wanted]["note"]
     return made[row["rowId"]]
 
 
-CONFIRMED_EXODUS_GLOSSES = {
-    ("consecratis", "29.34"): {
-        "id": "curated:exo_consecratis_29_34",
-        "primary": "of the installation (installation offering)",
-        "source": "Sofer via Mahomes, Dec 11",
-    },
-}
+DATA_ROW_AMENDS = frozenset({"M01"})
 
 
-def confirmed_exodus_gloss(gid: str, key: str, ref: str, gloss_ids: dict) -> str:
-    """Return the gloss id after a later confirmed per-verse gloss, if one lists this token."""
-    row = CONFIRMED_EXODUS_GLOSSES.get((key, ref))
-    if row is None:
+def exodus_token_amend(
+    gid: str, key: str, ref: str, index: int, amends: dict[tuple[str, int], dict], gloss_ids: dict,
+    made: dict[tuple[str, str, str | None, str | None], str], applied: set[str], reviewed: dict[str, str],
+) -> str:
+    """Return the gloss id after Scriba's per-token amend for this token, if one lists it.
+
+    The amend ships as an Exodus-only gloss copied from the token's current gloss, so a key shared with Genesis
+    stays as Genesis has it. Amends that agree on the gloss and the new text share one id. An amend that only
+    drops a sentence from the note keeps the gloss. An amend whose text the data row already carries (DATA_ROW_AMENDS)
+    changes nothing.
+    """
+    amend = amends.get((ref, index))
+    if amend is None:
         return gid
-    gloss_ids.setdefault(row["id"], {
-        **{k: v for k, v in gloss_ids[gid].items() if k != "note"},
-        "id": row["id"], "primary": row["primary"], "senses": [row["primary"]], "source": row["source"],
-    })
-    return row["id"]
+    assert lemma_key(amend["form"]) == key, (amend["id"], amend["form"], key)
+    base = gloss_ids[gid]
+    drop = re.fullmatch(r'note: drop the sentence "(.+)"', amend["proposed"])
+    if drop:
+        assert base["primary"] == amend["ships"].removesuffix(" (gloss OK)"), (amend["id"], base["primary"])
+        sentence = drop.group(1).replace("'", '"')
+        assert sentence in base["note"], (amend["id"], base["note"])
+        primary, note = base["primary"], base["note"].replace(" " + sentence, "")
+    else:
+        primary, note = amend["proposed"], amend.get("note") or base.get("note")
+        if (base["primary"], base.get("note")) == (primary, note):
+            assert amend["id"] in DATA_ROW_AMENDS, amend["id"]
+            applied.add(amend["id"])
+            return gid
+        assert base["primary"] == amend["ships"], (amend["id"], base["primary"], amend["ships"])
+    variant = (gid, primary, note, amend["id"] if drop else None)
+    if variant not in made:
+        wanted = f"curated:exo_{key}_{amend['id'].lower()}"
+        assert wanted not in gloss_ids, wanted
+        made[variant] = wanted
+        gloss_ids[wanted] = {**base, "id": wanted, "primary": primary, "senses": primary.split(" / ")}
+        if note is not None:
+            gloss_ids[wanted]["note"] = note
+        if drop or amend.get("note") or gid in reviewed:
+            reviewed[wanted] = note
+    applied.add(amend["id"])
+    return made[variant]
 
 
-def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
+def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
     lat = parse_vulgate(VULGATE_EXODUS, "EXO")
     eng = parse_douay(DOUAY_EXODUS)
     verses_out = []
@@ -6081,6 +6108,10 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     final = exodus_final_splits()
     sofer = scriba_v0119.exodus_sofer_fixes(lemma_key)
     sofer_made: dict[str, str] = {}
+    amends = scriba_v0119.exodus_token_amends()
+    amend_made: dict[tuple, str] = {}
+    amends_applied: set[str] = set()
+    reviewed: dict[str, str] = {}
     reserved = frozenset(r["glossKey"].replace("stub:", "curated:", 1) for wave in scriba_v0119.exodus_wave_rows() for r in wave) | frozenset(gloss_ids)
     entries_before = len(gloss_ids)
     ids_before = set(gloss_ids)
@@ -6101,8 +6132,8 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
             label = f"{c}.{v}" if occurrences[key] == 1 else f"{c}.{v}#{seen[key]}"
             phonetic, pending = token_phonetic(surface)
             gid, how = exodus_gloss(vid, label, key, whitaker, genesis_glosses, rows, final, gloss_ids)
-            gid = exodus_sofer_gloss(gid, (key, label, f"{c}.{v}"), sofer, gloss_ids, sofer_made, reserved)
-            gid = confirmed_exodus_gloss(gid, key, f"{c}.{v}", gloss_ids)
+            gid = exodus_sofer_gloss(gid, (key, label, f"{c}.{v}"), sofer, gloss_ids, sofer_made, reserved, reviewed)
+            gid = exodus_token_amend(gid, key, f"{c}.{v}", len(words), amends, gloss_ids, amend_made, amends_applied, reviewed)
             how_tokens[how] += 1
             form_keys[how].add(key)
             if how == "stub":
@@ -6136,8 +6167,10 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
         chapters_map[c].append(vid)
     words_out = [w for verse in verses_out for w in verse["words"]]
     assert set(sofer_made) == {row["rowId"] for row in sofer.values()}, set(sofer_made) ^ {row["rowId"] for row in sofer.values()}
+    assert amends_applied == {a["id"] for a in amends.values()}, amends_applied ^ {a["id"] for a in amends.values()}
     for gid in set(gloss_ids) - ids_before - {w["glossId"] for w in words_out}:
         del gloss_ids[gid]
+        reviewed.pop(gid, None)
     stub_forms = {w["glossId"] for w in words_out if w["glossId"].startswith("stub:")}
     pack = {
         "meta": {
@@ -6174,7 +6207,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
         "phoneticPending": phonetic_pending,
         "metaGaps": len(gaps),
     }
-    return pack, stats
+    return pack, stats, reviewed
 
 
 def build(out_root: Path = ROOT):
@@ -6313,7 +6346,7 @@ def build(out_root: Path = ROOT):
         "glosses": {},
     }
 
-    exodus_pack, exodus_stats = build_exodus(whitaker, genesis_glosses, gloss_ids, pack["meta"])
+    exodus_pack, exodus_stats, reviewed_notes = build_exodus(whitaker, genesis_glosses, gloss_ids, pack["meta"])
 
     catalog = {
         "name": "latin-learner",
@@ -6358,7 +6391,7 @@ def build(out_root: Path = ROOT):
         },
     }
 
-    user_notes.sanitize(gloss_ids)
+    user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
     (ASSETS / "books").mkdir(parents=True, exist_ok=True)
@@ -6420,7 +6453,7 @@ def build(out_root: Path = ROOT):
         sample_gloss_ids.add(f"curated:{ckey}")
         ensure_curated_gloss(ckey, gloss_ids)
     gloss_map = gloss_ids
-    user_notes.sanitize(gloss_map)
+    user_notes.sanitize(gloss_map, reviewed_notes)
     sample_pack = {
         "meta": pack["meta"],
         "chapters": [ch for ch in chapters if ch["chapter"] <= 4 or ch["chapter"] in (6, 7, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20, 21, 24, 25, 28, 29, 30, 35, 37, 38, 39, 41, 43, 47)],

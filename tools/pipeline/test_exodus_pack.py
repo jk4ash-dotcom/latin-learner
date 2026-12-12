@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "pipeline"))
+import user_notes
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 
 
@@ -34,6 +35,7 @@ RECURRENCE = [
 ]
 FINAL_FIXES = data("genesis_auto_gloss_fixes.json")
 SOFER_BASE = data("exodus_sofer_gloss_fixes.json")["rows"]
+AMENDS = data("exodus_token_amends.json")["amends"]
 SOFER_ADDON = data("exodus_sofer_sweep_addon.json")["rows"]
 SOFER_SUPERSEDED = {r["supersedesBaseRow"] for r in SOFER_ADDON if r["supersedesBaseRow"]}
 PLAIN_NOTE = "Gloss ≠ verse translation."
@@ -77,6 +79,14 @@ def labelled_tokens():
             seen[word["lemmaId"]] += 1
             base = f"{verse['chapter']}.{verse['verse']}"
             yield verse["id"], base, base if counts[word["lemmaId"]] == 1 else f"{base}#{seen[word['lemmaId']]}", word
+
+
+_VERSES = {v["id"]: v for v in EXODUS["verses"]}
+AMENDED_WORDS = {id(_VERSES["Exo." + a["ref"].removeprefix("Exo ").replace(":", ".")]["words"][a["token"]]) for a in AMENDS}
+
+
+def amended(word) -> bool:
+    return id(word) in AMENDED_WORDS
 
 
 FINAL_REFS: dict[tuple[str, str], str] = {}
@@ -286,15 +296,14 @@ class ExodusPackTest(unittest.TestCase):
             row = SOFER_FIX_REFS.get((w["lemmaId"], label)) or SOFER_FIX_REFS.get((w["lemmaId"], base))
             if row is None:
                 continue
-            if vid == "Exo.29.34" and w["lemmaId"] == "consecratis":
-                applied[row["rowId"]] += 1
+            applied[row["rowId"]] += 1
+            if amended(w):
                 continue
             gloss = GLOSSES[w["glossId"]]
             if row["changes"]:
                 self.assertEqual(row["newGloss"], gloss["primary"], (vid, w["la"]))
             if row["note"]:
-                self.assertEqual(row["note"], gloss["note"], (vid, w["la"]))
-            applied[row["rowId"]] += 1
+                self.assertEqual(user_notes.learner_note(row["note"]), gloss["note"], (vid, w["la"]))
         self.assertEqual(SOFER_FIX_ROWS, set(applied))
         self.assertEqual((568, 568, 604), (len(SOFER_FIX_ROWS), len(applied), sum(applied.values())))
 
@@ -316,8 +325,8 @@ class ExodusPackTest(unittest.TestCase):
 
     def test_sofer_fix_glosses_are_exodus_only_and_never_a_genesis_id(self):
         genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
-        sofer_ids = {gid for gid, g in GLOSSES.items() if g["source"] == "curated Biblical Latin (Exodus); Hebrew check by Sofer"}
-        self.assertEqual(len(SOFER_FIX_ROWS) - 1, len(sofer_ids))
+        sofer_ids = {gid for gid, g in GLOSSES.items() if g["source"] == user_notes.HEBREW_CHECK_SOURCE}
+        self.assertEqual(len(SOFER_FIX_ROWS), len(sofer_ids))
         self.assertEqual(set(), sofer_ids & genesis_ids)
 
     def test_sofers_per_verse_senses(self):
@@ -359,23 +368,70 @@ class ExodusPackTest(unittest.TestCase):
         gloss = GLOSSES[words[index]["glossId"]]
         self.assertEqual(("A379", "23.17", "the Lord"), (row["rowId"], row["latinRef"], row["newGloss"]))
         self.assertEqual(row["newGloss"], gloss["primary"])
-        self.assertEqual(row["note"], gloss["note"])
+        self.assertEqual(
+            'Hebrew reads ha-adon YHWH, "the Lord YHWH". By position Domino = ha-adon and Deo = YHWH, but that is inferred (uncertain). '
+            'No case word, because the preceding coram already gives "before".',
+            gloss["note"],
+        )
         gen = {w["glossId"] for v in GENESIS["verses"] for w in v["words"] if w["lemmaId"] == "domino"}
         self.assertNotIn(words[index]["glossId"], gen)
 
-    def test_consecratis_at_29_34_ships_the_confirmed_installation_gloss(self):
+    def test_consecratis_at_29_34_ships_its_data_row_with_scribas_note(self):
+        row = next(r for r in SOFER_ADDON if r["rowId"] == "A514")
         verses = {v["id"]: v for v in EXODUS["verses"]}
 
         def gloss(vid, form):
             return GLOSSES[next(w for w in verses[vid]["words"] if w["lemmaId"] == form)["glossId"]]
 
-        confirmed = gloss("Exo.29.34", "consecratis")
-        self.assertEqual("of the installation (installation offering)", confirmed["primary"])
-        self.assertEqual("Sofer via Mahomes, Dec 11", confirmed["source"])
-        self.assertIsNone(confirmed.get("note"))
-        self.assertNotIn("curated:exo_consecratis_a514", GLOSSES)
+        shipped = gloss("Exo.29.34", "consecratis")
+        self.assertEqual(("consecrated (installation offering)", "Hebrew millu'im, the installation offering; Latin uses a participle, 'consecrated'."), (row["newGloss"], row["note"]))
+        self.assertEqual((row["newGloss"], row["note"]), (shipped["primary"], shipped["note"]))
+        self.assertEqual(user_notes.HEBREW_CHECK_SOURCE, shipped["source"])
         self.assertEqual({"of installation (ordination)"}, {gloss(v, "consecrationis")["primary"] for v in ("Exo.29.22", "Exo.29.31")})
         self.assertEqual("you install (lit. fill the hand)", gloss("Exo.29.9", "initiaveris")["primary"])
+
+    def test_scribas_token_amends_ship_exodus_only_and_leave_genesis_alone(self):
+        self.assertEqual(39, len(AMENDS))
+        genesis_ids = {w["glossId"] for _, w in words(GENESIS)}
+        for amend in AMENDS:
+            verse = _VERSES["Exo." + amend["ref"].removeprefix("Exo ").replace(":", ".")]
+            word = verse["words"][amend["token"]]
+            gloss = GLOSSES[word["glossId"]]
+            self.assertEqual(_form(amend["form"]), word["lemmaId"], amend["id"])
+            self.assertNotIn(word["glossId"], genesis_ids, amend["id"])
+            if amend["proposed"].startswith("note: drop the sentence"):
+                self.assertEqual("the Lord", gloss["primary"])
+                self.assertNotIn("Replaces the Genesis", gloss["note"])
+                continue
+            self.assertEqual(amend["proposed"], gloss["primary"], amend["id"])
+            if amend.get("note"):
+                self.assertEqual(amend["note"], gloss["note"], amend["id"])
+        for key, primary in {
+            "curated:moriatur": "(before he) dies", "curated:aquae": "of water / waters", "curated:illi": "to that / those (m.)",
+            "curated:anni": "of the year / years", "curated:nomine": "by name / named", "curated:quo": "in/from which",
+            "curated:animae": "of the soul / living beings", "curated:impleverunt": "completed", "curated:varios": "speckled / spotted",
+            "curated:ornatus": "adornment / array", "curated:jussa": "commands", "curated:servi": "of the servant / servants",
+            "curated:deo": "to/for God",
+        }.items():
+            self.assertEqual(primary, GLOSSES[key]["primary"], key)
+
+    def test_no_shipped_gloss_names_an_agent_or_carries_process_wording(self):
+        offenders = {gid: user_notes.agent_text_in(g) for gid, g in GLOSSES.items() if user_notes.agent_text_in(g)}
+        self.assertEqual({}, offenders)
+        self.assertEqual({user_notes.HEBREW_CHECK_SOURCE}, {g["source"] for g in GLOSSES.values() if "Hebrew check" in g["source"]})
+
+    def test_learner_wording_removes_only_names_and_process_text(self):
+        note = user_notes.learner_note
+        self.assertEqual('Latin Dominus here stands for the divine name; no vocalization is given or implied.',
+                         note('Latin Dominus here stands for the divine name (Sofer flag 31); no vocalization is given or implied.'))
+        self.assertEqual('the Hebrew is not the divine name. human owner.',
+                         note('the Hebrew is not the divine name (Sofer flag 31 and sweep). human owner.'))
+        self.assertEqual('Latin gloss kept: the Hebrew line is uncertain. Hebrew side: (uncertain) - Hebrew: x.',
+                         note('Latin gloss kept: Sofer marked the line uncertain. Hebrew side: (uncertain) - Hebrew: x. Do not force.'))
+        self.assertEqual('The Hebrew here is tahareg, harag, generic "kill".',
+                         note('No note suggested by Sofer. Companion row so that 23:7 does not inherit the 20:13 change (the Hebrew there is tahareg, harag, generic "kill").'))
+        self.assertEqual('Hebrew word.', note('Hebrew word. flag 7.'))
+        self.assertEqual('Hebrew millu\'im, the installation offering.', note('Hebrew millu\'im, the installation offering.'))
 
     def test_arcum_at_30_6_is_untouched_by_the_sofer_fixes(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
@@ -392,7 +448,7 @@ class ExodusPackTest(unittest.TestCase):
         reused = 0
         for vid, base, label, w in labelled_tokens():
             form = w["lemmaId"]
-            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST or sofer_fixed(form, base):
+            if covered(form, base) or final_gloss(form, base, label) or form in EARLIEST or sofer_fixed(form, base) or amended(w):
                 continue
             self.assertEqual({w["glossId"]}, shipped[form] - split_ids, (vid, w["la"]))
             reused += 1

@@ -24,7 +24,7 @@ LEFTOVER_SHAPES = (
     re.compile(r"\s/\s?\d"),
     re.compile(r"\d+\.\d+"),
     re.compile(r"\bgen\.?\s?\d", re.I),
-    re.compile(r"\.\."),
+    re.compile(r"(?<!\.)\.\.(?!\.)"),
     re.compile(r"\s[,;]"),
     re.compile(r"\b(?:N|V|ADJ)\b"),
     re.compile(r"(?<!out )\b(?:do|to|of)\.$"),
@@ -186,7 +186,7 @@ class LeftoverGuardTest(unittest.TestCase):
     def test_no_shipped_gloss_note_carries_developer_text_or_a_fragment(self):
         bad = [
             (g["id"], g["note"]) for g in shipped_glosses().values()
-            if g.get("note") and g["source"] != user_notes.SOFER_SOURCE and leftovers(g["note"])
+            if g.get("note") and leftovers(g["note"])
         ]
         self.assertEqual([], bad[:5])
 
@@ -200,7 +200,17 @@ class LeftoverGuardTest(unittest.TestCase):
                 continue
             raw = path.read_bytes()
             text = gzip.decompress(raw) if path.suffix == ".gz" else raw
-            self.assertNotIn(b"Scriba", text, str(path))
+            self.assertIsNone(re.search(user_notes.AGENT_NAMES.pattern.encode(), text, re.I), str(path))
+
+    def test_no_shipped_gloss_names_an_agent_or_carries_process_wording_in_any_field(self):
+        self.assertEqual({}, {gid: user_notes.agent_text_in(g) for gid, g in shipped_glosses().items() if user_notes.agent_text_in(g)})
+
+    def test_the_name_guard_covers_every_agent_and_the_source_field(self):
+        for name in ("Sofer", "Scriba", "Mahomes", "Andy", "Critic", "Argus", "Grammateus"):
+            self.assertEqual([f"x {name} y"], user_notes.agent_text_in({"primary": "p", "senses": [], "source": f"x {name} y"}), name)
+            self.assertEqual([name.lower()], user_notes.agent_text_in({"primary": "p", "senses": [], "note": name.lower()}), name)
+        self.assertEqual([], user_notes.agent_text_in({"primary": "dexterous/handy", "senses": ["handy"], "definition": "sweep away"}))
+        self.assertEqual(["(flag 3)"], user_notes.agent_text_in({"primary": "p", "senses": [], "note": "(flag 3)"}))
 
 
 class ScribaRound6NoteTest(unittest.TestCase):

@@ -56,7 +56,7 @@ MUTANTS = [
     ('J05 About phonetics copy names the reviewer', ABOUT_SCREEN, 'Pronunciations are reviewed for accuracy.', 'Scriba accuracy-gates vocalizations.'),
     ('K01 final stubs not applied', SCR, 'for key, row in round4_final_stubs().items():', 'for key, row in {}.items():', 'jvm'),
     ('K02 duxit 26:34 loses its own gloss', SCR, '    ("Gen.26.34", "duxit"): "duxit_took_wives",\n', '', 'jvm'),
-    ('K03 gloss notes not sanitized', PIPE, 'user_notes.sanitize(gloss_ids)\n    gloss_ids = dict(sorted', 'gloss_ids = dict(sorted', 'jvm'),
+    ('K03 gloss notes not sanitized', PIPE, 'user_notes.sanitize(gloss_ids, reviewed_notes)\n    gloss_ids = dict(sorted', 'gloss_ids = dict(sorted', 'jvm'),
     ('K04 case-sensitive markers again', 'tools/pipeline/user_notes.py', 'rf"(?i)\\b(?:{SPLIT_BEFORE}', 'rf"\\b(?:{SPLIT_BEFORE}', 'jvm'),
     ('N01 abbreviations split sentences', 'tools/pipeline/user_notes.py', 'text = _protect(text)', 'text = text', 'jvm'),
     ('N02 only the first ref of a list removed', 'tools/pipeline/user_notes.py', '{REF}(?:/{REF})*|', '{REF}|', 'jvm'),
@@ -64,7 +64,7 @@ MUTANTS = [
     ('N04 curated replacement texts ignored', 'tools/pipeline/user_notes.py', 'if gloss_id in NOTE_OVERRIDES:', 'if False:', 'jvm'),
     ('N05 N/V/ADJ left as tags', 'tools/pipeline/user_notes.py', 'out = POS_TAG.sub(lambda m: f"({POS_WORDS[m.group(2)]})", out)', 'pass', 'jvm'),
     ('N06 fallback boundary moved', 'tools/pipeline/user_notes.py', '"", text)) < 3:', '"", text)) < 5:'),
-    ('N07 notes never sanitized', 'tools/pipeline/user_notes.py', 'if gloss.get("note"):', 'if False:', 'jvm'),
+    ('N07 notes never sanitized', 'tools/pipeline/user_notes.py', 'elif gloss.get("note"):', 'elif False:', 'jvm'),
     ('N08 verse-context clause kept', 'tools/pipeline/user_notes.py', 'verse-context|stays?|', 'stays?|', 'jvm'),
     ('N09 parenthesised disclaimers kept', 'tools/pipeline/user_notes.py', 'text = _drop_dev_parens(text)', 'text = text', 'jvm'),
     ('W01 keep etym marker dropped', 'tools/pipeline/user_notes.py', '|keep etym|', '|'),
@@ -97,9 +97,14 @@ MUTANTS = [
     ('Y04 only the first ref of a wave-1 row applied', SCR, 'for ref in row["allRefs"].split():', 'for ref in row["allRefs"].split()[:1]:'),
     ('V02 recurrence pointing at a Genesis sense ignored', PIPE, 'if (key, ref) in rows.genesis_sense:', 'if False:'),
     ('V06 Sofer change rows reuse a taken gloss id', PIPE, 'if not wanted or wanted in reserved or wanted in gloss_ids:', 'if not wanted:'),
-    ('V07 Sofer notes pass through the sanitizer', 'tools/pipeline/user_notes.py', 'if gloss.get("note") and gloss.get("source") != SOFER_SOURCE:', 'if gloss.get("note"):', 'jvm'),
-    ('V09 keep rows change the primary', PIPE, 'primary = row["newGloss"] if row["role"] == "change" else base["primary"]', 'primary = row["newGloss"]'),
+    ('V07 reviewed Hebrew notes pass through the sanitizer', 'tools/pipeline/user_notes.py', '        if gid in reviewed:', '        if False:', 'jvm'),
+    ('V09 keep rows change the primary', PIPE, 'primary = base["primary"] if keeps_gloss else row["newGloss"]', 'primary = row["newGloss"]'),
     ('V10 superseded base rows still apply', SCR, 'if r["type"] != "FITS_NONE" and r["rowId"] not in superseded', 'if r["type"] != "FITS_NONE"'),
+    ('T01 token amends not applied and the amend-applied assert dropped', PIPE,
+     [('    amend = amends.get((ref, index))', '    amend = None'),
+      ('    assert amends_applied == {a["id"] for a in amends.values()}, amends_applied ^ {a["id"] for a in amends.values()}\n', '')], None),
+    ('T02 name guard ignores the source field', 'tools/pipeline/user_notes.py', 'gloss.get("note"), gloss.get("source"), *gloss.get("senses"', 'gloss.get("note"), *gloss.get("senses"'),
+    ('T03 learner_note drops Hebrew explanations to nothing', 'tools/pipeline/user_notes.py', '        note = pattern.sub(replacement, note)\n    return note', '        note = pattern.sub(replacement, note)\n    return ""'),
     ('V08 exaltatio gets a banner gloss', 'tools/pipeline/data/exodus_sofer_sweep_addon.json', '"newGloss": "lifting-up, exaltation"', '"newGloss": "banner"'),
     ('E01 reuse accepts a form Genesis ships with several glosses', PIPE, 'if len(shipped) == 1:', 'if len(shipped) >= 1:'),
     ('E02 reuse ignores the pipeline pick and the FINAL ids', PIPE, 'if only == candidate or only in final_ids:', 'if True:'),
@@ -176,11 +181,15 @@ def run_mutants(only, bk):
             continue
         path = os.path.join(ROOT, rel)
         orig = open(path).read()
-        if a not in orig:
+        edits = a if isinstance(a, list) else [(a, b)]
+        if any(x not in orig for x, _ in edits):
             print(f'{name}: PATTERN NOT FOUND', flush=True); continue
         killers = []
         try:
-            open(path, 'w').write(orig.replace(a, b, 1))
+            mutated = orig
+            for x, y in edits:
+                mutated = mutated.replace(x, y, 1)
+            open(path, 'w').write(mutated)
             if rel.startswith('tools/'):
                 if 'stale' not in flags:
                     r = run(['python3', 'tools/pipeline/build_genesis_pack.py'])
