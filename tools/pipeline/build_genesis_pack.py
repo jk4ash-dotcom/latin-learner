@@ -22,7 +22,6 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import NamedTuple
 
 import scriba_v0119
 import genesis_recheck
@@ -5938,6 +5937,7 @@ SOFER_OLD_GLOSS_DRIFT = frozenset({
     ("owner / master (to the owner)", "to/for the Lord"),
     ("you shall (not) kill", "you shall (not) kill (same text; 23.7 had no explicit row)"),
 })
+SOFER_KEEP_ROWS_WITH_NEW_GLOSS = frozenset({"A379"})
 
 
 def exodus_final_splits() -> tuple[dict[tuple[str, str], str], dict[str, dict], frozenset[str], frozenset[str]]:
@@ -6017,7 +6017,11 @@ def exodus_sofer_gloss(
     """Return the gloss id after Sofer's per-verse fix for this token, if one lists it.
 
     A change row ships its new gloss under Scriba's key when it has one that no wave row or shipped gloss uses,
-    otherwise under curated:exo_<form>_<row>. A keep row ships a copy of the token's gloss with Sofer's note.
+    otherwise under curated:exo_<form>_<row>. A keep row ships a copy of the token's gloss with Sofer's note,
+    except A379 (23:17 Domino), whose newGloss "the Lord" replaces the Genesis curated:domino gloss at that verse.
+    The domino rows record oldGloss "to/for the Lord", while the Exodus pack had Scriba's wave gloss
+    "owner / master (to the owner)" there; the other 58 such rows are change rows that ship their own newGloss,
+    so that drift is intended.
     A row without a note keeps the old note.
     """
     key, label, ref = token
@@ -6025,7 +6029,8 @@ def exodus_sofer_gloss(
     if row is None:
         return gid
     base = gloss_ids[gid]
-    primary = row["newGloss"] if row["role"] == "change" else base["primary"]
+    keeps_gloss = row["role"] == "keep" and row["rowId"] not in SOFER_KEEP_ROWS_WITH_NEW_GLOSS
+    primary = base["primary"] if keeps_gloss else row["newGloss"]
     assert base["primary"] == row["oldGloss"] or (base["primary"], row["oldGloss"]) in SOFER_OLD_GLOSS_DRIFT, (
         row["rowId"], base["primary"], row["oldGloss"])
     if row["rowId"] not in made:

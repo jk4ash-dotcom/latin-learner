@@ -347,6 +347,19 @@ class ExodusPackTest(unittest.TestCase):
         self.assertNotEqual(gloss("Exo.33.9", "foederis")["note"], gloss("Exo.33.7", "foederis")["note"])
         self.assertNotEqual(gloss("Exo.40.21", "propositionis")["note"], gloss("Exo.35.13", "propositionis")["note"])
 
+    def test_domino_at_23_17_ships_the_lord_with_scribas_note(self):
+        row = next(r for r in SOFER_ADDON if r["rowId"] == "A379")
+        verses = {v["id"]: v for v in EXODUS["verses"]}
+        words = verses["Exo.23.17"]["words"]
+        index = next(i for i, w in enumerate(words) if w["lemmaId"] == "domino")
+        self.assertEqual("coram", words[index - 1]["lemmaId"])
+        gloss = GLOSSES[words[index]["glossId"]]
+        self.assertEqual(("A379", "23.17", "the Lord"), (row["rowId"], row["latinRef"], row["newGloss"]))
+        self.assertEqual(row["newGloss"], gloss["primary"])
+        self.assertEqual(row["note"], gloss["note"])
+        gen = {w["glossId"] for v in GENESIS["verses"] for w in v["words"] if w["lemmaId"] == "domino"}
+        self.assertNotIn(words[index]["glossId"], gen)
+
     def test_arcum_at_30_6_is_untouched_by_the_sofer_fixes(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
         token = next(w for w in verses["Exo.30.6"]["words"] if w["lemmaId"] == "arcum")
