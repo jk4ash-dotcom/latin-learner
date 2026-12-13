@@ -3,7 +3,8 @@ package com.latinpoc.learner.data
 object BookTitles {
     private val titles = mapOf(
         "Gen" to "Genesis",
-        "Exo" to "Exodus"
+        "Exo" to "Exodus",
+        "Lev" to "Leviticus"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

@@ -11,7 +11,7 @@ SCR = 'tools/pipeline/scriba_v0119.py'
 ABOUT_COPY = 'app/src/main/java/com/latinpoc/learner/ui/AboutCopy.kt'
 ABOUT_SCREEN = 'app/src/main/java/com/latinpoc/learner/ui/screens/AboutScreen.kt'
 GENERATED = ['app/src/main/assets/data', 'app/src/test/resources/data', 
-             'reports/pack_genesis.json', 'reports/pack_exodus.json']
+             'reports/pack_genesis.json', 'reports/pack_exodus.json', 'reports/pack_leviticus.json']
 
 MUTANTS = [
     ('Q01 ae/oe not a front vowel for c', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("ch" if nxt in FRONT else "k")'),
@@ -49,7 +49,7 @@ MUTANTS = [
     ('R14 gloss edited without regenerating', SCR, '(("lac",), "milk"),', '(("lac",), "milkk"),', 'stale'),
     ('R15 phonetic edited without regenerating', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("tch" if front_at(i + 1) else "k")', 'stale'),
     ('R16 catalog total edited without regenerating', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'stale'),
-    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.21-poc"', 'PACK_VERSION = "0.1.22-poc"'),
+    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.22-poc"', 'PACK_VERSION = "0.1.23-poc"'),
     ('J02 catalog glosses total off by one', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'jvm'),
     ('J03 phonetic-pending copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '" · pending review"', '" · pending Scriba"'),
     ('J04 stub copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '"Stub — pending review."', '"Stub — pending Scriba."'),
@@ -90,7 +90,8 @@ MUTANTS = [
     ('K10 sample glosses ordered by hash', PIPE, 'for gid in sorted(sample_gloss_ids) if gid in gloss_map}', 'for gid in sample_gloss_ids if gid in gloss_map}'),
     ('X03 Exodus 9.22 remap dropped', PIPE, '    (9, 22): (9, 21),\n', ''),
     ('X04 Exodus 28.43 remap dropped', PIPE, '    (28, 43): (28, 44),\n', ''),
-    ('X05 Exodus has no title', 'app/src/main/java/com/latinpoc/learner/data/BookTitles.kt', '"Gen" to "Genesis",\n        "Exo" to "Exodus"\n', '"Gen" to "Genesis"\n', 'jvm'),
+    ('X05 Exodus has no title', 'app/src/main/java/com/latinpoc/learner/data/BookTitles.kt', '"Exo" to "Exodus",\n', '', 'jvm'),
+    ('LV09 Leviticus has no title', 'app/src/main/java/com/latinpoc/learner/data/BookTitles.kt', '"Lev" to "Leviticus"', '', 'jvm'),
     ('X06 stub sheet blames Whitaker', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', 'stub -> "Stub — pending review."', 'stub -> "Stub — pending review (Whitaker miss)."', 'jvm'),
     ('Y01 wave-1 rows not applied', PIPE, 'row = rows.by_ref.get((key, ref))', 'row = None'),
     ('Y03 mismatched wave-1 rows overwrite the Genesis id', PIPE, 'if row["section"].endswith("reuse_mismatch") or (taken and taken["primary"] != row["proposedPrimary"]):', 'if False:'),
@@ -122,6 +123,14 @@ MUTANTS = [
     ('E11 later wave split overwritten by the default', SCR, 'defaults = {k: rows[0] for k, (_, rows) in earliest.items() if len({r["glossKey"] for r in rows}) == 1}', 'defaults = {k: rows[0] for k, (_, rows) in earliest.items()}'),
     ('P01 peccatum primary dangles', PIPE, '"sin",\n        ["sin", "offense"', '"sin to.",\n        ["sin", "offense"'),
     ('P02 peccatum (noun) back', PIPE, '"sin",\n        ["sin", "offense"', '"sin (noun)",\n        ["sin", "offense"'),
+    ('LV01 Leviticus reuses a per-verse Hebrew-check or amend gloss', PIPE, ' and gloss_ids[gid]["source"] != user_notes.HEBREW_CHECK_SOURCE and not AMEND_ID.match(gid)', ''),
+    ('LV02 Leviticus reuse accepts a form Genesis and Exodus ship with several glosses', PIPE, 'if len(earlier) == 1:', 'if len(earlier) >= 1:'),
+    ('LV03 Leviticus reuse ignores the pipeline pick and the FINAL ids', PIPE, 'and (only in exodus_ids or only == candidate or only in final_ids)', ''),
+    ('LV04 Genesis and Exodus book metas move to the catalog version', PIPE, 'GEN_EXO_PACK_VERSION = "0.1.21-poc"', 'GEN_EXO_PACK_VERSION = "0.1.22-poc"'),
+    ('LV05 Leviticus stub note changed', PIPE, 'LEVITICUS_STUB_NOTE = "Leviticus form awaiting a reviewed gloss."', 'LEVITICUS_STUB_NOTE = "Leviticus form."'),
+    ('LV06 Leviticus stubs ship a guessed primary', PIPE, '                    "primary": "[pending review]",\n                    "senses": [],\n                    "source": "stub",\n                    "definition": None,\n                    "note": LEVITICUS_STUB_NOTE', '                    "primary": "unknown",\n                    "senses": [],\n                    "source": "stub",\n                    "definition": None,\n                    "note": LEVITICUS_STUB_NOTE'),
+    ('LV07 Leviticus listed before Exodus in the catalog', PIPE, '                "osis": "Lev",\n                "title": "Leviticus",\n                "division": "Pentateuch",\n                "order": 2,', '                "osis": "Lev",\n                "title": "Leviticus",\n                "division": "Pentateuch",\n                "order": 0,'),
+    ('LV08 Leviticus never reuses an earlier gloss', PIPE, 'return only, "reused"', 'return f"stub:{key}", "stub"'),
     ('J07 null-message error never reaches the UI', 'app/src/main/java/com/latinpoc/learner/navigation/NavGraph.kt', '.onFailure { err = LoadUiCopy.errorDetail(it) }', '.onFailure { }'),
 ]
 

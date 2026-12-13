@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline Genesis and Exodus packs for Latin Learner POC.
+"""Build the offline Genesis, Exodus and Leviticus packs for Latin Learner POC.
 
 Sources (see docs/SOURCES.md):
   - Clementine Vulgate USFX (seven1m/open-bibles)
@@ -39,9 +39,12 @@ VULGATE = VENDOR / "open-bibles" / "lat-clementine-genesis.usfx.xml"
 DOUAY = VENDOR / "open-bibles" / "eng-dra-genesis.zefania.xml"
 VULGATE_EXODUS = VENDOR / "open-bibles" / "lat-clementine-exodus.usfx.xml"
 DOUAY_EXODUS = VENDOR / "open-bibles" / "eng-dra-exodus.zefania.xml"
+VULGATE_LEVITICUS = VENDOR / "open-bibles" / "lat-clementine-leviticus.usfx.xml"
+DOUAY_LEVITICUS = VENDOR / "open-bibles" / "eng-dra-leviticus.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
-PACK_VERSION = "0.1.21-poc"
+PACK_VERSION = "0.1.22-poc"
+GEN_EXO_PACK_VERSION = "0.1.21-poc"
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -6256,6 +6259,113 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     return pack, stats, reviewed
 
 
+LEVITICUS_STUB_NOTE = "Leviticus form awaiting a reviewed gloss."
+AMEND_ID = re.compile(r"^curated:exo_.+_m\d+[a-z]?$")
+
+
+def leviticus_reusable(gid: str, gloss_ids: dict) -> bool:
+    return not gid.startswith("stub:") and gloss_ids[gid]["source"] != user_notes.HEBREW_CHECK_SOURCE and not AMEND_ID.match(gid)
+
+
+def leviticus_gloss(
+    vid: str, key: str, whitaker: dict, shipped: dict[str, set[str]], exodus_ids: frozenset[str],
+    final_ids: frozenset[str], gloss_ids: dict,
+) -> tuple[str, str]:
+    earlier = shipped.get(key, set())
+    if len(earlier) == 1:
+        only = next(iter(earlier))
+        scriba = scriba_v0119.resolve(vid, key)
+        candidate = scriba["id"] if scriba else resolve_gloss(key, whitaker, {})
+        if leviticus_reusable(only, gloss_ids) and (only in exodus_ids or only == candidate or only in final_ids):
+            return only, "reused"
+    return f"stub:{key}", "stub"
+
+
+def build_leviticus(whitaker: dict, shipped: dict[str, set[str]], exodus_ids: frozenset[str], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
+    lat = parse_vulgate(VULGATE_LEVITICUS, "LEV")
+    eng = parse_douay(DOUAY_LEVITICUS)
+    final_ids = exodus_final_splits()[2]
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    entries_before = len(gloss_ids)
+    how_tokens: dict[str, int] = defaultdict(int)
+    form_keys: dict[str, set[str]] = defaultdict(set)
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = resolve_english("Lev", c, v, eng, {}, {})
+        gaps.extend(gap_bits)
+        vid = f"Lev.{c}.{v}"
+        words = []
+        for surface in tokenize_latin(lat[(c, v)]):
+            key = lemma_key(surface)
+            phonetic, pending = token_phonetic(surface)
+            gid, how = leviticus_gloss(vid, key, whitaker, shipped, exodus_ids, final_ids, gloss_ids)
+            how_tokens[how] += 1
+            form_keys[how].add(key)
+            if how == "stub":
+                gloss_ids.setdefault(gid, {
+                    "id": gid,
+                    "primary": "[pending review]",
+                    "senses": [],
+                    "source": "stub",
+                    "definition": None,
+                    "note": LEVITICUS_STUB_NOTE,
+                })
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": key or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Lev",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"},
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": PACK_VERSION,
+            "scope": "Leviticus (Clementine Vulgate)",
+            "book": "Lev",
+            "title": "Leviticus",
+            "glosses": {
+                **meta["glosses"],
+                "policy": meta["glosses"]["policy"] + " Leviticus forms without a reviewed gloss are marked pending review.",
+            },
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Lev", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len(form_keys["reused"] | form_keys["stub"]),
+        "reusedTokens": how_tokens["reused"],
+        "reusedForms": len(form_keys["reused"]),
+        "glossStubTokens": how_tokens["stub"],
+        "glossStubForms": len(form_keys["stub"]),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats
+
+
 def build(out_root: Path = ROOT):
     ASSETS = out_root / ASSETS_REL
     TEST_RES = out_root / TEST_RES_REL
@@ -6358,7 +6468,7 @@ def build(out_root: Path = ROOT):
     pack = {
         "meta": {
             "name": "latin-learner",
-            "version": PACK_VERSION,
+            "version": GEN_EXO_PACK_VERSION,
             "generatedAt": GENERATED_AT,
             "scope": "Genesis (Clementine Vulgate)",
             "book": "Gen",
@@ -6393,13 +6503,19 @@ def build(out_root: Path = ROOT):
     }
 
     exodus_pack, exodus_stats, reviewed_notes = build_exodus(whitaker, genesis_glosses, gloss_ids, pack["meta"])
+    shipped = defaultdict(set)
+    for verse in verses_out + exodus_pack["verses"]:
+        for word in verse["words"]:
+            shipped[word["lemmaId"] or ""].add(word["glossId"])
+    exodus_ids = frozenset(w["glossId"] for verse in exodus_pack["verses"] for w in verse["words"])
+    leviticus_pack, leviticus_stats = build_leviticus(whitaker, shipped, exodus_ids, gloss_ids, pack["meta"])
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis and Exodus (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus)",
+        "scope": "Genesis, Exodus and Leviticus (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -6422,18 +6538,29 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Exo.json",
                 "assetGz": "data/books/Exo.json.gz",
             },
+            {
+                "osis": "Lev",
+                "title": "Leviticus",
+                "division": "Pentateuch",
+                "order": 2,
+                "chapters": leviticus_stats["chapters"],
+                "verses": leviticus_stats["verses"],
+                "asset": "data/books/Lev.json",
+                "assetGz": "data/books/Lev.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
         "totals": {
-            "books": 2,
-            "verses": len(verses_out) + exodus_stats["verses"],
+            "books": 3,
+            "verses": len(verses_out) + exodus_stats["verses"] + leviticus_stats["verses"],
             "glosses": len(gloss_ids),
-            "glossHits": gloss_hits + exodus_stats["tokens"] - exodus_stats["glossStubTokens"],
-            "glossCurated": gloss_curated + exodus_stats["curatedTokens"],
-            "glossStubs": gloss_stubs + exodus_stats["glossStubTokens"],
-            "phoneticPending": phonetic_pending + exodus_stats["phoneticPending"],
-            "englishGaps": len(meta_gaps) + exodus_stats["metaGaps"],
+            "glossHits": gloss_hits + exodus_stats["tokens"] - exodus_stats["glossStubTokens"]
+            + leviticus_stats["tokens"] - leviticus_stats["glossStubTokens"],
+            "glossCurated": gloss_curated + exodus_stats["curatedTokens"] + leviticus_stats["curatedTokens"],
+            "glossStubs": gloss_stubs + exodus_stats["glossStubTokens"] + leviticus_stats["glossStubTokens"],
+            "phoneticPending": phonetic_pending + exodus_stats["phoneticPending"] + leviticus_stats["phoneticPending"],
+            "englishGaps": len(meta_gaps) + exodus_stats["metaGaps"] + leviticus_stats["metaGaps"],
         },
     }
 
@@ -6453,6 +6580,7 @@ def build(out_root: Path = ROOT):
 
     write_json_gz(ASSETS / "books" / "Gen.json", pack)
     write_json_gz(ASSETS / "books" / "Exo.json", exodus_pack)
+    write_json_gz(ASSETS / "books" / "Lev.json", leviticus_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -6584,7 +6712,7 @@ def build(out_root: Path = ROOT):
             must_still_stub.append(m)
 
     stats = {
-        "version": PACK_VERSION,
+        "version": GEN_EXO_PACK_VERSION,
         "chapters": len(chapters),
         "verses": len(verses_out),
         "tokens": sum(len(v["words"]) for v in verses_out),
@@ -6605,8 +6733,10 @@ def build(out_root: Path = ROOT):
         json.dumps(stats, indent=2) + "\n", encoding="utf-8"
     )
     (REPORTS / "pack_exodus.json").write_text(json.dumps(exodus_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_leviticus.json").write_text(json.dumps(leviticus_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
+    print(json.dumps(leviticus_stats, indent=2))
     print("Assets written under", ASSETS)
 
 

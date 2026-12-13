@@ -1,0 +1,14 @@
+{
+  "chapters": 27,
+  "verses": 858,
+  "tokens": 13809,
+  "distinctForms": 3227,
+  "reusedTokens": 9521,
+  "reusedForms": 1475,
+  "glossStubTokens": 4288,
+  "glossStubForms": 1752,
+  "curatedTokens": 7316,
+  "newGlossEntries": 1752,
+  "phoneticPending": 0,
+  "metaGaps": 0
+}
