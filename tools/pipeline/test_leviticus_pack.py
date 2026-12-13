@@ -99,22 +99,77 @@ class LeviticusPackTest(unittest.TestCase):
         lepra = build_genesis_pack.lepra_people_primaries()
         by_ref = {(v["id"], i): w for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])}
         tokens = scriba_tokens()
-        self.assertEqual(4620, len(tokens))
-        on_earlier_ids = 0
+        self.assertEqual(4662, len(tokens))
+        tokens_on_earlier_ids = 0
         for ref, row in tokens.items():
             w = by_ref[ref]
             gloss = GLOSSES[w["glossId"]]
             self.assertIn(w["la"], row["surfaceForms"], ref)
             self.assertEqual(lepra.get(row["glossKey"], row["proposedPrimary"]), gloss["primary"], ref)
-            if gloss["source"] in (build_genesis_pack.LEVITICUS_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE):
-                held = row["glossKey"] in build_genesis_pack.LEVITICUS_NOTES_HELD
-                self.assertEqual(scriba_v0119.NOTE if held or not row["note"] else row["note"], gloss["note"], ref)
-                hebrew = row["hebrewCheck"] == "applied"
-                self.assertEqual(hebrew, gloss["source"] == build_genesis_pack.LEVITICUS_HEBREW_SOURCE, ref)
+            if gloss["source"] in (
+                build_genesis_pack.LEVITICUS_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE, build_genesis_pack.LEVITICUS_PENDING_SOURCE,
+            ):
+                self.assertEqual(row["note"] or scriba_v0119.NOTE, gloss["note"], ref)
+                if row["status"] == "final":
+                    hebrew = row["hebrewCheck"] == "applied"
+                    self.assertEqual(hebrew, gloss["source"] == build_genesis_pack.LEVITICUS_HEBREW_SOURCE, ref)
             else:
-                on_earlier_ids += 1
+                tokens_on_earlier_ids += 1
+                self.assertEqual("final", row["status"], ref)
                 self.assertIn(row["note"] or None, (None, gloss["note"]), ref)
-        self.assertEqual(211, on_earlier_ids)
+        self.assertEqual(186, tokens_on_earlier_ids)
+
+    def test_the_plaga_note_ships_scribas_repaired_text(self):
+        gloss = GLOSSES[next(w["glossId"] for v in LEVITICUS["verses"] if v["id"] == "Lev.13.26" for i, w in enumerate(v["words"]) if i == 9)]
+        self.assertEqual("No Hebrew word stands behind this Latin word (Hebrew check).", gloss["note"])
+
+    def test_rows_still_pending_james_ship_under_a_neutral_label_and_are_counted(self):
+        pending = [r for r in scriba_rows() if r["status"] == "pending-james"]
+        refs = {(f"Lev.{ref.split('#')[0]}", int(ref.split("#")[1])) for r in pending for ref in r["tokenRefs"].split()}
+        labelled = {
+            (v["id"], i) for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])
+            if GLOSSES[w["glossId"]]["source"] == build_genesis_pack.LEVITICUS_PENDING_SOURCE
+        }
+        self.assertEqual((46, 93), (len(pending), len(refs)))
+        self.assertEqual(refs, labelled)
+        self.assertEqual({"final", "pending-james"}, {r["status"] for r in scriba_rows()})
+        self.assertEqual("curated Biblical Latin (Leviticus); awaiting final wording", build_genesis_pack.LEVITICUS_PENDING_SOURCE)
+        self.assertEqual([], user_notes.agent_text_in({"source": build_genesis_pack.LEVITICUS_PENDING_SOURCE}))
+        report = json.loads((ROOT / "reports" / "pack_leviticus.json").read_text(encoding="utf-8"))
+        self.assertEqual(93, report["pendingJamesTokens"])
+
+    def test_a_row_pending_james_never_takes_an_older_id(self):
+        known = {"curated:x": {"primary": "p", "note": None}}
+        row_id = lambda reuse: build_genesis_pack.leviticus_row_id("curated:x", None, "p", None, dict(known), set(), reuse=reuse)
+        self.assertEqual("curated:x", row_id(True))
+        self.assertEqual("curated:x_lev", row_id(False))
+
+    def test_the_build_refuses_a_row_status_other_than_final_or_pending_james(self):
+        data = json.loads(build_genesis_pack.LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))
+        data["rows"][0]["status"] = "draft"
+        with tempfile.TemporaryDirectory() as tmp:
+            edited = Path(tmp) / "final.json"
+            edited.write_text(json.dumps(data), encoding="utf-8")
+            with mock.patch.object(build_genesis_pack, "LEVITICUS_SCRIBA_FINAL", edited):
+                with self.assertRaisesRegex(ValueError, "draft"):
+                    build_genesis_pack.leviticus_scriba_glosses({})
+
+    def test_the_lepra_noun_is_validated_at_build_time(self):
+        swap = json.loads(build_genesis_pack.LEVITICUS_LEPRA_PEOPLE.read_text(encoding="utf-8"))
+        bad = ["", None, "   ", "[~skin disease]", "{noun}", "skin <b>disease</b>", "Sofer disease", "scriba", "Andy", "flag 3 disease", "curated:lepra"]
+        with tempfile.TemporaryDirectory() as tmp:
+            edited = Path(tmp) / "swap.json"
+            with mock.patch.object(build_genesis_pack, "LEVITICUS_LEPRA_PEOPLE", edited):
+                for noun in bad:
+                    with self.subTest(noun=noun):
+                        edited.write_text(json.dumps(swap), encoding="utf-8")
+                        if noun is not None:
+                            with self.assertRaises(ValueError):
+                                build_genesis_pack.lepra_people_primaries(noun)
+                        edited.write_text(json.dumps({**swap, "noun": noun}), encoding="utf-8")
+                        with self.assertRaises(ValueError):
+                            build_genesis_pack.lepra_people_primaries()
+        self.assertEqual("skin disease", build_genesis_pack.lepra_people_primaries(" skin disease ")["curated:lepra_people_lepra"])
 
     def test_earlier_books_keep_their_gloss_entries(self):
         for w in words(GENESIS) + words(EXODUS):
@@ -163,7 +218,7 @@ class LeviticusPackTest(unittest.TestCase):
         self.assertEqual(build_genesis_pack.PACK_VERSION, CATALOG["version"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         report = json.loads((ROOT / "reports" / "pack_leviticus.json").read_text(encoding="utf-8"))
-        self.assertEqual((858, 13809, 4620, 0), (report["verses"], report["tokens"], report["scribaTokens"], report["glossStubTokens"]))
+        self.assertEqual((858, 13809, 4662, 0), (report["verses"], report["tokens"], report["scribaTokens"], report["glossStubTokens"]))
 
 
 if __name__ == "__main__":

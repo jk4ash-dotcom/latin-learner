@@ -101,12 +101,19 @@ class ScribaRound5NotesTest {
     }
 
     @Test
+    fun glossesAwaitingFinalWordingShipUnderANeutralLabel() {
+        val awaiting = runBlocking { repo.ensureGlosses() }.values.filter { it.source.endsWith("awaiting final wording") }
+        assertEquals(46, awaiting.size)
+        assertEquals(setOf("curated Biblical Latin (Leviticus); awaiting final wording"), awaiting.map { it.source }.toSet())
+    }
+
+    @Test
     fun everyHebrewCheckGlossKeepsANote() {
         val glosses = runBlocking { repo.ensureGlosses() }.values
         val hebrew = glosses.filter { it.source.endsWith("Hebrew check") }
         assertEquals(571, hebrew.count { it.source == "curated Biblical Latin (Exodus); Hebrew check" })
-        assertEquals(393, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
-        assertEquals(571 + 393, hebrew.size)
+        assertEquals(380, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
+        assertEquals(571 + 380, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

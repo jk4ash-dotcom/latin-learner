@@ -197,3 +197,19 @@ curated:offert_lev_hc3,curated:offert,brings / offers,brings / offers,True
 curated:venundetur_levfix,curated:venundetur,(that he) be sold,let it be sold,False
 curated:noluerit_levfix,curated:noluerit,(if she) will not,has been unwilling (will not),False
 curated:obtulit_lev_hc1,curated:obtulit,offered,offered,True
+curated:patiens_lev22,curated:patiens,patient / long-suffering,suffering (from),False
+curated:patiens_lev26,curated:patiens,patient / long-suffering,enduring,False
+curated:suavitatis_lev,w:suavitat,"charm, attractiveness",of sweetness (pleasing),False
+curated:orta_lev,w:ort,rise (sun/river),arisen (broken out),False
+curated:placabilis_lev,curated:placabilis,easily appeased / forgiving,acceptable (appeasing),False
+curated:colonus_lev,w:colon,"farmer, cultivator, tiller",settler (resident),False
+curated:peregrinus_lev,w:peregrin,"foreign, strange, alien",foreigner (stranger),False
+curated:peregrinum_lev,w:peregrin,"foreign, strange, alien",stranger (foreigner),False
+curated:excelsa_lev,curated:excelsa,high / lofty,high places,False
+curated:solitudinis_lev,curated:solitudinis,of the wilderness,of desolation,False
+curated:residui_lev,w:residu,remaining (to be done),remaining (left over),False
+curated:tactus_lev,curated:tactus,touched / struck,touch (contact),False
+curated:manus_lev,curated:manus,hand,hands,False
+curated:ancillae_lev,curated:ancillae,of the maidservant / maidservants,to/for the maidservant,False
+curated:alienigenae_lev,w:alienigen,"different, foreign, alien",of a foreigner,False
+curated:quis_lev,curated:quis,who?,anyone (someone),False
