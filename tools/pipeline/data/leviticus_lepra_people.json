@@ -1,0 +1,15 @@
+{
+ "swapGroup": "lepra_people",
+ "noun": "skin disease",
+ "primary": {
+  "curated:lepra_people_lepra": "{noun}",
+  "curated:lepra_people_lepra_tsaraat": "{noun} (tsara'at)",
+  "curated:lepra_people_leprae": "of {noun}",
+  "curated:lepra_people_leprae_tsaraat": "of {noun} (tsara'at)",
+  "curated:lepra_people_lepram": "{noun}",
+  "curated:lepra_people_lepram_tsaraat": "{noun} (tsara'at)",
+  "curated:lepra_people_leprosi_tsaraat": "of the person with {noun} (tsara'at)",
+  "curated:lepra_people_leprosus": "person with {noun}",
+  "curated:lepra_people_leprosus_tsaraat": "person with {noun} (tsara'at)"
+ }
+}

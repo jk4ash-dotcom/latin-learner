@@ -64,11 +64,12 @@ class LeviticusUiTest {
     }
 
     @Test
-    fun anUnreviewedFormShowsPendingReview() {
+    fun aFormScribaReviewedShowsHerGloss() {
         openLeviticusOneOne()
 
         tapChip("tabernaculo")
-        compose.onNodeWithText("[pending review]").assertExists()
-        compose.onNodeWithText("Stub — pending review.").assertExists()
+        compose.onNodeWithText("tent (of meeting)").assertExists()
+        compose.onNodeWithText("[pending review]").assertDoesNotExist()
+        compose.onNodeWithText("Stub — pending review.").assertDoesNotExist()
     }
 }

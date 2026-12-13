@@ -1,0 +1,199 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:hostiam_lev_hc1,curated:hostiam,sacrificial victim / offering,sacrificial victim / offering,True
+curated:offerens_lev_hc1,curated:offerens,offering,offering,True
+curated:victimas_lev_hc1,curated:victimas,victims / beasts (for slaughter),victims / beasts (for slaughter),True
+curated:offeret_lev_hc1,curated:offeret,will offer / present,will offer / present,True
+curated:hostiae_lev_hc1,curated:hostiae,of the victim (sacrifice),of the burnt offering,False
+curated:circuitum_lev,curated:circuitum,circuit (per circuitum = round about),circuit (per circuitum: round about),False
+curated:ante_before_lev,curated:ante_before,before / in front of,before (in front of),False
+curated:subjicient_levfix,curated:subjicient,will bring (into servitude),they shall put (under),False
+curated:lignorum_lev,curated:lignorum,of the trees,of wood,False
+curated:respicit_lev,curated:respicit,faces / looks toward,faces (looks toward),False
+curated:ligna_wood_lev,curated:ligna_wood,wood,wood (pieces of wood),False
+curated:pullis_levfix,curated:pullis,foals,young (birds),False
+curated:plagam_lev,curated:plagam,region / quarter,"region (side, quarter)",False
+curated:lignis_lev,curated:lignis,wood / timbers,wood (firewood),False
+curated:cum_when_lev,curated:cum_when,when / since,when,False
+curated:quod_what_lev,curated:quod_what,what?,what (that which),False
+curated:sanctum_lev_hc1,curated:sanctum,holy,holy,True
+curated:sanctorum_lev_hc1,curated:sanctorum,of holy (things),of holy (things),True
+curated:domini_lev,curated:domini,of the Lord / master's,of the LORD (YHWH),False
+curated:sacrificium_lev_hc1,curated:sacrificium,sacrifice,grain offering,False
+curated:munera_lev,curated:munera,gifts / offerings,gifts (offerings),False
+curated:sale_levfix,curated:sale,Sale (proper name),(with) salt,False
+curated:primitias_hc1,curated:primitias,firstfruits,firstfruits,True
+curated:oblationem_lev_hc1,curated:oblationem,offering,food offering (offering by fire),False
+curated:adipem_lev_hc1,curated:adipem,fat,fat,True
+curated:sacrificium_lev_hc2,curated:sacrificium,sacrifice,food offering (offering by fire),False
+curated:juxta_beside_lev,curated:juxta_beside,beside / near,beside (near),False
+curated:oblationis_lev_hc1,curated:oblationis,of the offering,of the food offering (offering by fire),False
+curated:mandatis_lev,curated:mandatis,charges / instructions,commandments,False
+curated:ut_that_lev,curated:ut_that,that / so that / in order that,that (so that),False
+curated:peccato_lev_hc1,curated:peccato,sin,sin (sin offering),False
+curated:sanguine_f1,curated:sanguine,blood,blood,True
+curated:sanguine_f2,curated:sanguine,blood,blood,True
+curated:eodem_lev,curated:eodem,(the) same,the same,False
+curated:peccato_lev_hc2,curated:peccato,sin,sin offering,False
+curated:castra_lev,curated:castra,camp / host,camp,False
+curated:turba_lev,curated:turba,crowd / multitude,crowd (multitude),False
+curated:domini_lev_hc1,curated:domini,of the Lord / master's,of the LORD (YHWH),False
+curated:tincto_levfix,curated:tincto,dyed,dipped,False
+curated:hostiae_lev_hc2_f1,curated:hostiae,of the victim (sacrifice),of the victim (sacrifice),True
+curated:peccato_lev_hc3,curated:peccato,sin,sin offering,False
+curated:hostiae_lev_hc3_f1,curated:hostiae,of the victim (sacrifice),of the victim (sacrifice),True
+curated:adeps_lev_hc1,curated:adeps,fat,fat,True
+curated:pro_as_lev,curated:pro_as,in exchange for / as,for,False
+curated:iniquitatem_lev,curated:iniquitatem,iniquity / wickedness,iniquity (guilt),False
+curated:aliquid_lev,curated:aliquid,something,anything (something),False
+curated:pullos_levfix,curated:pullos,foals,young (birds),False
+curated:ut_as_lev,curated:ut_as,as / just as,as,False
+curated:munere_lev_hc1,curated:munere,gift,grain offering,False
+curated:sanctificata_lev_hc1,curated:sanctificata,made holy,made holy,True
+curated:sanctuarii_lev_hc1,curated:sanctuarii,of the sanctuary,of the sanctuary,True
+curated:offerens_lev_hc2,curated:offerens,offering,offering,True
+curated:peccati_lev_hc1,curated:peccati,of sin (gen.),of the guilt offering,False
+curated:peccato_lev_hc4,curated:peccato,sin,guilt offering,False
+curated:praecipe_lev,curated:praecipe,command,command!,False
+curated:domini_lev_hc2,curated:domini,of the Lord / master's,of the Lord,False
+curated:patri_lev,curated:patri,(to the) father,to (his) father,False
+curated:omne_lev,curated:omne,every / all,every (all),False
+curated:offert_lev_hc1,curated:offert,brings / offers,offers (as a sin offering),False
+curated:sanctificabitur_lev_hc1,curated:sanctificabitur,will be made holy,will be made holy,True
+curated:sancto_lev_hc1,curated:sancto,holy (place),holy (place),True
+curated:hostiae_lev_hc4_f1,curated:hostiae,of the victim (sacrifice),of the victim (sacrifice),True
+curated:sancta_lev_hc1,curated:sancta,holy,holy,True
+curated:victima_lev_hc1_f1,curated:victima,victim (for sacrifice),victim (for sacrifice),True
+curated:hostiae_lev_hc5,curated:hostiae,of the victim (sacrifice),of the victim (sacrifice),True
+curated:offert_lev_hc2,curated:offert,brings / offers,brings / offers,True
+curated:victimam_lev_hc1_f1,curated:victimam,victim (for sacrifice),victim (for sacrifice),True
+curated:pro_as_lev_hc1,curated:pro_as,in exchange for / as,for (as),False
+curated:primitiis_lev_hc1,curated:primitiis,firstfruits,firstfruits,True
+curated:hostiae_lev_hc6,curated:hostiae,of the victim (sacrifice),of the peace offering,False
+curated:eadem_lev,curated:eadem,(the) same,the same,False
+curated:oblata_lev_hc1,curated:oblata,offered,offered,True
+curated:rei_lev,curated:rei,of the matter,of (any) thing,False
+curated:varios_lev,curated:varios,speckled / spotted,various,False
+curated:offerat_lev_hc1,curated:offerat,(that) he may offer,(that) he may offer,True
+curated:hostiae_lev_hc7,curated:hostiae,of the victim (sacrifice),of the food offering (offering by fire),False
+curated:oblata_lev_hc2,curated:oblata,offered,offered (as a wave offering),False
+curated:primitias_hc2,curated:primitias,firstfruits,firstfruits,True
+curated:pro_as_lev_hc2,curated:pro_as,in exchange for / as,for,False
+curated:deserto_lev,curated:deserto,desert / wilderness,desert (wilderness),False
+curated:fudit_lev,curated:fudit,poured out,poured (out),False
+curated:fudit_lev_f1,curated:fudit,poured out,dashed (threw),False
+curated:adipem_lev_hc2,curated:adipem,fat,fat,True
+curated:moriamini_levfix,curated:moriamini,(that) you may not die,(lest) you die,False
+curated:pro_as_lev_hc3,curated:pro_as,in exchange for / as,as (for),False
+curated:ora_levfix,curated:ora,edge / border,pray!,False
+curated:victimam_lev_hc2_f1,curated:victimam,victim (for sacrifice),victim (for sacrifice),True
+curated:obtuleruntque_lev_hc1,curated:obtuleruntque,and offered,and they handed (it to him),False
+curated:hostiam_lev_hc2,curated:hostiam,sacrificial victim / offering,burnt offering,False
+curated:obtulerunt_lev_hc1,curated:obtulerunt,presented,they handed (it to him),False
+curated:ingressi_lev,curated:ingressi,entered / went in,entered (having gone in),False
+curated:oblatione_lev_hc1,curated:oblatione,offering,food offering (offering by fire),False
+curated:oblatum_lev_hc1,curated:oblatum,offered,offered (as a wave offering),False
+curated:hostiam_lev_hc3_f1,curated:hostiam,sacrificial victim / offering,sacrificial victim / offering,True
+curated:sanctuario_lev_hc1,curated:sanctuario,sanctuary,sanctuary,True
+curated:victima_lev_hc2_f1,curated:victima,victim (for sacrifice),victim (for sacrifice),True
+curated:polluetur_lev_hc1,curated:polluetur,will be defiled,will be defiled,True
+curated:sitis_levfix,curated:sitis,you (pl.) may be,(lest) you be,False
+curated:sancti_lev_hc1,curated:sancti,holy,holy,True
+curated:sanctus_lev_hc1,curated:sanctus,holy,holy,True
+curated:animae_lev,curated:animae,of the soul / living beings,of the soul (living being),False
+curated:mundi_lev_hc1,curated:mundi,of the world,of the clean,False
+curated:sanctuarium_lev_hc1,curated:sanctuarium,sanctuary,sanctuary,True
+curated:pullum_levfix,curated:pullum,colt,young (bird),False
+curated:plaga_lev_f1,curated:plaga,plague / blow,mark (affliction),False
+curated:plaga_lev_f2,curated:plaga,plague / blow,mark (affliction),False
+curated:plaga_lev_f3,curated:plaga,plague / blow,mark (affliction),False
+curated:plaga_lev_f4,curated:plaga,plague / blow,swelling (raised patch),False
+curated:plaga_lev_f5,curated:plaga,plague / blow,scall (scaly patch),False
+curated:si_whether_lev,curated:si_whether,whether,whether (if),False
+curated:visus_levfix,curated:visus,seemed,seen (examined),False
+curated:versa_lev,curated:versa,turned (into),turned (changed),False
+curated:natum_lev,curated:natum,born,arisen (born),False
+curated:vicina_lev,curated:vicina,(woman) neighbor,near (neighboring),False
+curated:offerat_lev_hc2,curated:offerat,(that) he may offer,(that) he may offer,True
+curated:lignum_lev,curated:lignum,tree,wood (piece of wood),False
+curated:alium_lev,curated:alium,another,the other,False
+curated:ligno_levfix,curated:ligno,from/on the tree,wood,False
+curated:maneat_levfix,curated:maneat,let (her) stay,(that) he may stay,False
+curated:decimas_lev,curated:decimas,tithes / tenth part,tenths (tithes),False
+curated:sacrificium_lev_hc3_f1,curated:sacrificium,sacrifice,sacrifice,True
+curated:oblationem_lev_hc2,curated:oblationem,offering,wave offering,False
+curated:sacrificium_lev_hc4,curated:sacrificium,sacrifice,sacrifice,True
+curated:videat_levfix,curated:videat,may (the Lord) see,(that) he may see,False
+curated:fiant_levfix,curated:fiant,let there be / let (them) be made,(lest) they become (be made),False
+curated:alia_lev,curated:alia,other / another,other,False
+curated:ingressus_lev,curated:ingressus,having entered / went in,having entered,False
+curated:lignumque_levfix,curated:lignumque,and the tree,and wood,False
+curated:dimiserit_levfix,curated:dimiserit,(if) he leaves,has let go (sent away),False
+curated:varias_levfix,curated:varias,speckled,various,False
+curated:foedus_lev,curated:foedus,covenant,foul,False
+curated:stratum_lev,curated:stratum,bed / couch,bed (couch),False
+curated:moriantur_levfix,curated:moriantur,(lest) they die,(that) they may die,False
+curated:moriantur_levfix_f1,curated:moriantur,(lest) they die,let them die (be put to death),False
+curated:propitiatorio_lev_hc1,curated:propitiatorio,propitiatory (mercy seat),propitiatory (mercy seat),True
+curated:oraculum_lev,curated:oraculum,oracle (place of God's speaking),oracle (mercy seat),False
+curated:solitudinem_lev,curated:solitudinem,desolation / wilderness,wilderness (desolation),False
+curated:incensum_lev_hc1,curated:incensum,incense / what is burned,incense / what is burned,True
+curated:sancta_lev_hc2,curated:sancta,holy,holy,True
+curated:regione_lev,curated:regione,region,opposite (e regione: facing),False
+curated:oraculi_lev_hc1,curated:oraculi,of the oracle (place of God's speaking),of the oracle (place of God's speaking),True
+curated:egrediatur_levfix,curated:egrediatur,(lest) it go out / depart,he go out (come out),False
+curated:advena_lev,curated:advena,stranger / sojourner,stranger (sojourner),False
+curated:sanctificentur_lev_hc1,curated:sanctificentur,(let them) be consecrated,(let them) be consecrated,True
+curated:pro_as_lev_hc4,curated:pro_as,in exchange for / as,for,False
+curated:praecepta_lev,curated:praecepta,precepts / commands,precepts (statutes),False
+curated:coitus_levfix,curated:coitus,of mating,intercourse (union),False
+curated:proximi_lev,curated:proximi,of (his) neighbor,of (your) neighbor,False
+curated:jumento_lev,curated:jumento,beast (of burden),beast (domestic animal),False
+curated:faciatis_levfix,curated:faciatis,do (do nothing),you should do (make),False
+curated:faciatis_levfix_f1,curated:faciatis,do (do nothing),(lest) you do (make),False
+curated:gentem_lev,curated:gentem,nation / people,nation,False
+curated:mandata_lev,curated:mandata,commandments / commands,commandments,False
+curated:eo_that_lev,curated:eo_that,that (eo tempore = at that time),that,False
+curated:tertium_lev,curated:tertium,a third (son),third,False
+curated:nomine_lev,curated:nomine,by name / named,name,False
+curated:facies_make_lev,curated:facies_make,you will make,you shall do (make),False
+curated:quarto_lev,curated:quarto,a fourth time,fourth,False
+curated:impleatur_levfix,curated:impleatur,(that) it be fulfilled,it be filled,False
+curated:polluerit_lev_hc1,curated:polluerit,profanes,has profaned,False
+curated:operatus_lev,curated:operatus,worked / done,done (having worked),False
+curated:mutuo_lev,curated:mutuo,mutually / to one another,mutually (to one another),False
+curated:pontifex_hc1,curated:pontifex,high priest,high priest,True
+curated:sanctis_lev_hc1,curated:sanctis,holy (things),holy (things),True
+curated:sanctis_lev_hc2,curated:sanctis,holy (things),holy (things),True
+curated:domini_lev_hc3,curated:domini,of the Lord / master's,of God,False
+curated:hostias_lev_hc1,curated:hostias,victims / sacrifices,food offerings (offerings by fire),False
+curated:sanctifico_lev_hc1,curated:sanctifico,I consecrate / make holy,I consecrate / make holy,True
+curated:offerunt_lev_hc1,curated:offerunt,offer,offer,True
+curated:sanctuario_lev_hc2,curated:sanctuario,sanctuary,sanctuary,True
+curated:offerunt_lev_hc2,curated:offerunt,offer,they set aside (offer),False
+curated:offerens_lev_hc3,curated:offerens,offering,offering,True
+curated:offeret_lev_hc2,curated:offeret,will offer / present,will offer / present,True
+curated:offeretis_lev_hc1,curated:offeretis,you shall offer,you shall offer,True
+curated:foederis_hc1,curated:foederis,of the covenant,of the covenant,True
+curated:cultu_lev,curated:cultu,observance / worship,worship (service),False
+curated:jumentis_lev,curated:jumentis,beasts / cattle,for beasts (cattle),False
+curated:primitias_hc3,curated:primitias,firstfruits,firstfruits,True
+curated:minoris_levfix,curated:minoris,(of the) younger,(for) less (lower price),False
+curated:reddat_lev,curated:reddat,(lest) he repay,(that) he may repay,False
+curated:servi_lev,curated:servi,of the servant / servants,servants,False
+curated:alienos_lev,curated:alienos,strange / foreign,strangers (foreigners),False
+curated:inimici_levfix,curated:inimici,of the enemy,enemies,False
+curated:vestrarum_lev,curated:vestrarum,of your (pl.),your (pl.),False
+curated:propter_lev,curated:propter,because of / for the sake of,because of (for),False
+curated:peccata_levfix,curated:peccata,sins,sins,True
+curated:immittamque_levfix,curated:immittamque,and I will lay (my hand),and I will send (in),False
+curated:vestrorum_lev,curated:vestrorum,of your (pl.),your (pl.),False
+curated:majorum_levfix,curated:majorum,of (my) ancestors,of ancestors (forefathers),False
+curated:inducam_lev,curated:inducam,I will bring (in / upon),I will bring (in),False
+curated:foederis_hc2,curated:foederis,of the covenant,of the covenant,True
+curated:femina_lev,curated:femina,female / woman,female (woman),False
+curated:malo_levfix,curated:malo,evil plight / trouble,than a bad (one),False
+curated:an_lev,curated:an,whether / or,or (utrum … an: whether … or),False
+curated:offert_lev_hc3,curated:offert,brings / offers,brings / offers,True
+curated:venundetur_levfix,curated:venundetur,(that he) be sold,let it be sold,False
+curated:noluerit_levfix,curated:noluerit,(if she) will not,has been unwilling (will not),False
+curated:obtulit_lev_hc1,curated:obtulit,offered,offered,True

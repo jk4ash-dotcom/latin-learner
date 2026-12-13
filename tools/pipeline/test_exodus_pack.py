@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools" / "pipeline"))
+import build_genesis_pack
 import user_notes
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 
@@ -421,7 +422,10 @@ class ExodusPackTest(unittest.TestCase):
     def test_no_shipped_gloss_names_an_agent_or_carries_process_wording(self):
         offenders = {gid: user_notes.agent_text_in(g) for gid, g in GLOSSES.items() if user_notes.agent_text_in(g)}
         self.assertEqual({}, offenders)
-        self.assertEqual({user_notes.HEBREW_CHECK_SOURCE}, {g["source"] for g in GLOSSES.values() if "Hebrew check" in g["source"]})
+        self.assertEqual(
+            {user_notes.HEBREW_CHECK_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE},
+            {g["source"] for g in GLOSSES.values() if "Hebrew check" in g["source"]},
+        )
 
     def test_learner_wording_removes_only_names_and_process_text(self):
         note = user_notes.learner_note

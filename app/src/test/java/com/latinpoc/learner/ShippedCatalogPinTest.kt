@@ -62,11 +62,20 @@ class ShippedCatalogPinTest {
         val stubs = tokens.count { it.glossId!!.startsWith("stub:") }
         val curated = tokens.count { it.glossId!!.startsWith("curated:") }
         assertEquals(totals.glossStubs, stubs)
-        assertEquals(4288, stubs)
+        assertEquals(0, stubs)
         assertEquals(stubs, runBlocking { repo.ensureBook("Lev") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         assertEquals(totals.glossCurated, curated)
         assertEquals(tokens.size, totals.glossHits + totals.glossStubs)
         assertEquals(totals.phoneticPending, tokens.count { it.phoneticPending })
+    }
+
+    @Test
+    fun noShippedGlossIsAStubOrCarriesTheStubNote() {
+        val glosses = runBlocking { repo.ensureGlosses() }.values
+        assertEquals(emptyList<String>(), glosses.filter {
+            it.id.startsWith("stub:") || it.source == "stub" || it.primary == "[pending review]" ||
+                it.note == "Leviticus form awaiting a reviewed gloss."
+        }.map { it.id })
     }
 
     @Test

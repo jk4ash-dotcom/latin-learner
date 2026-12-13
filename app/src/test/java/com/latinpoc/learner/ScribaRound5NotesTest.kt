@@ -104,7 +104,9 @@ class ScribaRound5NotesTest {
     fun everyHebrewCheckGlossKeepsANote() {
         val glosses = runBlocking { repo.ensureGlosses() }.values
         val hebrew = glosses.filter { it.source.endsWith("Hebrew check") }
-        assertEquals(571, hebrew.size)
+        assertEquals(571, hebrew.count { it.source == "curated Biblical Latin (Exodus); Hebrew check" })
+        assertEquals(393, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
+        assertEquals(571 + 393, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

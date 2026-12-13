@@ -13,6 +13,7 @@ Phonetics: documented ecclesiastical (Italianate) scheme — not classical.
 from __future__ import annotations
 
 import argparse
+import csv
 import gzip
 import json
 import os
@@ -44,7 +45,7 @@ DOUAY_LEVITICUS = VENDOR / "open-bibles" / "eng-dra-leviticus.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
 PACK_VERSION = "0.1.22-poc"
-GEN_EXO_PACK_VERSION = "0.1.21-poc"
+BOOK_VERSIONS = {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -6224,6 +6225,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     pack = {
         "meta": {
             **meta,
+            "version": BOOK_VERSIONS["Exo"],
             "scope": "Exodus (Clementine Vulgate)",
             "book": "Exo",
             "title": "Exodus",
@@ -6259,7 +6261,13 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     return pack, stats, reviewed
 
 
-LEVITICUS_STUB_NOTE = "Leviticus form awaiting a reviewed gloss."
+LEVITICUS_SCRIBA_FINAL = scriba_v0119.DATA / "leviticus_scriba_final.json"
+LEVITICUS_SCRIBA_ROWS = 2113
+LEVITICUS_KEY_REUSE = scriba_v0119.DATA / "leviticus_lev_key_reuse_map.csv"
+LEVITICUS_LEPRA_PEOPLE = scriba_v0119.DATA / "leviticus_lepra_people.json"
+LEVITICUS_SOURCE = "curated Biblical Latin (Leviticus); reviewed"
+LEVITICUS_HEBREW_SOURCE = "curated Biblical Latin (Leviticus); Hebrew check"
+LEVITICUS_NOTES_HELD = {"curated:plaga_lev_f3": 'Hebrew check: Hebrew , "mark (affliction)"; the Latin word is different.'}
 AMEND_ID = re.compile(r"^curated:exo_.+_m\d+[a-z]?$")
 
 
@@ -6281,14 +6289,66 @@ def leviticus_gloss(
     return f"stub:{key}", "stub"
 
 
-def build_leviticus(whitaker: dict, shipped: dict[str, set[str]], exodus_ids: frozenset[str], gloss_ids: dict, meta: dict) -> tuple[dict, dict]:
+def lepra_people_primaries(noun: str | None = None) -> dict[str, str]:
+    swap = json.loads(LEVITICUS_LEPRA_PEOPLE.read_text(encoding="utf-8"))
+    return {key: template.format(noun=noun or swap["noun"]) for key, template in swap["primary"].items()}
+
+
+def leviticus_row_id(key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str]) -> str:
+    for candidate in (older, key):
+        known = gloss_ids.get(candidate) if candidate else None
+        if known and known["primary"] == primary and note in (None, known.get("note")):
+            return candidate
+    taken = gloss_ids.keys() | {f"curated:{k}" for k in CURATED_GLOSS_DEFS}
+    own = key if key not in taken else f"{key}_lev"
+    assert own not in taken and (own == key or own not in scriba_keys), own
+    return own
+
+
+def leviticus_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = json.loads(LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))["rows"]
+    assert len(rows) == LEVITICUS_SCRIBA_ROWS, len(rows)
+    with LEVITICUS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    lepra = lepra_people_primaries()
+    assert set(lepra) == {r["glossKey"] for r in rows if r["swapGroup"] == "lepra_people"}, set(lepra)
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary = lepra.get(row["glossKey"], row["proposedPrimary"])
+        held = LEVITICUS_NOTES_HELD.get(row["glossKey"])
+        assert held in (None, row["note"]), row["glossKey"]
+        note = None if held else row["note"] or None
+        gid = leviticus_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys)
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            gloss_ids[gid] = {
+                **scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE),
+                "source": LEVITICUS_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else LEVITICUS_SOURCE,
+            }
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_leviticus(
+    whitaker: dict, shipped: dict[str, set[str]], exodus_ids: frozenset[str], gloss_ids: dict, meta: dict,
+) -> tuple[dict, dict, dict[str, str]]:
     lat = parse_vulgate(VULGATE_LEVITICUS, "LEV")
     eng = parse_douay(DOUAY_LEVITICUS)
     final_ids = exodus_final_splits()[2]
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = leviticus_scriba_glosses(gloss_ids)
     verses_out = []
     chapters_map: dict[int, list[str]] = defaultdict(list)
     gaps: list[dict] = []
-    entries_before = len(gloss_ids)
     how_tokens: dict[str, int] = defaultdict(int)
     form_keys: dict[str, set[str]] = defaultdict(set)
     phonetic_pending = 0
@@ -6297,21 +6357,19 @@ def build_leviticus(whitaker: dict, shipped: dict[str, set[str]], exodus_ids: fr
         gaps.extend(gap_bits)
         vid = f"Lev.{c}.{v}"
         words = []
-        for surface in tokenize_latin(lat[(c, v)]):
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
             key = lemma_key(surface)
             phonetic, pending = token_phonetic(surface)
             gid, how = leviticus_gloss(vid, key, whitaker, shipped, exodus_ids, final_ids, gloss_ids)
+            row_gloss = scriba.pop((f"{c}.{v}", index), None)
+            if row_gloss:
+                scriba_id, row = row_gloss
+                assert surface in row["surfaceForms"], (vid, index, surface)
+                assert gid in (row.get("replacesShippedGlossKey"), f"stub:{key}"), (vid, index, gid)
+                gid, how = scriba_id, "scriba"
+            assert how != "stub", (vid, index, surface)
             how_tokens[how] += 1
             form_keys[how].add(key)
-            if how == "stub":
-                gloss_ids.setdefault(gid, {
-                    "id": gid,
-                    "primary": "[pending review]",
-                    "senses": [],
-                    "source": "stub",
-                    "definition": None,
-                    "note": LEVITICUS_STUB_NOTE,
-                })
             phonetic_pending += pending
             words.append({
                 "la": surface,
@@ -6331,18 +6389,15 @@ def build_leviticus(whitaker: dict, shipped: dict[str, set[str]], exodus_ids: fr
             "words": words,
         })
         chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
     words_out = [w for verse in verses_out for w in verse["words"]]
     pack = {
         "meta": {
             **meta,
-            "version": PACK_VERSION,
+            "version": BOOK_VERSIONS["Lev"],
             "scope": "Leviticus (Clementine Vulgate)",
             "book": "Lev",
             "title": "Leviticus",
-            "glosses": {
-                **meta["glosses"],
-                "policy": meta["glosses"]["policy"] + " Leviticus forms without a reviewed gloss are marked pending review.",
-            },
             "gaps": gaps,
         },
         "chapters": [{"book": "Lev", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
@@ -6353,17 +6408,20 @@ def build_leviticus(whitaker: dict, shipped: dict[str, set[str]], exodus_ids: fr
         "chapters": len(chapters_map),
         "verses": len(verses_out),
         "tokens": len(words_out),
-        "distinctForms": len(form_keys["reused"] | form_keys["stub"]),
+        "distinctForms": len(form_keys["reused"] | form_keys["scriba"]),
         "reusedTokens": how_tokens["reused"],
         "reusedForms": len(form_keys["reused"]),
-        "glossStubTokens": how_tokens["stub"],
-        "glossStubForms": len(form_keys["stub"]),
+        "scribaTokens": how_tokens["scriba"],
+        "scribaForms": len(form_keys["scriba"]),
+        "scribaRows": LEVITICUS_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
         "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
         "newGlossEntries": len(gloss_ids) - entries_before,
         "phoneticPending": phonetic_pending,
         "metaGaps": len(gaps),
     }
-    return pack, stats
+    return pack, stats, notes
 
 
 def build(out_root: Path = ROOT):
@@ -6468,7 +6526,7 @@ def build(out_root: Path = ROOT):
     pack = {
         "meta": {
             "name": "latin-learner",
-            "version": GEN_EXO_PACK_VERSION,
+            "version": BOOK_VERSIONS["Gen"],
             "generatedAt": GENERATED_AT,
             "scope": "Genesis (Clementine Vulgate)",
             "book": "Gen",
@@ -6508,7 +6566,8 @@ def build(out_root: Path = ROOT):
         for word in verse["words"]:
             shipped[word["lemmaId"] or ""].add(word["glossId"])
     exodus_ids = frozenset(w["glossId"] for verse in exodus_pack["verses"] for w in verse["words"])
-    leviticus_pack, leviticus_stats = build_leviticus(whitaker, shipped, exodus_ids, gloss_ids, pack["meta"])
+    leviticus_pack, leviticus_stats, leviticus_notes = build_leviticus(whitaker, shipped, exodus_ids, gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **leviticus_notes}
 
     catalog = {
         "name": "latin-learner",
@@ -6564,6 +6623,8 @@ def build(out_root: Path = ROOT):
         },
     }
 
+    assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
+    assert BOOK_VERSIONS[catalog["books"][-1]["osis"]] == PACK_VERSION, BOOK_VERSIONS
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -6712,7 +6773,7 @@ def build(out_root: Path = ROOT):
             must_still_stub.append(m)
 
     stats = {
-        "version": GEN_EXO_PACK_VERSION,
+        "version": BOOK_VERSIONS["Gen"],
         "chapters": len(chapters),
         "verses": len(verses_out),
         "tokens": sum(len(v["words"]) for v in verses_out),

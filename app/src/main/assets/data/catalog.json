@@ -42,10 +42,10 @@
   "totals": {
     "books": 3,
     "verses": 3599,
-    "glosses": 10595,
-    "glossHits": 55184,
-    "glossCurated": 43513,
-    "glossStubs": 4288,
+    "glosses": 10925,
+    "glossHits": 59472,
+    "glossCurated": 47885,
+    "glossStubs": 0,
     "phoneticPending": 0,
     "englishGaps": 26
   }
