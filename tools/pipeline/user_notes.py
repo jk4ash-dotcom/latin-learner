@@ -8,10 +8,11 @@ GENERIC_NOTE = "Gloss ≠ verse translation."
 HEBREW_CHECK_SOURCE = "curated Biblical Latin (Exodus); Hebrew check"
 AGENT_NAMES = re.compile(
     r"(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|"
-    r"designer|systems|eggbot|balance and qa)\b|(?-i:\bTerrain\b)"
+    r"designer|systems|eggbot|balance and qa|james|kelly|pending[- ]james|pending review)\b|(?-i:\bTerrain\b)"
 )
 PROCESS_WORDING = re.compile(
     r"(?i)\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:"
+    r"|\bjames\b|\bkelly\b|\bpending[- ]james\b|\bpending review\b"
 )
 LEARNER_WORDING: tuple[tuple[re.Pattern[str], str], ...] = (
     (re.compile(r"\s*Wave-\d+ stub; no change from flag \d+\."), ""),

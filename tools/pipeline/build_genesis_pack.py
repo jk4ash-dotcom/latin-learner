@@ -6270,6 +6270,8 @@ LEVITICUS_HEBREW_SOURCE = "curated Biblical Latin (Leviticus); Hebrew check"
 LEVITICUS_PENDING_SOURCE = "curated Biblical Latin (Leviticus); awaiting final wording"
 LEVITICUS_ROW_STATUSES = frozenset({"final", "pending-james"})
 LEPRA_NOUN_MARKUP = re.compile(r"[\[\]{}<>~=]")
+LEPRA_NOUN_URL = re.compile(r"(?i)https?://|www\.")
+LEPRA_NOUN_BIDI = frozenset("\u061c\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069")
 AMEND_ID = re.compile(r"^curated:exo_.+_m\d+[a-z]?$")
 
 
@@ -6296,6 +6298,8 @@ def lepra_noun(noun: object) -> str:
         raise ValueError(f"lepra noun must be a non-blank string: {noun!r}")
     if LEPRA_NOUN_MARKUP.search(noun) or user_notes.AGENT_NAMES.search(noun) or user_notes.PROCESS_WORDING.search(noun):
         raise ValueError(f"lepra noun carries markup, an agent name or process wording: {noun!r}")
+    if LEPRA_NOUN_URL.search(noun) or any(unicodedata.category(c) == "Cc" or c in LEPRA_NOUN_BIDI for c in noun):
+        raise ValueError(f"lepra noun carries a URL, a control character or a bidi character: {noun!r}")
     return noun.strip()
 
 

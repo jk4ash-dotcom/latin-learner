@@ -11,6 +11,7 @@ import user_notes
 
 ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
+EXODUS_STUB_POLICY = b"Exodus forms without a reviewed gloss are marked pending review."
 
 LEFTOVER_WORDS = re.compile(
     r"stub|whitaker|dictline|unshippable|never|covers|high-freq|mirror|verse-context|align with|"
@@ -200,6 +201,9 @@ class LeftoverGuardTest(unittest.TestCase):
                 continue
             raw = path.read_bytes()
             text = gzip.decompress(raw) if path.suffix == ".gz" else raw
+            if path.name == "Exo.json.gz":
+                self.assertEqual(1, text.count(EXODUS_STUB_POLICY), str(path))
+                text = text.replace(EXODUS_STUB_POLICY, b"")
             self.assertIsNone(re.search(user_notes.AGENT_NAMES.pattern.encode(), text, re.I), str(path))
 
     def test_no_shipped_gloss_names_an_agent_or_carries_process_wording_in_any_field(self):

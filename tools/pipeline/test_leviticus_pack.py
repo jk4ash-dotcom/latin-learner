@@ -156,7 +156,10 @@ class LeviticusPackTest(unittest.TestCase):
 
     def test_the_lepra_noun_is_validated_at_build_time(self):
         swap = json.loads(build_genesis_pack.LEVITICUS_LEPRA_PEOPLE.read_text(encoding="utf-8"))
-        bad = ["", None, "   ", "[~skin disease]", "{noun}", "skin <b>disease</b>", "Sofer disease", "scriba", "Andy", "flag 3 disease", "curated:lepra"]
+        bad = ["", None, "   ", "[~skin disease]", "{noun}", "skin <b>disease</b>", "Sofer disease", "scriba", "Andy", "flag 3 disease", "curated:lepra",
+            "James", "kelly disease", "pending-james", "Pending James", "pending review",
+            "see http://example.com", "HTTPS://example.com", "www.example.com",
+            "skin\x00disease", "skin\tdisease", "skin\u202edisease", "skin\u2066disease", "skin\u200edisease"]
         with tempfile.TemporaryDirectory() as tmp:
             edited = Path(tmp) / "swap.json"
             with mock.patch.object(build_genesis_pack, "LEVITICUS_LEPRA_PEOPLE", edited):
@@ -170,6 +173,8 @@ class LeviticusPackTest(unittest.TestCase):
                         with self.assertRaises(ValueError):
                             build_genesis_pack.lepra_people_primaries()
         self.assertEqual("skin disease", build_genesis_pack.lepra_people_primaries(" skin disease ")["curated:lepra_people_lepra"])
+        for noun in ("www disease", "http disease", "Jamesson disease"):
+            self.assertEqual(noun, build_genesis_pack.lepra_people_primaries(noun)["curated:lepra_people_lepra"])
 
     def test_earlier_books_keep_their_gloss_entries(self):
         for w in words(GENESIS) + words(EXODUS):
