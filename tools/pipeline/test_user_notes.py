@@ -211,10 +211,13 @@ class LeftoverGuardTest(unittest.TestCase):
 
     def test_the_name_guard_covers_every_agent_and_the_source_field(self):
         for name in ("Sofer", "Scriba", "Mahomes", "Andy", "Critic", "Argus", "Grammateus", "Producer", "Profiler", "Sleuth",
-                     "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA"):
+                     "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA", "James", "Kelly"):
             self.assertEqual([f"x {name} y"], user_notes.agent_text_in({"primary": "p", "senses": [], "source": f"x {name} y"}), name)
             if name != "Terrain":
                 self.assertEqual([name.lower()], user_notes.agent_text_in({"primary": "p", "senses": [], "note": name.lower()}), name)
+        for phrase in ("pending review", "pending-review", "pending_review", "pending  review", "pending\treview", "pending\u00a0review", "Pending-James", "pending_james"):
+            self.assertEqual([phrase], user_notes.agent_text_in({"primary": "p", "senses": [], "note": phrase}), phrase)
+        self.assertEqual([], user_notes.agent_text_in({"primary": "pendingreview", "senses": [], "note": "Jamesson"}))
         self.assertEqual([], user_notes.agent_text_in({"primary": "dexterous/handy", "senses": ["handy"], "definition": "sweep away"}))
         self.assertEqual(["(flag 3)"], user_notes.agent_text_in({"primary": "p", "senses": [], "note": "(flag 3)"}))
         self.assertEqual([], user_notes.agent_text_in({"primary": "terrain", "senses": ["terrain"], "definition": "systematic"}))

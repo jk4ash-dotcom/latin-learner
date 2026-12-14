@@ -34,7 +34,7 @@ class ScribaRound5NotesTest {
 
         private val agentNames = Regex(
             """(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|""" +
-                """designer|systems|eggbot|balance and qa)\b|(?-i:\bTerrain\b)""",
+                """designer|systems|eggbot|balance and qa|james|kelly|pending[\s_-]+(?:james|review))\b|(?-i:\bTerrain\b)""",
         )
         private val processWording = Regex(
             """\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:""",
@@ -89,13 +89,14 @@ class ScribaRound5NotesTest {
     @Test
     fun theNameGuardFlagsEachAgentNameAndProcessPhrase() {
         for (text in listOf("Sofer via Mahomes", "Hebrew check by Sofer", "Andy", "Critic note", "Argus", "Scriba", "Grammateus",
-                "Producer", "profiler", "Sleuth", "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA")) {
+                "Producer", "profiler", "Sleuth", "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA",
+                "James", "Kelly", "kelly", "pending-james", "Pending James", "pending review", "pending-review", "pending_review", "pending  review")) {
             assertTrue(text, agentNames.containsMatchIn(text))
         }
         for (text in listOf("(Sofer flag 31 and sweep)", "Do not force.", "Sofer marked the line uncertain", "curated:domino", "Wave-2 stub")) {
             assertTrue(text, agentNames.containsMatchIn(text) || processWording.containsMatchIn(text))
         }
-        for (text in listOf("dexterous/handy", "bear/carry/take/fetch/sweep/snatch away", "curated Biblical Latin (Exodus); Hebrew check", "terrain", "systematic")) {
+        for (text in listOf("dexterous/handy", "bear/carry/take/fetch/sweep/snatch away", "curated Biblical Latin (Exodus); Hebrew check", "terrain", "systematic", "Jamesson", "pendingreview")) {
             assertFalse(text, agentNames.containsMatchIn(text) || processWording.containsMatchIn(text))
         }
     }
@@ -103,8 +104,26 @@ class ScribaRound5NotesTest {
     @Test
     fun glossesAwaitingFinalWordingShipUnderANeutralLabel() {
         val awaiting = runBlocking { repo.ensureGlosses() }.values.filter { it.source.endsWith("awaiting final wording") }
-        assertEquals(46, awaiting.size)
+        assertEquals(36, awaiting.size)
         assertEquals(setOf("curated Biblical Latin (Leviticus); awaiting final wording"), awaiting.map { it.source }.toSet())
+    }
+
+    @Test
+    fun leprosyOnAPersonShipsAsPlainLeprosy() {
+        val expected = mapOf(
+            "lepra_people_lepra" to "leprosy", "lepra_people_lepra_tsaraat" to "leprosy", "lepra_people_lepram" to "leprosy",
+            "lepra_people_lepram_tsaraat" to "leprosy", "lepra_people_leprae" to "of leprosy", "lepra_people_leprae_tsaraat" to "of leprosy",
+            "lepra_people_leprosus" to "leprous", "lepra_people_leprosus_tsaraat" to "leprous",
+            "lepra_people_leprosi_tsaraat" to "of the leprous person", "lepra_people_related_maculatus_tsaraat" to "afflicted",
+        )
+        assertEquals(expected, expected.keys.associateWith { gloss(it).primary })
+        val banned = Regex("""\(tsara'at\)|person with leprosy|skin disease""", RegexOption.IGNORE_CASE)
+        for (key in expected.keys) {
+            val g = gloss(key)
+            assertFalse(key, (listOfNotNull(g.primary, g.definition, g.note) + g.senses).any { banned.containsMatchIn(it) })
+        }
+        val verse = runBlocking { repo.ensureBook("Lev") }.verses.single { it.id == "Lev.14.54" }
+        assertEquals("of leprosy", repo.gloss(verse.words[4].glossId)!!.primary)
     }
 
     @Test
@@ -112,8 +131,8 @@ class ScribaRound5NotesTest {
         val glosses = runBlocking { repo.ensureGlosses() }.values
         val hebrew = glosses.filter { it.source.endsWith("Hebrew check") }
         assertEquals(571, hebrew.count { it.source == "curated Biblical Latin (Exodus); Hebrew check" })
-        assertEquals(380, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
-        assertEquals(571 + 380, hebrew.size)
+        assertEquals(390, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
+        assertEquals(571 + 390, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

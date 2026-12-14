@@ -6264,14 +6264,15 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
 LEVITICUS_SCRIBA_FINAL = scriba_v0119.DATA / "leviticus_scriba_final.json"
 LEVITICUS_SCRIBA_ROWS = 2129
 LEVITICUS_KEY_REUSE = scriba_v0119.DATA / "leviticus_lev_key_reuse_map.csv"
-LEVITICUS_LEPRA_PEOPLE = scriba_v0119.DATA / "leviticus_lepra_people.json"
 LEVITICUS_SOURCE = "curated Biblical Latin (Leviticus); reviewed"
 LEVITICUS_HEBREW_SOURCE = "curated Biblical Latin (Leviticus); Hebrew check"
 LEVITICUS_PENDING_SOURCE = "curated Biblical Latin (Leviticus); awaiting final wording"
 LEVITICUS_ROW_STATUSES = frozenset({"final", "pending-james"})
-LEPRA_NOUN_MARKUP = re.compile(r"[\[\]{}<>~=]")
-LEPRA_NOUN_URL = re.compile(r"(?i)https?://|www\.")
-LEPRA_NOUN_BIDI = frozenset("\u061c\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069")
+LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
+LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
+LEPRA_URL = re.compile(r"(?i)https?://|www\.")
+LEPRA_BANNED = re.compile(r"(?i)\(tsara'at\)|person with leprosy")
+LEPRA_LINE_BREAKS = frozenset({"Zl", "Zp"})
 AMEND_ID = re.compile(r"^curated:exo_.+_m\d+[a-z]?$")
 
 
@@ -6293,20 +6294,22 @@ def leviticus_gloss(
     return f"stub:{key}", "stub"
 
 
-def lepra_noun(noun: object) -> str:
-    if not isinstance(noun, str) or not noun.strip():
-        raise ValueError(f"lepra noun must be a non-blank string: {noun!r}")
-    if LEPRA_NOUN_MARKUP.search(noun) or user_notes.AGENT_NAMES.search(noun) or user_notes.PROCESS_WORDING.search(noun):
-        raise ValueError(f"lepra noun carries markup, an agent name or process wording: {noun!r}")
-    if LEPRA_NOUN_URL.search(noun) or any(unicodedata.category(c) == "Cc" or c in LEPRA_NOUN_BIDI for c in noun):
-        raise ValueError(f"lepra noun carries a URL, a control character or a bidi character: {noun!r}")
-    return noun.strip()
-
-
-def lepra_people_primaries(noun: str | None = None) -> dict[str, str]:
-    swap = json.loads(LEVITICUS_LEPRA_PEOPLE.read_text(encoding="utf-8"))
-    chosen = lepra_noun(swap["noun"] if noun is None else noun)
-    return {key: template.format(noun=chosen) for key, template in swap["primary"].items()}
+def lepra_gloss(text: object) -> str:
+    if not isinstance(text, str) or not text.strip() or text != text.strip():
+        raise ValueError(f"lepra people text must be non-blank without edge whitespace: {text!r}")
+    if LEPRA_MARKUP.search(text) or user_notes.AGENT_NAMES.search(text) or user_notes.PROCESS_WORDING.search(text):
+        raise ValueError(f"lepra people text carries markup, an agent name or process wording: {text!r}")
+    if LEPRA_URL.search(text):
+        raise ValueError(f"lepra people text carries a URL: {text!r}")
+    if any(unicodedata.category(c) == "Cc" for c in text):
+        raise ValueError(f"lepra people text carries a control character: {text!r}")
+    if any(unicodedata.category(c) == "Cf" for c in text):
+        raise ValueError(f"lepra people text carries a format or bidi character: {text!r}")
+    if any(c == "\u00a0" or unicodedata.category(c) in LEPRA_LINE_BREAKS for c in text):
+        raise ValueError(f"lepra people text carries a no-break space or line separator: {text!r}")
+    if LEPRA_BANNED.search(text):
+        raise ValueError(f"lepra people text carries a wording James ruled out: {text!r}")
+    return text
 
 
 def leviticus_row_id(
@@ -6330,17 +6333,16 @@ def leviticus_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tup
         raise ValueError(f"unknown Leviticus row status: {sorted(unknown)}")
     with LEVITICUS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
         older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
-    lepra = lepra_people_primaries()
-    assert set(lepra) == {r["glossKey"] for r in rows if r["swapGroup"] == "lepra_people"}, set(lepra)
     scriba_keys = {r["glossKey"] for r in rows}
     earlier_ids = set(gloss_ids)
     by_token: dict[tuple[str, int], tuple[str, dict]] = {}
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        primary = lepra.get(row["glossKey"], row["proposedPrimary"])
+        lepra = row["swapGroup"] in LEPRA_GROUPS
+        primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
         pending = row["status"] == "pending-james"
-        note = row["note"] or None
+        note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
         gid = leviticus_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, reuse=not pending)
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:

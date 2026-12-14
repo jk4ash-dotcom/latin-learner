@@ -96,7 +96,6 @@ class LeviticusPackTest(unittest.TestCase):
         self.assertEqual((other, "reused"), gloss(other, exodus=frozenset({other})))
 
     def test_every_scriba_token_ships_her_text_verbatim(self):
-        lepra = build_genesis_pack.lepra_people_primaries()
         by_ref = {(v["id"], i): w for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])}
         tokens = scriba_tokens()
         self.assertEqual(4662, len(tokens))
@@ -105,7 +104,7 @@ class LeviticusPackTest(unittest.TestCase):
             w = by_ref[ref]
             gloss = GLOSSES[w["glossId"]]
             self.assertIn(w["la"], row["surfaceForms"], ref)
-            self.assertEqual(lepra.get(row["glossKey"], row["proposedPrimary"]), gloss["primary"], ref)
+            self.assertEqual(row["proposedPrimary"], gloss["primary"], ref)
             if gloss["source"] in (
                 build_genesis_pack.LEVITICUS_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE, build_genesis_pack.LEVITICUS_PENDING_SOURCE,
             ):
@@ -130,13 +129,13 @@ class LeviticusPackTest(unittest.TestCase):
             (v["id"], i) for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])
             if GLOSSES[w["glossId"]]["source"] == build_genesis_pack.LEVITICUS_PENDING_SOURCE
         }
-        self.assertEqual((46, 93), (len(pending), len(refs)))
+        self.assertEqual((36, 63), (len(pending), len(refs)))
         self.assertEqual(refs, labelled)
         self.assertEqual({"final", "pending-james"}, {r["status"] for r in scriba_rows()})
         self.assertEqual("curated Biblical Latin (Leviticus); awaiting final wording", build_genesis_pack.LEVITICUS_PENDING_SOURCE)
         self.assertEqual([], user_notes.agent_text_in({"source": build_genesis_pack.LEVITICUS_PENDING_SOURCE}))
         report = json.loads((ROOT / "reports" / "pack_leviticus.json").read_text(encoding="utf-8"))
-        self.assertEqual(93, report["pendingJamesTokens"])
+        self.assertEqual(63, report["pendingJamesTokens"])
 
     def test_a_row_pending_james_never_takes_an_older_id(self):
         known = {"curated:x": {"primary": "p", "note": None}}
@@ -154,58 +153,61 @@ class LeviticusPackTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "draft"):
                     build_genesis_pack.leviticus_scriba_glosses({})
 
-    def test_the_lepra_noun_is_validated_at_build_time(self):
-        swap = json.loads(build_genesis_pack.LEVITICUS_LEPRA_PEOPLE.read_text(encoding="utf-8"))
-        bad = ["", None, "   ", "[~skin disease]", "{noun}", "skin <b>disease</b>", "Sofer disease", "scriba", "Andy", "flag 3 disease", "curated:lepra",
-            "James", "kelly disease", "pending-james", "Pending James", "pending review",
-            "see http://example.com", "HTTPS://example.com", "www.example.com",
-            "skin\x00disease", "skin\tdisease", "skin\u202edisease", "skin\u2066disease", "skin\u200edisease"]
-        with tempfile.TemporaryDirectory() as tmp:
-            edited = Path(tmp) / "swap.json"
-            with mock.patch.object(build_genesis_pack, "LEVITICUS_LEPRA_PEOPLE", edited):
-                for noun in bad:
-                    with self.subTest(noun=noun):
-                        edited.write_text(json.dumps(swap), encoding="utf-8")
-                        if noun is not None:
-                            with self.assertRaises(ValueError):
-                                build_genesis_pack.lepra_people_primaries(noun)
-                        edited.write_text(json.dumps({**swap, "noun": noun}), encoding="utf-8")
-                        with self.assertRaises(ValueError):
-                            build_genesis_pack.lepra_people_primaries()
-        self.assertEqual("skin disease", build_genesis_pack.lepra_people_primaries(" skin disease ")["curated:lepra_people_lepra"])
-        for noun in ("www disease", "http disease", "Jamesson disease"):
-            self.assertEqual(noun, build_genesis_pack.lepra_people_primaries(noun)["curated:lepra_people_lepra"])
+    def test_lepra_people_text_is_validated_at_build_time(self):
+        bad = ["", None, "   ", " leprosy", "leprosy ", "[~leprosy]", "{leprosy}", "leprosy <b>x</b>", "Sofer leprosy", "scriba", "Andy", "flag 3 leprosy", "curated:lepra",
+            "James", "kelly leprosy", "pending-james", "Pending James", "pending review", "pending-review", "pending_review", "pending\treview", "pending  review",
+            "pending\u00a0review", "see http://example.com", "HTTPS://example.com", "www.example.com",
+            "leprosy (tsara'at)", "of leprosy (Tsara'at)", "person with leprosy", "Person With Leprosy",
+            "lepro\x00sy", "lepro\tsy", "lepro\nsy", "lepro\x85sy", "lepro\u202esy", "lepro\u2066sy", "lepro\u200esy", "lepro\u061csy",
+            "lepro\u200bsy", "lepro\ufeffsy", "lepro\u00adsy", "lepro\u2060sy", "lepro\u00a0sy", "lepro\u2028sy", "lepro\u2029sy"]
+        for text in bad:
+            with self.subTest(text=text):
+                with self.assertRaises(ValueError):
+                    build_genesis_pack.lepra_gloss(text)
+        for text in ("leprosy", "of leprosy", "leprous", "of the leprous person", "afflicted", "www disease", "http leprosy", "Jamesson", "pendingreview", "pending leprosy"):
+            self.assertEqual(text, build_genesis_pack.lepra_gloss(text))
+
+    def test_the_build_refuses_a_lepra_people_row_with_ruled_out_wording(self):
+        for field, text in (("proposedPrimary", "leprosy (tsara'at)"), ("proposedPrimary", "person with leprosy"), ("note", "Hebrew check: leprosy (tsara'at)")):
+            data = json.loads(build_genesis_pack.LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))
+            row = next(r for r in data["rows"] if r["glossKey"] == "curated:lepra_people_lepra")
+            row[field] = text
+            with tempfile.TemporaryDirectory() as tmp:
+                edited = Path(tmp) / "final.json"
+                edited.write_text(json.dumps(data), encoding="utf-8")
+                with mock.patch.object(build_genesis_pack, "LEVITICUS_SCRIBA_FINAL", edited):
+                    with self.subTest(field=field, text=text), self.assertRaises(ValueError):
+                        build_genesis_pack.leviticus_scriba_glosses({})
 
     def test_earlier_books_keep_their_gloss_entries(self):
         for w in words(GENESIS) + words(EXODUS):
             self.assertNotIn("Leviticus", GLOSSES[w["glossId"]]["source"], w["glossId"])
 
-    def test_lepra_on_people_swaps_by_one_noun(self):
-        rows = [r for r in scriba_rows() if r["swapGroup"] == "lepra_people"]
-        keys = {r["glossKey"] for r in rows}
+    def test_lepra_on_people_ships_scribas_leprosy_wording(self):
+        expected = {
+            "curated:lepra_people_lepra": "leprosy",
+            "curated:lepra_people_lepra_tsaraat": "leprosy",
+            "curated:lepra_people_lepram": "leprosy",
+            "curated:lepra_people_lepram_tsaraat": "leprosy",
+            "curated:lepra_people_leprae": "of leprosy",
+            "curated:lepra_people_leprae_tsaraat": "of leprosy",
+            "curated:lepra_people_leprosus": "leprous",
+            "curated:lepra_people_leprosus_tsaraat": "leprous",
+            "curated:lepra_people_leprosi_tsaraat": "of the leprous person",
+            "curated:lepra_people_related_maculatus_tsaraat": "afflicted",
+        }
+        rows = [r for r in scriba_rows() if r["swapGroup"].startswith("lepra_people")]
         refs = {(f"Lev.{ref.split('#')[0]}", int(ref.split("#")[1])) for r in rows for ref in r["tokenRefs"].split()}
         shipped = {(v["id"], i): w["glossId"] for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])}
-        self.assertEqual(29, len(refs))
-        self.assertEqual(keys, {shipped[ref] for ref in refs})
-        self.assertEqual(set(), {ref for ref, gid in shipped.items() if gid in keys} - refs)
-        self.assertEqual({r["glossKey"]: r["proposedPrimary"] for r in rows}, build_genesis_pack.lepra_people_primaries())
-        swapped = build_genesis_pack.lepra_people_primaries("leprosy")
-        self.assertEqual(keys, set(swapped))
-        self.assertTrue(all("leprosy" in p and "skin disease" not in p for p in swapped.values()))
-        for key in keys:
-            self.assertEqual(GLOSSES[key]["primary"], build_genesis_pack.lepra_people_primaries()[key])
-
-    def test_one_noun_edit_in_the_swap_file_rewords_every_lepra_people_gloss(self):
-        swap = json.loads(build_genesis_pack.LEVITICUS_LEPRA_PEOPLE.read_text(encoding="utf-8"))
-        with tempfile.TemporaryDirectory() as tmp:
-            edited = Path(tmp) / "swap.json"
-            edited.write_text(json.dumps({**swap, "noun": "leprosy"}), encoding="utf-8")
-            with mock.patch.object(build_genesis_pack, "LEVITICUS_LEPRA_PEOPLE", edited):
-                glosses = {}
-                build_genesis_pack.leviticus_scriba_glosses(glosses)
-        lepra = {gid: g["primary"] for gid, g in glosses.items() if gid.startswith("curated:lepra_people_") and "related" not in gid}
-        self.assertEqual(set(swap["primary"]), set(lepra))
-        self.assertTrue(all("leprosy" in p and "skin disease" not in p for p in lepra.values()), lepra)
+        self.assertEqual(expected, {r["glossKey"]: r["proposedPrimary"] for r in rows})
+        self.assertEqual(expected, {gid: GLOSSES[gid]["primary"] for gid in expected})
+        self.assertEqual(30, len(refs))
+        self.assertEqual(set(expected), {shipped[ref] for ref in refs})
+        self.assertEqual(set(), {ref for ref, gid in shipped.items() if gid in expected} - refs)
+        self.assertEqual({"final"}, {r["status"] for r in rows})
+        for gid in expected:
+            text = " ".join(filter(None, [GLOSSES[gid]["primary"], GLOSSES[gid].get("note"), *GLOSSES[gid]["senses"], GLOSSES[gid].get("definition")]))
+            self.assertIsNone(re.search(r"(?i)\(tsara'at\)|person with leprosy|skin disease", text), gid)
 
     def test_every_book_declares_its_pack_version(self):
         self.assertEqual(list(build_genesis_pack.BOOK_VERSIONS), [b["osis"] for b in CATALOG["books"]])
