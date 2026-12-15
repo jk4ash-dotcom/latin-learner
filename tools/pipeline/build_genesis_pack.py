@@ -49,8 +49,8 @@ DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
 DRBO_DOUAY_SHA256 = "111aa5161b52334f16573967955df8cc17e19810bd8564302712cf16e4e74de0"
 
-PACK_VERSION = "0.1.23-poc"
-BOOK_VERSIONS = {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc", "Num": "0.1.23-poc"}
+PACK_VERSION = "0.1.24-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -58,44 +58,36 @@ GENERATED_AT = datetime.fromtimestamp(
 # --- Ecclesiastical (Italianate) phonetics ---------------------------------
 FRONT = set("eiy")
 
-# Vulgate (c,v) → eng-dra (c,v) when versification drifts (amos dummies / offsets).
-# Do NOT invent Challoner; remap to real eng-dra verses or curated PD text below.
-DOUAY_REMAP: dict[tuple[int, int], tuple[int, int]] = {
-    (18, 2): (18, 3),
-    (20, 17): (20, 18),
-    (38, 17): (38, 18),
-    (38, 28): (38, 30),
-    (39, 9): (39, 11),
-    (40, 17): (40, 19),
-    (41, 7): (41, 9),
-    (49, 17): (49, 19),
+GENESIS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (17, 26): (17, 28),
+    (18, 2): (18, 3), (18, 3): (18, 4), (18, 4): (18, 5), (18, 5): (18, 6), (18, 6): (18, 7), (18, 7): (18, 8), (18, 8): (18, 9), (18, 9): (18, 10), (18, 10): (18, 11), (18, 11): (18, 12), (18, 12): (18, 13), (18, 13): (18, 14), (18, 14): (18, 15), (18, 15): (18, 16), (18, 16): (18, 17), (18, 17): (18, 18), (18, 18): (18, 19), (18, 19): (18, 20), (18, 20): (18, 21), (18, 21): (18, 22), (18, 22): (18, 23), (18, 23): (18, 24), (18, 24): (18, 25), (18, 25): (18, 26), (18, 26): (18, 27), (18, 27): (18, 28), (18, 28): (18, 29), (18, 29): (18, 30), (18, 30): (18, 31), (18, 31): (18, 32), (18, 32): (18, 33), (18, 33): (18, 34),
+    (20, 15): (20, 16), (20, 17): (20, 18), (20, 18): (20, 19),
+    (27, 24): (27, 23),
+    (38, 15): (38, 16), (38, 17): (38, 18), (38, 18): (38, 19), (38, 19): (38, 20), (38, 20): (38, 21), (38, 21): (38, 22), (38, 22): (38, 23), (38, 23): (38, 24), (38, 24): (38, 25), (38, 25): (38, 27), (38, 27): (38, 29), (38, 28): (38, 30), (38, 29): (38, 31), (38, 30): (38, 32),
+    (39, 6): (39, 8), (39, 8): (39, 10), (39, 9): (39, 11), (39, 10): (39, 12), (39, 11): (39, 13), (39, 12): (39, 14), (39, 13): (39, 15), (39, 14): (39, 16), (39, 15): (39, 18), (39, 16): (39, 20), (39, 17): (39, 21), (39, 18): (39, 22), (39, 19): (39, 23), (39, 20): (39, 24), (39, 21): (39, 25), (39, 22): (39, 26), (39, 23): (39, 27),
+    (40, 15): (40, 16), (40, 16): (40, 18), (40, 17): (40, 19), (40, 18): (40, 20), (40, 19): (40, 21), (40, 20): (40, 22), (40, 21): (40, 23), (40, 22): (40, 24), (40, 23): (40, 25),
+    (41, 5): (41, 6), (41, 6): (41, 8), (41, 7): (41, 9), (41, 8): (41, 10), (41, 9): (41, 11), (41, 10): (41, 12), (41, 11): (41, 13), (41, 12): (41, 14), (41, 13): (41, 15), (41, 14): (41, 16), (41, 15): (41, 17), (41, 16): (41, 18), (41, 17): (41, 19), (41, 18): (41, 20), (41, 19): (41, 21), (41, 20): (41, 22), (41, 21): (41, 23), (41, 22): (41, 24), (41, 23): (41, 25), (41, 24): (41, 26), (41, 25): (41, 27), (41, 26): (41, 28), (41, 27): (41, 29), (41, 28): (41, 30), (41, 29): (41, 31), (41, 30): (41, 32), (41, 31): (41, 33), (41, 32): (41, 34), (41, 33): (41, 35), (41, 34): (41, 36), (41, 35): (41, 37), (41, 36): (41, 38), (41, 37): (41, 39), (41, 38): (41, 40), (41, 39): (41, 41), (41, 40): (41, 42), (41, 41): (41, 43), (41, 42): (41, 44), (41, 43): (41, 45), (41, 44): (41, 46), (41, 45): (41, 47), (41, 46): (41, 48), (41, 47): (41, 49), (41, 48): (41, 50), (41, 49): (41, 51), (41, 50): (41, 52), (41, 51): (41, 53), (41, 52): (41, 54), (41, 53): (41, 55), (41, 54): (41, 56), (41, 55): (41, 57), (41, 56): (41, 58), (41, 57): (41, 59),
+    (49, 15): (49, 16), (49, 16): (49, 18), (49, 17): (49, 19), (49, 18): (49, 20), (49, 19): (49, 21), (49, 20): (49, 22), (49, 21): (49, 23), (49, 22): (49, 24), (49, 23): (49, 25), (49, 24): (49, 26), (49, 25): (49, 28), (49, 26): (49, 30), (49, 27): (49, 31), (49, 28): (49, 32), (49, 29): (49, 33), (49, 30): (49, 34), (49, 31): (49, 35), (49, 32): (49, 36),
 }
-
-# eng-dra Exodus has no text for Vulgate 9.21 (its 9.23 is a dummy) and numbers 28.43 as 28.44.
-EXODUS_DOUAY_REMAP: dict[tuple[int, int], tuple[int, int] | None] = {
-    (9, 21): None,
-    (9, 22): (9, 21),
-    (9, 23): (9, 22),
+EXODUS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (9, 22): (9, 21), (9, 23): (9, 22),
     (28, 43): (28, 44),
 }
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}}
 
-# Clean Challoner (PD) for Vulgate ids where eng-dra is dummy/corrupt after remap.
-# Source: traditional Douay–Rheims Challoner public-domain text.
-CURATED_CHALLONER: dict[tuple[int, int], str] = {
-    (39, 9): (
-        "Neither is there any thing which is not in my power, or that he hath not "
-        "delivered to me, but thee, who art his wife: how then can I do this wicked "
-        "thing, and sin against my God?"
-    ),
-    (39, 19): (
-        "His master hearing these things, and giving too much credit to his wife's "
-        "words, was very angry."
-    ),
-    (49, 29): (
-        "And he charged them, saying: I am now going to be gathered to my people: "
-        "bury me with my fathers in the double cave, which is in the field of Ephron "
-        "the Hethite,"
-    ),
+DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
+DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
+    "Gen": {
+        (20, 16): "And to Sara he said: Behold I have given thy brother a thousand pieces of silver: this shall serve thee for a covering of thy eyes to all that are with thee, and whithersoever thou shalt go: and remember thou wast taken.",
+        (27, 23): "And he knew him not, because his hairy hands made him like to the elder. Then blessing him,",
+        (38, 16): "And going to her, he said: Suffer me to lie with thee: for he knew her not to be his daughter in law. And she answered: What wilt thou give me to enjoy my company?",
+        (38, 26): "But he acknowledging the gifts, said: She is juster than I: because I did not give her to Sela, my son. However, he knew her no more.",
+        (40, 9): "The chief butler first told his dream: I saw before me a vine,",
+    },
+    "Exo": {
+        (9, 21): "But he that regarded not the word of the Lord, left his servants and his cattle in the fields:",
+    },
+    "Lev": {},
 }
 
 # Biblical Latin curated glosses — force correct primary for high-freq / false Whitaker.
@@ -3571,24 +3563,391 @@ def resolve_english(
         )
 
     if not text or text.lower().startswith("dummy"):
-        gaps.append(
-            {
-                "vulgate": f"{book}.{c}.{v}",
-                "reason": "English underlay missing or dummy — no fake Challoner shown",
-                "resolution": "missing",
-            }
-        )
-        return (
-            "[English underlay missing — check versification]",
-            "Douay-Rheims Challoner (eng-dra)",
-            gaps,
-        )
+        raise ValueError(f"eng-dra has no text for {book}.{c}.{v} (source {src_cv})")
     src = (
         f"Douay-Rheims Challoner (eng-dra {book}.{src_cv[0]}.{src_cv[1]})"
         if src_cv != (c, v)
         else "Douay-Rheims Challoner (eng-dra)"
     )
     return text, src, gaps
+
+
+GENESIS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 12): (("fruit", "fruit,", 1),),
+    (1, 30): (("the beasts", "beasts", 1),),
+    (2, 5): (("spring", "sprung", 1),),
+    (2, 6): (("out", "out of", 1),),
+    (2, 10): (("out", "out of", 1),),
+    (2, 13): (("Ethiopia", "Ethiopia.", 1),),
+    (2, 15): (("for", "of", 1), ("keep", "to keep", 1),),
+    (3, 1): (("made.", "had made.", 1),),
+    (3, 14): (("the beasts", "beasts", 1),),
+    (3, 18): (("eat", "shalt eat", 1),),
+    (4, 11): (("hand,", "hand.", 1),),
+    (4, 12): (("vagabond", "a vagabond", 1),),
+    (4, 19): (("was Sella.", "Sella.", 1),),
+    (4, 23): (("Sell:", "Sella:", 1),),
+    (5, 11): (("the", "all the", 1),),
+    (5, 13): (("forty", "and forty", 1),),
+    (5, 29): (("earth", "earth,", 1),),
+    (5, 30): (("and he", "and", 1),),
+    (6, 1): (("them.", "them,", 1),),
+    (6, 2): (("themselves", "to themselves", 1),),
+    (6, 4): (("men and", "men, and", 1),),
+    (6, 10): (("Japheth.\\", "Japheth.", 1),),
+    (6, 19): (("each", "a", 1),),
+    (6, 20): (("earth", "the earth", 1),),
+    (7, 2): (("female.", "the female.", 1),),
+    (7, 3): (("female.", "the female.", 1), ("seven,the", "seven, the", 1),),
+    (7, 8): (("the beasts", "beasts", 1),),
+    (7, 10): (("seven", "the seven", 1),),
+    (7, 11): (("hundreth", "hundredth", 1), ("Noe", "Noe,", 1), ("open:", "opened:", 1),),
+    (7, 14): (("and every fowl according to its kind, all", "all", 1), ("fly.", "fly,", 1),),
+    (7, 17): (("earth.", "the earth.", 1),),
+    (7, 23): (("to", "even to", 1),),
+    (8, 13): (("hundreth", "hundredth", 1),),
+    (8, 17): (("livings", "living", 1), ("increased", "increase", 1),),
+    (9, 8): (("This", "Thus", 1),),
+    (9, 12): (("will give", "give", 1),),
+    (9, 22): (("Chaanan", "Chanaan", 1),),
+    (9, 25): (("Chaanan,", "Chanaan,", 1), ("servants,", "servants", 1),),
+    (10, 4): (("Cetthim,", "Cetthim", 1),),
+    (10, 7): (("Chus: Saba", "Chus: Saba,", 1),),
+    (10, 8): (("earth.", "the earth.", 1),),
+    (10, 21): (("children", "the children", 1),),
+    (10, 23): (("Gether:", "Gether,", 1),),
+    (10, 27): (("Anduram,", "Aduram,", 1),),
+    (10, 29): (("Jobab.", "Jobab. All these were the sons of Jectan.", 1),),
+    (11, 3): (("them", "them with fire. And they had brick instead", 1),),
+    (11, 7): (("may", "confound their tongue, that they may", 1),),
+    (11, 10): (("old when he begot Arphaxad, two years after", "after", 1),),
+    (11, 32): (("tow", "two", 1),),
+    (12, 1): (("they", "thy", 1),),
+    (12, 16): (("maidservants,", "maid servants,", 1),),
+    (12, 18): (("wife.", "wife?", 1),),
+    (12, 19): (("Now", "Now,", 1),),
+    (14, 16): (("also", "also and", 1),),
+    (14, 20): (("gace", "gave", 1),),
+    (15, 5): (("thought", "brought", 1),),
+    (15, 7): (("gibe", "give", 1),),
+    (15, 11): (("carcasses,", "the carcasses,", 1),),
+    (15, 21): (("Chanaanits,", "Chanaanites,", 1),),
+    (16, 1): (("having", "but having", 1),),
+    (16, 6): (("its", "as", 1),),
+    (16, 14): (("Bared.", "Barad.", 1),),
+    (16, 16): (("fourscore", "four score", 1),),
+    (17, 3): (("tell", "fell", 1),),
+    (17, 4): (("father.", "father", 1),),
+    (17, 7): (("sad", "seed", 1),),
+    (17, 11): (("h sign", "sign", 1),),
+    (17, 14): (("dash", "flesh", 1),),
+    (17, 16): (("shell", "shall", 1),),
+    (17, 22): (("oil", "off", 1),),
+    (18, 6): (("Sera,", "Sara,", 1),),
+    (18, 12): (("old", "old and my lord is an old man, shall I give myself to pleasure?", 1),),
+    (18, 13): (("Sera", "Sara", 1),),
+    (18, 18): (("\"Seeing", "Seeing", 1),),
+    (18, 26): (("And in", "find in", 1),),
+    (18, 28): (("Ave", "five", 1),),
+    (18, 30): (("And", "find", 1),),
+    (18, 32): (("tell", "ten", 1),),
+    (19, 1): (("ii in", "in", 1),),
+    (19, 7): (("no not", "Do not", 1),),
+    (19, 9): (("a,", "a", 1), ("0 And", "And", 1),),
+    (19, 11): (("p they", "they", 1),),
+    (19, 12): (("ally", "any", 1),),
+    (19, 15): (("was-", "was", 1),),
+    (19, 27): (("Lord, U", "Lord,", 1),),
+    (19, 31): (("younger", "younger:", 1),),
+    (19, 36): (("the two", "So the two", 1),),
+    (19, 37): (("called", "she called", 1),),
+    (19, 38): (("called", "she called", 1),),
+    (20, 1): (("Cedes", "Cades", 1),),
+    (20, 2): (("Oerara", "Gerara", 1),),
+    (20, 4): (("justl", "just?", 1),),
+    (20, 7): (("thins.", "thine.", 1),),
+    (20, 13): (("I Thou", "Thou", 1),),
+    (20, 18): (("ac- count", "account", 1),),
+    (21, 31): (("both", "there both", 1),),
+    (22, 2): (("a holocaust", "an holocaust", 1),),
+    (22, 17): (("seashore:", "sea shore:", 1),),
+    (23, 6): (("principle sepulchers:", "principal sepulchres:", 1),),
+    (24, 10): (("forth", "forward", 1),),
+    (24, 11): (("Evening,", "the evening,", 1), ("were", "are", 1),),
+    (24, 16): (("exceedingly", "exceeding", 1),),
+    (24, 52): (("WHich", "Which", 1),),
+    (25, 2): (("to him", "him", 1),),
+    (25, 32): (("me.", "me?", 1),),
+    (26, 7): (("like", "kill", 1),),
+    (26, 10): (("hadst thou", "hast thou", 1),),
+    (26, 24): (("might,", "night,", 1),),
+    (27, 20): (("son?", "son? He answered: It was the will of God, that what I sought came quickly in my way.", 1),),
+    (27, 27): (("Lord", "the Lord", 1),),
+    (27, 29): (("they", "thy", 1),),
+    (27, 33): (("the even", "that even", 1),),
+    (27, 38): (("Esac", "Esau", 1),),
+    (27, 44): (("wrath", "the wrath", 1),),
+    (28, 4): (("Abrabam", "Abraham", 1),),
+    (28, 22): (("called", "be called", 1),),
+    (29, 16): (("Richel.", "Rachel.", 1),),
+    (29, 19): (("Lahan", "Laban", 1), ("thee", "to thee", 1),),
+    (29, 24): (("Zalpha.", "Zelpha.", 1),),
+    (29, 34): (("hi sname", "his name", 1),),
+    (30, 21): (("Diana.", "Dina.", 1),),
+    (30, 23): (("my", "away my", 1),),
+    (30, 35): (("name", "same", 1),),
+    (30, 37): (("robs", "rods", 1), ("place", "plane", 1),),
+    (30, 41): (("roughs", "troughs", 1),),
+    (30, 42): (("late ward, become", "lateward, became", 1),),
+    (31, 6): (("utmost", "uttermost", 1),),
+    (31, 7): (("changes", "changed", 1),),
+    (31, 14): (("anything", "any thing", 1),),
+    (31, 29): (("things", "thing", 1),),
+    (32, 12): (("the multitude.", "multitude.", 1),),
+    (32, 19): (("with the", "the", 1),),
+    (34, 10): (("trade,and", "trade, and", 1),),
+    (34, 12): (("dowery,,", "dowry,", 1),),
+    (34, 15): (("way", "we", 1), ("we be", "be", 1),),
+    (35, 19): (("that is", "this is", 1),),
+    (35, 23): (("Zebulon.", "Zabulon.", 1),),
+    (35, 25): (("Naphthali.", "Nephtali.", 1),),
+    (36, 10): (("Rahnel", "Rahuel", 1),),
+    (36, 11): (("Cenee.", "Cenez.", 1),),
+    (36, 16): (("Bone", "sons", 1),),
+    (36, 17): (("Base- math", "Basemath", 1),),
+    (36, 32): (("Beer,", "Beor,", 1),),
+    (37, 2): (("dock", "flock", 1), ("and of", "Bala and of", 1),),
+    (37, 7): (("end", "and", 1),),
+    (37, 12): (("docks,", "flocks,", 1),),
+    (37, 16): (("docks.", "flocks.", 1),),
+    (37, 18): (("be- fore", "before", 1),),
+    (37, 21): (("end said:", "and said:", 1),),
+    (37, 25): (("Calaad,", "Galaad,", 1),),
+    (37, 34): (("an", "on", 1),),
+    (37, 35): (("alibis", "all his", 1),),
+    (38, 8): (("add", "said", 1),),
+    (38, 10): (("be- cause", "because", 1),),
+    (38, 23): (("a,lie:", "a lie:", 1),),
+    (38, 24): (("a lie,", "Juda,", 1),),
+    (39, 7): (("h And", "And", 1), ("'cast", "cast", 1),),
+    (39, 9): (("hot", "not", 1), ("I sin", "sin", 1),),
+    (39, 11): (("it certain", "a certain", 1), ("any,", "any", 1),),
+    (39, 17): (("best", "hast", 1),),
+    (40, 7): (("oountenance", "countenance", 1),),
+    (40, 8): (("Both", "Doth", 1), ("dreamed. g The chief butler first told his dream: I saw before me a vine,", "dreamed.", 1),),
+    (40, 13): (("shah", "shalt", 1),),
+    (40, 15): (("I of", "of", 1),),
+    (40, 16): (("bed", "had", 1), ("heed:", "head:", 1),),
+    (40, 19): (("hand", "head", 1),),
+    (40, 20): (("a.", "a", 1),),
+    (41, 20): (("the devoured", "they devoured", 1),),
+    (41, 30): (("scacity,", "scarcity,", 1),),
+    (41, 36): (("consumed", "be consumed", 1),),
+    (41, 43): (("govenor", "governor", 1),),
+    (41, 45): (("Eyyptian tounge,", "Egyptian tongue,", 1), ("Asenth", "Aseneth", 1),),
+    (41, 47): (("corm", "corn", 1),),
+    (41, 52): (("Epharaim,", "Ephraim,", 1),),
+    (42, 21): (("anguished", "anguish", 1),),
+    (42, 25): (("binking", "binding", 1),),
+    (42, 28): (("hehold", "behold", 1), ("thye", "they", 1),),
+    (42, 37): (("unto", "into", 1),),
+    (43, 3): (("atteststion", "attestation", 1),),
+    (43, 7): (("Bring", "could we know that he would say: Bring", 1),),
+    (43, 8): (("bou", "boy", 1),),
+    (43, 14): (("Bod", "God", 1),),
+    (43, 17): (("house.\\", "house.", 1),),
+    (43, 27): (("uou", "you", 1),),
+    (43, 30): (("becouse", "because", 1),),
+    (43, 32): (("profane:)", "profane):", 1),),
+    (44, 4): (("sendingfor", "sending for", 1),),
+    (44, 8): (("silver?\\", "silver?", 1),),
+    (44, 11): (("Them", "Then", 1),),
+    (44, 14): (("place, )", "place),", 1),),
+    (44, 17): (("should", "I should", 1),),
+    (44, 18): (("hearer,", "nearer,", 1), ("ears,and", "ears, and", 1),),
+    (44, 27): (("two.", "me two.", 1),),
+    (44, 32): (("tht", "thy", 1),),
+    (45, 2): (("heard. \\", "heard.", 1),),
+    (45, 3): (("no", "not", 1),),
+    (45, 8): (("whold", "whole", 1),),
+    (45, 10): (("son's", "sons'", 1), ("gerds,", "herds,", 1),),
+    (45, 11): (("remaining,)", "remaining),", 1),),
+    (45, 15): ((",peak", "speak", 1),),
+    (45, 19): (("for/", "for", 1),),
+    (45, 20): (("house- hold", "household", 1),),
+    (45, 22): (("Ave", "five", 1),),
+    (45, 28): (("Iwill", "I will", 1),),
+    (46, 6): (("seed:\"", "seed:", 1),),
+    (46, 14): (("Elo", "Elon", 1),),
+    (46, 15): (("Dins", "Dina", 1),),
+    (46, 16): (("Cad:", "Gad:", 1),),
+    (46, 17): (("Beer:", "Aser:", 1),),
+    (46, 22): (("four- teen.", "fourteen.", 1),),
+    (47, 3): (("Re", "We", 1),),
+    (47, 7): (("to", "father to", 1),),
+    (47, 13): (("op- pressed", "oppressed", 1),),
+    (47, 15): (("net", "no", 1),),
+    (47, 16): (("your", "me your", 1),),
+    (47, 17): (("end", "and", 1),),
+    (47, 19): (("thins,", "thine,", 1),),
+    (47, 23): (("people : Be- hold", "people: Behold", 1),),
+    (47, 30): (("end", "and", 1),),
+    (48, 2): (("I thy", "thy", 1),),
+    (48, 3): (("Lute,", "Luza,", 1),),
+    (48, 7): (("Ohanaan", "Chanaan", 1),),
+    (48, 13): (("bend,", "hand,", 1),),
+    (48, 17): (("Ephraims", "Ephraim's", 1),),
+    (48, 18): (("first- born,", "firstborn,", 1),),
+    (48, 21): (("Be- hold", "Behold", 1),),
+    (48, 22): (("a with", "with", 1),),
+    (49, 6): (("\"be- cause", "because", 1),),
+    (49, 11): (("0", "O", 1),),
+    (49, 16): (("an- other", "another", 1),),
+    (49, 18): (("0", "O", 1),),
+    (49, 25): (("be- neath,", "beneath,", 1),),
+    (49, 30): (("to- gather", "together", 1),),
+    (49, 32): (("people.\"", "people.", 1),),
+    (50, 3): (("mounted", "mourned", 1),),
+    (50, 9): (("it great", "a great", 1),),
+    (50, 11): (("there- fore", "therefore", 1),),
+    (50, 13): (("held", "field", 1),),
+    (50, 22): (("Ma-nasses", "Manasses", 1),),
+}
+
+EXODUS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (2, 14): (("us: wilt", "us? Wilt", 1),),
+    (6, 10): (("saying", "saying:", 1),),
+    (6, 14): (("Rubel", "Ruben", 1),),
+    (6, 18): (("EIebron,", "Hebron,", 1),),
+    (6, 27): (("Aaron", "Aaron,", 1),),
+    (7, 17): (("rods", "rod", 1),),
+    (8, 7): (("the brought", "they brought", 1), ("Egypt", "Egypt.", 1),),
+    (8, 22): (("lay,", "day,", 1),),
+    (8, 24): (("he houses", "the houses", 1),),
+    (10, 2): (("they", "thy", 1),),
+    (10, 21): (("they", "thy", 1),),
+    (10, 22): (("stretch", "stretched", 1),),
+    (14, 26): (("they", "thy", 1),),
+    (15, 7): (("they", "thy", 1),),
+    (15, 8): (("depth", "depths", 1),),
+    (16, 20): (("an it", "and it", 1),),
+    (17, 5): (("God", "Go", 1),),
+    (21, 29): (("an his", "and his", 1),),
+    (23, 33): (("thy make", "they make", 1), ("god:", "gods:", 1),),
+    (26, 16): (("on cubit", "one cubit", 1),),
+    (29, 28): (("Aarons", "Aaron's", 1),),
+    (29, 34): (("flash,", "flesh,", 1),),
+    (31, 14): (("my work", "any work", 1),),
+    (32, 13): (("you seed,", "your seed,", 1),),
+    (33, 1): (("God,", "Go,", 1),),
+    (35, 5): (("firstfuits", "firstfruits", 1),),
+    (36, 12): (("on", "one", 1),),
+    (39, 10): (("and", "an", 1),),
+}
+
+LEVITICUS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 10): (("hocks,", "flocks,", 1),),
+    (4, 9): (("hanks,", "flanks,", 1),),
+    (5, 18): (("hocks", "flocks", 1),),
+    (7, 12): (("leaves", "loaves", 1),),
+    (7, 13): (("leaves", "loaves", 1),),
+    (8, 27): (("wile", "while", 1),),
+    (8, 32): (("leaves,", "loaves,", 1),),
+    (11, 23): (("dying", "flying", 1),),
+    (13, 51): (("Axed", "fixed", 1),),
+    (14, 3): (("And", "find", 1),),
+    (14, 12): (("a.", "a", 1),),
+    (14, 15): (("left.", "left", 1),),
+    (14, 17): (("band,", "hand,", 1),),
+    (14, 21): (("hour", "flour", 1),),
+    (14, 36): (("after- wards", "afterwards", 1),),
+    (15, 5): (("ally", "any", 1),),
+    (16, 27): (("e and", "and", 1),),
+    (19, 7): (("ally", "any", 1),),
+    (20, 10): (("then:", "them", 1),),
+    (20, 13): (("se", "as", 1),),
+    (20, 20): (("mall", "man", 1),),
+    (21, 8): (("leaves", "loaves", 1),),
+    (21, 10): (("brethren.", "brethren,", 1),),
+    (23, 11): (("shed", "sheaf", 1),),
+    (23, 13): (("hour", "flour", 1),),
+    (23, 16): (("marrow", "morrow", 1),),
+    (23, 17): (("leaves", "loaves", 1),),
+    (23, 18): (("leaves", "loaves", 1), ("far", "for", 1),),
+    (23, 20): (("leaves", "loaves", 1),),
+    (23, 24): (("she", "the", 1),),
+    (23, 32): (("shell", "shall", 1),),
+    (24, 5): (("hour,", "flour,", 1), ("leaves", "loaves", 1),),
+    (25, 19): (("mall's", "man's", 1),),
+    (25, 30): (("can- not", "cannot", 1),),
+    (26, 3): (("rein", "rain", 1),),
+    (26, 9): (("shell", "shall", 1),),
+    (26, 22): (("held,", "field,", 1),),
+    (26, 34): (("shell", "shall", 1),),
+    (27, 3): (("sides", "sicles", 1),),
+    (27, 6): (("sides:", "sicles:", 1),),
+    (27, 7): (("aisles:", "sicles:", 1),),
+    (27, 8): (("tile", "the", 2),),
+    (27, 9): (("ally", "any", 1),),
+    (27, 16): (("sides", "sicles", 1),),
+    (27, 25): (("side", "sicle", 1),),
+}
+DOUAY_FIXES = {"Gen": (GENESIS_DOUAY_FIXES,), "Exo": (EXODUS_DOUAY_FIXES,), "Lev": (LEVITICUS_DOUAY_FIXES,)}
+DOUAY_SAME_VERSE_OVERLAP = 0.8
+DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|^\[English underlay missing")
+
+
+def douay_fixed(c: int, v: int, text: str, fixes: dict[tuple[int, int], tuple[tuple[str, str, int], ...]]) -> str:
+    for wrong, right, expected in fixes.get((c, v), ()):
+        whole_word = re.compile(rf"(?<!\w){re.escape(wrong)}(?!\w)")
+        assert len(whole_word.findall(text)) == expected, (c, v, wrong, text)
+        text = whole_word.sub(lambda _: right, text)
+    return text
+
+
+def douay_english(book: str, c: int, v: int, eng: dict[tuple[int, int], str]) -> tuple[str, str, list[dict]]:
+    if (c, v) in DRBO_RESTORES[book]:
+        gap = {"vulgate": f"{book}.{c}.{v}", "reason": "eng-dra has no text for this verse", "resolution": "drbo_restore"}
+        return DRBO_RESTORES[book][(c, v)], DRBO_RESTORE_SOURCE, [gap]
+    src = DOUAY_SOURCES[book].get((c, v), (c, v))
+    text = eng.get(src, "")
+    if not text or text.lower().startswith("dummy"):
+        raise ValueError(f"eng-dra has no text for {book}.{c}.{v} (source {src})")
+    for fixes in DOUAY_FIXES[book]:
+        text = douay_fixed(c, v, text, fixes)
+    label = "Douay-Rheims Challoner (eng-dra)" if src == (c, v) else f"Douay-Rheims Challoner (eng-dra {book}.{src[0]}.{src[1]})"
+    return text, label, []
+
+
+def douay_tokens(text: str) -> Counter:
+    return Counter(t for t in (re.sub(r"[^\w]", "", w).casefold() for w in text.split()) if t)
+
+
+def douay_overlap(a: Counter, b: Counter) -> float:
+    return sum((a & b).values()) / max(sum(a.values()), sum(b.values()))
+
+
+def douay_guard(packs: dict[str, dict]) -> None:
+    drbo = load_drbo_douay()
+    for osis, pack in packs.items():
+        verses = pack["verses"]
+        assert [v["id"] for v in verses] == [k for k in drbo if k.startswith(f"{osis}.")], osis
+        assert not [g for g in pack["meta"].get("gaps", []) if g.get("resolution") == "missing"], osis
+        keys = {(v["chapter"], v["verse"]) for v in verses}
+        for table in (DOUAY_SOURCES.get(osis, {}), DRBO_RESTORES.get(osis, {}), *DOUAY_FIXES.get(osis, ())):
+            assert set(table) <= keys, (osis, sorted(set(table) - keys))
+        chapters = defaultdict(list)
+        for verse in verses:
+            chapters[verse["chapter"]].append(verse)
+        for chapter in chapters.values():
+            pinned = {verse["id"]: douay_tokens(drbo[verse["id"]]) for verse in chapter}
+            for verse in chapter:
+                text = verse["english"]["text"]
+                assert text.strip() and not DOUAY_PLACEHOLDER.search(text), (verse["id"], text)
+                tokens = douay_tokens(text)
+                scores = {vid: douay_overlap(tokens, other) for vid, other in pinned.items()}
+                same = scores[verse["id"]]
+                assert same >= DOUAY_SAME_VERSE_OVERLAP and same == max(scores.values()), (verse["id"], same, text, drbo[verse["id"]])
 
 
 # --- Whitaker DICTLINE index -------------------------------------------------
@@ -6179,7 +6538,7 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
     form_keys: dict[str, set[str]] = defaultdict(set)
     tokens = phonetic_pending = 0
     for (c, v) in sorted(lat):
-        eng_text, eng_source, gap_bits = resolve_english("Exo", c, v, eng, EXODUS_DOUAY_REMAP, {})
+        eng_text, eng_source, gap_bits = douay_english("Exo", c, v, eng)
         gaps.extend(gap_bits)
         vid = f"Exo.{c}.{v}"
         words = []
@@ -6404,7 +6763,7 @@ def build_leviticus(
     form_keys: dict[str, set[str]] = defaultdict(set)
     phonetic_pending = 0
     for (c, v) in sorted(lat):
-        eng_text, eng_source, gap_bits = resolve_english("Lev", c, v, eng, {}, {})
+        eng_text, eng_source, gap_bits = douay_english("Lev", c, v, eng)
         gaps.extend(gap_bits)
         vid = f"Lev.{c}.{v}"
         words = []
@@ -6607,11 +6966,7 @@ def numbers_latin(path: Path) -> dict[tuple[int, int], str]:
 
 def numbers_english(c: int, v: int, eng: dict[tuple[int, int], str]) -> tuple[str, str, list[dict]]:
     text, source, gaps = resolve_english("Num", c, v, eng, NUMBERS_DOUAY_REMAP, NUMBERS_CURATED_CHALLONER)
-    for wrong, right, expected in NUMBERS_DOUAY_FIXES.get((c, v), ()):
-        whole_word = re.compile(rf"(?<!\w){re.escape(wrong)}(?!\w)")
-        assert len(whole_word.findall(text)) == expected, (c, v, wrong, text)
-        text = whole_word.sub(right, text)
-    return text, source, gaps
+    return douay_fixed(c, v, text, NUMBERS_DOUAY_FIXES), source, gaps
 
 
 def numbers_rows() -> list[dict]:
@@ -6753,6 +7108,10 @@ def build_numbers(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, st
     return pack, stats, notes
 
 
+def pack_version_key(version: str) -> tuple[int, ...]:
+    return tuple(int(part) for part in version.removesuffix("-poc").split("."))
+
+
 def build(out_root: Path = ROOT):
     ASSETS = out_root / ASSETS_REL
     TEST_RES = out_root / TEST_RES_REL
@@ -6779,7 +7138,7 @@ def build(out_root: Path = ROOT):
 
     for (c, v) in sorted(lat.keys()):
         latin_text = lat[(c, v)]
-        eng_text, eng_source, gap_bits = resolve_english("Gen", c, v, eng, DOUAY_REMAP, CURATED_CHALLONER)
+        eng_text, eng_source, gap_bits = douay_english("Gen", c, v, eng)
         for g in gap_bits:
             gk = g.get("vulgate", "") + "|" + g.get("resolution", "")
             if gk not in seen_gap_keys:
@@ -6965,7 +7324,8 @@ def build(out_root: Path = ROOT):
     }
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
-    assert BOOK_VERSIONS[catalog["books"][-1]["osis"]] == PACK_VERSION, BOOK_VERSIONS
+    assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)

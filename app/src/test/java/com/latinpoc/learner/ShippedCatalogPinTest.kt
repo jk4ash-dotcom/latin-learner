@@ -39,12 +39,11 @@ class ShippedCatalogPinTest {
 
     @Test
     fun catalogVersionIsPinnedAndMatchesTheApp() {
-        assertEquals("0.1.23-poc", repo.metaVersion)
+        assertEquals("0.1.24-poc", repo.metaVersion)
         assertEquals(BuildConfig.VERSION_NAME, repo.metaVersion)
-        assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("Num") }.meta.version)
-        assertEquals("0.1.22-poc", runBlocking { repo.ensureBook("Lev") }.meta.version)
-        assertEquals("0.1.21-poc", runBlocking { repo.ensureBook("Gen") }.meta.version)
-        assertEquals("0.1.21-poc", runBlocking { repo.ensureBook("Exo") }.meta.version)
+        for (book in listOf("Gen", "Exo", "Lev", "Num")) {
+            assertEquals(repo.metaVersion, runBlocking { repo.ensureBook(book) }.meta.version)
+        }
     }
 
     @Test

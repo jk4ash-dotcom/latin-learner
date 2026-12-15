@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "latin-learner",
-    "version": "0.1.21-poc",
+    "version": "0.1.24-poc",
     "generatedAt": "2026-12-07T12:00:00Z",
     "scope": "Genesis (Clementine Vulgate)",
     "book": "Gen",
@@ -30,121 +30,29 @@
     },
     "gaps": [
       {
-        "vulgate": "Gen.17.26",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
+        "vulgate": "Gen.20.16",
+        "reason": "eng-dra has no text for this verse",
+        "resolution": "drbo_restore"
       },
       {
-        "vulgate": "Gen.18.2",
-        "douay": "Gen.18.3",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
+        "vulgate": "Gen.27.23",
+        "reason": "eng-dra has no text for this verse",
+        "resolution": "drbo_restore"
       },
       {
-        "vulgate": "Gen.20.15",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.20.17",
-        "douay": "Gen.20.18",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
-      },
-      {
-        "vulgate": "Gen.27.24",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.38.15",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.38.17",
-        "douay": "Gen.38.18",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
+        "vulgate": "Gen.38.16",
+        "reason": "eng-dra has no text for this verse",
+        "resolution": "drbo_restore"
       },
       {
         "vulgate": "Gen.38.26",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.38.28",
-        "douay": "Gen.38.30",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
-      },
-      {
-        "vulgate": "Gen.39.6",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.39.9",
-        "reason": "eng-dra missing/dummy; curated Challoner PD",
-        "resolution": "curated_challoner"
-      },
-      {
-        "vulgate": "Gen.39.17",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.39.19",
-        "reason": "eng-dra missing/dummy; curated Challoner PD",
-        "resolution": "curated_challoner"
+        "reason": "eng-dra has no text for this verse",
+        "resolution": "drbo_restore"
       },
       {
         "vulgate": "Gen.40.9",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.40.15",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.40.17",
-        "douay": "Gen.40.19",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
-      },
-      {
-        "vulgate": "Gen.41.5",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.41.7",
-        "douay": "Gen.41.9",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
-      },
-      {
-        "vulgate": "Gen.49.15",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.49.17",
-        "douay": "Gen.49.19",
-        "reason": "versification remap (eng-dra drift)",
-        "resolution": "remap"
-      },
-      {
-        "vulgate": "Gen.49.27",
-        "reason": "English underlay missing or dummy — no fake Challoner shown",
-        "resolution": "missing"
-      },
-      {
-        "vulgate": "Gen.49.29",
-        "reason": "eng-dra missing/dummy; curated Challoner PD",
-        "resolution": "curated_challoner"
+        "reason": "eng-dra has no text for this verse",
+        "resolution": "drbo_restore"
       }
     ]
   },
@@ -2702,7 +2610,7 @@
       "verse": 12,
       "latin": "Et protulit terra herbam virentem, et facientem semen juxta genus suum, lignumque faciens fructum, et habens unumquodque sementem secundum speciem suam. Et vidit Deus quod esset bonum.",
       "english": {
-        "text": "And the earth brought forth the green herb, and such as yieldeth seed according to its kind, and the tree that beareth fruit having seed each one according to its kind. And God saw that it was good.",
+        "text": "And the earth brought forth the green herb, and such as yieldeth seed according to its kind, and the tree that beareth fruit, having seed each one according to its kind. And God saw that it was good.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -5586,7 +5494,7 @@
       "verse": 30,
       "latin": "et cunctis animantibus terræ, omnique volucri cæli, et universis quæ moventur in terra, et in quibus est anima vivens, ut habeant ad vescendum. Et factum est ita.",
       "english": {
-        "text": "And to all the beasts of the earth, and to every fowl of the air, and to all that move upon the earth, and wherein there is life, that they may have to feed upon. And it was so done.",
+        "text": "And to all beasts of the earth, and to every fowl of the air, and to all that move upon the earth, and wherein there is life, that they may have to feed upon. And it was so done.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -6542,7 +6450,7 @@
       "verse": 5,
       "latin": "et omne virgultum agri antequam oriretur in terra, omnemque herbam regionis priusquam germinaret : non enim pluerat Dominus Deus super terram, et homo non erat qui operaretur terram :",
       "english": {
-        "text": "And every plant of the field before it spring up in the earth, and every herb of the ground before it grew: for the Lord God had not rained upon the earth; and there was not a man to till the earth.",
+        "text": "And every plant of the field before it sprung up in the earth, and every herb of the ground before it grew: for the Lord God had not rained upon the earth; and there was not a man to till the earth.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -6772,7 +6680,7 @@
       "verse": 6,
       "latin": "sed fons ascendebat e terra, irrigans universam superficiem terræ.",
       "english": {
-        "text": "But a spring rose out the earth, watering all the surface of the earth.",
+        "text": "But a spring rose out of the earth, watering all the surface of the earth.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -7380,7 +7288,7 @@
       "verse": 10,
       "latin": "Et fluvius egrediebatur de loco voluptatis ad irrigandum paradisum, qui inde dividitur in quatuor capita.",
       "english": {
-        "text": "And a river went out the place of pleasure to water paradise, which from thence is divided into four heads.",
+        "text": "And a river went out of the place of pleasure to water paradise, which from thence is divided into four heads.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -7742,7 +7650,7 @@
       "verse": 13,
       "latin": "Et nomen fluvii secundi Gehon ; ipse est qui circumit omnem terram Æthiopiæ.",
       "english": {
-        "text": "And the name of the second river is Gehon: the same is it that compasseth all the land of Ethiopia",
+        "text": "And the name of the second river is Gehon: the same is it that compasseth all the land of Ethiopia.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -7986,7 +7894,7 @@
       "verse": 15,
       "latin": "Tulit ergo Dominus Deus hominem, et posuit eum in paradiso voluptatis, ut operaretur, et custodiret illum :",
       "english": {
-        "text": "And the Lord God took man, and put him into the paradise for pleasure, to dress it, and keep it.",
+        "text": "And the Lord God took man, and put him into the paradise of pleasure, to dress it, and to keep it.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -9724,7 +9632,7 @@
       "verse": 1,
       "latin": "Sed et serpens erat callidior cunctis animantibus terræ quæ fecerat Dominus Deus. Qui dixit ad mulierem : Cur præcepit vobis Deus ut non comederetis de omni ligno paradisi ?",
       "english": {
-        "text": "Now the serpent was more subtle than any of the beasts of the earth which the Lord God made. And he said to the woman: Why hath God commanded you, that you should not eat of every tree of paradise?",
+        "text": "Now the serpent was more subtle than any of the beasts of the earth which the Lord God had made. And he said to the woman: Why hath God commanded you, that you should not eat of every tree of paradise?",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -11762,7 +11670,7 @@
       "verse": 14,
       "latin": "Et ait Dominus Deus ad serpentem : Quia fecisti hoc, maledictus es inter omnia animantia, et bestias terræ : super pectus tuum gradieris, et terram comedes cunctis diebus vitæ tuæ.",
       "english": {
-        "text": "And the Lord God said to the serpent: Because thou hast done this thing, thou art cursed among all cattle, and the beasts of the earth: upon thy breast shalt thou go, and earth shalt thou eat all the days of thy life.",
+        "text": "And the Lord God said to the serpent: Because thou hast done this thing, thou art cursed among all cattle, and beasts of the earth: upon thy breast shalt thou go, and earth shalt thou eat all the days of thy life.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -12642,7 +12550,7 @@
       "verse": 18,
       "latin": "Spinas et tribulos germinabit tibi, et comedes herbam terræ.",
       "english": {
-        "text": "Thorns and thistles shall it bring forth to thee; and thou eat the herbs of the earth.",
+        "text": "Thorns and thistles shall it bring forth to thee; and thou shalt eat the herbs of the earth.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -14884,7 +14792,7 @@
       "verse": 3,
       "latin": "Dixitque alter ad proximum suum : Venite, faciamus lateres, et coquamus eos igni. Habueruntque lateres pro saxis, et bitumen pro cæmento :",
       "english": {
-        "text": "And each one said to his neighbour: Come, let us make brick, and bake them of stones, and slime instead of mortar.",
+        "text": "And each one said to his neighbour: Come, let us make brick, and bake them with fire. And they had brick instead of stones, and slime instead of mortar.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -15548,7 +15456,7 @@
       "verse": 16,
       "latin": "Octoginta et sex annorum erat Abram quando peperit ei Agar Ismaëlem.",
       "english": {
-        "text": "Abram was fourscore and six years old when Agar brought him forth Ismael.",
+        "text": "Abram was four score and six years old when Agar brought him forth Ismael.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -16864,7 +16772,7 @@
       "verse": 25,
       "latin": "ait : Maledictus Chanaan, servus servorum erit fratribus suis.",
       "english": {
-        "text": "He said: Cursed be Chaanan, a servant of servants, shall he be unto his brethren.",
+        "text": "He said: Cursed be Chanaan, a servant of servants shall he be unto his brethren.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -16942,7 +16850,7 @@
       "verse": 16,
       "latin": "Abram vero bene usi sunt propter illam : fueruntque ei oves et boves et asini, et servi et famulæ, et asinæ et cameli.",
       "english": {
-        "text": "And they used Abram well for her sake. And he had sheep and oxen, and he asses, and menservants and maidservants, and she asses, and camels.",
+        "text": "And they used Abram well for her sake. And he had sheep and oxen, and he asses, and menservants and maid servants, and she asses, and camels.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -17132,7 +17040,7 @@
       "verse": 1,
       "latin": "Igitur Sarai, uxor Abram, non genuerat liberos : sed habens ancillam ægyptiam nomine Agar,",
       "english": {
-        "text": "Now Sarai the wife of Abram, had brought forth no children; having a handmaid, an Egyptian, named Agar,",
+        "text": "Now Sarai the wife of Abram, had brought forth no children; but having a handmaid, an Egyptian, named Agar,",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -17710,8 +17618,8 @@
       "verse": 13,
       "latin": "Cumque vidisset mulier vestem in manibus suis, et se esse contemptam,",
       "english": {
-        "text": "Now it happened on it certain day, that Joseph went into the house, and was doing some business without any, man with him:",
-        "source": "Douay-Rheims Challoner (eng-dra)",
+        "text": "And when the woman saw the garment in her hands, and herself disregarded,",
+        "source": "Douay-Rheims Challoner (eng-dra Gen.39.15)",
         "license": "Public Domain"
       },
       "words": [
@@ -17994,7 +17902,7 @@
       "verse": 19,
       "latin": "Qui accepit duas uxores, nomen uni Ada, et nomen alteri Sella.",
       "english": {
-        "text": "Who took two wives: the name of the one was Ada, and the name of the other was Sella.",
+        "text": "Who took two wives: the name of the one was Ada, and the name of the other Sella.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -18096,7 +18004,7 @@
       "verse": 23,
       "latin": "Dixitque Lamech uxoribus suis Adæ et Sellæ : Audite vocem meam, uxores Lamech ; auscultate sermonem meum : quoniam occidi virum in vulnus meum, et adolescentulum in livorem meum.",
       "english": {
-        "text": "And Lamech said to his wives Ada and Sell: Hear my voice, ye wives of Lamech, hearken to my speech: for I have slain a man to the wounding of myself, and a stripling to my own bruising.",
+        "text": "And Lamech said to his wives Ada and Sella: Hear my voice, ye wives of Lamech, hearken to my speech: for I have slain a man to the wounding of myself, and a stripling to my own bruising.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -18960,7 +18868,7 @@
       "verse": 2,
       "latin": "Et hæ sunt generationes ejus : Joseph cum sedecim esset annorum, pascebat gregem cum fratribus suis adhuc puer : et erat cum filiis Balæ et Zelphæ uxorum patris sui : accusavitque fratres suos apud patrem crimine pessimo.",
       "english": {
-        "text": "And these are his generations: Joseph, when he was sixteen years old, was feeding the dock with his brethren, being but a boy: and he was with the sons of and of Zelpha his father's wives : and he accused his brethren to his father of a most wicked crime.",
+        "text": "And these are his generations: Joseph, when he was sixteen years old, was feeding the flock with his brethren, being but a boy: and he was with the sons of Bala and of Zelpha his father's wives : and he accused his brethren to his father of a most wicked crime.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -19246,8 +19154,8 @@
       "verse": 45,
       "latin": "Vertitque nomen ejus, et vocavit eum, lingua ægyptiaca, Salvatorem mundi. Deditque illi uxorem Aseneth filiam Putiphare sacerdotis Heliopoleos. Egressus est itaque Joseph ad terram Ægypti",
       "english": {
-        "text": "And he made him go up into his second chariot, the crier proclaiming that all should bow their knee before him, and that they should know he was made govenor over the whole land of Egypt.",
-        "source": "Douay-Rheims Challoner (eng-dra)",
+        "text": "And he turned his name, and called him in the Egyptian tongue, The saviour of the world. And he gave him to wife Aseneth the daughter of Putiphare priest of Heliopolis. Then Joseph went out to the land of Egypt:",
+        "source": "Douay-Rheims Challoner (eng-dra Gen.41.47)",
         "license": "Public Domain"
       },
       "words": [
@@ -19460,7 +19368,7 @@
       "verse": 16,
       "latin": "Habebat vero duas filias : nomen majoris Lia, minor vero appellabatur Rachel.",
       "english": {
-        "text": "Now he had two daughters, the name of the elder was Lia: and the younger was called Richel.",
+        "text": "Now he had two daughters, the name of the elder was Lia: and the younger was called Rachel.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -20052,8 +19960,8 @@
       "verse": 25,
       "latin": "Absit a te ut rem hanc facias, et occidas justum cum impio, fiatque justus sicut impius, non est hoc tuum : qui judicas omnem terram, nequaquam facies judicium hoc.",
       "english": {
-        "text": "If there be fifty just men in the city, shall they perish withal? and wilt thou not spare that place for the sake of the fifty just, if they be therein?",
-        "source": "Douay-Rheims Challoner (eng-dra)",
+        "text": "Far be it from thee to do this thing, and to slay the just with the wicked, and for the just to be in like case as the wicked, this is not beseeming thee: thou who judgest all the earth, wilt not make this judgment.",
+        "source": "Douay-Rheims Challoner (eng-dra Gen.18.26)",
         "license": "Public Domain"
       },
       "words": [
@@ -20290,8 +20198,8 @@
       "verse": 29,
       "latin": "Rursumque locutus est ad eum : Sin autem quadraginta ibi inventi fuerint, quid facies ? Ait : Non percutiam propter quadraginta.",
       "english": {
-        "text": "What if there be Ave less than fifty just persons? wilt thou for five and forty destroy the whole city? And he said: I will not destroy it, if I find five and forty.",
-        "source": "Douay-Rheims Challoner (eng-dra)",
+        "text": "And again he said to him: But if forty be found there, what wilt thou do? He said: I will not destroy it for the sake of forty.",
+        "source": "Douay-Rheims Challoner (eng-dra Gen.18.30)",
         "license": "Public Domain"
       },
       "words": [
@@ -20448,7 +20356,7 @@
       "verse": 13,
       "latin": "Postquam autem eduxit me Deus de domo patris mei, dixi ad eam : Hanc misericordiam facies mecum : in omni loco, ad quem ingrediemur, dices quod frater tuus sim.",
       "english": {
-        "text": "And after God brought me out of my father's house, I said to her: I Thou shalt do me this kindness: In every place, to which we shall come, thou shalt say that I am thy brother.",
+        "text": "And after God brought me out of my father's house, I said to her: Thou shalt do me this kindness: In every place, to which we shall come, thou shalt say that I am thy brother.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -21226,7 +21134,7 @@
       "verse": 7,
       "latin": "sciscitatus est eos, dicens : Cur tristior est hodie solito facies vestra ?",
       "english": {
-        "text": "He asked them, saying: Why is your oountenance sadder to day than usual?",
+        "text": "He asked them, saying: Why is your countenance sadder to day than usual?",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -21982,7 +21890,7 @@
       "verse": 32,
       "latin": "Bela filius Beor, nomenque urbis ejus Denaba.",
       "english": {
-        "text": "Bela the son of Beer, and the name of his city Denaba.",
+        "text": "Bela the son of Beor, and the name of his city Denaba.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -22414,7 +22322,7 @@
       "verse": 10,
       "latin": "et hæc nomina filiorum ejus : Eliphaz filius Ada uxoris Esau : Rahuel quoque filius Basemath uxoris ejus.",
       "english": {
-        "text": "And these the names of his sons: Eliphaz the son of Ada the wife of Esau: and Rahnel the son of Basemath his wife.",
+        "text": "And these the names of his sons: Eliphaz the son of Ada the wife of Esau: and Rahuel the son of Basemath his wife.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },
@@ -22706,7 +22614,7 @@
       "verse": 16,
       "latin": "dux Core, dux Gathan, dux Amalech. Hi filii Eliphaz in terra Edom, et hi filii Ada.",
       "english": {
-        "text": "Duke Core, duke Gatham, duke Amalech: these are the sons of Eliphaz, in the land of Edom, and these the Bone of Ada.",
+        "text": "Duke Core, duke Gatham, duke Amalech: these are the sons of Eliphaz, in the land of Edom, and these the sons of Ada.",
         "source": "Douay-Rheims Challoner (eng-dra)",
         "license": "Public Domain"
       },

@@ -445,13 +445,16 @@ class NumbersPackTest(unittest.TestCase):
     def test_every_book_declares_its_pack_version(self):
         for book in (GENESIS, EXODUS, LEVITICUS, NUMBERS):
             self.assertEqual(build_genesis_pack.BOOK_VERSIONS[book["meta"]["book"]], book["meta"]["version"])
-        self.assertEqual("0.1.23-poc", NUMBERS["meta"]["version"])
+        self.assertEqual("0.1.24-poc", NUMBERS["meta"]["version"])
+        self.assertEqual("0.1.24-poc", build_genesis_pack.PACK_VERSION)
+        self.assertEqual((0, 1, 24), build_genesis_pack.pack_version_key("0.1.24-poc"))
+        self.assertGreater(build_genesis_pack.pack_version_key("0.1.100-poc"), build_genesis_pack.pack_version_key("0.1.24-poc"))
 
     def test_catalog_lists_numbers(self):
         num = CATALOG["books"][3]
         self.assertEqual(("Num", "Numbers", 3, 36, 1288), (num["osis"], num["title"], num["order"], num["chapters"], num["verses"]))
         self.assertEqual("data/books/Num.json.gz", num["assetGz"])
-        self.assertEqual(("0.1.23-poc", 4, 4887, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.24-poc", 4, 4887, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
 
 
 if __name__ == "__main__":

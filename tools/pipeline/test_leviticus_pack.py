@@ -55,7 +55,8 @@ class LeviticusPackTest(unittest.TestCase):
             key = (verse["chapter"], verse["verse"])
             self.assertEqual(f"Lev.{key[0]}.{key[1]}", verse["id"])
             self.assertEqual(lat[key], verse["latin"])
-            self.assertEqual(eng[key], verse["english"]["text"])
+            self.assertEqual(build_genesis_pack.douay_fixed(*key, eng[key], build_genesis_pack.LEVITICUS_DOUAY_FIXES), verse["english"]["text"])
+            self.assertEqual(eng[key] == verse["english"]["text"], key not in build_genesis_pack.LEVITICUS_DOUAY_FIXES, key)
             self.assertEqual(build_genesis_pack.tokenize_latin(lat[key]), [w["la"] for w in verse["words"]])
         self.assertEqual([], LEVITICUS["meta"]["gaps"])
 
@@ -237,7 +238,7 @@ class LeviticusPackTest(unittest.TestCase):
     def test_every_book_declares_its_pack_version(self):
         self.assertEqual(list(build_genesis_pack.BOOK_VERSIONS), [b["osis"] for b in CATALOG["books"]])
         self.assertEqual(
-            {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc", "Num": build_genesis_pack.PACK_VERSION},
+            {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc"},
             build_genesis_pack.BOOK_VERSIONS,
         )
         for book in (GENESIS, EXODUS, LEVITICUS):

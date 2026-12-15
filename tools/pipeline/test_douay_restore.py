@@ -1,0 +1,154 @@
+import copy
+import gzip
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "pipeline"))
+import build_genesis_pack as B
+
+DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
+SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+DRBO = B.load_drbo_douay()
+PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num")}
+CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
+ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS)}
+FIXES = {"Gen": B.GENESIS_DOUAY_FIXES, "Exo": B.EXODUS_DOUAY_FIXES, "Lev": B.LEVITICUS_DOUAY_FIXES}
+STYLE_LEFT = {
+    "Gen": {(2, 17), (4, 14), (12, 16), (18, 13), (18, 14), (18, 32), (19, 3), (19, 8), (19, 14), (19, 17), (19, 19), (19, 33), (19, 34), (20, 4), (20, 5), (22, 2), (22, 9), (23, 4), (23, 6), (23, 9), (24, 12), (24, 14), (24, 15), (24, 35), (25, 29), (26, 21), (30, 33), (31, 10), (31, 12), (31, 36), (31, 39), (31, 53), (31, 55), (32, 5), (32, 20), (33, 8), (33, 10), (33, 15), (34, 11), (34, 29), (35, 17), (35, 20), (35, 23), (35, 27), (36, 28), (37, 2), (37, 8), (37, 13), (37, 20), (37, 31), (38, 5), (38, 18), (38, 21), (38, 23), (38, 24), (39, 9), (39, 14), (40, 7), (40, 10), (41, 51), (43, 23), (43, 30), (45, 17), (48, 3), (48, 4), (49, 7), (49, 29), (50, 15), (50, 24)},
+    "Exo": {(1, 18), (2, 7), (2, 13), (2, 14), (5, 14), (6, 15), (7, 9), (9, 18), (10, 4), (13, 14), (16, 20), (16, 23), (16, 24), (16, 25), (17, 9), (18, 23), (19, 10), (28, 29), (31, 6), (32, 5), (33, 13), (33, 18), (35, 25), (36, 2), (40, 19)},
+}
+LEVITICUS_KEPT = {
+    (22, 19): ("beeves", "calves"), (22, 21): ("beeves", "calves"), (9, 4): ("to day", "today"), (25, 18): ("fulfil", "fulfill"),
+    (3, 14): ("parts :", "parts:"), (8, 12): ("him :", "him:"), (10, 9): ("generations :", "generations:"), (11, 11): ("detestable :", "detestable:"),
+    (18, 21): ("God :", "God:"), (19, 33): ("him :", "him:"), (21, 14): ("people :", "people:"), (24, 5): ("loaf :", "loaf:"),
+}
+
+
+def verses(osis: str) -> dict[tuple[int, int], dict]:
+    return {(v["chapter"], v["verse"]): v for v in PACKS[osis]["verses"]}
+
+
+def section(title: str) -> str:
+    start = SOURCES.index(title)
+    return SOURCES[start:SOURCES.index("\n###", start + 1)]
+
+
+def whole_word(wrong: str, text: str) -> int:
+    return len(re.findall(rf"(?<!\w){re.escape(wrong)}(?!\w)", text))
+
+
+class DouayRestoreTest(unittest.TestCase):
+    def test_source_tables_are_the_ones_sources_md_lists(self):
+        for title, table, size in (("### Source table, Genesis", B.GENESIS_DOUAY_SOURCE, 148), ("### Source table, Exodus", B.EXODUS_DOUAY_SOURCE, 3)):
+            rows = re.findall(r"^\| (\d+)\.(\d+) \| (\d+)\.(\d+) \|$", section(title), re.M)
+            self.assertEqual(table, {(int(a), int(b)): (int(c), int(d)) for a, b, c, d in rows})
+            self.assertEqual(size, len(table))
+            self.assertTrue(all(src[0] == key[0] and src != key for key, src in table.items()))
+        self.assertEqual({}, B.DOUAY_SOURCES["Lev"])
+
+    def test_each_verse_takes_the_eng_dra_verse_closest_to_drbo_and_restores_have_none(self):
+        for osis, eng in ENG.items():
+            chapters = {}
+            for (c, k), text in eng.items():
+                if text and not text.lower().startswith("dummy"):
+                    chapters.setdefault(c, {})[k] = B.douay_tokens(text)
+            for (c, v) in verses(osis):
+                pinned = B.douay_tokens(DRBO[f"{osis}.{c}.{v}"])
+                scores = {k: B.douay_overlap(tokens, pinned) for k, tokens in chapters[c].items()}
+                if (c, v) in B.DRBO_RESTORES[osis]:
+                    best = max(scores, key=scores.get)
+                    owner = next(key for key in verses(osis) if key[0] == c and B.DOUAY_SOURCES[osis].get(key, key) == (c, best))
+                    owned = B.douay_overlap(chapters[c][best], B.douay_tokens(DRBO[f"{osis}.{owner[0]}.{owner[1]}"]))
+                    self.assertGreater(owned, scores[best], (osis, c, v, owner))
+                    continue
+                src = B.DOUAY_SOURCES[osis].get((c, v), (c, v))
+                self.assertEqual(max(scores.values()), scores[src[1]], (osis, c, v, src))
+
+    def test_restores_are_drbo_verbatim_and_the_only_gaps(self):
+        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set()},
+                         {osis: set(table) for osis, table in B.DRBO_RESTORES.items()})
+        for osis in ("Gen", "Exo", "Lev"):
+            gaps = [g["vulgate"] for g in PACKS[osis]["meta"]["gaps"]]
+            self.assertEqual([f"{osis}.{c}.{v}" for c, v in sorted(B.DRBO_RESTORES[osis])], gaps)
+            self.assertEqual({"drbo_restore"}, {g["resolution"] for g in PACKS[osis]["meta"]["gaps"]} or {"drbo_restore"})
+            for key, text in B.DRBO_RESTORES[osis].items():
+                self.assertEqual(DRBO[f"{osis}.{key[0]}.{key[1]}"], text)
+                self.assertEqual((text, B.DRBO_RESTORE_SOURCE), tuple(verses(osis)[key]["english"][f] for f in ("text", "source")))
+                self.assertIn(f"| {osis} {key[0]}.{key[1]} | https://www.drbo.org/chapter/", SOURCES)
+        self.assertEqual(92, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(86, len(PACKS["Num"]["meta"]["gaps"]))
+
+    def test_the_formerly_curated_genesis_verses_come_from_the_source_table(self):
+        shipped = verses("Gen")
+        for key, src in (((39, 9), (39, 11)), ((39, 19), (39, 23)), ((49, 29), (49, 33))):
+            self.assertEqual(src, B.GENESIS_DOUAY_SOURCE[key])
+            self.assertEqual(f"Douay-Rheims Challoner (eng-dra Gen.{src[0]}.{src[1]})", shipped[key]["english"]["source"])
+            self.assertEqual(DRBO[f"Gen.{key[0]}.{key[1]}"], re.sub(r" +(?=[.,;:?!])", "", shipped[key]["english"]["text"]))
+
+    def test_every_fix_is_counted_logged_and_rebuilds_the_shipped_verse(self):
+        for osis, table in FIXES.items():
+            shipped = verses(osis)
+            for key, fixes in table.items():
+                src = B.DOUAY_SOURCES[osis].get(key, key)
+                text = ENG[osis][src]
+                for wrong, right, count in fixes:
+                    self.assertEqual(count, whole_word(wrong, text), (osis, key, wrong))
+                    text = re.sub(rf"(?<!\w){re.escape(wrong)}(?!\w)", lambda _: right, text)
+                    self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} | {count} |", SOURCES)
+                self.assertEqual(text, shipped[key]["english"]["text"], (osis, key))
+        self.assertEqual({"Gen": (239, 261), "Exo": (28, 30), "Lev": (45, 47)},
+                         {osis: (len(t), sum(len(f) for f in t.values())) for osis, t in FIXES.items()})
+
+    def test_douay_reads_as_drbo_apart_from_the_ruled_exceptions(self):
+        for osis in ("Gen", "Exo"):
+            left = {key for key, v in verses(osis).items() if v["english"]["text"] != DRBO[v["id"]]}
+            self.assertEqual(STYLE_LEFT[osis], left, osis)
+        shipped = verses("Lev")
+        self.assertEqual(set(LEVITICUS_KEPT), {key for key, v in shipped.items() if v["english"]["text"] != DRBO[v["id"]]})
+        for key, (kept, drbo) in LEVITICUS_KEPT.items():
+            text = shipped[key]["english"]["text"]
+            self.assertEqual(DRBO[f"Lev.{key[0]}.{key[1]}"], text.replace(kept, drbo, 1), key)
+            self.assertEqual(B.douay_fixed(*key, ENG["Lev"][key], B.LEVITICUS_DOUAY_FIXES), text, key)
+        for osis in ("Gen", "Exo", "Lev", "Num"):
+            self.assertFalse([v["id"] for v in PACKS[osis]["verses"] if B.DOUAY_PLACEHOLDER.search(v["english"]["text"]) or not v["english"]["text"]])
+
+    def test_the_guard_refuses_placeholder_dummy_empty_missing_and_neighbour_text(self):
+        self.assertEqual(0.8, B.DOUAY_SAME_VERSE_OVERLAP)
+        B.douay_guard(PACKS)
+
+        def refused(edit) -> None:
+            pack = copy.deepcopy(PACKS["Gen"])
+            edit(pack)
+            with self.assertRaises(AssertionError):
+                B.douay_guard({"Gen": pack})
+
+        def text(index: int, value: str):
+            return lambda pack: pack["verses"][index]["english"].__setitem__("text", value)
+
+        refused(text(0, "[English underlay missing — check versification]"))
+        refused(text(0, "Dummy verses inserted by amos"))
+        refused(text(0, PACKS["Gen"]["verses"][0]["english"]["text"] + " dummy"))
+        refused(text(0, " "))
+        refused(text(1, PACKS["Gen"]["verses"][2]["english"]["text"]))
+        refused(lambda pack: pack["meta"]["gaps"].append({"vulgate": "Gen.1.1", "resolution": "missing"}))
+        refused(lambda pack: pack["verses"].pop())
+
+    def test_a_missing_or_dummy_eng_dra_verse_stops_the_build(self):
+        with self.assertRaises(ValueError):
+            B.resolve_english("Num", 1, 1, {(1, 1): "dummy verses inserted by amos"}, {}, {})
+        with self.assertRaises(ValueError):
+            B.douay_english("Lev", 1, 1, {})
+        with self.assertRaises(ValueError):
+            B.douay_english("Gen", 1, 1, {(1, 1): "Dummy verses inserted by amos"})
+
+    def test_the_catalog_version_is_the_highest_book_version(self):
+        self.assertEqual(CATALOG["version"], max((p["meta"]["version"] for p in PACKS.values()), key=B.pack_version_key))
+        self.assertEqual(B.PACK_VERSION, CATALOG["version"])
+
+
+if __name__ == "__main__":
+    unittest.main()

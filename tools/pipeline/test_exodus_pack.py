@@ -495,7 +495,8 @@ class ExodusPackTest(unittest.TestCase):
 
     def test_english_follows_vulgate_numbering(self):
         verses = {v["id"]: v for v in EXODUS["verses"]}
-        self.assertEqual("[English underlay missing — check versification]", verses["Exo.9.21"]["english"]["text"])
+        self.assertEqual(build_genesis_pack.load_drbo_douay()["Exo.9.21"], verses["Exo.9.21"]["english"]["text"])
+        self.assertEqual(build_genesis_pack.DRBO_RESTORE_SOURCE, verses["Exo.9.21"]["english"]["source"])
         self.assertTrue(verses["Exo.9.22"]["english"]["text"].startswith("And the Lord said to Moses: Stretch forth thy hand towards heaven"))
         self.assertTrue(verses["Exo.9.23"]["english"]["text"].startswith("And Moses stretched forth his rod towards heaven"))
         self.assertTrue(verses["Exo.28.43"]["english"]["text"].startswith("And Aaron and his sons shall use them"))

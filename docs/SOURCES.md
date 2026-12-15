@@ -13,29 +13,530 @@
 - **Local extracts:** `vendor/open-bibles/eng-dra-genesis.zefania.xml`, `vendor/open-bibles/eng-dra-exodus.zefania.xml`, `vendor/open-bibles/eng-dra-leviticus.zefania.xml`, `vendor/open-bibles/eng-dra-numbers.zefania.xml`
 - **License:** Public Domain
 - **Alignment:** verse-level by `(chapter, verse)` against Vulgate USFX ids.
-- **Versification:** known eng-dra drifts are remapped in-pack (`meta.gaps`, resolution `remap`). Where eng-dra is dummy/corrupt (e.g. Gen.39.19, Gen.49.29), curated Challoner PD is used — **never** show “dummy verses” as Challoner. Remaining true misses stay flagged missing.
+- **Versification:** each Vulgate verse takes its text from the eng-dra verse that holds it (source tables below); where eng-dra has no text the drbo.org text is restored. The build refuses a dummy, empty or placeholder English verse in any book and checks every verse against the pinned drbo.org text of the same number (`douay_guard`: token overlap at least `DOUAY_SAME_VERSE_OVERLAP`, and no other verse of the chapter closer).
 
-### Remap table, Genesis (Vulgate → eng-dra)
+### Source table, Genesis (Vulgate → eng-dra)
+In nine Genesis chapters (17, 18, 20, 27, 38, 39, 40, 41, 49) eng-dra carries dummy verses and skips numbers, so its text sits under other numbers. `GENESIS_DOUAY_SOURCE` lists each of the 148 Vulgate verses whose text eng-dra holds under another number, found by matching every eng-dra verse of the chapter against the drbo.org text; every other verse uses the same number. Remapped verses cite their eng-dra number in `english.source` and are not listed in `meta.gaps`.
+
 | Vulgate | eng-dra |
 |---------|---------|
+| 17.26 | 17.28 |
 | 18.2 | 18.3 |
+| 18.3 | 18.4 |
+| 18.4 | 18.5 |
+| 18.5 | 18.6 |
+| 18.6 | 18.7 |
+| 18.7 | 18.8 |
+| 18.8 | 18.9 |
+| 18.9 | 18.10 |
+| 18.10 | 18.11 |
+| 18.11 | 18.12 |
+| 18.12 | 18.13 |
+| 18.13 | 18.14 |
+| 18.14 | 18.15 |
+| 18.15 | 18.16 |
+| 18.16 | 18.17 |
+| 18.17 | 18.18 |
+| 18.18 | 18.19 |
+| 18.19 | 18.20 |
+| 18.20 | 18.21 |
+| 18.21 | 18.22 |
+| 18.22 | 18.23 |
+| 18.23 | 18.24 |
+| 18.24 | 18.25 |
+| 18.25 | 18.26 |
+| 18.26 | 18.27 |
+| 18.27 | 18.28 |
+| 18.28 | 18.29 |
+| 18.29 | 18.30 |
+| 18.30 | 18.31 |
+| 18.31 | 18.32 |
+| 18.32 | 18.33 |
+| 18.33 | 18.34 |
+| 20.15 | 20.16 |
 | 20.17 | 20.18 |
+| 20.18 | 20.19 |
+| 27.24 | 27.23 |
+| 38.15 | 38.16 |
 | 38.17 | 38.18 |
+| 38.18 | 38.19 |
+| 38.19 | 38.20 |
+| 38.20 | 38.21 |
+| 38.21 | 38.22 |
+| 38.22 | 38.23 |
+| 38.23 | 38.24 |
+| 38.24 | 38.25 |
+| 38.25 | 38.27 |
+| 38.27 | 38.29 |
 | 38.28 | 38.30 |
-| 39.9 | curated Challoner (eng-dra 39.11 OCR-corrupt) |
-| 39.19 | curated Challoner |
+| 38.29 | 38.31 |
+| 38.30 | 38.32 |
+| 39.6 | 39.8 |
+| 39.8 | 39.10 |
+| 39.9 | 39.11 |
+| 39.10 | 39.12 |
+| 39.11 | 39.13 |
+| 39.12 | 39.14 |
+| 39.13 | 39.15 |
+| 39.14 | 39.16 |
+| 39.15 | 39.18 |
+| 39.16 | 39.20 |
+| 39.17 | 39.21 |
+| 39.18 | 39.22 |
+| 39.19 | 39.23 |
+| 39.20 | 39.24 |
+| 39.21 | 39.25 |
+| 39.22 | 39.26 |
+| 39.23 | 39.27 |
+| 40.15 | 40.16 |
+| 40.16 | 40.18 |
 | 40.17 | 40.19 |
+| 40.18 | 40.20 |
+| 40.19 | 40.21 |
+| 40.20 | 40.22 |
+| 40.21 | 40.23 |
+| 40.22 | 40.24 |
+| 40.23 | 40.25 |
+| 41.5 | 41.6 |
+| 41.6 | 41.8 |
 | 41.7 | 41.9 |
+| 41.8 | 41.10 |
+| 41.9 | 41.11 |
+| 41.10 | 41.12 |
+| 41.11 | 41.13 |
+| 41.12 | 41.14 |
+| 41.13 | 41.15 |
+| 41.14 | 41.16 |
+| 41.15 | 41.17 |
+| 41.16 | 41.18 |
+| 41.17 | 41.19 |
+| 41.18 | 41.20 |
+| 41.19 | 41.21 |
+| 41.20 | 41.22 |
+| 41.21 | 41.23 |
+| 41.22 | 41.24 |
+| 41.23 | 41.25 |
+| 41.24 | 41.26 |
+| 41.25 | 41.27 |
+| 41.26 | 41.28 |
+| 41.27 | 41.29 |
+| 41.28 | 41.30 |
+| 41.29 | 41.31 |
+| 41.30 | 41.32 |
+| 41.31 | 41.33 |
+| 41.32 | 41.34 |
+| 41.33 | 41.35 |
+| 41.34 | 41.36 |
+| 41.35 | 41.37 |
+| 41.36 | 41.38 |
+| 41.37 | 41.39 |
+| 41.38 | 41.40 |
+| 41.39 | 41.41 |
+| 41.40 | 41.42 |
+| 41.41 | 41.43 |
+| 41.42 | 41.44 |
+| 41.43 | 41.45 |
+| 41.44 | 41.46 |
+| 41.45 | 41.47 |
+| 41.46 | 41.48 |
+| 41.47 | 41.49 |
+| 41.48 | 41.50 |
+| 41.49 | 41.51 |
+| 41.50 | 41.52 |
+| 41.51 | 41.53 |
+| 41.52 | 41.54 |
+| 41.53 | 41.55 |
+| 41.54 | 41.56 |
+| 41.55 | 41.57 |
+| 41.56 | 41.58 |
+| 41.57 | 41.59 |
+| 49.15 | 49.16 |
+| 49.16 | 49.18 |
 | 49.17 | 49.19 |
-| 49.29 | curated Challoner |
+| 49.18 | 49.20 |
+| 49.19 | 49.21 |
+| 49.20 | 49.22 |
+| 49.21 | 49.23 |
+| 49.22 | 49.24 |
+| 49.23 | 49.25 |
+| 49.24 | 49.26 |
+| 49.25 | 49.28 |
+| 49.26 | 49.30 |
+| 49.27 | 49.31 |
+| 49.28 | 49.32 |
+| 49.29 | 49.33 |
+| 49.30 | 49.34 |
+| 49.31 | 49.35 |
+| 49.32 | 49.36 |
 
-### Remap table, Exodus (Vulgate → eng-dra)
+### Source table, Exodus (Vulgate → eng-dra)
 | Vulgate | eng-dra |
 |---------|---------|
-| 9.21 | missing (eng-dra has no text for it; its 9.23 is a dummy) |
 | 9.22 | 9.21 |
 | 9.23 | 9.22 |
 | 28.43 | 28.44 |
+
+### drbo.org restores
+eng-dra has no text at all for these verses, so the build ships the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). They are the only `meta.gaps` entries of Genesis and Exodus (resolution `drbo_restore`).
+
+| verse | drbo.org |
+|-------|----------|
+| Gen 20.16 | https://www.drbo.org/chapter/01020.htm |
+| Gen 27.23 | https://www.drbo.org/chapter/01027.htm |
+| Gen 38.16 | https://www.drbo.org/chapter/01038.htm |
+| Gen 38.26 | https://www.drbo.org/chapter/01038.htm |
+| Gen 40.9 | https://www.drbo.org/chapter/01040.htm |
+| Exo 9.21 | https://www.drbo.org/chapter/02009.htm |
+
+### Douay corrections, Genesis, Exodus and Leviticus (eng-dra → drbo.org)
+Each row is one fix in `GENESIS_DOUAY_FIXES`, `EXODUS_DOUAY_FIXES` or `LEVITICUS_DOUAY_FIXES`, applied after the source table to one verse as a whole-word match that must occur exactly the given number of times. Each fixes an OCR word, a dropped, duplicated or cut-off phrase, a line-break artefact or stray punctuation, so the verse reads as the drbo.org chapter page reads it. Gen 6:19, 24:10, 24:11, 24:16, 31:6 and 42:37 follow drbo.org. Lev 22:19 and 22:21 keep "beeves" (drbo.org reads "calves"; the Latin is bobus).
+
+| Gen | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.12 | fruit | fruit, | 1 |
+| 1.30 | the beasts | beasts | 1 |
+| 2.5 | spring | sprung | 1 |
+| 2.6 | out | out of | 1 |
+| 2.10 | out | out of | 1 |
+| 2.13 | Ethiopia | Ethiopia. | 1 |
+| 2.15 | for | of | 1 |
+| 2.15 | keep | to keep | 1 |
+| 3.1 | made. | had made. | 1 |
+| 3.14 | the beasts | beasts | 1 |
+| 3.18 | eat | shalt eat | 1 |
+| 4.11 | hand, | hand. | 1 |
+| 4.12 | vagabond | a vagabond | 1 |
+| 4.19 | was Sella. | Sella. | 1 |
+| 4.23 | Sell: | Sella: | 1 |
+| 5.11 | the | all the | 1 |
+| 5.13 | forty | and forty | 1 |
+| 5.29 | earth | earth, | 1 |
+| 5.30 | and he | and | 1 |
+| 6.1 | them. | them, | 1 |
+| 6.2 | themselves | to themselves | 1 |
+| 6.4 | men and | men, and | 1 |
+| 6.10 | Japheth.\ | Japheth. | 1 |
+| 6.19 | each | a | 1 |
+| 6.20 | earth | the earth | 1 |
+| 7.2 | female. | the female. | 1 |
+| 7.3 | female. | the female. | 1 |
+| 7.3 | seven,the | seven, the | 1 |
+| 7.8 | the beasts | beasts | 1 |
+| 7.10 | seven | the seven | 1 |
+| 7.11 | hundreth | hundredth | 1 |
+| 7.11 | Noe | Noe, | 1 |
+| 7.11 | open: | opened: | 1 |
+| 7.14 | and every fowl according to its kind, all | all | 1 |
+| 7.14 | fly. | fly, | 1 |
+| 7.17 | earth. | the earth. | 1 |
+| 7.23 | to | even to | 1 |
+| 8.13 | hundreth | hundredth | 1 |
+| 8.17 | livings | living | 1 |
+| 8.17 | increased | increase | 1 |
+| 9.8 | This | Thus | 1 |
+| 9.12 | will give | give | 1 |
+| 9.22 | Chaanan | Chanaan | 1 |
+| 9.25 | Chaanan, | Chanaan, | 1 |
+| 9.25 | servants, | servants | 1 |
+| 10.4 | Cetthim, | Cetthim | 1 |
+| 10.7 | Chus: Saba | Chus: Saba, | 1 |
+| 10.8 | earth. | the earth. | 1 |
+| 10.21 | children | the children | 1 |
+| 10.23 | Gether: | Gether, | 1 |
+| 10.27 | Anduram, | Aduram, | 1 |
+| 10.29 | Jobab. | Jobab. All these were the sons of Jectan. | 1 |
+| 11.3 | them | them with fire. And they had brick instead | 1 |
+| 11.7 | may | confound their tongue, that they may | 1 |
+| 11.10 | old when he begot Arphaxad, two years after | after | 1 |
+| 11.32 | tow | two | 1 |
+| 12.1 | they | thy | 1 |
+| 12.16 | maidservants, | maid servants, | 1 |
+| 12.18 | wife. | wife? | 1 |
+| 12.19 | Now | Now, | 1 |
+| 14.16 | also | also and | 1 |
+| 14.20 | gace | gave | 1 |
+| 15.5 | thought | brought | 1 |
+| 15.7 | gibe | give | 1 |
+| 15.11 | carcasses, | the carcasses, | 1 |
+| 15.21 | Chanaanits, | Chanaanites, | 1 |
+| 16.1 | having | but having | 1 |
+| 16.6 | its | as | 1 |
+| 16.14 | Bared. | Barad. | 1 |
+| 16.16 | fourscore | four score | 1 |
+| 17.3 | tell | fell | 1 |
+| 17.4 | father. | father | 1 |
+| 17.7 | sad | seed | 1 |
+| 17.11 | h sign | sign | 1 |
+| 17.14 | dash | flesh | 1 |
+| 17.16 | shell | shall | 1 |
+| 17.22 | oil | off | 1 |
+| 18.6 | Sera, | Sara, | 1 |
+| 18.12 | old | old and my lord is an old man, shall I give myself to pleasure? | 1 |
+| 18.13 | Sera | Sara | 1 |
+| 18.18 | "Seeing | Seeing | 1 |
+| 18.26 | And in | find in | 1 |
+| 18.28 | Ave | five | 1 |
+| 18.30 | And | find | 1 |
+| 18.32 | tell | ten | 1 |
+| 19.1 | ii in | in | 1 |
+| 19.7 | no not | Do not | 1 |
+| 19.9 | a, | a | 1 |
+| 19.9 | 0 And | And | 1 |
+| 19.11 | p they | they | 1 |
+| 19.12 | ally | any | 1 |
+| 19.15 | was- | was | 1 |
+| 19.27 | Lord, U | Lord, | 1 |
+| 19.31 | younger | younger: | 1 |
+| 19.36 | the two | So the two | 1 |
+| 19.37 | called | she called | 1 |
+| 19.38 | called | she called | 1 |
+| 20.1 | Cedes | Cades | 1 |
+| 20.2 | Oerara | Gerara | 1 |
+| 20.4 | justl | just? | 1 |
+| 20.7 | thins. | thine. | 1 |
+| 20.13 | I Thou | Thou | 1 |
+| 20.18 | ac- count | account | 1 |
+| 21.31 | both | there both | 1 |
+| 22.2 | a holocaust | an holocaust | 1 |
+| 22.17 | seashore: | sea shore: | 1 |
+| 23.6 | principle sepulchers: | principal sepulchres: | 1 |
+| 24.10 | forth | forward | 1 |
+| 24.11 | Evening, | the evening, | 1 |
+| 24.11 | were | are | 1 |
+| 24.16 | exceedingly | exceeding | 1 |
+| 24.52 | WHich | Which | 1 |
+| 25.2 | to him | him | 1 |
+| 25.32 | me. | me? | 1 |
+| 26.7 | like | kill | 1 |
+| 26.10 | hadst thou | hast thou | 1 |
+| 26.24 | might, | night, | 1 |
+| 27.20 | son? | son? He answered: It was the will of God, that what I sought came quickly in my way. | 1 |
+| 27.27 | Lord | the Lord | 1 |
+| 27.29 | they | thy | 1 |
+| 27.33 | the even | that even | 1 |
+| 27.38 | Esac | Esau | 1 |
+| 27.44 | wrath | the wrath | 1 |
+| 28.4 | Abrabam | Abraham | 1 |
+| 28.22 | called | be called | 1 |
+| 29.16 | Richel. | Rachel. | 1 |
+| 29.19 | Lahan | Laban | 1 |
+| 29.19 | thee | to thee | 1 |
+| 29.24 | Zalpha. | Zelpha. | 1 |
+| 29.34 | hi sname | his name | 1 |
+| 30.21 | Diana. | Dina. | 1 |
+| 30.23 | my | away my | 1 |
+| 30.35 | name | same | 1 |
+| 30.37 | robs | rods | 1 |
+| 30.37 | place | plane | 1 |
+| 30.41 | roughs | troughs | 1 |
+| 30.42 | late ward, become | lateward, became | 1 |
+| 31.6 | utmost | uttermost | 1 |
+| 31.7 | changes | changed | 1 |
+| 31.14 | anything | any thing | 1 |
+| 31.29 | things | thing | 1 |
+| 32.12 | the multitude. | multitude. | 1 |
+| 32.19 | with the | the | 1 |
+| 34.10 | trade,and | trade, and | 1 |
+| 34.12 | dowery,, | dowry, | 1 |
+| 34.15 | way | we | 1 |
+| 34.15 | we be | be | 1 |
+| 35.19 | that is | this is | 1 |
+| 35.23 | Zebulon. | Zabulon. | 1 |
+| 35.25 | Naphthali. | Nephtali. | 1 |
+| 36.10 | Rahnel | Rahuel | 1 |
+| 36.11 | Cenee. | Cenez. | 1 |
+| 36.16 | Bone | sons | 1 |
+| 36.17 | Base- math | Basemath | 1 |
+| 36.32 | Beer, | Beor, | 1 |
+| 37.2 | dock | flock | 1 |
+| 37.2 | and of | Bala and of | 1 |
+| 37.7 | end | and | 1 |
+| 37.12 | docks, | flocks, | 1 |
+| 37.16 | docks. | flocks. | 1 |
+| 37.18 | be- fore | before | 1 |
+| 37.21 | end said: | and said: | 1 |
+| 37.25 | Calaad, | Galaad, | 1 |
+| 37.34 | an | on | 1 |
+| 37.35 | alibis | all his | 1 |
+| 38.8 | add | said | 1 |
+| 38.10 | be- cause | because | 1 |
+| 38.23 | a,lie: | a lie: | 1 |
+| 38.24 | a lie, | Juda, | 1 |
+| 39.7 | h And | And | 1 |
+| 39.7 | 'cast | cast | 1 |
+| 39.9 | hot | not | 1 |
+| 39.9 | I sin | sin | 1 |
+| 39.11 | it certain | a certain | 1 |
+| 39.11 | any, | any | 1 |
+| 39.17 | best | hast | 1 |
+| 40.7 | oountenance | countenance | 1 |
+| 40.8 | Both | Doth | 1 |
+| 40.8 | dreamed. g The chief butler first told his dream: I saw before me a vine, | dreamed. | 1 |
+| 40.13 | shah | shalt | 1 |
+| 40.15 | I of | of | 1 |
+| 40.16 | bed | had | 1 |
+| 40.16 | heed: | head: | 1 |
+| 40.19 | hand | head | 1 |
+| 40.20 | a. | a | 1 |
+| 41.20 | the devoured | they devoured | 1 |
+| 41.30 | scacity, | scarcity, | 1 |
+| 41.36 | consumed | be consumed | 1 |
+| 41.43 | govenor | governor | 1 |
+| 41.45 | Eyyptian tounge, | Egyptian tongue, | 1 |
+| 41.45 | Asenth | Aseneth | 1 |
+| 41.47 | corm | corn | 1 |
+| 41.52 | Epharaim, | Ephraim, | 1 |
+| 42.21 | anguished | anguish | 1 |
+| 42.25 | binking | binding | 1 |
+| 42.28 | hehold | behold | 1 |
+| 42.28 | thye | they | 1 |
+| 42.37 | unto | into | 1 |
+| 43.3 | atteststion | attestation | 1 |
+| 43.7 | Bring | could we know that he would say: Bring | 1 |
+| 43.8 | bou | boy | 1 |
+| 43.14 | Bod | God | 1 |
+| 43.17 | house.\ | house. | 1 |
+| 43.27 | uou | you | 1 |
+| 43.30 | becouse | because | 1 |
+| 43.32 | profane:) | profane): | 1 |
+| 44.4 | sendingfor | sending for | 1 |
+| 44.8 | silver?\ | silver? | 1 |
+| 44.11 | Them | Then | 1 |
+| 44.14 | place, ) | place), | 1 |
+| 44.17 | should | I should | 1 |
+| 44.18 | hearer, | nearer, | 1 |
+| 44.18 | ears,and | ears, and | 1 |
+| 44.27 | two. | me two. | 1 |
+| 44.32 | tht | thy | 1 |
+| 45.2 | heard. \ | heard. | 1 |
+| 45.3 | no | not | 1 |
+| 45.8 | whold | whole | 1 |
+| 45.10 | son's | sons' | 1 |
+| 45.10 | gerds, | herds, | 1 |
+| 45.11 | remaining,) | remaining), | 1 |
+| 45.15 | ,peak | speak | 1 |
+| 45.19 | for/ | for | 1 |
+| 45.20 | house- hold | household | 1 |
+| 45.22 | Ave | five | 1 |
+| 45.28 | Iwill | I will | 1 |
+| 46.6 | seed:" | seed: | 1 |
+| 46.14 | Elo | Elon | 1 |
+| 46.15 | Dins | Dina | 1 |
+| 46.16 | Cad: | Gad: | 1 |
+| 46.17 | Beer: | Aser: | 1 |
+| 46.22 | four- teen. | fourteen. | 1 |
+| 47.3 | Re | We | 1 |
+| 47.7 | to | father to | 1 |
+| 47.13 | op- pressed | oppressed | 1 |
+| 47.15 | net | no | 1 |
+| 47.16 | your | me your | 1 |
+| 47.17 | end | and | 1 |
+| 47.19 | thins, | thine, | 1 |
+| 47.23 | people : Be- hold | people: Behold | 1 |
+| 47.30 | end | and | 1 |
+| 48.2 | I thy | thy | 1 |
+| 48.3 | Lute, | Luza, | 1 |
+| 48.7 | Ohanaan | Chanaan | 1 |
+| 48.13 | bend, | hand, | 1 |
+| 48.17 | Ephraims | Ephraim's | 1 |
+| 48.18 | first- born, | firstborn, | 1 |
+| 48.21 | Be- hold | Behold | 1 |
+| 48.22 | a with | with | 1 |
+| 49.6 | "be- cause | because | 1 |
+| 49.11 | 0 | O | 1 |
+| 49.16 | an- other | another | 1 |
+| 49.18 | 0 | O | 1 |
+| 49.25 | be- neath, | beneath, | 1 |
+| 49.30 | to- gather | together | 1 |
+| 49.32 | people." | people. | 1 |
+| 50.3 | mounted | mourned | 1 |
+| 50.9 | it great | a great | 1 |
+| 50.11 | there- fore | therefore | 1 |
+| 50.13 | held | field | 1 |
+| 50.22 | Ma-nasses | Manasses | 1 |
+
+| Exo | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 2.14 | us: wilt | us? Wilt | 1 |
+| 6.10 | saying | saying: | 1 |
+| 6.14 | Rubel | Ruben | 1 |
+| 6.18 | EIebron, | Hebron, | 1 |
+| 6.27 | Aaron | Aaron, | 1 |
+| 7.17 | rods | rod | 1 |
+| 8.7 | the brought | they brought | 1 |
+| 8.7 | Egypt | Egypt. | 1 |
+| 8.22 | lay, | day, | 1 |
+| 8.24 | he houses | the houses | 1 |
+| 10.2 | they | thy | 1 |
+| 10.21 | they | thy | 1 |
+| 10.22 | stretch | stretched | 1 |
+| 14.26 | they | thy | 1 |
+| 15.7 | they | thy | 1 |
+| 15.8 | depth | depths | 1 |
+| 16.20 | an it | and it | 1 |
+| 17.5 | God | Go | 1 |
+| 21.29 | an his | and his | 1 |
+| 23.33 | thy make | they make | 1 |
+| 23.33 | god: | gods: | 1 |
+| 26.16 | on cubit | one cubit | 1 |
+| 29.28 | Aarons | Aaron's | 1 |
+| 29.34 | flash, | flesh, | 1 |
+| 31.14 | my work | any work | 1 |
+| 32.13 | you seed, | your seed, | 1 |
+| 33.1 | God, | Go, | 1 |
+| 35.5 | firstfuits | firstfruits | 1 |
+| 36.12 | on | one | 1 |
+| 39.10 | and | an | 1 |
+
+| Lev | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.10 | hocks, | flocks, | 1 |
+| 4.9 | hanks, | flanks, | 1 |
+| 5.18 | hocks | flocks | 1 |
+| 7.12 | leaves | loaves | 1 |
+| 7.13 | leaves | loaves | 1 |
+| 8.27 | wile | while | 1 |
+| 8.32 | leaves, | loaves, | 1 |
+| 11.23 | dying | flying | 1 |
+| 13.51 | Axed | fixed | 1 |
+| 14.3 | And | find | 1 |
+| 14.12 | a. | a | 1 |
+| 14.15 | left. | left | 1 |
+| 14.17 | band, | hand, | 1 |
+| 14.21 | hour | flour | 1 |
+| 14.36 | after- wards | afterwards | 1 |
+| 15.5 | ally | any | 1 |
+| 16.27 | e and | and | 1 |
+| 19.7 | ally | any | 1 |
+| 20.10 | then: | them | 1 |
+| 20.13 | se | as | 1 |
+| 20.20 | mall | man | 1 |
+| 21.8 | leaves | loaves | 1 |
+| 21.10 | brethren. | brethren, | 1 |
+| 23.11 | shed | sheaf | 1 |
+| 23.13 | hour | flour | 1 |
+| 23.16 | marrow | morrow | 1 |
+| 23.17 | leaves | loaves | 1 |
+| 23.18 | leaves | loaves | 1 |
+| 23.18 | far | for | 1 |
+| 23.20 | leaves | loaves | 1 |
+| 23.24 | she | the | 1 |
+| 23.32 | shell | shall | 1 |
+| 24.5 | hour, | flour, | 1 |
+| 24.5 | leaves | loaves | 1 |
+| 25.19 | mall's | man's | 1 |
+| 25.30 | can- not | cannot | 1 |
+| 26.3 | rein | rain | 1 |
+| 26.9 | shell | shall | 1 |
+| 26.22 | held, | field, | 1 |
+| 26.34 | shell | shall | 1 |
+| 27.3 | sides | sicles | 1 |
+| 27.6 | sides: | sicles: | 1 |
+| 27.7 | aisles: | sicles: | 1 |
+| 27.8 | tile | the | 2 |
+| 27.9 | ally | any | 1 |
+| 27.16 | sides | sicles | 1 |
+| 27.25 | side | sicle | 1 |
 
 ### Remap table, Numbers (Vulgate → eng-dra)
 | Vulgate | eng-dra |
@@ -179,8 +680,8 @@ Seventeen more `NUMBERS_DOUAY_FIXES` rows, one per verse, each a whole-word matc
 
 - Misses become `stub:*` glosses clearly labeled pending review.
 - **Exodus:** all Exodus tokens carry a reviewed gloss; no `stub:*` gloss ships. Scriba's four waves (`scriba_exodus_wave1..4_proposals.json`: 757, 803, 1,023 and 558 rows; 27 probable) apply at the verse references they list. `scriba_exodus_wave2..4_recurrence.json` extend an earlier row to the later verses where its form keeps the same sense; where the sense changes, the later wave carries its own split row, applied per verse. A form's earliest row is the default for any other occurrence. Sofer's Hebrew checks are then applied per verse with his exact text, from `exodus_sofer_gloss_fixes.json` (54 rows, Scriba's v0.1.21 list) and `exodus_sofer_sweep_addon.json` (526 rows: every dominus, vectis, tabernaculum, consecr-, malefic- and initia- occurrence, plus the exaltatio and occides decisions), both copied unchanged, except the A514 note, which the Latin review revised. 568 rows ship on 604 tokens. R03 and R08 are superseded by D1 and A521, the five FITS rows with no note and the four sweep rows marked no change leave the Latin gloss alone, and `arcum` at 30:6 is not touched. A change row ships under Scriba's key when it has one that no wave row or shipped gloss uses, otherwise under `curated:exo_<form>_<row>`; a row that keeps the gloss ships a copy of it with Sofer's note. Each row's `oldGloss` must equal the shipped primary, except for R02's descriptive text and for the domino rows whose `oldGloss` "to/for the Lord" differs from the Exodus wave gloss "owner / master (to the owner)"; that drift is intended, since those rows ship their own `newGloss`. A379 (23:17 Domino, after coram) is a keep row that ships "the Lord" with Scriba's note, replacing the wave gloss at that verse only. Scriba's FINAL Genesis sense splits (`genesis_auto_gloss_fixes.json`) apply at their Exodus references, per token (`c.v#n` names the nth occurrence in a verse), and win over a wave row at the same token. A form with no Scriba row reuses the gloss Genesis ships only when Genesis ships exactly one for it, after the FINAL fixes, and it is the pipeline's pick or one of the FINAL fixes. Rows whose text differs from the shipped Genesis gloss use Exodus-only ids `curated:exo_*`; Genesis glosses are untouched. Scriba's 39 token amends (`exodus_token_amends.json`, copied unchanged from her re-clear of 93a90a3, except that its P2 note was updated for the pack_genesis.json rename) apply last, per token by verse and word index, each checked against the form and the primary it replaces; where a key is shared with Genesis they ship as Exodus-only `curated:exo_<form>_<amend id>` copies and Genesis output is unchanged. M01 (Exo 29:34) ships through its data row A514, and M08 only trims the A379 note. Learner-visible text carries no agent names or process wording: Hebrew-check glosses cite `curated Biblical Latin (Exodus); Hebrew check`, and `user_notes.learner_note` strips only flag numbers, names and process phrases from a Hebrew explanation; a test and a name guard over source, gloss, note and senses enforce it. Base-text question left open: `arcum` at Exo 30:6 (print Clementine reads `arcam`).
-- **Leviticus:** extracted from the same pinned Vulgate and Douay files (`LEV 3 Leviticus`). Latin and Douay verses align one to one (858 each), so there is no remap table. Both pinned files end chapter 26 at verse 45: the text of Lev 26:46 ("Hæc sunt judicia atque præcepta et leges …") is merged into Lev 26:45, so the pack has no Lev.26.46. Every Leviticus token carries a reviewed gloss; no `stub:*` gloss ships and none awaits a ruling. Scriba's final file (`leviticus_scriba_final.json`, 2,133 rows on 4,662 tokens, copied unchanged) applies per token by `c.v#n` and already folds in Sofer's two Hebrew checks; each row has a `status`, and the build accepts only `final`, so a row that still awaits a ruling stops the build instead of shipping; each row is checked against the token's form and against the gloss the token had before (a stub, or the shipped gloss it replaces). Where `leviticus_lev_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships, but only when the row adds no note of its own; a row whose key is already a Genesis or Exodus id with other text ships under `<key>_lev`, so Genesis and Exodus entries never change. That rule also covers Hebrew-check rows: the one Hebrew-check row whose wording matches a Genesis id, `curated:sanguine` ("blood"), ships on that Genesis id, so its token carries the Genesis source label rather than the Leviticus Hebrew-check one. A row with no note gets "Gloss ≠ verse translation." Tokens without a row reuse the one form-wide gloss Genesis and Exodus ship. All 2,133 rows are `final`. The wording of the ne rows (`ne_purpose_lev`, `ne_command_lev`, `ne_jussive_lev`, `ne_indirect_lev`, `ne_caution_lev` and the verbs they govern) is Scriba's, under James Kelly's Dec 14, 2026, 6:59 PM ET ruling, relayed by Mahomes, that the hard Latin calls are hers. The 30 tokens of lepra on people (nine `curated:lepra_people_*` rows plus one related row with no noun) ship Scriba's final wording, which follows James Kelly's Dec 14, 2026 ruling (given in Mahomes's chat between 9:28 and 9:35 AM ET and relayed by Mahomes): plain "leprosy", "of leprosy", "leprous", "of the leprous person" and "afflicted"; garments keep "mildew", houses keep "mold" and Lev 14:55 keeps "mildew or mold". The build checks the primary and note of every lepra-on-people row and rejects blank or edge-spaced text, markup, an agent name or process wording, a URL, a control character, a bidi or other format (Cf) character, any space other than a plain one (no-break, line, paragraph and other Unicode spaces), a private-use, unassigned or surrogate character, and the wordings "(tsara'at)" (also with a curly apostrophe or inner spaces), "person with leprosy" (also with extra or varied spaces, or "the") and "skin disease". Each book's pack version is declared in `BOOK_VERSIONS`; Genesis and Exodus stay at 0.1.21-poc so their bytes do not change, and the newest book must match the catalog version.
-- **Numbers:** extracted from the same pinned Vulgate and Douay files (`NUM 4 Numbers`); 36 chapters, 1,288 verses, 19,410 tokens. Pipeline corrections, applied by the build and never by editing the pinned files: the Latin of Num 35:1 reads "in campes tribus Moab" in `lat-clementine.usfx.xml`; the build reads it as "in campestribus Moab" (one word, so the verse has one token fewer), and the Douay chapter 7 remap above puts each English verse under its Vulgate number, takes 7:13 from drbo.org, fixes "hour" to "flour" at 7:49, fixes 59 more OCR word and stray-punctuation errors verse by verse against drbo.org (table above, 60 fixes), and fixes "sides" to "sicles" at 3:47 and in 23 verses of chapter 7 (37 occurrences in 24 verses; https://www.drbo.org/chapter/04003.htm and https://www.drbo.org/chapter/04007.htm read "sicles" at each one). A raw count of the pinned eng-dra file finds 28 verses with 42 occurrences of "sides": 8:4, 22:27 and 33:55 are the real word, and eng-dra 7:16 (2 occurrences) is replaced by the curated 7:13, which already reads "sicles"; the other 24 verses with 37 occurrences are the fixes above. For the three real ones, https://www.drbo.org/chapter/04008.htm, https://www.drbo.org/chapter/04022.htm and https://www.drbo.org/chapter/04033.htm read "sides" there too, so they ship as pinned. Every Numbers token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`numbers_scriba_final.json`, sha256 562b349de3d3bff60e861abcc34d7967f093d8ba097519b7b3ae34c58e5fb932, 4,879 rows on 19,411 tokens, all `final`, copied unchanged) applies per token by `c.v#n`; the build accepts only `final`. That file still splits Num 35:1 into `campes` and `tribus`, so the build applies her `numbers_campestribus_patch.json` (copied from hers except for its `status` and `effect` text, which were edited to describe how the build applies the patch and so differ from her copy; the build reads only `removeTokenRefs`, `reindex` and `addTokenToExistingRow`, which are identical to hers) in memory: those two rows drop, later 35:1 refs move down by one and `campestribus` joins her "plains" row, giving 4,877 rows on 19,410 tokens. A file that already carries the patch has 4,877 rows, so the build stops at the row-count pin (`NUMBERS_SCRIBA_ROWS`) until that constant is changed together with the patch. Where `numbers_num_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships, but only when the row adds no note of its own and the older id is not a Hebrew-check gloss from Exodus or Leviticus (those notes are tied to their verse's Hebrew; the reuse map offers 16 such ids, carried by 404 Numbers tokens, and 4 more Scriba keys, carried by 5 tokens, are themselves Exodus or Leviticus Hebrew-check ids, so 20 ids and 409 tokens ship under ids of their own), nor an Exodus per-verse amendment id (`curated:exo_*_mN`): the reuse map points `curated:aquae_waters` at `curated:exo_aquae_m10a`, the build refuses that, and the row ships as its own entry; a row whose key is already an earlier id with other text ships under `<key>_num`, so Genesis, Exodus and Leviticus entries never change. Hebrew-check rows cite `curated Biblical Latin (Numbers); Hebrew check`; other rows cite `curated Biblical Latin (Numbers); reviewed`. Lepra on a person (5:2, 12:10, 12:12) ships "leprous person" and "leprosy"; the Scriba file row for 5:2 reads "leprous (one)", and the `NUMBERS_GLOSS_FIXES` override in the build applies the Latin review of Dec 14, 2026, 10:32 PM ET (see Decisions below) to `curated:leprosum`, an id only Numbers uses, so the file stays unchanged. That decision is separate from the Leviticus lepra ruling, and the row is not in a lepra people group. Leviticus stays at 0.1.22-poc and Numbers ships at 0.1.23-poc.
+- **Leviticus:** extracted from the same pinned Vulgate and Douay files (`LEV 3 Leviticus`). Latin and Douay verses align one to one (858 each), so there is no remap table. Both pinned files end chapter 26 at verse 45: the text of Lev 26:46 ("Hæc sunt judicia atque præcepta et leges …") is merged into Lev 26:45, so the pack has no Lev.26.46. Every Leviticus token carries a reviewed gloss; no `stub:*` gloss ships and none awaits a ruling. Scriba's final file (`leviticus_scriba_final.json`, 2,133 rows on 4,662 tokens, copied unchanged) applies per token by `c.v#n` and already folds in Sofer's two Hebrew checks; each row has a `status`, and the build accepts only `final`, so a row that still awaits a ruling stops the build instead of shipping; each row is checked against the token's form and against the gloss the token had before (a stub, or the shipped gloss it replaces). Where `leviticus_lev_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships, but only when the row adds no note of its own; a row whose key is already a Genesis or Exodus id with other text ships under `<key>_lev`, so Genesis and Exodus entries never change. That rule also covers Hebrew-check rows: the one Hebrew-check row whose wording matches a Genesis id, `curated:sanguine` ("blood"), ships on that Genesis id, so its token carries the Genesis source label rather than the Leviticus Hebrew-check one. A row with no note gets "Gloss ≠ verse translation." Tokens without a row reuse the one form-wide gloss Genesis and Exodus ship. All 2,133 rows are `final`. The wording of the ne rows (`ne_purpose_lev`, `ne_command_lev`, `ne_jussive_lev`, `ne_indirect_lev`, `ne_caution_lev` and the verbs they govern) is Scriba's, under James Kelly's Dec 14, 2026, 6:59 PM ET ruling, relayed by Mahomes, that the hard Latin calls are hers. The 30 tokens of lepra on people (nine `curated:lepra_people_*` rows plus one related row with no noun) ship Scriba's final wording, which follows James Kelly's Dec 14, 2026 ruling (given in Mahomes's chat between 9:28 and 9:35 AM ET and relayed by Mahomes): plain "leprosy", "of leprosy", "leprous", "of the leprous person" and "afflicted"; garments keep "mildew", houses keep "mold" and Lev 14:55 keeps "mildew or mold". The build checks the primary and note of every lepra-on-people row and rejects blank or edge-spaced text, markup, an agent name or process wording, a URL, a control character, a bidi or other format (Cf) character, any space other than a plain one (no-break, line, paragraph and other Unicode spaces), a private-use, unassigned or surrogate character, and the wordings "(tsara'at)" (also with a curly apostrophe or inner spaces), "person with leprosy" (also with extra or varied spaces, or "the") and "skin disease". Each book's pack version is declared in `BOOK_VERSIONS`; The catalog version must equal the highest book version.
+- **Numbers:** extracted from the same pinned Vulgate and Douay files (`NUM 4 Numbers`); 36 chapters, 1,288 verses, 19,410 tokens. Pipeline corrections, applied by the build and never by editing the pinned files: the Latin of Num 35:1 reads "in campes tribus Moab" in `lat-clementine.usfx.xml`; the build reads it as "in campestribus Moab" (one word, so the verse has one token fewer), and the Douay chapter 7 remap above puts each English verse under its Vulgate number, takes 7:13 from drbo.org, fixes "hour" to "flour" at 7:49, fixes 59 more OCR word and stray-punctuation errors verse by verse against drbo.org (table above, 60 fixes), and fixes "sides" to "sicles" at 3:47 and in 23 verses of chapter 7 (37 occurrences in 24 verses; https://www.drbo.org/chapter/04003.htm and https://www.drbo.org/chapter/04007.htm read "sicles" at each one). A raw count of the pinned eng-dra file finds 28 verses with 42 occurrences of "sides": 8:4, 22:27 and 33:55 are the real word, and eng-dra 7:16 (2 occurrences) is replaced by the curated 7:13, which already reads "sicles"; the other 24 verses with 37 occurrences are the fixes above. For the three real ones, https://www.drbo.org/chapter/04008.htm, https://www.drbo.org/chapter/04022.htm and https://www.drbo.org/chapter/04033.htm read "sides" there too, so they ship as pinned. Every Numbers token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`numbers_scriba_final.json`, sha256 562b349de3d3bff60e861abcc34d7967f093d8ba097519b7b3ae34c58e5fb932, 4,879 rows on 19,411 tokens, all `final`, copied unchanged) applies per token by `c.v#n`; the build accepts only `final`. That file still splits Num 35:1 into `campes` and `tribus`, so the build applies her `numbers_campestribus_patch.json` (copied from hers except for its `status` and `effect` text, which were edited to describe how the build applies the patch and so differ from her copy; the build reads only `removeTokenRefs`, `reindex` and `addTokenToExistingRow`, which are identical to hers) in memory: those two rows drop, later 35:1 refs move down by one and `campestribus` joins her "plains" row, giving 4,877 rows on 19,410 tokens. A file that already carries the patch has 4,877 rows, so the build stops at the row-count pin (`NUMBERS_SCRIBA_ROWS`) until that constant is changed together with the patch. Where `numbers_num_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships, but only when the row adds no note of its own and the older id is not a Hebrew-check gloss from Exodus or Leviticus (those notes are tied to their verse's Hebrew; the reuse map offers 16 such ids, carried by 404 Numbers tokens, and 4 more Scriba keys, carried by 5 tokens, are themselves Exodus or Leviticus Hebrew-check ids, so 20 ids and 409 tokens ship under ids of their own), nor an Exodus per-verse amendment id (`curated:exo_*_mN`): the reuse map points `curated:aquae_waters` at `curated:exo_aquae_m10a`, the build refuses that, and the row ships as its own entry; a row whose key is already an earlier id with other text ships under `<key>_num`, so Genesis, Exodus and Leviticus entries never change. Hebrew-check rows cite `curated Biblical Latin (Numbers); Hebrew check`; other rows cite `curated Biblical Latin (Numbers); reviewed`. Lepra on a person (5:2, 12:10, 12:12) ships "leprous person" and "leprosy"; the Scriba file row for 5:2 reads "leprous (one)", and the `NUMBERS_GLOSS_FIXES` override in the build applies the Latin review of Dec 14, 2026, 10:32 PM ET (see Decisions below) to `curated:leprosum`, an id only Numbers uses, so the file stays unchanged. That decision is separate from the Leviticus lepra ruling, and the row is not in a lepra people group. Since the Douay restore every book and the catalog ship at 0.1.24-poc.
 
 ### drbo.org pin
 `vendor/drbo/drbo_douay.json` (sha256 111aa5161b52334f16573967955df8cc17e19810bd8564302712cf16e4e74de0, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus and Numbers as the drbo.org chapter pages read on Dec 15, 2026, with chapter notes dropped. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
