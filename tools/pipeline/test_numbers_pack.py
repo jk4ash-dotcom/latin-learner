@@ -35,6 +35,21 @@ DRBO_7_13 = (
 )
 
 
+DRBO = build_genesis_pack.load_drbo_douay()
+LATIN_REVIEW_FIXES = {
+    (2, 15): ("forty- five", "forty-five"), (4, 43): ("fulfil", "fulfill"), (5, 15): ("frank- incense", "frankincense"),
+    (11, 18): ("to morrow", "tomorrow"), (14, 25): ("To morrow", "Tomorrow"), (14, 38): ("Josue .the", "Josue. the"),
+    (15, 8): ("fulfil", "fulfill"), (16, 7): ("to morrow", "tomorrow"), (16, 16): ("to morrow", "tomorrow"),
+    (23, 19): ("fulfil", "fulfill"), (24, 21): ("in- deed", "indeed"), (26, 41): ("forty- five", "forty-five"),
+    (30, 3): ("fulfil", "fulfill"), (30, 5): ("fulfil", "fulfill"), (30, 10): ("fulfil", "fulfill"), (30, 15): ("fulfil", "fulfill"),
+    (35, 20): ("thing- at", "thing at"),
+}
+
+
+def eng_dra_spacing_dropped(text: str) -> str:
+    return re.sub(r" +(?=[.,;:?!])", "", text)
+
+
 SICLES_FIXES = {
     (3, 47): 1, (7, 14): 1, (7, 19): 2, (7, 20): 1, (7, 25): 2, (7, 26): 1, (7, 31): 2, (7, 32): 1, (7, 37): 2, (7, 38): 1,
     (7, 43): 2, (7, 44): 1, (7, 49): 2, (7, 50): 1, (7, 61): 2, (7, 62): 1, (7, 67): 2, (7, 68): 1, (7, 73): 2, (7, 74): 1,
@@ -132,7 +147,10 @@ class NumbersPackTest(unittest.TestCase):
             self.assertEqual(build_genesis_pack.numbers_english(*key, DOUAY)[0], verse["english"]["text"])
             self.assertEqual(build_genesis_pack.tokenize_latin(lat[key]), [w["la"] for w in verse["words"]])
             if key[0] != 7 or not 4 <= key[1] <= 89:
-                self.assertEqual(DRBO_OCR_FIXED.get(key) or sicles(DOUAY[key], key), verse["english"]["text"], key)
+                expected = DRBO_OCR_FIXED.get(key) or sicles(DOUAY[key], key)
+                if key in LATIN_REVIEW_FIXES:
+                    expected = expected.replace(*LATIN_REVIEW_FIXES[key])
+                self.assertEqual(expected, verse["english"]["text"], key)
 
     def test_douay_chapter_7_follows_vulgate_numbering(self):
         for v in range(1, 4):
@@ -208,6 +226,23 @@ class NumbersPackTest(unittest.TestCase):
         self.assertTrue(VERSES[(11, 9)]["english"]["text"].startswith("And when the dew"))
         self.assertTrue(DOUAY[(11, 9)].startswith("and when the dew"))
         self.assertEqual({(9, 6): (("men", "man", 1),), (11, 9): (("and", "And", 1),)}, {k: ocr[k] for k in ((9, 6), (11, 9))})
+
+    def test_line_break_and_spelling_fixes_read_as_drbo_one_verse_at_a_time(self):
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        for key, (wrong, right) in LATIN_REVIEW_FIXES.items():
+            self.assertEqual(((wrong, right, 1),), build_genesis_pack.NUMBERS_DOUAY_FIXES[key])
+            self.assertEqual(1, len(re.findall(rf"(?<!\w){re.escape(wrong)}(?!\w)", DOUAY[key])), key)
+            self.assertEqual(0, len(re.findall(rf"(?<!\w){re.escape(wrong)}(?!\w)", VERSES[key]["english"]["text"])), key)
+            self.assertEqual(DRBO[f"Num.{key[0]}.{key[1]}"], eng_dra_spacing_dropped(VERSES[key]["english"]["text"]), key)
+            self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} |", sources)
+        self.assertEqual((17, 7, 4), (len(LATIN_REVIEW_FIXES), sum(w == "fulfil" for w, _ in LATIN_REVIEW_FIXES.values()),
+                                      sum(w.lower() == "to morrow" for w, _ in LATIN_REVIEW_FIXES.values())))
+
+    def test_the_whole_numbers_douay_reads_as_drbo_apart_from_eng_dra_spacing_before_punctuation(self):
+        spaced = [k for k, v in VERSES.items() if v["english"]["text"] != eng_dra_spacing_dropped(v["english"]["text"])]
+        self.assertEqual(25, len(spaced))
+        self.assertEqual([], [k for k, v in VERSES.items() if eng_dra_spacing_dropped(v["english"]["text"]) != DRBO[f"Num.{k[0]}.{k[1]}"]])
+        self.assertEqual([], [k for k in spaced if DRBO[f"Num.{k[0]}.{k[1]}"] == VERSES[k]["english"]["text"]])
 
     def test_an_ocr_fix_matches_whole_words_once_and_stops_the_build_otherwise(self):
         eng = {**DOUAY, (5, 9): "an and an"}

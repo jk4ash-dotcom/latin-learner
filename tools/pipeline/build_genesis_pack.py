@@ -6570,6 +6570,23 @@ NUMBERS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
     (34, 29): (("Israel,", "Israel", 1),),
     (35, 34): (("he", "be", 1),),
     (36, 11): (("father", "father,", 1),),
+    (2, 15): (("forty- five", "forty-five", 1),),
+    (4, 43): (("fulfil", "fulfill", 1),),
+    (5, 15): (("frank- incense", "frankincense", 1),),
+    (11, 18): (("to morrow", "tomorrow", 1),),
+    (14, 25): (("To morrow", "Tomorrow", 1),),
+    (14, 38): (("Josue .the", "Josue. the", 1),),
+    (15, 8): (("fulfil", "fulfill", 1),),
+    (16, 7): (("to morrow", "tomorrow", 1),),
+    (16, 16): (("to morrow", "tomorrow", 1),),
+    (23, 19): (("fulfil", "fulfill", 1),),
+    (24, 21): (("in- deed", "indeed", 1),),
+    (26, 41): (("forty- five", "forty-five", 1),),
+    (30, 3): (("fulfil", "fulfill", 1),),
+    (30, 5): (("fulfil", "fulfill", 1),),
+    (30, 10): (("fulfil", "fulfill", 1),),
+    (30, 15): (("fulfil", "fulfill", 1),),
+    (35, 20): (("thing- at", "thing at", 1),),
 }
 NUMBERS_GLOSS_FIXES = {"curated:leprosum": ("leprous (one)", "leprous person")}
 NUMBERS_CURATED_CHALLONER = {

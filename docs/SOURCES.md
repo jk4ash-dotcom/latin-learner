@@ -111,6 +111,29 @@ Each row is one fix in `NUMBERS_DOUAY_FIXES`, applied to one verse as a whole-wo
 | 35.34 | he | be |
 | 36.11 | father | father, |
 
+### Douay line-break and spelling fixes, Numbers (eng-dra → drbo.org)
+Seventeen more `NUMBERS_DOUAY_FIXES` rows, one per verse, each a whole-word match that must occur exactly once: six line-break or stray-mark artefacts, "fulfil" to "fulfill" in 7 verses and "to morrow" to "tomorrow" in 4 verses (see Decisions). With them every Numbers verse reads as drbo.org reads it, apart from the space eng-dra puts before some punctuation marks.
+
+| Num | shipped (eng-dra) | drbo.org |
+|-----|-------------------|----------|
+| 2.15 | forty- five | forty-five |
+| 4.43 | fulfil | fulfill |
+| 5.15 | frank- incense | frankincense |
+| 11.18 | to morrow | tomorrow |
+| 14.25 | To morrow | Tomorrow |
+| 14.38 | Josue .the | Josue. the |
+| 15.8 | fulfil | fulfill |
+| 16.7 | to morrow | tomorrow |
+| 16.16 | to morrow | tomorrow |
+| 23.19 | fulfil | fulfill |
+| 24.21 | in- deed | indeed |
+| 26.41 | forty- five | forty-five |
+| 30.3 | fulfil | fulfill |
+| 30.5 | fulfil | fulfill |
+| 30.10 | fulfil | fulfill |
+| 30.15 | fulfil | fulfill |
+| 35.20 | thing- at | thing at |
+
 ## Phonetics
 - **Scheme id:** `ecclesiastical-italianate-v1`
 - **Documented rules (POC):**
@@ -320,6 +343,8 @@ Each row is one fix in `NUMBERS_DOUAY_FIXES`, applied to one verse as a whole-wo
 
 ## Decisions
 - **Num 5:2 leprosum**: the Latin review of Dec 14, 2026, 10:32 PM ET changed the gloss from "leprous (one)" to "leprous person". The build applies it with `NUMBERS_GLOSS_FIXES`.
+
+- **Numbers line breaks and spelling**: the Latin review of Dec 15, 2026 confirmed that Numbers follows drbo.org for six line-break or stray-mark artefacts (2:15, 26:41 "forty- five"; 5:15 "frank- incense"; 24:21 "in- deed"; 35:20 "thing- at"; 14:38 "Josue .the"), for "fulfil" (4:43, 15:8, 23:19, 30:3, 30:5, 30:10, 30:15) and for "to morrow" (11:18, 14:25, 16:7, 16:16). The space eng-dra puts before some punctuation marks stays.
 
 ## Rebuild pack
 ```bash
