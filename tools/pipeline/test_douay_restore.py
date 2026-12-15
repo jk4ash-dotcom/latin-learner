@@ -127,13 +127,24 @@ class DouayRestoreTest(unittest.TestCase):
         def text(index: int, value: str):
             return lambda pack: pack["verses"][index]["english"].__setitem__("text", value)
 
+        longest = max(range(len(PACKS["Gen"]["verses"])), key=lambda i: len(PACKS["Gen"]["verses"][i]["english"]["text"].split()))
+        long_text = PACKS["Gen"]["verses"][longest]["english"]["text"]
         refused(text(0, "[English underlay missing — check versification]"))
         refused(text(0, "Dummy verses inserted by amos"))
-        refused(text(0, PACKS["Gen"]["verses"][0]["english"]["text"] + " dummy"))
+        refused(text(longest, long_text + " dummy"))
+        refused(text(longest, long_text + " Dummy"))
+        refused(text(longest, "[English underlay missing — check versification] " + long_text))
         refused(text(0, " "))
         refused(text(1, PACKS["Gen"]["verses"][2]["english"]["text"]))
         refused(lambda pack: pack["meta"]["gaps"].append({"vulgate": "Gen.1.1", "resolution": "missing"}))
         refused(lambda pack: pack["verses"].pop())
+
+    def test_the_guard_refuses_a_near_identical_neighbour_that_clears_the_threshold(self):
+        self.assertGreaterEqual(B.douay_overlap(B.douay_tokens(DRBO["Num.1.42"]), B.douay_tokens(DRBO["Num.1.40"])), B.DOUAY_SAME_VERSE_OVERLAP)
+        pack = copy.deepcopy(PACKS["Num"])
+        next(v for v in pack["verses"] if v["id"] == "Num.1.40")["english"]["text"] = DRBO["Num.1.42"]
+        with self.assertRaises(AssertionError):
+            B.douay_guard({"Num": pack})
 
     def test_a_missing_or_dummy_eng_dra_verse_stops_the_build(self):
         with self.assertRaises(ValueError):
