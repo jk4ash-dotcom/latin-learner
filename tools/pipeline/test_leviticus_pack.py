@@ -106,12 +106,11 @@ class LeviticusPackTest(unittest.TestCase):
             self.assertIn(w["la"], row["surfaceForms"], ref)
             self.assertEqual(row["proposedPrimary"], gloss["primary"], ref)
             if gloss["source"] in (
-                build_genesis_pack.LEVITICUS_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE, build_genesis_pack.LEVITICUS_PENDING_SOURCE,
+                build_genesis_pack.LEVITICUS_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE,
             ):
                 self.assertEqual(row["note"] or scriba_v0119.NOTE, gloss["note"], ref)
-                if row["status"] == "final":
-                    hebrew = row["hebrewCheck"] == "applied"
-                    self.assertEqual(hebrew, gloss["source"] == build_genesis_pack.LEVITICUS_HEBREW_SOURCE, ref)
+                hebrew = row["hebrewCheck"] == "applied"
+                self.assertEqual(hebrew, gloss["source"] == build_genesis_pack.LEVITICUS_HEBREW_SOURCE, ref)
             else:
                 tokens_on_earlier_ids += 1
                 self.assertEqual("final", row["status"], ref)
@@ -122,36 +121,31 @@ class LeviticusPackTest(unittest.TestCase):
         gloss = GLOSSES[next(w["glossId"] for v in LEVITICUS["verses"] if v["id"] == "Lev.13.26" for i, w in enumerate(v["words"]) if i == 9)]
         self.assertEqual("No Hebrew word stands behind this Latin word (Hebrew check).", gloss["note"])
 
-    def test_rows_still_pending_james_ship_under_a_neutral_label_and_are_counted(self):
-        pending = [r for r in scriba_rows() if r["status"] == "pending-james"]
-        refs = {(f"Lev.{ref.split('#')[0]}", int(ref.split("#")[1])) for r in pending for ref in r["tokenRefs"].split()}
-        labelled = {
-            (v["id"], i) for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])
-            if GLOSSES[w["glossId"]]["source"] == build_genesis_pack.LEVITICUS_PENDING_SOURCE
-        }
-        self.assertEqual((36, 63), (len(pending), len(refs)))
-        self.assertEqual(refs, labelled)
-        self.assertEqual({"final", "pending-james"}, {r["status"] for r in scriba_rows()})
-        self.assertEqual("curated Biblical Latin (Leviticus); awaiting final wording", build_genesis_pack.LEVITICUS_PENDING_SOURCE)
-        self.assertEqual([], user_notes.agent_text_in({"source": build_genesis_pack.LEVITICUS_PENDING_SOURCE}))
+    def test_no_leviticus_gloss_awaits_a_ruling(self):
+        rows = scriba_rows()
+        self.assertEqual(2133, len(rows))
+        self.assertEqual({"final"}, {r["status"] for r in rows})
+        self.assertEqual([], [gid for gid, g in GLOSSES.items() if "awaiting" in g["source"]])
+        self.assertEqual(frozenset({"final"}), build_genesis_pack.LEVITICUS_ROW_STATUSES)
+        shipped = {(v["id"], i): w["glossId"] for v in LEVITICUS["verses"] for i, w in enumerate(v["words"])}
+        self.assertEqual("they should profane", GLOSSES[shipped[("Lev.22.2", 18)]]["primary"])
+        self.assertEqual("you (pl.) should serve", GLOSSES[shipped[("Lev.26.13", 11)]]["primary"])
+        for key in ("ne_purpose_lev", "ne_command_lev", "ne_jussive_lev", "ne_indirect_lev", "ne_caution_lev"):
+            self.assertIn(f"curated:{key}", {r["glossKey"] for r in rows})
         report = json.loads((ROOT / "reports" / "pack_leviticus.json").read_text(encoding="utf-8"))
-        self.assertEqual(63, report["pendingJamesTokens"])
+        self.assertEqual(2133, report["scribaRows"])
+        self.assertNotIn("pendingJamesTokens", report)
 
-    def test_a_row_pending_james_never_takes_an_older_id(self):
-        known = {"curated:x": {"primary": "p", "note": None}}
-        row_id = lambda reuse: build_genesis_pack.leviticus_row_id("curated:x", None, "p", None, dict(known), set(), reuse=reuse)
-        self.assertEqual("curated:x", row_id(True))
-        self.assertEqual("curated:x_lev", row_id(False))
-
-    def test_the_build_refuses_a_row_status_other_than_final_or_pending_james(self):
-        data = json.loads(build_genesis_pack.LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))
-        data["rows"][0]["status"] = "draft"
-        with tempfile.TemporaryDirectory() as tmp:
-            edited = Path(tmp) / "final.json"
-            edited.write_text(json.dumps(data), encoding="utf-8")
-            with mock.patch.object(build_genesis_pack, "LEVITICUS_SCRIBA_FINAL", edited):
-                with self.assertRaisesRegex(ValueError, "draft"):
-                    build_genesis_pack.leviticus_scriba_glosses({})
+    def test_the_build_refuses_any_row_status_but_final(self):
+        for status in ("draft", "pending-james"):
+            data = json.loads(build_genesis_pack.LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))
+            data["rows"][0]["status"] = status
+            with tempfile.TemporaryDirectory() as tmp:
+                edited = Path(tmp) / "final.json"
+                edited.write_text(json.dumps(data), encoding="utf-8")
+                with mock.patch.object(build_genesis_pack, "LEVITICUS_SCRIBA_FINAL", edited):
+                    with self.subTest(status=status), self.assertRaisesRegex(ValueError, status):
+                        build_genesis_pack.leviticus_scriba_glosses({})
 
     def test_lepra_people_text_is_validated_at_build_time(self):
         bad = ["", None, "   ", " leprosy", "leprosy ", "[~leprosy]", "{leprosy}", "leprosy <b>x</b>", "Sofer leprosy", "scriba", "Andy", "flag 3 leprosy", "curated:lepra",
@@ -159,16 +153,25 @@ class LeviticusPackTest(unittest.TestCase):
             "pending\u00a0review", "see http://example.com", "HTTPS://example.com", "www.example.com",
             "leprosy (tsara'at)", "of leprosy (Tsara'at)", "person with leprosy", "Person With Leprosy",
             "lepro\x00sy", "lepro\tsy", "lepro\nsy", "lepro\x85sy", "lepro\u202esy", "lepro\u2066sy", "lepro\u200esy", "lepro\u061csy",
-            "lepro\u200bsy", "lepro\ufeffsy", "lepro\u00adsy", "lepro\u2060sy", "lepro\u00a0sy", "lepro\u2028sy", "lepro\u2029sy"]
+            "lepro\u200bsy", "lepro\ufeffsy", "lepro\u00adsy", "lepro\u2060sy", "lepro\u00a0sy", "lepro\u2028sy", "lepro\u2029sy",
+            "lepro\u2003sy", "lepro\u202fsy", "lepro\u3000sy", "lepro\u2009sy", "lepro\ue000sy", "lepro\ud7a4sy", "lepro\uffffsy", "lepro\ud800sy",
+            "person  with leprosy", "person with  leprosy", "person with the leprosy", "Person With The Leprosy", "person\u00a0with leprosy",
+            "leprosy (tsara\u2019at)", "leprosy (tsara\u2018at)", "leprosy (tsara\u02bcat)", "leprosy (tsara\u00b4at)", "leprosy (tsara`at)",
+            "leprosy (tsara'at )", "leprosy ( tsara'at)", "leprosy (tsaraat)",
+            "skin disease", "of skin disease", "Skin  Disease", "skin\u00a0disease"]
         for text in bad:
             with self.subTest(text=text):
                 with self.assertRaises(ValueError):
                     build_genesis_pack.lepra_gloss(text)
+        provenance = r"James Kelly.*Dec 14, 2026.*9:28 and 9:35 AM ET.*Mahomes"
+        with self.assertRaisesRegex(ValueError, provenance):
+            build_genesis_pack.lepra_gloss("person with leprosy")
+        self.assertRegex((ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8"), provenance)
         for text in ("leprosy", "of leprosy", "leprous", "of the leprous person", "afflicted", "www disease", "http leprosy", "Jamesson", "pendingreview", "pending leprosy"):
             self.assertEqual(text, build_genesis_pack.lepra_gloss(text))
 
     def test_the_build_refuses_a_lepra_people_row_with_ruled_out_wording(self):
-        for field, text in (("proposedPrimary", "leprosy (tsara'at)"), ("proposedPrimary", "person with leprosy"), ("note", "Hebrew check: leprosy (tsara'at)")):
+        for field, text in (("proposedPrimary", "leprosy (tsara'at)"), ("proposedPrimary", "person with leprosy"), ("proposedPrimary", "skin disease"), ("note", "Hebrew check: leprosy (tsara'at)")):
             data = json.loads(build_genesis_pack.LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))
             row = next(r for r in data["rows"] if r["glossKey"] == "curated:lepra_people_lepra")
             row[field] = text

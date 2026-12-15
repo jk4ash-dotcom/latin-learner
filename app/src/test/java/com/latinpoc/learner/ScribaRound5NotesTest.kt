@@ -34,7 +34,7 @@ class ScribaRound5NotesTest {
 
         private val agentNames = Regex(
             """(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|""" +
-                """designer|systems|eggbot|balance and qa|james|kelly|pending[\s_-]+(?:james|review))\b|(?-i:\bTerrain\b)""",
+                """designer|systems|eggbot|balance and qa|james|kelly|pending(?:(?U:\s)|[_-])+(?:james|review))\b|(?-i:\bTerrain\b)""",
         )
         private val processWording = Regex(
             """\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:""",
@@ -90,7 +90,7 @@ class ScribaRound5NotesTest {
     fun theNameGuardFlagsEachAgentNameAndProcessPhrase() {
         for (text in listOf("Sofer via Mahomes", "Hebrew check by Sofer", "Andy", "Critic note", "Argus", "Scriba", "Grammateus",
                 "Producer", "profiler", "Sleuth", "Terrain", "Scenery", "Narrative", "Designer", "Systems", "eggbot", "Balance and QA",
-                "James", "Kelly", "kelly", "pending-james", "Pending James", "pending review", "pending-review", "pending_review", "pending  review")) {
+                "James", "Kelly", "kelly", "pending-james", "Pending James", "pending review", "pending-review", "pending_review", "pending  review", "pending\u00a0review", "pending\u2003review")) {
             assertTrue(text, agentNames.containsMatchIn(text))
         }
         for (text in listOf("(Sofer flag 31 and sweep)", "Do not force.", "Sofer marked the line uncertain", "curated:domino", "Wave-2 stub")) {
@@ -102,10 +102,13 @@ class ScribaRound5NotesTest {
     }
 
     @Test
-    fun glossesAwaitingFinalWordingShipUnderANeutralLabel() {
-        val awaiting = runBlocking { repo.ensureGlosses() }.values.filter { it.source.endsWith("awaiting final wording") }
-        assertEquals(36, awaiting.size)
-        assertEquals(setOf("curated Biblical Latin (Leviticus); awaiting final wording"), awaiting.map { it.source }.toSet())
+    fun noGlossAwaitsFinalWording() {
+        val awaiting = runBlocking { repo.ensureGlosses() }.values.filter { it.source.contains("awaiting") }
+        assertEquals(emptyList<String>(), awaiting.map { it.id })
+        val tokens = runBlocking { repo.ensureBook("Lev") }.verses.flatMap { it.words }
+        assertEquals(0, tokens.count { repo.gloss(it.glossId)!!.source.contains("awaiting") })
+        assertEquals("they should profane", repo.gloss(tokens.first { it.la == "contaminent" }.glossId)!!.primary)
+        assertEquals("you (pl.) should serve", repo.gloss(tokens.first { it.la == "serviretis" }.glossId)!!.primary)
     }
 
     @Test
@@ -131,8 +134,8 @@ class ScribaRound5NotesTest {
         val glosses = runBlocking { repo.ensureGlosses() }.values
         val hebrew = glosses.filter { it.source.endsWith("Hebrew check") }
         assertEquals(571, hebrew.count { it.source == "curated Biblical Latin (Exodus); Hebrew check" })
-        assertEquals(390, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
-        assertEquals(571 + 390, hebrew.size)
+        assertEquals(393, hebrew.count { it.source == "curated Biblical Latin (Leviticus); Hebrew check" })
+        assertEquals(571 + 393, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

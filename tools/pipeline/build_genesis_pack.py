@@ -6262,17 +6262,20 @@ def build_exodus(whitaker: dict, genesis_glosses: dict[str, set[str]], gloss_ids
 
 
 LEVITICUS_SCRIBA_FINAL = scriba_v0119.DATA / "leviticus_scriba_final.json"
-LEVITICUS_SCRIBA_ROWS = 2129
+LEVITICUS_SCRIBA_ROWS = 2133
 LEVITICUS_KEY_REUSE = scriba_v0119.DATA / "leviticus_lev_key_reuse_map.csv"
 LEVITICUS_SOURCE = "curated Biblical Latin (Leviticus); reviewed"
 LEVITICUS_HEBREW_SOURCE = "curated Biblical Latin (Leviticus); Hebrew check"
-LEVITICUS_PENDING_SOURCE = "curated Biblical Latin (Leviticus); awaiting final wording"
-LEVITICUS_ROW_STATUSES = frozenset({"final", "pending-james"})
+LEVITICUS_ROW_STATUSES = frozenset({"final"})
 LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
 LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
 LEPRA_URL = re.compile(r"(?i)https?://|www\.")
-LEPRA_BANNED = re.compile(r"(?i)\(tsara'at\)|person with leprosy")
+LEPRA_BANNED = re.compile(
+    r"(?i)\(\s*tsara['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\uff07]?at\s*\)|person\s+with\s+(?:the\s+)?leprosy|skin\s+disease"
+)
 LEPRA_LINE_BREAKS = frozenset({"Zl", "Zp"})
+LEPRA_UNASSIGNED = frozenset({"Co", "Cn", "Cs"})
+LEPRA_RULING = "James Kelly's Dec 14, 2026 ruling, given in Mahomes's chat between 9:28 and 9:35 AM ET and relayed by Mahomes"
 AMEND_ID = re.compile(r"^curated:exo_.+_m\d+[a-z]?$")
 
 
@@ -6305,17 +6308,19 @@ def lepra_gloss(text: object) -> str:
         raise ValueError(f"lepra people text carries a control character: {text!r}")
     if any(unicodedata.category(c) == "Cf" for c in text):
         raise ValueError(f"lepra people text carries a format or bidi character: {text!r}")
-    if any(c == "\u00a0" or unicodedata.category(c) in LEPRA_LINE_BREAKS for c in text):
-        raise ValueError(f"lepra people text carries a no-break space or line separator: {text!r}")
+    if any(unicodedata.category(c) in LEPRA_LINE_BREAKS or (unicodedata.category(c) == "Zs" and c != " ") for c in text):
+        raise ValueError(f"lepra people text carries a space other than a plain one, or a line separator: {text!r}")
+    if any(unicodedata.category(c) in LEPRA_UNASSIGNED for c in text):
+        raise ValueError(f"lepra people text carries a private-use, unassigned or surrogate character: {text!r}")
     if LEPRA_BANNED.search(text):
-        raise ValueError(f"lepra people text carries a wording James ruled out: {text!r}")
+        raise ValueError(f"lepra people text carries a wording ruled out by {LEPRA_RULING}: {text!r}")
     return text
 
 
 def leviticus_row_id(
-    key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str], reuse: bool = True,
+    key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str],
 ) -> str:
-    for candidate in (older, key) if reuse else ():
+    for candidate in (older, key):
         known = gloss_ids.get(candidate) if candidate else None
         if known and known["primary"] == primary and note in (None, known.get("note")):
             return candidate
@@ -6341,16 +6346,15 @@ def leviticus_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tup
     for row in rows:
         lepra = row["swapGroup"] in LEPRA_GROUPS
         primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
-        pending = row["status"] == "pending-james"
         note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
-        gid = leviticus_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, reuse=not pending)
+        gid = leviticus_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys)
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
             definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
             source = LEVITICUS_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else LEVITICUS_SOURCE
             gloss_ids[gid] = {
                 **scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE),
-                "source": LEVITICUS_PENDING_SOURCE if pending else source,
+                "source": source,
             }
             notes[gid] = gloss_ids[gid]["note"]
         for ref in row["tokenRefs"].split():
@@ -6437,7 +6441,6 @@ def build_leviticus(
         "scribaForms": len(form_keys["scriba"]),
         "scribaRows": LEVITICUS_SCRIBA_ROWS,
         "scribaRowsOnEarlierIds": on_earlier_ids,
-        "pendingJamesTokens": sum(gloss_ids[w["glossId"]]["source"] == LEVITICUS_PENDING_SOURCE for w in words_out),
         "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
         "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
         "newGlossEntries": len(gloss_ids) - entries_before,

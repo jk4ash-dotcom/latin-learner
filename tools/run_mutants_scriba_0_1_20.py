@@ -129,17 +129,21 @@ MUTANTS = [
     ('LV04 Exodus book meta moves to the catalog version', PIPE, '"Exo": "0.1.21-poc"', '"Exo": "0.1.22-poc"'),
     ('LV05 Scriba notes dropped', PIPE, 'else row["note"] or None', 'else None'),
     ('LV06 an older id is reused even when the row has its own note', PIPE, 'note in (None, known.get("note"))', 'True'),
-    ('LV16 a row status other than final or pending-james is accepted', PIPE, 'if unknown:', 'if False:'),
-    ('LV17 rows pending James ship under the reviewed label', PIPE, '"source": LEVITICUS_PENDING_SOURCE if pending else source,', '"source": source,'),
-    ('LV18 a row pending James takes an older id', PIPE, 'for candidate in (older, key) if reuse else ():', 'for candidate in (older, key):'),
-    ('LV23 pending-james status ignored', PIPE, 'pending = row["status"] == "pending-james"', 'pending = False'),
+    ('LV16 a row status other than final is accepted', PIPE, 'if unknown:', 'if False:'),
+    ('LV34 a pending-james row status is accepted', PIPE, 'LEVITICUS_ROW_STATUSES = frozenset({"final"})', 'LEVITICUS_ROW_STATUSES = frozenset({"final", "pending-james"})'),
     ('LV19 a blank or edge-spaced lepra people text is accepted', PIPE, 'if not isinstance(text, str) or not text.strip() or text != text.strip():', 'if not isinstance(text, str):'),
     ('LV20 markup in the lepra people text is accepted', PIPE, 'LEPRA_MARKUP.search(text) or ', ''),
     ('LV21 an agent name in the lepra people text is accepted', PIPE, ' or user_notes.AGENT_NAMES.search(text)', ''),
     ('LV22 a URL in the lepra people text is accepted', PIPE, 'if LEPRA_URL.search(text):', 'if False:'),
     ('LV24 a control character in the lepra people text is accepted', PIPE, 'any(unicodedata.category(c) == "Cc" for c in text)', 'False'),
     ('LV25 a bidi or other format (Cf) character in the lepra people text is accepted', PIPE, 'any(unicodedata.category(c) == "Cf" for c in text)', 'False'),
-    ('LV26 a no-break space or line separator in the lepra people text is accepted', PIPE, 'c == "\\u00a0" or unicodedata.category(c) in LEPRA_LINE_BREAKS', 'False'),
+    ('LV26 a Unicode space other than a plain one, or a line separator, in the lepra people text is accepted', PIPE, 'any(unicodedata.category(c) in LEPRA_LINE_BREAKS or (unicodedata.category(c) == "Zs" and c != " ") for c in text)', 'False'),
+    ('LV29 a private-use or unassigned character in the lepra people text is accepted', PIPE, 'any(unicodedata.category(c) in LEPRA_UNASSIGNED for c in text)', 'False'),
+    ('LV30 the banned wording is matched only with single plain spaces', PIPE, 'person\\s+with\\s+(?:the\\s+)?leprosy', 'person with leprosy'),
+    ('LV31 the banned tsara-at wording is matched only with a straight apostrophe', PIPE, "tsara['\\u2018\\u2019\\u02bc\\u02bb\\u00b4`\\u2032\\uff07]?at", "tsara'?at"),
+    ('LV32 "skin disease" in the lepra people text is accepted', PIPE, '|skin\\s+disease"', '"'),
+    ('LV33 the lepra ruling provenance is dropped from the build error', PIPE, 'ruled out by {LEPRA_RULING}', 'ruled out'),
+    ('N3 the Kotlin name guard matches only ASCII spaces in the pending phrase', 'app/src/test/java/com/latinpoc/learner/ScribaRound5NotesTest.kt', '(?U:\\s)', '\\s'),
     ('LV27 a ruled-out tsara-at parenthesis or "person with leprosy" in the lepra people text is accepted', PIPE, 'if LEPRA_BANNED.search(text):', 'if False:'),
     ('LV28 a lepra people note skips the text checks', PIPE, 'note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None', 'note = row["note"] or None'),
     ('LV13 lepra people primaries skip the text checks', PIPE, 'primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]', 'primary = row["proposedPrimary"]'),
@@ -174,6 +178,7 @@ def restore(d):
 
 CHILD = None
 RUN_TMP = None
+NOT_FOUND = []
 
 def kill_child_group():
     if CHILD is not None and CHILD.poll() is None:
@@ -215,7 +220,7 @@ def run_mutants(only, bk):
         orig = open(path).read()
         edits = a if isinstance(a, list) else [(a, b)]
         if any(x not in orig for x, _ in edits):
-            print(f'{name}: PATTERN NOT FOUND', flush=True); continue
+            print(f'{name}: PATTERN NOT FOUND', flush=True); NOT_FOUND.append(name); continue
         killers = []
         try:
             mutated = orig
@@ -263,3 +268,4 @@ if __name__ == '__main__':
         raise
     shutil.rmtree(bk, ignore_errors=True)
     shutil.rmtree(RUN_TMP, ignore_errors=True)
+    sys.exit(1 if NOT_FOUND else 0)

@@ -27,7 +27,7 @@ MUTANTS = [
     ('L1b NavGraph drops loadError', NG, 'LoadUiState.from(repo, loadError)', 'LoadUiState.from(repo, null)'),
     ('L1c LatinApp ignores loadRepository seam', LA, '{ loadRepository() }', '{ PackRepository.load(this@LatinApp) }'),
     ('L2 verse screen drops ensureGlosses retry', NG, '                    ready.ensureGlosses()\n', ''),
-    ('M12a load() does not cache', PR, 'fromCatalog(opener).also { instance = it }', 'fromCatalog(opener)'),
+    ('M12a load() does not cache', PR, 'fromCatalog(opener, Dispatchers.IO).also { instance = it }', 'fromCatalog(opener, Dispatchers.IO)'),
     ('M12b load() skips locked re-check', PR, '                    instance ?: run {', '                    run {'),
     ('N4a helper swallows cancellation', RC, '    } catch (e: CancellationException) {\n        throw e\n', '    } catch (e: CancellationException) {\n        Result.failure(e)\n'),
     ('N4b CatalogLoader load uses plain runCatching', CL, 'runCatchingCancellable { load() }', 'runCatching { load() }'),
@@ -36,6 +36,7 @@ MUTANTS = [
 ]
 
 only = sys.argv[1:]
+not_found = []
 for name, rel, a, b in MUTANTS:
     if only and name.split()[0] not in only:
         continue
@@ -44,6 +45,7 @@ for name, rel, a, b in MUTANTS:
     pairs = list(zip(a, b)) if isinstance(a, list) else [(a, b)]
     if any(x not in orig for x, _ in pairs):
         print(f'{name}: PATTERN NOT FOUND', flush=True)
+        not_found.append(name)
         continue
     mutated = orig
     for x, y in pairs:
@@ -64,3 +66,4 @@ for name, rel, a, b in MUTANTS:
         else:
             res = 'SURVIVED' if r.returncode == 0 else 'BUILD FAILED (no test named)'
     print(f'{name}: {res}', flush=True)
+sys.exit(1 if not_found else 0)
