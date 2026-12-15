@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import csv
 import gzip
+import hashlib
 import json
 import os
 import re
@@ -45,6 +46,8 @@ DOUAY_LEVITICUS = VENDOR / "open-bibles" / "eng-dra-leviticus.zefania.xml"
 VULGATE_NUMBERS = VENDOR / "open-bibles" / "lat-clementine-numbers.usfx.xml"
 DOUAY_NUMBERS = VENDOR / "open-bibles" / "eng-dra-numbers.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
+DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
+DRBO_DOUAY_SHA256 = "111aa5161b52334f16573967955df8cc17e19810bd8564302712cf16e4e74de0"
 
 PACK_VERSION = "0.1.23-poc"
 BOOK_VERSIONS = {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc", "Num": "0.1.23-poc"}
@@ -3527,6 +3530,12 @@ def parse_douay(path: Path) -> dict[tuple[int, int], str]:
             t = re.sub(r"\s+", " ", t).strip()
             verses[(c, v)] = t
     return verses
+
+
+def load_drbo_douay() -> dict[str, str]:
+    raw = DRBO_DOUAY.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == DRBO_DOUAY_SHA256, DRBO_DOUAY
+    return json.loads(raw)["verses"]
 
 
 def resolve_english(

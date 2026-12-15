@@ -1,0 +1,50 @@
+import gzip
+import hashlib
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "pipeline"))
+import build_genesis_pack
+import extract_drbo_douay
+
+DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
+PIN = json.loads(build_genesis_pack.DRBO_DOUAY.read_text(encoding="utf-8"))
+DRBO = build_genesis_pack.load_drbo_douay()
+SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+
+
+def book(osis: str) -> dict:
+    return json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes()))
+
+
+class DrboPinTest(unittest.TestCase):
+    def test_the_pin_matches_its_sha256_and_lists_every_page_in_sources(self):
+        self.assertEqual(build_genesis_pack.DRBO_DOUAY_SHA256, hashlib.sha256(build_genesis_pack.DRBO_DOUAY.read_bytes()).hexdigest())
+        self.assertIn(build_genesis_pack.DRBO_DOUAY_SHA256, SOURCES)
+        expected = [extract_drbo_douay.url(n, c) for _, n, chapters in extract_drbo_douay.BOOKS for c in range(1, chapters + 1)]
+        self.assertEqual(expected, list(PIN["pages"]))
+        self.assertEqual(153, len(expected))
+        for url, digest in PIN["pages"].items():
+            self.assertRegex(digest, r"^[0-9a-f]{64}$")
+            self.assertIn(f"| {url} | {digest} |", SOURCES)
+
+    def test_the_pin_has_exactly_the_verses_the_packs_ship(self):
+        for osis, count in (("Gen", 1530), ("Exo", 1211), ("Lev", 858), ("Num", 1288)):
+            ids = [v["id"] for v in book(osis)["verses"]]
+            self.assertEqual(count, len(ids))
+            self.assertEqual(ids, [k for k in DRBO if k.startswith(f"{osis}.")])
+        self.assertEqual(4887, len(DRBO))
+        self.assertFalse([k for k, t in DRBO.items() if not t or t != t.strip() or "  " in t or re.search(r"<|&\w+;", t)])
+
+    def test_chapter_notes_are_dropped_from_a_page(self):
+        page = ('<td class=textarea><p><a class=vn href="/x?l=1-#x">1</a>In the beginning &amp; end.'
+                '<p class=note>[1] a note</p><a class=vn href="/x?l=2-#x">2</a> And\xa0the  earth.</table>')
+        self.assertEqual({1: "In the beginning & end.", 2: "And the earth."}, extract_drbo_douay.chapter_verses(page))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Extract the Douay-Rheims verses of Genesis to Numbers from saved drbo.org chapter pages.
+
+Usage: extract_drbo_douay.py PAGES_DIR OUT_JSON
+PAGES_DIR holds the pages as https://www.drbo.org/chapter/BBCCC.htm saves them (01001.htm ... 04036.htm).
+Chapter notes (<p class=note>) are dropped; verse text is unescaped and its whitespace collapsed."""
+import hashlib
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36))
+VERSE = re.compile(r'<a class=vn [^>]*l=(\d+)-#x">.*?</a>', re.S)
+
+
+def url(number: int, chapter: int) -> str:
+    return f"https://www.drbo.org/chapter/{number:02d}{chapter:03d}.htm"
+
+
+def chapter_verses(page: str) -> dict[int, str]:
+    page = re.sub(r"<p class=note>.*?</p>", " ", page, flags=re.S)
+    start = page.find("<td class=textarea")
+    body = page[start:page.find("</table>", start)]
+    parts = VERSE.split(body)
+    verses = {}
+    for k in range(1, len(parts), 2):
+        text = html.unescape(re.sub(r"<[^>]+>", "", parts[k + 1])).replace("\xa0", " ")
+        number = int(parts[k])
+        assert number not in verses, number
+        verses[number] = re.sub(r"\s+", " ", text).strip()
+    return verses
+
+
+def extract(pages_dir: Path) -> dict:
+    pages, verses = {}, {}
+    for book, number, chapters in BOOKS:
+        for chapter in range(1, chapters + 1):
+            raw = (pages_dir / f"{number:02d}{chapter:03d}.htm").read_bytes()
+            pages[url(number, chapter)] = hashlib.sha256(raw).hexdigest()
+            found = chapter_verses(raw.decode("utf-8"))
+            assert list(found) == list(range(1, len(found) + 1)), (book, chapter)
+            for verse, text in found.items():
+                assert text, (book, chapter, verse)
+                verses[f"{book}.{chapter}.{verse}"] = text
+    return {"pages": pages, "verses": verses}
+
+
+def main() -> None:
+    pages_dir, out = Path(sys.argv[1]), Path(sys.argv[2])
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(extract(pages_dir), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
