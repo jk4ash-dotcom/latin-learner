@@ -164,7 +164,10 @@ class LeviticusPackTest(unittest.TestCase):
             "leprosy (Tzaraat)", "leprosy (tsaraat)", "leprosy (tsaraath)", "leprosy (tsa-ra'at)", "leprosy (TSARA'AT)",
             "leprosy (tza\u2019ra\u2019at)", "leprosy (\uff54\uff53\uff41\uff52\uff41\uff41\uff54)",
             "skin dis'ease", "skin dis\u2019ease", "skin dis\u2018ease", "skin dis\u02bcease", "skin dis\u00b4ease", "skin dis\x60ease", "skin dis\u2032ease", "skin dis\uff07ease",
-            "person with lep'rosy", "person with lep\u2019rosy", "per\u2019son with leprosy", "per'son w/ lep'rosy"]
+            "person with lep'rosy", "person with lep\u2019rosy", "per\u2019son with leprosy", "per'son w/ lep'rosy",
+            "skin dis\u02b9ease", "skin dis\u2035ease", "skin dis\u02bfease", "skin dis\u0301ease", "skin dis\u2033ease", "skin dis\uff40ease",
+            "skin dis\u2034ease", "skin dis\u2036ease", "skin dis\u2037ease", "skin dis\u00abease", "skin dis\u2039ease",
+            "person with lep\u02b9rosy", "person with lep\u0301rosy", "per\u2035son with leprosy", "leprosy (tsara\u02b9at)", "leprosy (tsara\u0301at)"]
         for text in bad:
             with self.subTest(text=text):
                 with self.assertRaises(ValueError):

@@ -40,6 +40,68 @@ SICLES_FIXES = {
     (7, 43): 2, (7, 44): 1, (7, 49): 2, (7, 50): 1, (7, 61): 2, (7, 62): 1, (7, 67): 2, (7, 68): 1, (7, 73): 2, (7, 74): 1,
     (7, 79): 2, (7, 80): 1, (7, 85): 3, (7, 86): 2,
 }
+DRBO_OCR_FIXED = {
+    (1, 44): "These are they who were numbered by Moses and Aaron, and the twelve princes of Israel, every one by the houses of their kindreds.",
+    (3, 44): "And the Lord spoke to Moses, saying:",
+    (4, 7): "They shall wrap up also the table of proposition in a cloth of violet, and shall put with it the censers and little mortars, the cups and bowls to pour out the libations: the loaves shall be always on it:",
+    (4, 22): "Take the sum of the sons of Gerson also by their houses and families and kindreds.",
+    (4, 23): "From thirty years old and upward, unto fifty years old. Number them all that go in and minister in the tabernacle of the covenant.",
+    (5, 9): "All the firstfruits also, which the children of Israel offer, belong to the priest:",
+    (6, 14): "And shall offer his oblation to the Lord: one he lamb of a year old without blemish for a holocaust, and one ewe lamb of a year old without blemish for a sin offering, and one ram without blemish for a victim of peace offering,",
+    (8, 2): "Speak to Aaron, and thou shalt say to him: When thou shalt place the seven lamps, let the candlestick be set up on the south side. Give orders therefore that the lamps look over against the north, towards the table of the loaves of proposition, over against that part shall they give light, towards which the candlestick looketh.",
+    (8, 21): "And they were purified, and washed their garments. And Aaron lifted them up in the sight of the Lord, and prayed for them,",
+    (9, 6): "But behold some who were unclean by occasion of the soul of a man, who could not make the phase on that day, coming to Moses and Aaron,",
+    (10, 10): "If at any time you shall have a banquet, and on your festival days, and on the first days of your months, you shall sound the trumpets over the holocausts, and the sacrifices of peace offerings, that they may be to you for a remembrance of your God. I am the Lord your God.",
+    (10, 20): "And in the tribe of Gad, the prince was Eliasaph the son of Duel.",
+    (10, 21): "Then the Caathites also marched carrying the sanctuary. So long was the tabernacle carried, till they came to the place of setting it up.",
+    (11, 5): "We remember the fish that we ate in Egypt free cost: the cucumbers come into our mind, and the melons, and the leeks, and the onions, and the garlic.",
+    (11, 9): "And when the dew fell in the night upon the camp, the manna also fell with it.",
+    (12, 7): "But it is not so with my servant Moses who is most faithful in all my house:",
+    (14, 17): "Let then the strength of the Lord be magnified, as thou hast sworn, saying:",
+    (14, 23): "Shall not see the land for which I swore to their fathers, neither shall any one of them that hath detracted me behold it.",
+    (14, 29): "In the wilderness shall your carcasses lie. All you that were numbered from twenty years old and upward, and have murmured against me,",
+    (14, 30): "Shall not enter into the land, over which I lifted up my hand to make you dwell therein, except Caleb the son of Jephone, and Josue the son of Nun.",
+    (14, 33): "Your children shall wander in the desert forty years, and shall bear your fornication, until the carcasses of their fathers be consumed in the desert,",
+    (15, 6): "And for every ram there shall be a sacrifice of flour of two tenths, which shall be tempered with the third part of a hin of oil:",
+    (15, 11): "Thus shalt thou do:",
+    (15, 13): "Both they that are born in the land, and the strangers,",
+    (15, 38): "Speak to the children of Israel, and thou shalt tell them to make to themselves fringes in the corners of their garments, putting in them ribands of blue:",
+    (15, 40): "But rather being mindful of the precepts of the Lord, may do them and be holy to their God.",
+    (16, 2): "Rose up against Moses, and with them two hundred and fifty others of the children of Israel, leading men of the synagogue, and who in the time of assembly were called by name.",
+    (16, 14): "Thou hast brought us indeed into a land that floweth with rivers of milk and honey, and hast given us possessions of fields and vineyards; wilt thou also pull out our eyes? We will not come.",
+    (16, 15): "Moses therefore being very angry, said to the Lord: Respect not their sacrifices: thou knowest that I have not taken of them so much as a young ass at any time, nor have injured any of them.",
+    (19, 14): "This is the law of a man that dieth in a tent: All that go into his tent and all the vessels that are there, shall be unclean seven days.",
+    (20, 11): "And when Moses had lifted up his hand, and struck the rock twice with the rod, there came forth water in great abundance, so that the people and their cattle drank,",
+    (20, 22): "And when they had removed the camp from Cades, they came to mount Hor, which is in the borders of the land of Edom:",
+    (21, 2): "But Israel binding himself by vow to the Lord, said: If thou wilt deliver this people into my hand, I will utterly destroy their cities.",
+    (21, 5): "And speaking against God and Moses, they said: Why didst thou bring us out of Egypt, to die in the wilderness? There is no bread, nor have we any waters: our soul now loatheth this very light food.",
+    (21, 8): "And the Lord said to him: Make a brazen serpent, and set it up for a sign: whosoever being struck shall look on it, shall live.",
+    (22, 20): "God therefore came to Balaam in the night, and said to him: If these men be come to call thee, arise and go with them: yet so, that thou do what I shall command thee.",
+    (23, 12): "He answered him: Can I speak any thing else but what the Lord commandeth?",
+    (24, 18): "And he shall possess Idumea: the inheritance of Seir shall come to their enemies, but Israel shall do manfully.",
+    (25, 14): "And the name of the Israelite, that was slain with the woman of Madian, was Zambri the son of Salu, a prince of the kindred and tribe of Simeon.",
+    (26, 15): "The sons of Gad by their kindreds: Sephon, of him Is the family of the Sephonites: Aggi, of him is the family of the Aggites: Suni, of him is the family of the Sunites:",
+    (26, 40): "The sons of Bela: Hered, and Noeman. Of Hered, is the family of the Heredites: of Noeman, the family of the Noemanites.",
+    (26, 59): "Who had to wife Jochabed the daughter of Levi, who was born to him in Egypt. She bore to her husband Amram sons, Aaron and Moses, and Mary their sister.",
+    (28, 6): "It is the continual holocaust which you offered in mount Sinai for a most sweet odour of a sacrifice by fire to the Lord.",
+    (28, 8): "And you shall offer the other lamb in like manner in the evening according to all the rites of the morning sacrifice, and of the libations thereof, an oblation of most sweet odour to the Lord.",
+    (29, 23): "The fourth day you shall offer ten calves, two rams, and fourteen lambs of a year old, without blemish:",
+    (29, 35): "On the eighth day, which is most solemn, you shall do no servile work:",
+    (31, 22): "Gold, and silver, and brass, and iron, and lead, and tin,",
+    (32, 10): "And he swore in his anger, saying:",
+    (32, 15): "For if you will not follow him, he will leave the people in the wilderness, and you shall be the cause of the destruction of all.",
+    (32, 33): "Moses therefore gave to the children of Gad and of Ruben, and to the half tribe of Manasses the son of Joseph, the kingdom of Sehon king of the Amorrhites, and the kingdom of Og king of Basan, and their land and the cities thereof round about.",
+    (32, 34): "And the sons of Gad built Dibon, and Ataroth, and Aroer,",
+    (33, 3): "Now the children of Israel departed from Ramesses the first month, on the fifteenth day of the first month, the day after the phase, with a mighty hand, in the sight of all the Egyptians,",
+    (33, 37): "And departing from Cades, they camped in mount Hor, in the uttermost borders of the land of Edom.",
+    (33, 38): "And Aaron the priest went up into mount Hor at the commandment of the Lord: and there he died in the fortieth year of the coming forth of the children of Israel out of Egypt, the fifth month, the first day of the month,",
+    (33, 41): "And they departed from mount Hor, and camped in Salmona.",
+    (34, 9): "And the limits shall go as far as Zephrona, and the village of Enan. These shall be the borders on the north side.",
+    (34, 29): "These are they whom the Lord hath commanded to divide the land of Chanaan to the children of Israel.",
+    (35, 34): "And thus shall your possession be cleansed, myself abiding with you. For I am the Lord that dwell among the children of Israel.",
+    (36, 11): "And Maala, and Thersa, and Hegla, and Melcha, and Noa were married to the sons of their uncle by their father,",
+}
+
 SIDES_THE_REAL_WORD = {(8, 4), (22, 27), (33, 55)}
 
 
@@ -70,7 +132,7 @@ class NumbersPackTest(unittest.TestCase):
             self.assertEqual(build_genesis_pack.numbers_english(*key, DOUAY)[0], verse["english"]["text"])
             self.assertEqual(build_genesis_pack.tokenize_latin(lat[key]), [w["la"] for w in verse["words"]])
             if key[0] != 7 or not 4 <= key[1] <= 89:
-                self.assertEqual(sicles(DOUAY[key], key), verse["english"]["text"], key)
+                self.assertEqual(DRBO_OCR_FIXED.get(key) or sicles(DOUAY[key], key), verse["english"]["text"], key)
 
     def test_douay_chapter_7_follows_vulgate_numbering(self):
         for v in range(1, 4):
@@ -102,7 +164,8 @@ class NumbersPackTest(unittest.TestCase):
     def test_sides_becomes_sicles_in_exactly_the_verses_drbo_reads_sicles(self):
         self.assertEqual((24, 37), (len(SICLES_FIXES), sum(SICLES_FIXES.values())))
         pinned = {key: sum(n for wrong, right, n in fixes if (wrong, right) == ("sides", "sicles"))
-                  for key, fixes in build_genesis_pack.NUMBERS_DOUAY_FIXES.items()}
+                  for key, fixes in build_genesis_pack.NUMBERS_DOUAY_FIXES.items()
+                  if any((wrong, right) == ("sides", "sicles") for wrong, right, _ in fixes)}
         self.assertEqual(SICLES_FIXES, pinned)
         word = lambda w, t: len(re.findall(rf"\b{w}\b", t))
         for key, n in SICLES_FIXES.items():
@@ -123,6 +186,37 @@ class NumbersPackTest(unittest.TestCase):
         self.assertIn(f"{sum(SICLES_FIXES.values())} occurrences in {len(SICLES_FIXES)} verses", sources)
         for chapter in ("04003", "04007", "04008", "04022", "04033"):
             self.assertIn(f"https://www.drbo.org/chapter/{chapter}.htm", sources)
+
+    def test_douay_ocr_errors_read_as_drbo_reads_one_verse_at_a_time(self):
+        self.assertEqual(59, len(DRBO_OCR_FIXED))
+        ocr = {key: fixes for key, fixes in build_genesis_pack.NUMBERS_DOUAY_FIXES.items() if key in DRBO_OCR_FIXED}
+        self.assertEqual(set(DRBO_OCR_FIXED), set(ocr))
+        self.assertEqual(60, sum(len(fixes) for fixes in ocr.values()))
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        for key, final in DRBO_OCR_FIXED.items():
+            self.assertEqual(final, VERSES[key]["english"]["text"], key)
+            self.assertNotEqual(final, DOUAY[key], key)
+            text = DOUAY[key]
+            for wrong, right, expected in ocr[key]:
+                self.assertEqual(1, expected)
+                self.assertEqual(expected, len(re.findall(rf"(?<!\w){re.escape(wrong)}(?!\w)", text)), (key, wrong))
+                text = re.sub(rf"(?<!\w){re.escape(wrong)}(?!\w)", lambda _: right, text)
+                self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} |", sources)
+            self.assertEqual(final, text, key)
+        self.assertIn("man", re.findall(r"of a (\w+)", VERSES[(9, 6)]["english"]["text"]))
+        self.assertIn("of a men", DOUAY[(9, 6)])
+        self.assertTrue(VERSES[(11, 9)]["english"]["text"].startswith("And when the dew"))
+        self.assertTrue(DOUAY[(11, 9)].startswith("and when the dew"))
+        self.assertEqual({(9, 6): (("men", "man", 1),), (11, 9): (("and", "And", 1),)}, {k: ocr[k] for k in ((9, 6), (11, 9))})
+
+    def test_an_ocr_fix_matches_whole_words_once_and_stops_the_build_otherwise(self):
+        eng = {**DOUAY, (5, 9): "an and an"}
+        with mock.patch.object(build_genesis_pack, "NUMBERS_DOUAY_FIXES", {(5, 9): (("an", "All", 1),)}):
+            with self.assertRaises(AssertionError):
+                build_genesis_pack.numbers_english(5, 9, eng)
+        eng = {**DOUAY, (5, 9): "an hand"}
+        with mock.patch.object(build_genesis_pack, "NUMBERS_DOUAY_FIXES", {(5, 9): (("an", "All", 1),)}):
+            self.assertEqual("All hand", build_genesis_pack.numbers_english(5, 9, eng)[0])
 
     def test_the_build_refuses_a_sicles_fix_whose_count_is_off(self):
         wrong = {**build_genesis_pack.NUMBERS_DOUAY_FIXES, (3, 47): (("sides", "sicles", 2),)}
@@ -221,6 +315,10 @@ class NumbersPackTest(unittest.TestCase):
     def test_the_campestribus_patch_describes_how_the_build_applies_it(self):
         patch = json.loads(build_genesis_pack.NUMBERS_CAMPESTRIBUS_PATCH.read_text(encoding="utf-8"))
         self.assertNotIn("NOT applied", patch["status"])
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        for field in ("status", "effect", "removeTokenRefs", "reindex", "addTokenToExistingRow"):
+            self.assertIn(f"\x60{field}\x60", sources)
+        self.assertIn("differ from her copy", sources)
         effect = patch["effect"]
         rows = build_genesis_pack.numbers_rows()
         self.assertEqual(
@@ -267,7 +365,10 @@ class NumbersPackTest(unittest.TestCase):
         self.assertEqual(["Num.5.2"], [v["id"] for v in NUMBERS["verses"] for w in v["words"] if w["glossId"] == "curated:leprosum"])
         for book in (GENESIS, EXODUS, LEVITICUS):
             self.assertNotIn("curated:leprosum", {w["glossId"] for w in words(book)})
-        self.assertIn('"leprous person"', (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8"))
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        self.assertIn('"leprous person"', sources)
+        for fact in ("Scriba ruled", "Dec 14, 2026", "10:32 PM ET", "Mahomes", "NUMBERS_GLOSS_FIXES"):
+            self.assertIn(fact, sources)
         self.assertEqual({"curated:leprosum": ("leprous (one)", "leprous person")}, build_genesis_pack.NUMBERS_GLOSS_FIXES)
 
     def test_the_gloss_fix_refuses_a_row_that_no_longer_reads_as_expected(self):

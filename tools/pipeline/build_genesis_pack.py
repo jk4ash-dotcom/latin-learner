@@ -6272,7 +6272,8 @@ LEVITICUS_ROW_STATUSES = frozenset({"final"})
 LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
 LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
 LEPRA_URL = re.compile(r"(?i)https?://|www\.")
-LEPRA_APOSTROPHES = re.compile(r"['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\uff07]")
+LEPRA_APOSTROPHES = re.compile(r"['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\u2033\u2035\uff07\uff40]")
+LEPRA_APOSTROPHE_CATEGORIES = frozenset({"Lm", "Mn", "Pi", "Pf"})
 LEPRA_SEPARATORS = re.compile(r"[\s/_\-\u2010-\u2015]+")
 LEPRA_BANNED = re.compile(r"person with (?:the )?leprosy|skin disease")
 LEPRA_PARENTHESES = re.compile(r"\(([^()]*)\)")
@@ -6321,8 +6322,12 @@ def lepra_gloss(text: object) -> str:
     return text
 
 
+def lepra_strip_apostrophes(text: str) -> str:
+    return "".join(c for c in LEPRA_APOSTROPHES.sub("", text) if unicodedata.category(c) not in LEPRA_APOSTROPHE_CATEGORIES)
+
+
 def lepra_ruled_out(text: str) -> bool:
-    folded = unicodedata.normalize("NFKC", LEPRA_APOSTROPHES.sub("", text)).casefold()
+    folded = lepra_strip_apostrophes(unicodedata.normalize("NFKC", lepra_strip_apostrophes(text)).casefold())
     folded = LEPRA_SEPARATORS.sub(" ", folded.replace("w/", "with "))
     if LEPRA_BANNED.search(folded):
         return True
@@ -6498,6 +6503,65 @@ NUMBERS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
     (7, 80): (("sides", "sicles", 1),),
     (7, 85): (("sides", "sicles", 3),),
     (7, 86): (("sides", "sicles", 2),),
+    (1, 44): (("era", "are", 1),),
+    (3, 44): (("saving", "saying", 1),),
+    (4, 7): (("leaves", "loaves", 1),),
+    (4, 22): (("soils", "sons", 1),),
+    (4, 23): (("Sears", "years", 1),),
+    (5, 9): (("an", "All", 1),),
+    (6, 14): (("awe", "ewe", 1),),
+    (8, 2): (("leaves", "loaves", 1),),
+    (8, 21): (("Lard", "Lord", 1),),
+    (9, 6): (("men", "man", 1),),
+    (10, 10): (("end", "and", 1),),
+    (10, 20): (("Cad", "Gad", 1),),
+    (10, 21): (("same", "came", 1),),
+    (11, 5): (("Ash", "fish", 1),),
+    (11, 9): (("and", "And", 1),),
+    (12, 7): (("a who", "who", 1),),
+    (14, 17): (("their", "then", 1),),
+    (14, 23): (("aware", "swore", 1),),
+    (14, 29): (("fin", "In", 1),),
+    (14, 30): (("bend", "hand", 1),),
+    (14, 33): (("ill", "in", 1),),
+    (15, 6): (("hour", "flour", 1),),
+    (15, 11): (("do", "do:", 1),),
+    (15, 13): (("strangers", "strangers,", 1),),
+    (15, 38): (("them I", "them", 1),),
+    (15, 40): (("Cod", "God", 1),),
+    (16, 2): (("lap", "up", 1),),
+    (16, 14): (("best", "hast", 1),),
+    (16, 15): (("raid", "said", 1),),
+    (19, 14): (("mall", "man", 1),),
+    (20, 11): (("rook", "rock", 1),),
+    (20, 22): (("Her", "Hor", 1),),
+    (21, 2): (("It", "If", 1),),
+    (21, 5): (("end", "and", 1),),
+    (21, 8): (("Make", "Make a", 1),),
+    (22, 20): (("It", "If", 1),),
+    (23, 12): (("Call", "Can", 1),),
+    (24, 18): (("manfully", "manfully.", 1),),
+    (25, 14): (("Israelite,", "Israelite, that", 1), ("prince the", "prince of the", 1),),
+    (26, 15): (("hin;", "him", 1),),
+    (26, 40): (("tile", "the", 1),),
+    (26, 59): (("horn", "born", 1),),
+    (28, 6): (("sweet.", "sweet", 1),),
+    (28, 8): (("ill", "in", 1),),
+    (29, 23): (("tell", "ten", 1),),
+    (29, 35): (("moat", "most", 1),),
+    (31, 22): (("lend", "lead", 1),),
+    (32, 10): (("saying:.", "saying:", 1),),
+    (32, 15): (("end", "and", 1),),
+    (32, 33): (("Cad", "Gad", 1),),
+    (32, 34): (("Cad", "Gad", 1),),
+    (33, 3): (("eight", "sight", 1),),
+    (33, 37): (("Her", "Hor", 1),),
+    (33, 38): (("W the", "the", 1),),
+    (33, 41): (("Her", "Hor", 1),),
+    (34, 9): (("nod", "And", 1),),
+    (34, 29): (("Israel,", "Israel", 1),),
+    (35, 34): (("he", "be", 1),),
+    (36, 11): (("father", "father,", 1),),
 }
 NUMBERS_GLOSS_FIXES = {"curated:leprosum": ("leprous (one)", "leprous person")}
 NUMBERS_CURATED_CHALLONER = {
