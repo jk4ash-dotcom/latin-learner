@@ -126,6 +126,16 @@ class NumbersPackTest(unittest.TestCase):
         for gid in ("curated:affligetis", "curated:separationis", "curated:lepra_people_lepra"):
             self.assertNotIn(gid, {w["glossId"] for w in words(NUMBERS)})
 
+    def test_an_older_id_is_reused_only_when_its_wording_and_note_match(self):
+        older = {"primary": "plains", "note": "older note", "source": "curated Biblical Latin (Genesis POC); reviewed"}
+        ids = {"curated:old": older}
+        reuse = lambda note: build_genesis_pack.numbers_row_id("curated:new", "curated:old", "plains", note, dict(ids), set())
+        self.assertEqual("curated:old", reuse(None))
+        self.assertEqual("curated:old", reuse("older note"))
+        self.assertEqual("curated:new", reuse("a note of its own"))
+        hebrew = {"curated:old": {**older, "source": build_genesis_pack.LEVITICUS_HEBREW_SOURCE}}
+        self.assertEqual("curated:new", build_genesis_pack.numbers_row_id("curated:new", "curated:old", "plains", None, hebrew, set()))
+
     def test_scriba_file_is_pinned_and_the_campestribus_patch_applies_once(self):
         data = json.loads(build_genesis_pack.NUMBERS_SCRIBA_FINAL.read_text(encoding="utf-8"))
         self.assertEqual(4879, len(data["rows"]))

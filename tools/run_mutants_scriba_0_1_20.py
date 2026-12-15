@@ -141,7 +141,6 @@ MUTANTS = [
     ('LV26 a Unicode space other than a plain one, or a line separator, in the lepra people text is accepted', PIPE, 'any(unicodedata.category(c) in LEPRA_LINE_BREAKS or (unicodedata.category(c) == "Zs" and c != " ") for c in text)', 'False'),
     ('LV29 a private-use or unassigned character in the lepra people text is accepted', PIPE, 'any(unicodedata.category(c) in LEPRA_UNASSIGNED for c in text)', 'False'),
     ('LV30 the banned wording is matched only with single plain spaces', PIPE, 'LEPRA_SEPARATORS.sub(" ", ', '('),
-    ('LV31 the banned tsara-at wording is matched only with a straight apostrophe', PIPE, 'LEPRA_APOSTROPHES = re.compile(r"[\'\\u2018\\u2019\\u02bc\\u02bb\\u00b4`\\u2032\\uff07]")', 'LEPRA_APOSTROPHES = re.compile(r"[\']")'),
     ('LV32 "skin disease" in the lepra people text is accepted', PIPE, '|skin disease")', '")'),
     ('LV33 the lepra ruling provenance is dropped from the build error', PIPE, 'ruled out by {LEPRA_RULING}', 'ruled out'),
     ('N3 the Kotlin name guard matches only ASCII spaces in the pending phrase', 'app/src/test/java/com/latinpoc/learner/ScribaRound5NotesTest.kt', '[\\p{IsWhite_Space}_-]++', '[\\s_-]++'),

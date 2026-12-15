@@ -6272,7 +6272,6 @@ LEVITICUS_ROW_STATUSES = frozenset({"final"})
 LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
 LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
 LEPRA_URL = re.compile(r"(?i)https?://|www\.")
-LEPRA_APOSTROPHES = re.compile(r"['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\uff07]")
 LEPRA_SEPARATORS = re.compile(r"[\s/_\-\u2010-\u2015]+")
 LEPRA_BANNED = re.compile(r"person with (?:the )?leprosy|skin disease")
 LEPRA_PARENTHESES = re.compile(r"\(([^()]*)\)")
@@ -6322,7 +6321,7 @@ def lepra_gloss(text: object) -> str:
 
 
 def lepra_ruled_out(text: str) -> bool:
-    folded = LEPRA_APOSTROPHES.sub("", unicodedata.normalize("NFKC", text).casefold())
+    folded = unicodedata.normalize("NFKC", text).casefold()
     folded = LEPRA_SEPARATORS.sub(" ", folded.replace("w/", "with "))
     if LEPRA_BANNED.search(folded):
         return True
