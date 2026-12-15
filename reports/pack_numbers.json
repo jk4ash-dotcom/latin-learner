@@ -3,12 +3,12 @@
   "verses": 1288,
   "tokens": 19410,
   "distinctForms": 4344,
-  "scribaRows": 4863,
-  "scribaRowsApplied": 4861,
-  "scribaRowsOnEarlierIds": 1436,
+  "scribaRows": 4879,
+  "scribaRowsApplied": 4877,
+  "scribaRowsOnEarlierIds": 1397,
   "glossStubTokens": 0,
   "curatedTokens": 18402,
-  "newGlossEntries": 3425,
+  "newGlossEntries": 3480,
   "phoneticPending": 0,
   "metaGaps": 86
 }

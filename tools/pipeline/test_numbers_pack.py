@@ -128,24 +128,24 @@ class NumbersPackTest(unittest.TestCase):
 
     def test_scriba_file_is_pinned_and_the_campestribus_patch_applies_once(self):
         data = json.loads(build_genesis_pack.NUMBERS_SCRIBA_FINAL.read_text(encoding="utf-8"))
-        self.assertEqual(4863, len(data["rows"]))
+        self.assertEqual(4879, len(data["rows"]))
         self.assertEqual({"final"}, {r["status"] for r in data["rows"]})
         self.assertEqual(19411, sum(len(r["tokenRefs"].split()) for r in data["rows"]))
         sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
         self.assertIn(hashlib.sha256(build_genesis_pack.NUMBERS_SCRIBA_FINAL.read_bytes()).hexdigest(), sources)
         self.assertIn(f"{build_genesis_pack.NUMBERS_SCRIBA_ROWS:,} rows", sources)
         rows = build_genesis_pack.numbers_rows()
-        self.assertEqual((4861, 19410), (len(rows), sum(len(r["tokenRefs"].split()) for r in rows)))
+        self.assertEqual((4877, 19410), (len(rows), sum(len(r["tokenRefs"].split()) for r in rows)))
         patched = {**data, "rows": rows}
         with tempfile.TemporaryDirectory() as tmp:
             edited = Path(tmp) / "final.json"
             edited.write_text(json.dumps(patched), encoding="utf-8")
             with mock.patch.object(build_genesis_pack, "NUMBERS_SCRIBA_FINAL", edited), \
-                    mock.patch.object(build_genesis_pack, "NUMBERS_SCRIBA_ROWS", 4861):
+                    mock.patch.object(build_genesis_pack, "NUMBERS_SCRIBA_ROWS", 4877):
                 again = build_genesis_pack.numbers_rows()
         self.assertEqual(rows, again)
         report = json.loads((ROOT / "reports" / "pack_numbers.json").read_text(encoding="utf-8"))
-        self.assertEqual((1288, 19410, 4863, 4861, 0), (report["verses"], report["tokens"], report["scribaRows"], report["scribaRowsApplied"], report["glossStubTokens"]))
+        self.assertEqual((1288, 19410, 4879, 4877, 0), (report["verses"], report["tokens"], report["scribaRows"], report["scribaRowsApplied"], report["glossStubTokens"]))
 
     def test_the_build_refuses_any_row_status_but_final(self):
         for status in ("draft", "pending-james"):

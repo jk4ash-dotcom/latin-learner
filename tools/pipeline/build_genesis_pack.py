@@ -6463,7 +6463,7 @@ def build_leviticus(
 
 
 NUMBERS_SCRIBA_FINAL = scriba_v0119.DATA / "numbers_scriba_final.json"
-NUMBERS_SCRIBA_ROWS = 4863
+NUMBERS_SCRIBA_ROWS = 4879
 NUMBERS_KEY_REUSE = scriba_v0119.DATA / "numbers_num_key_reuse_map.csv"
 NUMBERS_CAMPESTRIBUS_PATCH = scriba_v0119.DATA / "numbers_campestribus_patch.json"
 NUMBERS_SOURCE = "curated Biblical Latin (Numbers); reviewed"
