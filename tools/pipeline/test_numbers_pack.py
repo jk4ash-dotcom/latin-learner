@@ -367,8 +367,12 @@ class NumbersPackTest(unittest.TestCase):
             self.assertNotIn("curated:leprosum", {w["glossId"] for w in words(book)})
         sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
         self.assertIn('"leprous person"', sources)
-        for fact in ("Scriba ruled", "Dec 14, 2026", "10:32 PM ET", "Mahomes", "NUMBERS_GLOSS_FIXES"):
+        for fact in ("Dec 14, 2026, 10:32 PM ET", "NUMBERS_GLOSS_FIXES"):
             self.assertIn(fact, sources)
+        decision = next(line for line in sources.splitlines() if line.startswith("- **Num 5:2 leprosum**"))
+        self.assertIn("Latin review of Dec 14, 2026, 10:32 PM ET", decision)
+        self.assertIn('"leprous (one)" to "leprous person"', decision)
+        self.assertNotRegex(decision, r"(?i)scriba|sofer|mahomes|argus|critic|andy|james|kelly|review_64b3432")
         self.assertEqual({"curated:leprosum": ("leprous (one)", "leprous person")}, build_genesis_pack.NUMBERS_GLOSS_FIXES)
 
     def test_the_gloss_fix_refuses_a_row_that_no_longer_reads_as_expected(self):

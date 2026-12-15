@@ -183,6 +183,15 @@ class LeviticusPackTest(unittest.TestCase):
                      "Hebrew check: no tsara'at word stands behind this Latin word", "skin", "with leprosy", "(leprosy)"):
             self.assertEqual(text, build_genesis_pack.lepra_gloss(text))
 
+    def test_any_mark_that_is_not_a_letter_digit_or_space_cannot_hide_a_ruled_out_wording(self):
+        marks = ["\u05f3", "\u05f4", "\u055a", "\u201a", "\u201e", "\ua78b", "\ua78c", "\u02f4", "\u1fbd"]
+        for mark in marks:
+            for text in (f"skin dis{mark}ease", f"person with lep{mark}rosy", f"per{mark}son w/ leprosy", f"leprosy (tsara{mark}at)"):
+                with self.subTest(text=text), self.assertRaises(ValueError):
+                    build_genesis_pack.lepra_gloss(text)
+        old_list = "'\u2018\u2019\u02bc\u02bb\u00b4`\u2032\u2033\u2035\uff07\uff40"
+        self.assertFalse(set(marks) & set(old_list))
+
     def test_the_build_refuses_a_lepra_people_row_with_ruled_out_wording(self):
         for field, text in (("proposedPrimary", "leprosy (tsara'at)"), ("proposedPrimary", "person with leprosy"), ("proposedPrimary", "skin disease"), ("note", "Hebrew check: leprosy (tsara'at)")):
             data = json.loads(build_genesis_pack.LEVITICUS_SCRIBA_FINAL.read_text(encoding="utf-8"))

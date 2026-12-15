@@ -6272,8 +6272,7 @@ LEVITICUS_ROW_STATUSES = frozenset({"final"})
 LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
 LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
 LEPRA_URL = re.compile(r"(?i)https?://|www\.")
-LEPRA_APOSTROPHES = re.compile(r"['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\u2033\u2035\uff07\uff40]")
-LEPRA_APOSTROPHE_CATEGORIES = frozenset({"Lm", "Mn", "Pi", "Pf"})
+LEPRA_DROPPED = re.compile(r"[^a-z0-9\s/_\-\u2010-\u2015]")
 LEPRA_SEPARATORS = re.compile(r"[\s/_\-\u2010-\u2015]+")
 LEPRA_BANNED = re.compile(r"person with (?:the )?leprosy|skin disease")
 LEPRA_PARENTHESES = re.compile(r"\(([^()]*)\)")
@@ -6322,16 +6321,16 @@ def lepra_gloss(text: object) -> str:
     return text
 
 
-def lepra_strip_apostrophes(text: str) -> str:
-    return "".join(c for c in LEPRA_APOSTROPHES.sub("", text) if unicodedata.category(c) not in LEPRA_APOSTROPHE_CATEGORIES)
+def lepra_nfkc(text: str) -> str:
+    return "".join(c if c.isspace() else re.sub(r"\s", "", unicodedata.normalize("NFKC", c)) for c in text).casefold()
 
 
 def lepra_ruled_out(text: str) -> bool:
-    folded = lepra_strip_apostrophes(unicodedata.normalize("NFKC", lepra_strip_apostrophes(text)).casefold())
-    folded = LEPRA_SEPARATORS.sub(" ", folded.replace("w/", "with "))
+    nfkc = lepra_nfkc(text)
+    folded = LEPRA_SEPARATORS.sub(" ", LEPRA_DROPPED.sub("", nfkc.replace("w/", "with ")))
     if LEPRA_BANNED.search(folded):
         return True
-    return any(LEPRA_TSARAAT.fullmatch(re.sub(r"[^a-z]", "", inner)) for inner in LEPRA_PARENTHESES.findall(folded))
+    return any(LEPRA_TSARAAT.fullmatch(re.sub(r"[^a-z]", "", inner)) for inner in LEPRA_PARENTHESES.findall(nfkc))
 
 
 def leviticus_row_id(
@@ -7121,6 +7120,8 @@ def build(out_root: Path = ROOT):
 
 
 def main() -> None:
+    if not __debug__:
+        raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
     if os.environ.get("PYTHONHASHSEED") != HASH_SEED and not os.environ.get("PACK_KEEP_HASH_SEED"):
         os.execve(sys.executable, [sys.executable, *sys.argv], {**os.environ, "PYTHONHASHSEED": HASH_SEED})
     parser = argparse.ArgumentParser()
