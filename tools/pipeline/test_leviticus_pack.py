@@ -215,7 +215,7 @@ class LeviticusPackTest(unittest.TestCase):
     def test_every_book_declares_its_pack_version(self):
         self.assertEqual(list(build_genesis_pack.BOOK_VERSIONS), [b["osis"] for b in CATALOG["books"]])
         self.assertEqual(
-            {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": build_genesis_pack.PACK_VERSION},
+            {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc", "Num": build_genesis_pack.PACK_VERSION},
             build_genesis_pack.BOOK_VERSIONS,
         )
         for book in (GENESIS, EXODUS, LEVITICUS):

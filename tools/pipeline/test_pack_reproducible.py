@@ -17,6 +17,8 @@ GENERATED = [
     "reports/pack_exodus.json",
     "app/src/main/assets/data/books/Lev.json.gz",
     "reports/pack_leviticus.json",
+    "app/src/main/assets/data/books/Num.json.gz",
+    "reports/pack_numbers.json",
 ]
 
 

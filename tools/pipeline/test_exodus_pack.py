@@ -155,7 +155,7 @@ class ExodusPackTest(unittest.TestCase):
         exodus = words(EXODUS)
         self.assertEqual((1211, 20208), (len(EXODUS["verses"]), len(exodus)))
         self.assertEqual([], [(vid, w["la"]) for vid, w in exodus if w["glossId"].startswith("stub:")])
-        self.assertEqual(set(), {gid for gid in GLOSSES if gid.startswith("stub:")} - {w["glossId"] for _, w in words(load("books/Lev.json.gz"))})
+        self.assertEqual(set(), {gid for gid in GLOSSES if gid.startswith("stub:")} - {w["glossId"] for _, w in words(load("books/Lev.json.gz")) + words(load("books/Num.json.gz"))})
         self.assertEqual(0, json.loads((ROOT / "reports" / "pack_exodus.json").read_text())["glossStubTokens"])
 
     def test_how_each_token_was_glossed_is_pinned(self):
@@ -423,7 +423,7 @@ class ExodusPackTest(unittest.TestCase):
         offenders = {gid: user_notes.agent_text_in(g) for gid, g in GLOSSES.items() if user_notes.agent_text_in(g)}
         self.assertEqual({}, offenders)
         self.assertEqual(
-            {user_notes.HEBREW_CHECK_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE},
+            {user_notes.HEBREW_CHECK_SOURCE, build_genesis_pack.LEVITICUS_HEBREW_SOURCE, build_genesis_pack.NUMBERS_HEBREW_SOURCE},
             {g["source"] for g in GLOSSES.values() if "Hebrew check" in g["source"]},
         )
 
@@ -489,7 +489,7 @@ class ExodusPackTest(unittest.TestCase):
                 self.assertNotIn(gid, genesis_ids)
 
     def test_every_gloss_id_resolves_and_none_is_unused(self):
-        used = {w["glossId"] for _, w in words(GENESIS) + words(EXODUS) + words(load("books/Lev.json.gz"))}
+        used = {w["glossId"] for _, w in words(GENESIS) + words(EXODUS) + words(load("books/Lev.json.gz")) + words(load("books/Num.json.gz"))}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 

@@ -1,0 +1,44 @@
+{
+ "status": "ready; NOT applied",
+ "purpose": "Apply only after the vendor Latin source reads \"in campestribus Moab\" at Num 35:1 (one word). Until then the draft keeps campes + tribus as split in the source.",
+ "precondition": "Source Num 35:1 tokenizes as: ... in(#7) campestribus(#8) Moab(#9) ...; tokens at #10 and later move down by one.",
+ "removeTokenRefs": {
+  "from": {
+   "curated:campes": [
+    "35.1#8"
+   ],
+   "curated:tribus_plains_continued": [
+    "35.1#9"
+   ]
+  },
+  "deleteRowIfEmpty": true
+ },
+ "reindex": {
+  "35.1#10": "35.1#9",
+  "35.1#11": "35.1#10",
+  "35.1#12": "35.1#11",
+  "35.1#13": "35.1#12",
+  "35.1#14": "35.1#13"
+ },
+ "reindexNote": "Apply to every tokenRefs entry in rows; also change allRefs/firstRef only if they name 35.1 (unchanged, verse level).",
+ "effect": {
+  "rowsBefore": 4585,
+  "rowsAfter": 4583,
+  "tokensBefore": 19411,
+  "tokensAfter": 19410,
+  "note": "rows -2 (campes and tribus rows vanish), tokens -1"
+ },
+ "occurrencesNumbersNote": "occurrencesNumbers of the new row = 1 (set on apply). Counts for campes and tribus rows drop by their tokens (those keys vanish).",
+ "addTokenToExistingRow": {
+  "glossKey": "curated:campestribus",
+  "tokenRef": "35.1#8",
+  "gloss": "plains",
+  "parse": "adj. n. abl. pl.",
+  "note": "",
+  "allRefsAppend": "35.1",
+  "occurrencesNumbers": "5 -> 6",
+  "why": "The row already carries the five other \"campestribus\" tokens (22:1, 26:3, 26:63, 31:12, 36:13) with the same gloss \"plains\". After \"in\" the preposition token already says \"in\", so the gloss has no case word (\"on the plains (of)\" would repeat the preposition)."
+ },
+ "surfaceFormsNote": "surfaceForms of curated:campestribus already contains the form; check \"campestribus\" is in it.",
+ "dryRun": "Applied to an in-memory copy of numbers_scriba_final.json: every 35:1 token ref covered once, surfaces match the one-word source; the real file is untouched."
+}

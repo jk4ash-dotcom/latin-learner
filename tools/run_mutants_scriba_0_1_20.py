@@ -11,7 +11,8 @@ SCR = 'tools/pipeline/scriba_v0119.py'
 ABOUT_COPY = 'app/src/main/java/com/latinpoc/learner/ui/AboutCopy.kt'
 ABOUT_SCREEN = 'app/src/main/java/com/latinpoc/learner/ui/screens/AboutScreen.kt'
 GENERATED = ['app/src/main/assets/data', 'app/src/test/resources/data', 
-             'reports/pack_genesis.json', 'reports/pack_exodus.json', 'reports/pack_leviticus.json']
+             'reports/pack_genesis.json', 'reports/pack_exodus.json', 'reports/pack_leviticus.json',
+             'reports/pack_numbers.json']
 
 MUTANTS = [
     ('Q01 ae/oe not a front vowel for c', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("ch" if nxt in FRONT else "k")'),
@@ -49,7 +50,7 @@ MUTANTS = [
     ('R14 gloss edited without regenerating', SCR, '(("lac",), "milk"),', '(("lac",), "milkk"),', 'stale'),
     ('R15 phonetic edited without regenerating', PIPE, 'out.append("ch" if front_at(i + 1) else "k")', 'out.append("tch" if front_at(i + 1) else "k")', 'stale'),
     ('R16 catalog total edited without regenerating', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'stale'),
-    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.22-poc"', 'PACK_VERSION = "0.1.23-poc"'),
+    ('J01 catalog version not pinned', PIPE, 'PACK_VERSION = "0.1.23-poc"', 'PACK_VERSION = "0.1.24-poc"'),
     ('J02 catalog glosses total off by one', PIPE, '"glosses": len(gloss_ids),', '"glosses": len(gloss_ids) + 1,', 'jvm'),
     ('J03 phonetic-pending copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '" · pending review"', '" · pending Scriba"'),
     ('J04 stub copy names the reviewer', 'app/src/main/java/com/latinpoc/learner/data/GlossDisplay.kt', '"Stub — pending review."', '"Stub — pending Scriba."'),
@@ -155,6 +156,21 @@ MUTANTS = [
     ('LV15 a Scriba key that names a Genesis/Exodus id overwrites it', PIPE, 'own = key if key not in taken else f"{key}_lev"', 'own = key'),
     ('LV07 Leviticus listed before Exodus in the catalog', PIPE, '                "osis": "Lev",\n                "title": "Leviticus",\n                "division": "Pentateuch",\n                "order": 2,', '                "osis": "Lev",\n                "title": "Leviticus",\n                "division": "Pentateuch",\n                "order": 0,'),
     ('LV08 Leviticus never reuses an earlier gloss', PIPE, 'return only, "reused"', 'return f"stub:{key}", "stub"'),
+    ('NM01 Numbers reuses a verse-bound Hebrew-check gloss', PIPE, '            and known["source"] not in VERSE_BOUND_SOURCES\n', ''),
+    ('NM02 a Numbers row status other than final is accepted', PIPE, 'if unknown:\n        raise ValueError(f"unknown Numbers', 'if False:\n        raise ValueError(f"unknown Numbers'),
+    ('NM03 the Num 35:1 campestribus correction is dropped', PIPE, 'NUMBERS_LATIN_FIXES = {(35, 1): ("in campes tribus Moab", "in campestribus Moab")}', 'NUMBERS_LATIN_FIXES = {}'),
+    ('NM04 Num 7:31 takes eng-dra 7:34 instead of 7:6', PIPE, '(7, 6) if v == 31 else (7, v + 3)', '(7, v + 3)'),
+    ('NM05 the Num 7:49 flour fix is dropped', PIPE, 'NUMBERS_DOUAY_FIXES = {(7, 49): ("full of hour tempered", "full of flour tempered")}', 'NUMBERS_DOUAY_FIXES = {}'),
+    ('NM06 the curated Num 7:13 text is dropped', PIPE, 'NUMBERS_DOUAY_REMAP, NUMBERS_CURATED_CHALLONER)', 'NUMBERS_DOUAY_REMAP, {})'),
+    ('NM07 the campestribus patch is not applied to the Scriba rows', PIPE, 'if not any(row["glossKey"] in removed for row in rows):', 'if True:'),
+    ('NM08 Numbers Hebrew-check rows not marked', PIPE, 'NUMBERS_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else NUMBERS_SOURCE', 'NUMBERS_SOURCE'),
+    ('NM09 a Numbers key that names an earlier id overwrites it', PIPE, 'own = key if key not in taken else f"{key}_num"', 'own = key'),
+    ('NM10 Numbers Scriba notes dropped', PIPE, 'NUMBERS_SOURCE\n            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE)', 'NUMBERS_SOURCE\n            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, scriba_v0119.NOTE)'),
+    ('NM11 Leviticus book meta moves to the catalog version', PIPE, '"Lev": "0.1.22-poc"', '"Lev": "0.1.23-poc"'),
+    ('NM12 Numbers listed before Leviticus in the catalog', PIPE, '                "title": "Numbers",\n                "division": "Pentateuch",\n                "order": 3,', '                "title": "Numbers",\n                "division": "Pentateuch",\n                "order": 2,'),
+    ('NM13 Numbers has no display title', 'app/src/main/java/com/latinpoc/learner/data/BookTitles.kt', '"Num" to "Numbers"', '"Num" to "Num"'),
+    ('NM14 a Numbers row reuses an older id even with its own note', PIPE, '            and note in (None, known.get("note"))\n        ):', '        ):'),
+    ('NM15 Numbers glosses dropped from the catalog total', PIPE, '"glossHits": gloss_hits + sum(b["tokens"] - b["glossStubTokens"] for b in later_books),', '"glossHits": gloss_hits + sum(b["tokens"] - b["glossStubTokens"] for b in later_books[:2]),'),
     ('J07 null-message error never reaches the UI', 'app/src/main/java/com/latinpoc/learner/navigation/NavGraph.kt', '.onFailure { err = LoadUiCopy.errorDetail(it) }', '.onFailure { }'),
 ]
 

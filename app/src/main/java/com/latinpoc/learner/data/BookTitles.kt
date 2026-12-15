@@ -4,7 +4,8 @@ object BookTitles {
     private val titles = mapOf(
         "Gen" to "Genesis",
         "Exo" to "Exodus",
-        "Lev" to "Leviticus"
+        "Lev" to "Leviticus",
+        "Num" to "Numbers"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

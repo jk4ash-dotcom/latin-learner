@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the offline Genesis, Exodus and Leviticus packs for Latin Learner POC.
+"""Build the offline Genesis, Exodus, Leviticus and Numbers packs for Latin Learner POC.
 
 Sources (see docs/SOURCES.md):
   - Clementine Vulgate USFX (seven1m/open-bibles)
@@ -42,10 +42,12 @@ VULGATE_EXODUS = VENDOR / "open-bibles" / "lat-clementine-exodus.usfx.xml"
 DOUAY_EXODUS = VENDOR / "open-bibles" / "eng-dra-exodus.zefania.xml"
 VULGATE_LEVITICUS = VENDOR / "open-bibles" / "lat-clementine-leviticus.usfx.xml"
 DOUAY_LEVITICUS = VENDOR / "open-bibles" / "eng-dra-leviticus.zefania.xml"
+VULGATE_NUMBERS = VENDOR / "open-bibles" / "lat-clementine-numbers.usfx.xml"
+DOUAY_NUMBERS = VENDOR / "open-bibles" / "eng-dra-numbers.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 
-PACK_VERSION = "0.1.22-poc"
-BOOK_VERSIONS = {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc"}
+PACK_VERSION = "0.1.23-poc"
+BOOK_VERSIONS = {"Gen": "0.1.21-poc", "Exo": "0.1.21-poc", "Lev": "0.1.22-poc", "Num": "0.1.23-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -6450,6 +6452,178 @@ def build_leviticus(
     return pack, stats, notes
 
 
+NUMBERS_SCRIBA_FINAL = scriba_v0119.DATA / "numbers_scriba_final.json"
+NUMBERS_SCRIBA_ROWS = 4863
+NUMBERS_KEY_REUSE = scriba_v0119.DATA / "numbers_num_key_reuse_map.csv"
+NUMBERS_CAMPESTRIBUS_PATCH = scriba_v0119.DATA / "numbers_campestribus_patch.json"
+NUMBERS_SOURCE = "curated Biblical Latin (Numbers); reviewed"
+NUMBERS_HEBREW_SOURCE = "curated Biblical Latin (Numbers); Hebrew check"
+VERSE_BOUND_SOURCES = frozenset({user_notes.HEBREW_CHECK_SOURCE, LEVITICUS_HEBREW_SOURCE})
+NUMBERS_LATIN_FIXES = {(35, 1): ("in campes tribus Moab", "in campestribus Moab")}
+NUMBERS_DOUAY_REMAP: dict[tuple[int, int], tuple[int, int] | None] = {
+    (7, v): (7, 6) if v == 31 else (7, v + 3) for v in range(4, 90)
+}
+NUMBERS_DOUAY_FIXES = {(7, 49): ("full of hour tempered", "full of flour tempered")}
+NUMBERS_CURATED_CHALLONER = {
+    (7, 13): (
+        "And his offering was a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles "
+        "according to the weight of the sanctuary, both full of flour tempered with oil for a sacrifice:"
+    ),
+}
+
+
+def numbers_latin(path: Path) -> dict[tuple[int, int], str]:
+    lat = parse_vulgate(path, "NUM")
+    for cv, (wrong, right) in NUMBERS_LATIN_FIXES.items():
+        assert lat[cv].count(wrong) == 1, (cv, lat[cv])
+        lat[cv] = lat[cv].replace(wrong, right)
+    return lat
+
+
+def numbers_english(c: int, v: int, eng: dict[tuple[int, int], str]) -> tuple[str, str, list[dict]]:
+    text, source, gaps = resolve_english("Num", c, v, eng, NUMBERS_DOUAY_REMAP, NUMBERS_CURATED_CHALLONER)
+    if (c, v) in NUMBERS_DOUAY_FIXES:
+        wrong, right = NUMBERS_DOUAY_FIXES[(c, v)]
+        assert text.count(wrong) == 1, (c, v, text)
+        text = text.replace(wrong, right)
+    return text, source, gaps
+
+
+def numbers_rows() -> list[dict]:
+    rows = json.loads(NUMBERS_SCRIBA_FINAL.read_text(encoding="utf-8"))["rows"]
+    assert len(rows) == NUMBERS_SCRIBA_ROWS, len(rows)
+    patch = json.loads(NUMBERS_CAMPESTRIBUS_PATCH.read_text(encoding="utf-8"))
+    removed = patch["removeTokenRefs"]["from"]
+    if not any(row["glossKey"] in removed for row in rows):
+        return rows
+    for row in rows:
+        refs = [ref for ref in row["tokenRefs"].split() if ref not in removed.get(row["glossKey"], ())]
+        row["tokenRefs"] = " ".join(patch["reindex"].get(ref, ref) for ref in refs)
+    rows = [row for row in rows if row["tokenRefs"]]
+    added = patch["addTokenToExistingRow"]
+    target = next(row for row in rows if row["glossKey"] == added["glossKey"])
+    assert target["proposedPrimary"] == added["gloss"] and "campestribus" in target["surfaceForms"], target
+    target["tokenRefs"] += " " + added["tokenRef"]
+    assert len(rows) == NUMBERS_SCRIBA_ROWS - len(removed), len(rows)
+    return rows
+
+
+def numbers_row_id(key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str]) -> str:
+    for candidate in (older, key):
+        known = gloss_ids.get(candidate) if candidate else None
+        if (
+            known
+            and known["source"] not in VERSE_BOUND_SOURCES
+            and not AMEND_ID.match(candidate)
+            and known["primary"] == primary
+            and note in (None, known.get("note"))
+        ):
+            return candidate
+    taken = gloss_ids.keys() | {f"curated:{k}" for k in CURATED_GLOSS_DEFS}
+    own = key if key not in taken else f"{key}_num"
+    assert own not in taken and (own == key or own not in scriba_keys), own
+    return own
+
+
+def numbers_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int, int]:
+    rows = numbers_rows()
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Numbers row status: {sorted(unknown)}")
+    with NUMBERS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        lepra = row["swapGroup"] in LEPRA_GROUPS
+        primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
+        note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        gid = numbers_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys)
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = NUMBERS_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else NUMBERS_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids, len(rows)
+
+
+def build_numbers(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = numbers_latin(VULGATE_NUMBERS)
+    eng = parse_douay(DOUAY_NUMBERS)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids, rows_applied = numbers_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = numbers_english(c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Num.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Num",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"},
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Num"],
+            "scope": "Numbers (Clementine Vulgate)",
+            "book": "Num",
+            "title": "Numbers",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Num", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": NUMBERS_SCRIBA_ROWS,
+        "scribaRowsApplied": rows_applied,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def build(out_root: Path = ROOT):
     ASSETS = out_root / ASSETS_REL
     TEST_RES = out_root / TEST_RES_REL
@@ -6594,13 +6768,16 @@ def build(out_root: Path = ROOT):
     exodus_ids = frozenset(w["glossId"] for verse in exodus_pack["verses"] for w in verse["words"])
     leviticus_pack, leviticus_stats, leviticus_notes = build_leviticus(whitaker, shipped, exodus_ids, gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **leviticus_notes}
+    numbers_pack, numbers_stats, numbers_notes = build_numbers(gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **numbers_notes}
+    later_books = (exodus_stats, leviticus_stats, numbers_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus and Leviticus (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus)",
+        "scope": "Genesis, Exodus, Leviticus and Numbers (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -6633,19 +6810,28 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Lev.json",
                 "assetGz": "data/books/Lev.json.gz",
             },
+            {
+                "osis": "Num",
+                "title": "Numbers",
+                "division": "Pentateuch",
+                "order": 3,
+                "chapters": numbers_stats["chapters"],
+                "verses": numbers_stats["verses"],
+                "asset": "data/books/Num.json",
+                "assetGz": "data/books/Num.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
         "totals": {
-            "books": 3,
-            "verses": len(verses_out) + exodus_stats["verses"] + leviticus_stats["verses"],
+            "books": 1 + len(later_books),
+            "verses": len(verses_out) + sum(b["verses"] for b in later_books),
             "glosses": len(gloss_ids),
-            "glossHits": gloss_hits + exodus_stats["tokens"] - exodus_stats["glossStubTokens"]
-            + leviticus_stats["tokens"] - leviticus_stats["glossStubTokens"],
-            "glossCurated": gloss_curated + exodus_stats["curatedTokens"] + leviticus_stats["curatedTokens"],
-            "glossStubs": gloss_stubs + exodus_stats["glossStubTokens"] + leviticus_stats["glossStubTokens"],
-            "phoneticPending": phonetic_pending + exodus_stats["phoneticPending"] + leviticus_stats["phoneticPending"],
-            "englishGaps": len(meta_gaps) + exodus_stats["metaGaps"] + leviticus_stats["metaGaps"],
+            "glossHits": gloss_hits + sum(b["tokens"] - b["glossStubTokens"] for b in later_books),
+            "glossCurated": gloss_curated + sum(b["curatedTokens"] for b in later_books),
+            "glossStubs": gloss_stubs + sum(b["glossStubTokens"] for b in later_books),
+            "phoneticPending": phonetic_pending + sum(b["phoneticPending"] for b in later_books),
+            "englishGaps": len(meta_gaps) + sum(b["metaGaps"] for b in later_books),
         },
     }
 
@@ -6668,6 +6854,7 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Gen.json", pack)
     write_json_gz(ASSETS / "books" / "Exo.json", exodus_pack)
     write_json_gz(ASSETS / "books" / "Lev.json", leviticus_pack)
+    write_json_gz(ASSETS / "books" / "Num.json", numbers_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -6821,9 +7008,11 @@ def build(out_root: Path = ROOT):
     )
     (REPORTS / "pack_exodus.json").write_text(json.dumps(exodus_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_leviticus.json").write_text(json.dumps(leviticus_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_numbers.json").write_text(json.dumps(numbers_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))
+    print(json.dumps(numbers_stats, indent=2))
     print("Assets written under", ASSETS)
 
 

@@ -1,0 +1,353 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:dominus_the_lord_yhwh,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),True
+curated:deserto_desert_wilderness,curated:deserto_lev,desert (wilderness),desert (wilderness),True
+curated:tabernaculo_tent_of_meeting,curated:exo_tabernaculo_a039,tent (of meeting),tent (of meeting),True
+curated:foederis_num,curated:foederis,of the covenant,of the covenant,True
+curated:omnium_num,curated:omnium,of all,of all,True
+curated:ruben_num,curated:ruben,Reuben,Reuben,False
+curated:filius,w:fili,son,son,True
+curated:simeon_num,curated:simeon,Simeon,Simeon,False
+curated:joseph_num,curated:joseph,Joseph,Joseph,False
+curated:ephraim_num,curated:ephraim,Ephraim,Ephraim,False
+curated:benjamin_num,curated:benjamin,Benjamin,Benjamin,False
+curated:tribus_tribes_num,curated:tribus_tribes,tribes,tribes,True
+curated:cum_with_num,curated:cum_with,with,with,True
+curated:primo_num,curated:primo,first,first,True
+curated:primogenito_num,curated:exo_primogenito,first-born,first-born,True
+curated:quod_which_that,curated:quod_rel,which (that),which (that),True
+curated:noli_num,curated:noli,do not!,do not!,True
+curated:super_over_num,curated:super_over,over,over,False
+curated:tabernaculum_dwelling_the_tabernacle_hc,curated:tabernaculum_dwelling,dwelling (the tabernacle),dwelling (the tabernacle),False
+curated:tabernaculi_of_the_dwelling_hc,curated:exo_tabernaculi_a026,of the dwelling (the tabernacle),of the dwelling (the tabernacle),False
+curated:cum_when_num,curated:cum_when_lev,when,when,True
+curated:castra_num,curated:exo_castra,camp,camp,True
+curated:tentoria_num,curated:tentoria,tents,tents,True
+curated:juxta_according_to,curated:juxta,according to,according to,True
+curated:tabernaculi_of_the_tent,curated:exo_tabernaculi_a036,of the tent (of meeting),of the tent (of meeting),True
+curated:orientem_num,curated:orientem,east,east,True
+curated:juxta_beside_near,curated:juxta_beside_lev,beside (near),beside (near),True
+curated:castris_num,curated:castris,camp,camp,True
+curated:tabernaculum_tent_of_meeting,curated:exo_tabernaculum_a040,tent (of meeting),tent (of meeting),True
+curated:hic_this_num,curated:hic,this,this,True
+curated:sacerdotum,curated:sacerdotum_levfix,of the priests,of the priests,True
+curated:manus_hands,curated:manus_lev,hands,hands,True
+curated:ut_that_so_that,curated:ut_that_lev,that (so that),that (so that),True
+curated:domini_of_the_lord,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),True
+curated:sacerdotis,curated:sacerdotis_levfix,of the priest,of the priest,True
+curated:tabernaculo_dwelling_the_tabernacle_hc,curated:exo_tabernaculo_a104,dwelling (the tabernacle),dwelling (the tabernacle),False
+curated:pro_in_place_of,curated:pro_instead,in place of (instead of),in place of (instead of),False
+curated:primogenitum_num,curated:primogenitum,first-born,first-born,True
+curated:aegypti_num,curated:aegypti,of Egypt,of Egypt,True
+curated:ut_as_num,curated:ut_as_lev,as,as,False
+curated:tabernaculum_dwelling_the_tabernacle_hc_num,curated:tabernaculum_dwelling,dwelling (the tabernacle),dwelling (the tabernacle),False
+curated:principe_num,curated:principe,chief (leader),chief (leader),False
+curated:ante_before_in_front,curated:ante_before_lev,before (in front of),before (in front of),True
+curated:tecti_num,curated:tecti_tent,of the tent (lit. roof),of the tent (lit. roof),True
+curated:sanctuarii_num,curated:sanctuarii,of the sanctuary,of the sanctuary,True
+curated:tabernaculi_of_the_dwelling_hc_num,curated:exo_tabernaculi_a026,of the dwelling (the tabernacle),of the dwelling (the tabernacle),False
+curated:vectes_frame_bars,curated:vectes_bars,(frame) bars,(frame) bars,False
+curated:sum_i_am,curated:sum_am,I am,I am,False
+curated:tolle,curated:tolle_levfix,take!,take!,True
+curated:obolos_num,curated:obolos,obols (gerahs),obols (gerahs),False
+curated:trecentorum,w:trecent,three hundred,three hundred,True
+curated:sanctum_num,curated:sanctum,holy,holy,True
+curated:sanctorum_num,curated:sanctorum,of holy (things),of holy (things),True
+curated:eo_with_it,curated:eo_withit,with it,with it,False
+curated:rursum_num,curated:rursum,again,again,True
+curated:vectes_carrying_poles,curated:vectes_poles,carrying poles,carrying poles,False
+curated:propositionis_num,curated:propositionis,of the setting out (presentation),of the setting out (presentation),True
+curated:concinnandas_num,curated:concinnandas,trimming (setting in order),trimming (setting in order),False
+curated:sanctuario_num,curated:sanctuario,sanctuary,sanctuary,True
+curated:eo_it_num,curated:eo_it,it,it,True
+curated:sanctuarium_num,curated:sanctuarium,sanctuary,sanctuary,True
+curated:sacrificium_grain_offering_hc,curated:sacrificium_lev_hc1,grain offering,grain offering,True
+curated:offertur_num,curated:offertur_hc1,is offered,is offered,False
+curated:si_if_num,w:si,if,if,True
+curated:sancta_num,curated:sancta,holy,holy,True
+curated:tectum_num,curated:tectum_tent,tent (lit. roof),tent (lit. roof),True
+curated:praecipe_num,curated:praecipe_lev,command!,command!,True
+curated:super_because_of_on,curated:super_account,because of (on account of),because of (on account of),False
+curated:mulier_num,curated:mulier,woman,woman,False
+curated:peccatis_sins,curated:peccatis,sins,sins,True
+curated:mandatum_num,curated:mandatum,commandment,commandment,True
+curated:domino_to_the_lord,curated:exo_domino_a111,to the LORD (YHWH),to the LORD (YHWH),True
+curated:pro_for,curated:pro_offering,for,for,False
+curated:placabilis_num,curated:placabilis_lev,acceptable (appeasing),acceptable (appeasing),True
+curated:hostia_num,curated:hostia,sacrificial victim (offering),sacrificial victim (offering),True
+curated:offerunt_num,curated:offerunt,offer,offer,True
+curated:viro_man,w:vir,man,man,True
+curated:maritus_num,curated:maritus,husband,husband,True
+curated:quia_num,w:quia,because,because,True
+curated:stupro_num,curated:stupro,fornication (harlotry),fornication (harlotry),False
+curated:uxorem,w:uxor,wife,wife,True
+curated:polluta_num,curated:polluta,defiled (unclean),defiled (unclean),True
+curated:oblationem_offering,curated:oblationem,offering,offering,True
+curated:fundet_num,curated:fundet,shall pour (out),shall pour (out),True
+curated:sacrificium_grain_offering_hc_num,curated:sacrificium_lev_hc1,grain offering,grain offering,False
+curated:oblatio_grain_offering_hc,curated:oblatio_lev_hc2,grain offering,grain offering,False
+curated:sacerdos,curated:sacerdos_levfix,priest,priest,True
+curated:domino_the_lord_yhwh,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),True
+curated:caput_head,w:caput,head,head,True
+curated:aquae_waters,curated:exo_aquae_m10a,waters,waters,True
+curated:elevabit,curated:elevabit_f1,shall wave (as a wave offering),shall wave (as a wave offering),False
+curated:sacrificii_of_the_grain_hc,curated:sacrificii,of the grain offering,of the grain offering,True
+curated:contempto_num,curated:contempto,despised (disregarded),despised (disregarded),False
+curated:rea_num,curated:rea,guilty,guilty,True
+curated:quod_but_now,curated:quod_si,but (now),but (now),False
+curated:liberos,w:liber,children (pl.),children (pl.),True
+curated:iniquitatem_num,curated:iniquitatem_lev,iniquity (guilt),iniquity (guilt),True
+curated:alia_num,curated:alia_lev,other,other,True
+curated:domino_to_the_lord_hc,curated:domino_dat_hc2,to the Lord,to the Lord,True
+curated:separationis_num,curated:separationis,of separation,of separation,False
+curated:quo_on_which_when,curated:quo_onwhich,on which (when),on which (when),True
+curated:consecratur_num,curated:consecratur,is consecrated,is consecrated,False
+curated:sanctus_num,curated:sanctus,holy,holy,True
+curated:eo_him_num,curated:eo_him,him,him,True
+curated:polluetur_num,curated:polluetur,will be defiled,will be defiled,True
+curated:eadem_num,curated:exo_eadem,the same,the same,True
+curated:pullos_num,curated:pullos_levfix,young (birds),young (birds),True
+curated:peccato_sin_offering_hc,curated:peccato_lev_hc2,sin offering,sin offering,False
+curated:pro_for_on_behalf,curated:pro_behalf,for (on behalf of),for (on behalf of),False
+curated:offerens_num,curated:offerens,offering,offering,True
+curated:peccato_guilt_offering_hc,curated:peccato_lev_hc4,guilt offering,guilt offering,False
+curated:peccato_sin_offering_hc_num,curated:peccato_lev_hc2,sin offering,sin offering,False
+curated:uncta_num,curated:uncta,anointed (spread),anointed (spread),False
+curated:pacificorum_num,curated:pacificorum,of peace offerings,of peace offerings,True
+curated:sanctificata_num,curated:sanctificata,made holy,made holy,True
+curated:vinum,w:vin,wine,wine,True
+curated:manus_hand,curated:manus,hand,hand,True
+curated:quod_what_that_which,curated:quod_what_lev,what (that which),what (that which),True
+curated:benedicam_num,curated:benedicam,I will bless,I will bless,True
+curated:munera_gifts_offerings,curated:munera_lev,gifts (offerings),gifts (offerings),True
+curated:obtuleruntque_num,curated:obtuleruntque,and offered,and offered,True
+curated:obtulit_num,curated:obtulit,offered,offered,True
+curated:oblatio_offering,curated:oblatio_lev_hc3_f1,offering,offering,False
+curated:tertio_third_num,curated:tertio_third,third,third,True
+curated:quarto_num,curated:quarto_fourth,fourth,fourth,True
+curated:oblata_num,curated:oblata,offered,offered,True
+curated:oraculum_num,curated:exo_oraculum_r18,oracle (place of God's speaking),oracle (place of God's speaking),False
+curated:propitiatorio_num,curated:propitiatorio,propitiatory (mercy seat),propitiatory (mercy seat),True
+curated:consecrabis_num,curated:exo_consecrabis_a506,you shall consecrate,you shall consecrate,False
+curated:oblationem_wave_offering_hc,curated:oblationem_lev_hc2,wave offering,wave offering,False
+curated:domini_of_the_lord_hc,curated:domini_lev_hc2,of the Lord,of the Lord,True
+curated:primogenita_num,curated:exo_primogenita_firstborn,first-born (ones),first-born (ones),True
+curated:offerre_num,curated:offerre,to offer,to offer,False
+curated:immundus_num,curated:immundus,unclean,unclean,True
+curated:vestra_num,curated:vestra,your (pl.),your (pl.),True
+curated:os_bone_num,curated:os_bone,bone,bone,True
+curated:quis_anyone_someone,curated:quis_lev,anyone (someone),anyone (someone),True
+curated:mundus_num,curated:mundus,clean,clean,True
+curated:sacrificium_sacrifice,curated:sacrificium,sacrifice,sacrifice,True
+curated:peregrinus,curated:peregrinus_lev,foreigner (stranger),foreigner (stranger),True
+curated:advena_num,curated:advena_lev,stranger (sojourner),stranger (sojourner),True
+curated:vespere,w:vesper,evening,evening,True
+curated:tentorium_tent,w:tentori,tent,tent,True
+curated:species_num,curated:species_look,appearance (look),appearance (look),True
+curated:tabernaculum_tent_num,w:tabernacul,tent,tent,True
+curated:tabernaculum_tent_hc,w:tabernacul,tent,tent,False
+curated:eodem_num,curated:exo_eodem,the same,the same,True
+curated:tabernaculum_tent_hc_num,w:tabernacul,tent,tent,False
+curated:semel_num,curated:semel,once,once,True
+curated:meridiem,curated:meridiem_south,south,south,True
+curated:vestris_num,curated:vestris,your (pl.),your (pl.),True
+curated:deo_god,curated:exo_deo_m07,God,God,False
+curated:vestro_num,curated:vestro,your (pl.),your (pl.),True
+curated:vestrorum_num,curated:vestrorum,of your (pl.),of your (pl.),True
+curated:tabernaculo_dwelling_the_tabernacle_hc_num,curated:exo_tabernaculo_a104,dwelling (the tabernacle),dwelling (the tabernacle),False
+curated:sum_am_with_a,curated:sum_aux,am (with a participle),am (with a participle),False
+curated:dierum_num,curated:dierum,of days (gen. pl.),of days (gen. pl.),False
+curated:domine_o_lord_yhwh,curated:exo_domine_a287,O LORD (YHWH),O LORD (YHWH),True
+curated:inimici_num,curated:inimici_levfix,enemies,enemies,True
+curated:dominum_the_lord_yhwh,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),True
+curated:quod_this_which,curated:quod_conn,this (which),this (which),True
+curated:quod_that,curated:quod_eo,that,that,True
+curated:ros_num,curated:exo_ros_dew,dew,dew,True
+curated:nutrix,w:nutrix,nurse,nurse,True
+curated:sanctificamini_num,curated:sanctificamini,sanctify yourselves!,sanctify yourselves!,False
+curated:cras,w:cras,tomorrow,tomorrow,True
+curated:mensem,w:mens,month,month,True
+curated:vestras_num,curated:vestras,your (pl.),your (pl.),True
+curated:ovium_num,curated:ovium,of sheep,of sheep,False
+curated:cibum,w:cib,food,food,True
+curated:pisces,w:pisc,fish,fish,True
+curated:utrum,w:utrum,whether,whether,True
+curated:mare,w:mare,sea,sea,True
+curated:percussit_num,curated:percussit,struck,struck,True
+curated:propter_num,curated:exo_propter,because of,because of,True
+curated:tabernaculi_of_the_tent_num,curated:exo_tabernaculi_a054,of the tent,of the tent,False
+curated:propheta,w:prophet,prophet,prophet,True
+curated:os_mouth,curated:exo_os,mouth,mouth,True
+curated:lepra,curated:lepra_people_lepra,leprosy,leprosy,False
+curated:stulte,w:stulte,foolishly,foolishly,True
+curated:pater,w:pater,father,father,True
+curated:filium,w:fili,son,son,True
+curated:si_whether_num,curated:si_whether,whether,whether,True
+curated:urbem,w:urb,city,city,True
+curated:regione_region,curated:regione,region,region,True
+curated:lacte,w:lacte,milk,milk,True
+curated:meridie,curated:meridie_south,south,south,True
+curated:nequaquam,w:nequaquam,by no means,by no means,True
+curated:cuncti_num,curated:cuncti,all,all,True
+curated:liberi,curated:liberi_children,children,children,True
+curated:melius_num,curated:melius,better,better,True
+curated:aegyptum,w:aegypt,Egypt,Egypt,True
+curated:quo_it,curated:quo_ablabs,it,it,False
+curated:panem,w:pan,bread,bread,True
+curated:gloria_num,curated:gloria,glory,glory,True
+curated:usquequo_num,curated:usquequo,how long?,how long?,True
+curated:quam_than_num,curated:quam_than,than,than,True
+curated:occidit_num,curated:occidit,killed,killed,True
+curated:domini_of_the_lord_hc_num,curated:domini_lev_hc2,of the Lord,of the Lord,False
+curated:tertiam_num,curated:tertiam,third,third,True
+curated:tuae_num,curated:tuae,your (f. gen./dat.),your (f. gen./dat.),False
+curated:inducam_num,curated:inducam_lev,I will bring (in),I will bring (in),True
+curated:super_concerning_num,curated:super_concerning,concerning,concerning,True
+curated:vestros_num,curated:vestros,your (pl.),your (pl.),True
+curated:vestram_num,curated:vestram,your (pl.),your (pl.),True
+curated:iniquitates_num,curated:iniquitates,iniquities,iniquities,True
+curated:miserat_num,curated:miserat,had sent,had sent,True
+curated:testamenti,curated:exo_testamenti_r14,of the covenant (testament),of the covenant (testament),False
+curated:vestrae_num,curated:vestrae,your (pl.),your (pl.),True
+curated:oblationem_food_offering_offering_hc,curated:oblationem_lev_hc1,food offering (offering by fire),food offering (offering by fire),True
+curated:victimam_num,curated:victimam,victim (for sacrifice),victim (for sacrifice),True
+curated:offerentes_num,curated:offerentes_hc1,offering,offering,False
+curated:solemnitatibus_num,curated:solemnitatibus,solemn feasts,solemn feasts,False
+curated:suavitatis,curated:suavitatis_lev,of sweetness (pleasing),of sweetness (pleasing),True
+curated:offerent_num,curated:offerent,they shall offer,they shall offer,True
+curated:primitias_num,curated:primitias,firstfruits,firstfruits,True
+curated:ignorantiam_num,curated:ignorantiam,ignorance (inadvertence),ignorance (inadvertence),False
+curated:rogabit_num,curated:rogabit,shall pray (make atonement),shall pray (make atonement),False
+curated:dimittetur_num,curated:dimittetur,shall be forgiven,shall be forgiven,False
+curated:peccato_sin,curated:peccato,sin,sin,True
+curated:quod_because_num,curated:quod_because,because,because,True
+curated:illi_to_him,curated:illi_tohim,to him,to him,True
+curated:aliquid_num,curated:aliquid_lev,anything (something),anything (something),True
+curated:morte,w:mort,death,death,True
+curated:varias_num,curated:varias_levfix,various,various,True
+curated:sancti_num,curated:sancti,holy,holy,True
+curated:deo_to_god,curated:deo_dat,to God,to God,True
+curated:responderunt_num,curated:responderunt,they answered,they answered,True
+curated:nostros_num,curated:nostros,our,our,True
+curated:ne_not_even,curated:ne_quidem,not even,not even,False
+curated:corde,w:cord,heart,heart,True
+curated:mortibus_num,curated:mortibus,deaths,deaths,False
+curated:oblatum_num,curated:oblatum,offered,offered,True
+curated:accedat_num,curated:accedat,let him approach,let him approach,False
+curated:altari_altar,w:altari,altar,altar,True
+curated:virgas_num,curated:virgas,rods,rods,True
+curated:tabernaculo_tent_num,w:tabernacul,tent,tent,True
+curated:cunctos_num,curated:cunctos,all,all,True
+curated:signum_num,curated:signum,sign,sign,True
+curated:oriatur_num,curated:oriatur,should arise,should arise,False
+curated:primitiarum_num,curated:primitiarum,of firstfruits,of firstfruits,False
+curated:delicto_guilt_offering_hc,curated:delicto_offering,guilt offering,guilt offering,False
+curated:tuorum_num,curated:tuorum,of your (gen. pl.),of your (gen. pl.),False
+curated:consecratum_consecrated,curated:exo_consecratum_a511,consecrated,consecrated,False
+curated:cedent_num,curated:cedent,shall pass (fall),shall pass (fall),False
+curated:immundum_num,curated:immundum_hc1,unclean,unclean,False
+curated:sanguinem,w:sanguin,blood,blood,True
+curated:adipes_num,curated:adipes,fat portions,fat portions,True
+curated:offeretis_num,curated:offeretis,you shall offer,you shall offer,True
+curated:moriamini_num,curated:moriamini_levfix,you (pl.) should die,you (pl.) should die,True
+curated:immolabit_shall_slaughter_hc,curated:immolabit_f1,shall slaughter,shall slaughter,False
+curated:sanguine_num,curated:sanguine,blood,blood,True
+curated:asperget_num,curated:asperget,shall sprinkle,shall sprinkle,True
+curated:lotis_num,curated:lotis,washed,washed,False
+curated:polluet_num,curated:polluet,shall defile,shall defile,False
+curated:polluit_num,curated:polluit,has profaned,has profaned,False
+curated:immunda_num,curated:immunda,unclean,unclean,True
+curated:dominum_the_lord_hc,curated:dominum_lord_hc1,the Lord,the Lord,True
+curated:frater,w:frater,brother,brother,True
+curated:petram_num,curated:petram_rock,rock,rock,True
+curated:regem,w:reg,king,king,True
+curated:edom_num,curated:edom,Edom,Edom,False
+curated:urbe,w:urb,city,city,True
+curated:agros_num,curated:agros,fields,fields,True
+curated:montem,w:mont,mountain,mountain,True
+curated:patrem,w:patr,father,father,True
+curated:rex,w:rex,king,king,True
+curated:panis_bread,w:panis,bread,bread,True
+curated:ora_num,curated:ora_levfix,pray!,pray!,True
+curated:rubro_red_sea_hc,curated:rubro,Red (Sea),Red (Sea),False
+curated:eo_that_num,curated:eo_that_lev,that,that,False
+curated:puteus,w:pute,well,well,True
+curated:obviam_num,curated:obviam,to meet,to meet,True
+curated:regi_num,curated:exo_regi,to the king,to the king,True
+curated:misitque_num,curated:misitque,and sent,and sent,True
+curated:nostris_num,curated:nostris,our,our,True
+curated:benedictus_num,curated:benedictus,blessed,blessed,True
+curated:maledictus_num,curated:maledictus,cursed,cursed,True
+curated:divinationis_num,curated:divinationis,of divination,of divination,False
+curated:hic_here_num,curated:hic_here,here,here,True
+curated:plus_num,curated:plus,more,more,True
+curated:minus,w:minus,less,less,True
+curated:angelus,w:angel,angel,angel,True
+curated:pedem,w:ped,foot,foot,True
+curated:iterum,w:iterum,again,again,True
+curated:gladium,w:gladi,sword,sword,True
+curated:praesentem,w:praesent,present,present,True
+curated:numquam,w:numquam,never,never,True
+curated:adsum_num,curated:adsum,here I am,here I am,True
+curated:oves_num,curated:oves,sheep,sheep,True
+curated:excelsa_high_places,curated:excelsa_lev,high places,high places,True
+curated:gentes_num,curated:gentes,nations,nations,True
+curated:stirpis_of_his_own_hc,curated:stirpis,of (his own) stock / kindred,of (his own) stock / kindred,False
+curated:adductus_num,curated:adductus,brought (led),brought (led),False
+curated:benedictionem,w:benediction,blessing,blessing,True
+curated:leaena,w:leaen,lioness,lioness,True
+curated:leo,w:leo,lion,lion,True
+curated:alium_num,curated:alium,another,another,True
+curated:deo_god_num,curated:exo_deo_m07,God,God,False
+curated:visionem,w:vision,vision,vision,True
+curated:prope,w:prope,near,near,True
+curated:seir_num,curated:seir,Seir,Seir,False
+curated:venerat_num,curated:venerat,had come,had come,True
+curated:deos_num,curated:deos,gods,gods,True
+curated:virum_man,w:vir,man,man,True
+curated:mulierem_num,curated:mulierem,woman,woman,False
+curated:sororem,w:soror,sister,sister,True
+curated:sanguis,w:sanguis,blood,blood,True
+curated:majorem,curated:major_greater_elder,greater / elder,greater / elder,True
+curated:ceteris_num,curated:ceteris,other (the rest),other (the rest),False
+curated:sacrificii_of_the_grain_hc_num,curated:sacrificii,of the grain offering,of the grain offering,False
+curated:libamentorum_num,curated:libamentorum,of libations (accompanying offerings),of libations (accompanying offerings),False
+curated:oblationem_food_offering_offering_hc_num,curated:oblationem_lev_hc1,food offering (offering by fire),food offering (offering by fire),False
+curated:sacrificio_grain_offering_hc,curated:sacrificio,grain offering,grain offering,False
+curated:media_num,curated:media_half,half,half,True
+curated:hircus,curated:hircus_f1,he-goat,he-goat,False
+curated:peccatis_sin_offerings_hc,curated:peccatis_hc1,sin offerings,sin offerings,False
+curated:hircum_num,curated:hircum,he-goat,he-goat,True
+curated:hebdomadibus_num,curated:hebdomadibus,weeks,weeks,False
+curated:immaculata_num,curated:immaculata,unblemished (without blemish),unblemished (without blemish),True
+curated:affligetis_num,curated:affligetis,you shall afflict (humble),you shall afflict (humble),False
+curated:offerri_num,curated:offerri,to be offered,to be offered,True
+curated:hostiis_sacrificial_victims_offerings_hc,curated:hostiis,sacrificial victims (offerings),sacrificial victims (offerings),False
+curated:juramentum,w:jurament,oath,oath,True
+curated:vidua,w:vidu,widow,widow,True
+curated:ligno_num,curated:ligno_levfix,wood,wood,True
+curated:argentum,w:argent,silver,silver,True
+curated:trecentis,w:trecent,three hundred,three hundred,True
+curated:servi_num,curated:exo_servi_m20,servants,servants,False
+curated:cor,w:cor,heart,heart,True
+curated:si_if_num2,w:si,if,if,False
+curated:abraham_num,curated:abraham,Abraham,Abraham,False
+curated:isaac_num,curated:isaac,Isaac,Isaac,False
+curated:nostras_num,curated:nostras,our,our,True
+curated:nostram_num,curated:nostram,our,our,True
+curated:apprehendet_num,curated:apprehendet,shall overtake,shall overtake,False
+curated:nomine_name,curated:nomine_lev,name,name,False
+curated:diis_num,curated:diis,gods,gods,True
+curated:solitudinis_num,curated:solitudinis,of the wilderness,of the wilderness,True
+curated:tribus_three_num,curated:tribus_three,three,three,True
+curated:titulos_num,curated:titulos,pillars (memorial stones),pillars (memorial stones),True
+curated:lateribus_num,curated:lateribus_sides,sides,sides,True
+curated:australem,w:austral,southern,southern,True
+curated:villa_num,curated:villa,village (country house),village (country house),False
+curated:tribus_tribes_num2,curated:tribus_tribes,tribes,tribes,True
+curated:lapidem,w:lapid,stone,stone,True
+curated:sancto_num,curated:sancto,holy (place),holy (place),True
+curated:mortem,w:mort,death,death,True
+curated:testimonium,w:testimoni,testimony,testimony,True
+curated:nostro_num,curated:nostro,our,our,True
+curated:ducent_num,curated:ducent,they shall take (in marriage),they shall take (in marriage),False
+curated:mandata_num,curated:exo_mandata,commandments,commandments,True
