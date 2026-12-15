@@ -1,4 +1,5 @@
 import gzip
+import hashlib
 import json
 import re
 import sys
@@ -80,7 +81,9 @@ class NumbersPackTest(unittest.TestCase):
         self.assertEqual(86, len(NUMBERS["meta"]["gaps"]))
         sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
         self.assertIn("https://www.drbo.org/chapter/04007.htm", sources)
-        self.assertIn("full of flour tempered", sources)
+        for wrong, right in build_genesis_pack.NUMBERS_DOUAY_FIXES.values():
+            self.assertIn(wrong, sources)
+            self.assertIn(right, sources)
 
     def test_num_35_1_reads_campestribus(self):
         raw = build_genesis_pack.parse_vulgate(build_genesis_pack.VULGATE_NUMBERS, "NUM")
@@ -91,7 +94,10 @@ class NumbersPackTest(unittest.TestCase):
         self.assertEqual(len(build_genesis_pack.tokenize_latin(raw[(35, 1)])) - 1, len(verse["words"]))
         token = next(w for w in verse["words"] if w["la"] == "campestribus")
         self.assertEqual("plains", GLOSSES[token["glossId"]]["primary"])
-        self.assertIn("in campestribus Moab", (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8"))
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        for wrong, right in build_genesis_pack.NUMBERS_LATIN_FIXES.values():
+            self.assertIn(wrong, sources)
+            self.assertIn(right, sources)
 
     def test_every_token_ships_scribas_final_text(self):
         tokens = words(NUMBERS)
@@ -125,6 +131,9 @@ class NumbersPackTest(unittest.TestCase):
         self.assertEqual(4863, len(data["rows"]))
         self.assertEqual({"final"}, {r["status"] for r in data["rows"]})
         self.assertEqual(19411, sum(len(r["tokenRefs"].split()) for r in data["rows"]))
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        self.assertIn(hashlib.sha256(build_genesis_pack.NUMBERS_SCRIBA_FINAL.read_bytes()).hexdigest(), sources)
+        self.assertIn(f"{build_genesis_pack.NUMBERS_SCRIBA_ROWS:,} rows", sources)
         rows = build_genesis_pack.numbers_rows()
         self.assertEqual((4861, 19410), (len(rows), sum(len(r["tokenRefs"].split()) for r in rows)))
         patched = {**data, "rows": rows}

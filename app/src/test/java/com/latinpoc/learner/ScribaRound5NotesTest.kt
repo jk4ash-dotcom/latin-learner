@@ -34,7 +34,7 @@ class ScribaRound5NotesTest {
 
         private val agentNames = Regex(
             """(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|""" +
-                """designer|systems|eggbot|balance and qa|james|kelly|pending(?:(?U:\s)|[_-])+(?:james|review))\b|(?-i:\bTerrain\b)""",
+                """designer|systems|eggbot|balance and qa|james|kelly|pending[\p{IsWhite_Space}_-]++(?:james|review))\b|(?-i:\bTerrain\b)""",
         )
         private val processWording = Regex(
             """\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:""",
@@ -99,6 +99,14 @@ class ScribaRound5NotesTest {
         for (text in listOf("dexterous/handy", "bear/carry/take/fetch/sweep/snatch away", "curated Biblical Latin (Exodus); Hebrew check", "terrain", "systematic", "Jamesson", "pendingreview")) {
             assertFalse(text, agentNames.containsMatchIn(text) || processWording.containsMatchIn(text))
         }
+    }
+
+    @Test
+    fun theNameGuardHandlesALongRunOfSpaces() {
+        val spaces = " ".repeat(10_000)
+        assertTrue(agentNames.containsMatchIn("pending" + spaces + "review"))
+        assertTrue(agentNames.containsMatchIn("pending" + "\u00a0".repeat(10_000) + "james"))
+        assertFalse(agentNames.containsMatchIn("pending" + spaces + "leprosy"))
     }
 
     @Test

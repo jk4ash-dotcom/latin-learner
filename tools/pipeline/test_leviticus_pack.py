@@ -158,16 +158,24 @@ class LeviticusPackTest(unittest.TestCase):
             "person  with leprosy", "person with  leprosy", "person with the leprosy", "Person With The Leprosy", "person\u00a0with leprosy",
             "leprosy (tsara\u2019at)", "leprosy (tsara\u2018at)", "leprosy (tsara\u02bcat)", "leprosy (tsara\u00b4at)", "leprosy (tsara`at)",
             "leprosy (tsara'at )", "leprosy ( tsara'at)", "leprosy (tsaraat)",
-            "skin disease", "of skin disease", "Skin  Disease", "skin\u00a0disease"]
+            "skin disease", "of skin disease", "Skin  Disease", "skin\u00a0disease",
+            "skin-disease", "Skin/Disease", "skin_disease", "\uff33\uff2b\uff29\uff2e disease", "SKIN DISEASE",
+            "person-with-leprosy", "person w/ leprosy", "person w/leprosy", "Person_With_The_Leprosy", "person/with/leprosy",
+            "leprosy (Tzaraat)", "leprosy (tsaraat)", "leprosy (tsaraath)", "leprosy (tsa-ra'at)", "leprosy (TSARA'AT)",
+            "leprosy (tza\u2019ra\u2019at)", "leprosy (\uff54\uff53\uff41\uff52\uff41\uff41\uff54)"]
         for text in bad:
             with self.subTest(text=text):
                 with self.assertRaises(ValueError):
                     build_genesis_pack.lepra_gloss(text)
-        provenance = r"James Kelly.*Dec 14, 2026.*9:28 and 9:35 AM ET.*Mahomes"
-        with self.assertRaisesRegex(ValueError, provenance):
+        with self.assertRaises(ValueError) as raised:
             build_genesis_pack.lepra_gloss("person with leprosy")
-        self.assertRegex((ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8"), provenance)
-        for text in ("leprosy", "of leprosy", "leprous", "of the leprous person", "afflicted", "www disease", "http leprosy", "Jamesson", "pendingreview", "pending leprosy"):
+        sources = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+        for fact in ("James Kelly", "Dec 14, 2026", "9:28", "9:35", "Mahomes"):
+            self.assertIn(fact, build_genesis_pack.LEPRA_RULING)
+            self.assertIn(fact, str(raised.exception))
+            self.assertIn(fact, sources)
+        for text in ("leprosy", "of leprosy", "leprous", "of the leprous person", "afflicted", "www disease", "http leprosy", "Jamesson", "pendingreview", "pending leprosy",
+                     "Hebrew check: no tsara'at word stands behind this Latin word", "skin", "with leprosy", "(leprosy)"):
             self.assertEqual(text, build_genesis_pack.lepra_gloss(text))
 
     def test_the_build_refuses_a_lepra_people_row_with_ruled_out_wording(self):

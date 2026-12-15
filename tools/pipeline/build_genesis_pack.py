@@ -6272,9 +6272,11 @@ LEVITICUS_ROW_STATUSES = frozenset({"final"})
 LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
 LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
 LEPRA_URL = re.compile(r"(?i)https?://|www\.")
-LEPRA_BANNED = re.compile(
-    r"(?i)\(\s*tsara['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\uff07]?at\s*\)|person\s+with\s+(?:the\s+)?leprosy|skin\s+disease"
-)
+LEPRA_APOSTROPHES = re.compile(r"['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\uff07]")
+LEPRA_SEPARATORS = re.compile(r"[\s/_\-\u2010-\u2015]+")
+LEPRA_BANNED = re.compile(r"person with (?:the )?leprosy|skin disease")
+LEPRA_PARENTHESES = re.compile(r"\(([^()]*)\)")
+LEPRA_TSARAAT = re.compile(r"t[sz]ara+th?")
 LEPRA_LINE_BREAKS = frozenset({"Zl", "Zp"})
 LEPRA_UNASSIGNED = frozenset({"Co", "Cn", "Cs"})
 LEPRA_RULING = "James Kelly's Dec 14, 2026 ruling, given in Mahomes's chat between 9:28 and 9:35 AM ET and relayed by Mahomes"
@@ -6314,9 +6316,17 @@ def lepra_gloss(text: object) -> str:
         raise ValueError(f"lepra people text carries a space other than a plain one, or a line separator: {text!r}")
     if any(unicodedata.category(c) in LEPRA_UNASSIGNED for c in text):
         raise ValueError(f"lepra people text carries a private-use, unassigned or surrogate character: {text!r}")
-    if LEPRA_BANNED.search(text):
+    if lepra_ruled_out(text):
         raise ValueError(f"lepra people text carries a wording ruled out by {LEPRA_RULING}: {text!r}")
     return text
+
+
+def lepra_ruled_out(text: str) -> bool:
+    folded = LEPRA_APOSTROPHES.sub("", unicodedata.normalize("NFKC", text).casefold())
+    folded = LEPRA_SEPARATORS.sub(" ", folded.replace("w/", "with "))
+    if LEPRA_BANNED.search(folded):
+        return True
+    return any(LEPRA_TSARAAT.fullmatch(re.sub(r"[^a-z]", "", inner)) for inner in LEPRA_PARENTHESES.findall(folded))
 
 
 def leviticus_row_id(
