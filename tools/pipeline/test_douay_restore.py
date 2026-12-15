@@ -16,11 +16,6 @@ DRBO = B.load_drbo_douay()
 PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num")}
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS)}
-FIXES = {"Gen": B.GENESIS_DOUAY_FIXES, "Exo": B.EXODUS_DOUAY_FIXES, "Lev": B.LEVITICUS_DOUAY_FIXES}
-STYLE_LEFT = {
-    "Gen": {(2, 17), (4, 14), (12, 16), (18, 13), (18, 14), (18, 32), (19, 3), (19, 8), (19, 14), (19, 17), (19, 19), (19, 33), (19, 34), (20, 4), (20, 5), (22, 2), (22, 9), (23, 4), (23, 6), (23, 9), (24, 12), (24, 14), (24, 15), (24, 35), (25, 29), (26, 21), (30, 33), (31, 10), (31, 12), (31, 36), (31, 39), (31, 53), (31, 55), (32, 5), (32, 20), (33, 8), (33, 10), (33, 15), (34, 11), (34, 29), (35, 17), (35, 20), (35, 23), (35, 27), (36, 28), (37, 2), (37, 8), (37, 13), (37, 20), (37, 31), (38, 5), (38, 18), (38, 21), (38, 23), (38, 24), (39, 9), (39, 14), (40, 7), (40, 10), (41, 51), (43, 23), (43, 30), (45, 17), (48, 3), (48, 4), (49, 7), (49, 29), (50, 15), (50, 24)},
-    "Exo": {(1, 18), (2, 7), (2, 13), (2, 14), (5, 14), (6, 15), (7, 9), (9, 18), (10, 4), (13, 14), (16, 20), (16, 23), (16, 24), (16, 25), (17, 9), (18, 23), (19, 10), (28, 29), (31, 6), (32, 5), (33, 13), (33, 18), (35, 25), (36, 2), (40, 19)},
-}
 LEVITICUS_KEPT = {
     (22, 19): ("beeves", "calves"), (22, 21): ("beeves", "calves"), (9, 4): ("to day", "today"), (25, 18): ("fulfil", "fulfill"),
     (3, 14): ("parts :", "parts:"), (8, 12): ("him :", "him:"), (10, 9): ("generations :", "generations:"), (11, 11): ("detestable :", "detestable:"),
@@ -87,37 +82,40 @@ class DouayRestoreTest(unittest.TestCase):
         for key, src in (((39, 9), (39, 11)), ((39, 19), (39, 23)), ((49, 29), (49, 33))):
             self.assertEqual(src, B.GENESIS_DOUAY_SOURCE[key])
             self.assertEqual(f"Douay-Rheims Challoner (eng-dra Gen.{src[0]}.{src[1]})", shipped[key]["english"]["source"])
-            self.assertEqual(DRBO[f"Gen.{key[0]}.{key[1]}"], re.sub(r" +(?=[.,;:?!])", "", shipped[key]["english"]["text"]))
+            self.assertEqual(DRBO[f"Gen.{key[0]}.{key[1]}"], shipped[key]["english"]["text"])
 
     def test_every_fix_is_counted_logged_and_rebuilds_the_shipped_verse(self):
-        for osis, table in FIXES.items():
+        for osis, tables in B.DOUAY_FIXES.items():
             shipped = verses(osis)
-            for key, fixes in table.items():
-                src = B.DOUAY_SOURCES[osis].get(key, key)
-                text = ENG[osis][src]
-                for wrong, right, count in fixes:
-                    self.assertEqual(count, whole_word(wrong, text), (osis, key, wrong))
-                    text = re.sub(rf"(?<!\w){re.escape(wrong)}(?!\w)", lambda _: right, text)
-                    self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} | {count} |", SOURCES)
+            for key in set().union(*tables):
+                text = ENG[osis][B.DOUAY_SOURCES[osis].get(key, key)]
+                for table in tables:
+                    for wrong, right, count in table.get(key, ()):
+                        self.assertEqual(count, whole_word(wrong, text), (osis, key, wrong))
+                        text = re.sub(rf"(?<!\w){re.escape(wrong)}(?!\w)", lambda _: right, text)
+                        self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} | {count} |", SOURCES)
                 self.assertEqual(text, shipped[key]["english"]["text"], (osis, key))
-        self.assertEqual({"Gen": (239, 261), "Exo": (28, 30), "Lev": (45, 47)},
-                         {osis: (len(t), sum(len(f) for f in t.values())) for osis, t in FIXES.items()})
+        counts = {osis: [(len(t), sum(len(f) for f in t.values())) for t in tables] for osis, tables in B.DOUAY_FIXES.items()}
+        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)]}, counts)
+        self.assertEqual({(14, 36): (("after- wards", "afterwards", 1),), (25, 30): (("can- not", "cannot", 1),)}, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
+        self.assertIn("### Douay line-break fixes, Leviticus", SOURCES)
 
     def test_douay_reads_as_drbo_apart_from_the_ruled_exceptions(self):
         for osis in ("Gen", "Exo"):
             left = {key for key, v in verses(osis).items() if v["english"]["text"] != DRBO[v["id"]]}
-            self.assertEqual(STYLE_LEFT[osis], left, osis)
+            self.assertEqual(set(), left, osis)
         shipped = verses("Lev")
         self.assertEqual(set(LEVITICUS_KEPT), {key for key, v in shipped.items() if v["english"]["text"] != DRBO[v["id"]]})
         for key, (kept, drbo) in LEVITICUS_KEPT.items():
             text = shipped[key]["english"]["text"]
             self.assertEqual(DRBO[f"Lev.{key[0]}.{key[1]}"], text.replace(kept, drbo, 1), key)
             self.assertEqual(B.douay_fixed(*key, ENG["Lev"][key], B.LEVITICUS_DOUAY_FIXES), text, key)
+            self.assertNotIn(key, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
         for osis in ("Gen", "Exo", "Lev", "Num"):
             self.assertFalse([v["id"] for v in PACKS[osis]["verses"] if B.DOUAY_PLACEHOLDER.search(v["english"]["text"]) or not v["english"]["text"]])
 
     def test_the_guard_refuses_placeholder_dummy_empty_missing_and_neighbour_text(self):
-        self.assertEqual(0.8, B.DOUAY_SAME_VERSE_OVERLAP)
+        self.assertEqual(0.9, B.DOUAY_SAME_VERSE_OVERLAP)
         B.douay_guard(PACKS)
 
         def refused(edit) -> None:

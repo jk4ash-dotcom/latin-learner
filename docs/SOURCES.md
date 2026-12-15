@@ -504,7 +504,6 @@ Each row is one fix in `GENESIS_DOUAY_FIXES`, `EXODUS_DOUAY_FIXES` or `LEVITICUS
 | 14.15 | left. | left | 1 |
 | 14.17 | band, | hand, | 1 |
 | 14.21 | hour | flour | 1 |
-| 14.36 | after- wards | afterwards | 1 |
 | 15.5 | ally | any | 1 |
 | 16.27 | e and | and | 1 |
 | 19.7 | ally | any | 1 |
@@ -525,7 +524,6 @@ Each row is one fix in `GENESIS_DOUAY_FIXES`, `EXODUS_DOUAY_FIXES` or `LEVITICUS
 | 24.5 | hour, | flour, | 1 |
 | 24.5 | leaves | loaves | 1 |
 | 25.19 | mall's | man's | 1 |
-| 25.30 | can- not | cannot | 1 |
 | 26.3 | rein | rain | 1 |
 | 26.9 | shell | shall | 1 |
 | 26.22 | held, | field, | 1 |
@@ -537,6 +535,126 @@ Each row is one fix in `GENESIS_DOUAY_FIXES`, `EXODUS_DOUAY_FIXES` or `LEVITICUS
 | 27.9 | ally | any | 1 |
 | 27.16 | sides | sicles | 1 |
 | 27.25 | side | sicle | 1 |
+
+### Douay line-break fixes, Leviticus (`LEVITICUS_DOUAY_LINE_BREAK_FIXES`)
+Two eng-dra line-break artefacts of the kind fixed in Numbers, kept in their own table: Lev 14:36 and 25:30 read as drbo.org reads them.
+
+| Lev | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 14.36 | after- wards | afterwards | 1 |
+| 25.30 | can- not | cannot | 1 |
+
+### Douay style fixes, Genesis and Exodus (`GENESIS_DOUAY_STYLE_FIXES`, `EXODUS_DOUAY_STYLE_FIXES`)
+Genesis and Exodus follow drbo.org word for word, style included (spacing before punctuation, words split or joined, spelling such as favour, shew, fulfill, skillful and tomorrow, capitals). Each row is one counted whole-word fix applied after the corrections above, so every Genesis and Exodus verse equals the drbo.org pin. Leviticus keeps eng-dra style.
+
+| Gen | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 2.17 | for | For | 1 |
+| 4.14 | everyone, | every one, | 1 |
+| 12.16 | menservants | men servants | 1 |
+| 18.13 | indeed ? | indeed? | 1 |
+| 18.14 | according | According | 1 |
+| 18.32 | there ? | there? | 1 |
+| 19.3 | in to | into | 1 |
+| 19.8 | man : | man: | 1 |
+| 19.14 | said : Arise : | said: Arise: | 1 |
+| 19.17 | saying : | saying: | 1 |
+| 19.17 | life : | life: | 1 |
+| 19.19 | die : | die: | 1 |
+| 19.33 | father : | father: | 1 |
+| 19.34 | younger : | younger: | 1 |
+| 20.4 | said : | said: | 1 |
+| 20.5 | me : | me: | 1 |
+| 22.2 | show | shew | 1 |
+| 22.9 | shown | shewn | 1 |
+| 23.4 | burying-place | burying place | 1 |
+| 23.6 | sepulcher. | sepulchre. | 1 |
+| 23.9 | buryingplace. | burying place. | 1 |
+| 24.12 | show | shew | 1 |
+| 24.14 | shown | shewn | 1 |
+| 24.15 | he had | He had | 1 |
+| 24.35 | menservants and | men servants and | 1 |
+| 24.35 | womenservants, | women servants, | 1 |
+| 25.29 | Pottage: | pottage: | 1 |
+| 26.21 | quarreled | quarrelled | 1 |
+| 30.33 | to morrow | tomorrow | 1 |
+| 31.10 | diverse colors, | divers colours, | 1 |
+| 31.12 | colors, | colours, | 1 |
+| 31.36 | jacob | Jacob | 1 |
+| 31.36 | offense | offence | 1 |
+| 31.39 | show | shew | 1 |
+| 31.53 | jacob | Jacob | 1 |
+| 31.55 | laban | Laban | 1 |
+| 32.5 | favor | favour | 1 |
+| 32.20 | thy | Thy | 1 |
+| 33.8 | favor | favour | 1 |
+| 33.10 | favor | favour | 1 |
+| 33.15 | favor, | favour, | 1 |
+| 34.11 | favor | favour | 1 |
+| 34.29 | and their | And their | 1 |
+| 35.17 | labor | labour | 1 |
+| 35.20 | sepulcher: | sepulchre: | 1 |
+| 35.23 | firstborn, | first born, | 1 |
+| 35.27 | Wherein | wherein | 1 |
+| 36.28 | sons : | sons: | 1 |
+| 37.2 | wives : | wives: | 1 |
+| 37.8 | answered : | answered: | 1 |
+| 37.13 | him : | him: | 1 |
+| 37.20 | pit : | pit: | 1 |
+| 37.20 | say : | say: | 1 |
+| 37.20 | him : | him: | 1 |
+| 37.31 | killed : | killed: | 1 |
+| 38.5 | after | After | 1 |
+| 38.18 | pledge ? | pledge? | 1 |
+| 38.21 | asked | Asked | 1 |
+| 38.21 | place : | place: | 1 |
+| 38.23 | said : | said: | 1 |
+| 38.23 | herself ; | herself; | 1 |
+| 38.24 | said : | said: | 1 |
+| 39.9 | wife : | wife: | 1 |
+| 39.14 | me : | me: | 1 |
+| 40.7 | to day | today | 1 |
+| 40.10 | grapes : | grapes: | 1 |
+| 41.51 | first born | firstborn | 1 |
+| 43.23 | Father | father | 1 |
+| 43.30 | And going | and going | 1 |
+| 45.17 | saying : | saying: | 1 |
+| 48.3 | said : | said: | 1 |
+| 48.4 | said : | said: | 1 |
+| 49.7 | Will | will | 1 |
+| 49.29 | people : | people: | 1 |
+| 50.15 | another : | another: | 1 |
+| 50.24 | Carry | carry | 1 |
+
+| Exo | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.18 | children ? | children? | 1 |
+| 2.7 | babe ? | babe? | 1 |
+| 2.13 | quarreling: | quarrelling: | 1 |
+| 2.14 | known ? | known? | 1 |
+| 5.14 | to day | today | 1 |
+| 6.15 | chanaanitess: | Chanaanitess: | 1 |
+| 7.9 | Shew | shew | 1 |
+| 9.18 | to morrow | tomorrow | 1 |
+| 10.4 | to morrow | tomorrow | 1 |
+| 13.14 | to morrow, | tomorrow, | 1 |
+| 16.20 | putrefied, | putrified, | 1 |
+| 16.23 | To morrow | Tomorrow | 1 |
+| 16.24 | putrefy, | putrify, | 1 |
+| 16.25 | to day, | today, | 1 |
+| 16.25 | to day | today | 1 |
+| 17.9 | to morrow | tomorrow | 1 |
+| 18.23 | fulfil | fulfill | 1 |
+| 19.10 | to day, | today, | 1 |
+| 19.10 | to morrow, | tomorrow, | 1 |
+| 28.29 | judgement | judgment | 1 |
+| 31.6 | skilful | skillful | 1 |
+| 32.5 | To morrow | Tomorrow | 1 |
+| 33.13 | show | shew | 1 |
+| 33.18 | Shew | shew | 1 |
+| 35.25 | skilful | skillful | 1 |
+| 36.2 | skilful | skillful | 1 |
+| 40.19 | fulfil | fulfill | 1 |
 
 ### Remap table, Numbers (Vulgate → eng-dra)
 | Vulgate | eng-dra |
@@ -846,6 +964,9 @@ Seventeen more `NUMBERS_DOUAY_FIXES` rows, one per verse, each a whole-word matc
 - **Num 5:2 leprosum**: the Latin review of Dec 14, 2026, 10:32 PM ET changed the gloss from "leprous (one)" to "leprous person". The build applies it with `NUMBERS_GLOSS_FIXES`.
 
 - **Numbers line breaks and spelling**: the Latin review of Dec 15, 2026 confirmed that Numbers follows drbo.org for six line-break or stray-mark artefacts (2:15, 26:41 "forty- five"; 5:15 "frank- incense"; 24:21 "in- deed"; 35:20 "thing- at"; 14:38 "Josue .the"), for "fulfil" (4:43, 15:8, 23:19, 30:3, 30:5, 30:10, 30:15) and for "to morrow" (11:18, 14:25, 16:7, 16:16). The space eng-dra puts before some punctuation marks stays.
+
+- **Douay style, Genesis and Exodus**: the Dec 15, 2026 ruling replaces the earlier one that kept eng-dra style: Genesis and Exodus follow drbo.org style as well, including "fulfil" and "to morrow". Leviticus keeps eng-dra style apart from its OCR, punctuation and line-break fixes.
+- **Version and Leviticus line breaks**: Numbers ships at 0.1.24-poc with the other books, and Lev 14:36 and 25:30 follow drbo.org (Dec 15, 2026).
 
 ## Rebuild pack
 ```bash

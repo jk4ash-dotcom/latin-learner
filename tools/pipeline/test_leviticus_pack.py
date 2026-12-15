@@ -55,8 +55,11 @@ class LeviticusPackTest(unittest.TestCase):
             key = (verse["chapter"], verse["verse"])
             self.assertEqual(f"Lev.{key[0]}.{key[1]}", verse["id"])
             self.assertEqual(lat[key], verse["latin"])
-            self.assertEqual(build_genesis_pack.douay_fixed(*key, eng[key], build_genesis_pack.LEVITICUS_DOUAY_FIXES), verse["english"]["text"])
-            self.assertEqual(eng[key] == verse["english"]["text"], key not in build_genesis_pack.LEVITICUS_DOUAY_FIXES, key)
+            text = eng[key]
+            for fixes in build_genesis_pack.DOUAY_FIXES["Lev"]:
+                text = build_genesis_pack.douay_fixed(*key, text, fixes)
+            self.assertEqual(text, verse["english"]["text"])
+            self.assertEqual(eng[key] == text, not any(key in fixes for fixes in build_genesis_pack.DOUAY_FIXES["Lev"]), key)
             self.assertEqual(build_genesis_pack.tokenize_latin(lat[key]), [w["la"] for w in verse["words"]])
         self.assertEqual([], LEVITICUS["meta"]["gaps"])
 
@@ -190,6 +193,11 @@ class LeviticusPackTest(unittest.TestCase):
             for text in (f"skin dis{mark}ease", f"person with lep{mark}rosy", f"per{mark}son w/ leprosy", f"leprosy (tsara{mark}at)"):
                 with self.subTest(text=text), self.assertRaises(ValueError):
                     build_genesis_pack.lepra_gloss(text)
+        for text in ("PERSON WITH LEPROSY", "Person With The Leprosy", "SKIN DIS\u05f3EASE", "Skin Dis\u05f3ease", "Skin Disease", "Person With Leprosy"):
+            with self.subTest(text=text), self.assertRaises(ValueError):
+                build_genesis_pack.lepra_gloss(text)
+        for text in ("LEPROUS", "Leprous", "OF LEPROSY"):
+            self.assertEqual(text, build_genesis_pack.lepra_gloss(text))
         old_list = "'\u2018\u2019\u02bc\u02bb\u00b4`\u2032\u2033\u2035\uff07\uff40"
         self.assertFalse(set(marks) & set(old_list))
 
