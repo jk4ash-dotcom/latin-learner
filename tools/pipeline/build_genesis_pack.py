@@ -6272,6 +6272,7 @@ LEVITICUS_ROW_STATUSES = frozenset({"final"})
 LEPRA_GROUPS = frozenset({"lepra_people", "lepra_people_related"})
 LEPRA_MARKUP = re.compile(r"[\[\]{}<>~=]")
 LEPRA_URL = re.compile(r"(?i)https?://|www\.")
+LEPRA_APOSTROPHES = re.compile(r"['\u2018\u2019\u02bc\u02bb\u00b4`\u2032\uff07]")
 LEPRA_SEPARATORS = re.compile(r"[\s/_\-\u2010-\u2015]+")
 LEPRA_BANNED = re.compile(r"person with (?:the )?leprosy|skin disease")
 LEPRA_PARENTHESES = re.compile(r"\(([^()]*)\)")
@@ -6321,7 +6322,7 @@ def lepra_gloss(text: object) -> str:
 
 
 def lepra_ruled_out(text: str) -> bool:
-    folded = unicodedata.normalize("NFKC", text).casefold()
+    folded = unicodedata.normalize("NFKC", LEPRA_APOSTROPHES.sub("", text)).casefold()
     folded = LEPRA_SEPARATORS.sub(" ", folded.replace("w/", "with "))
     if LEPRA_BANNED.search(folded):
         return True
@@ -6472,7 +6473,33 @@ NUMBERS_LATIN_FIXES = {(35, 1): ("in campes tribus Moab", "in campestribus Moab"
 NUMBERS_DOUAY_REMAP: dict[tuple[int, int], tuple[int, int] | None] = {
     (7, v): (7, 6) if v == 31 else (7, v + 3) for v in range(4, 90)
 }
-NUMBERS_DOUAY_FIXES = {(7, 49): ("full of hour tempered", "full of flour tempered")}
+NUMBERS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (3, 47): (("sides", "sicles", 1),),
+    (7, 14): (("sides", "sicles", 1),),
+    (7, 19): (("sides", "sicles", 2),),
+    (7, 20): (("sides", "sicles", 1),),
+    (7, 25): (("sides", "sicles", 2),),
+    (7, 26): (("sides", "sicles", 1),),
+    (7, 31): (("sides", "sicles", 2),),
+    (7, 32): (("sides", "sicles", 1),),
+    (7, 37): (("sides", "sicles", 2),),
+    (7, 38): (("sides", "sicles", 1),),
+    (7, 43): (("sides", "sicles", 2),),
+    (7, 44): (("sides", "sicles", 1),),
+    (7, 49): (("full of hour tempered", "full of flour tempered", 1), ("sides", "sicles", 2),),
+    (7, 50): (("sides", "sicles", 1),),
+    (7, 61): (("sides", "sicles", 2),),
+    (7, 62): (("sides", "sicles", 1),),
+    (7, 67): (("sides", "sicles", 2),),
+    (7, 68): (("sides", "sicles", 1),),
+    (7, 73): (("sides", "sicles", 2),),
+    (7, 74): (("sides", "sicles", 1),),
+    (7, 79): (("sides", "sicles", 2),),
+    (7, 80): (("sides", "sicles", 1),),
+    (7, 85): (("sides", "sicles", 3),),
+    (7, 86): (("sides", "sicles", 2),),
+}
+NUMBERS_GLOSS_FIXES = {"curated:leprosum": ("leprous (one)", "leprous person")}
 NUMBERS_CURATED_CHALLONER = {
     (7, 13): (
         "And his offering was a silver dish weighing one hundred and thirty sicles, a silver bowl of seventy sicles "
@@ -6491,10 +6518,10 @@ def numbers_latin(path: Path) -> dict[tuple[int, int], str]:
 
 def numbers_english(c: int, v: int, eng: dict[tuple[int, int], str]) -> tuple[str, str, list[dict]]:
     text, source, gaps = resolve_english("Num", c, v, eng, NUMBERS_DOUAY_REMAP, NUMBERS_CURATED_CHALLONER)
-    if (c, v) in NUMBERS_DOUAY_FIXES:
-        wrong, right = NUMBERS_DOUAY_FIXES[(c, v)]
-        assert text.count(wrong) == 1, (c, v, text)
-        text = text.replace(wrong, right)
+    for wrong, right, expected in NUMBERS_DOUAY_FIXES.get((c, v), ()):
+        whole_word = re.compile(rf"(?<!\w){re.escape(wrong)}(?!\w)")
+        assert len(whole_word.findall(text)) == expected, (c, v, wrong, text)
+        text = whole_word.sub(right, text)
     return text, source, gaps
 
 
@@ -6550,6 +6577,10 @@ def numbers_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple
         lepra = row["swapGroup"] in LEPRA_GROUPS
         primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
         note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        if row["glossKey"] in NUMBERS_GLOSS_FIXES:
+            wrong, right = NUMBERS_GLOSS_FIXES[row["glossKey"]]
+            assert primary == wrong, (row["glossKey"], primary)
+            primary = lepra_gloss(right)
         gid = numbers_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys)
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
