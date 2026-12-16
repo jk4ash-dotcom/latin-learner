@@ -32,6 +32,7 @@ class ShippedCatalogPinTest {
                     it.ensureBook("Josh")
                     it.ensureBook("Judg")
                     it.ensureBook("Ruth")
+                    it.ensureBook("1Sam")
                     it.ensureGlosses()
                 }
             }
@@ -43,13 +44,14 @@ class ShippedCatalogPinTest {
 
     @Test
     fun catalogVersionIsPinnedAndMatchesTheApp() {
-        assertEquals("0.1.28-poc", repo.metaVersion)
-        assertEquals(29, BuildConfig.VERSION_CODE)
+        assertEquals("0.1.29-poc", repo.metaVersion)
+        assertEquals(30, BuildConfig.VERSION_CODE)
         assertEquals(BuildConfig.VERSION_NAME, repo.metaVersion)
         assertEquals("0.1.25-poc", runBlocking { repo.ensureBook("Deut") }.meta.version)
         assertEquals("0.1.26-poc", runBlocking { repo.ensureBook("Josh") }.meta.version)
         assertEquals("0.1.27-poc", runBlocking { repo.ensureBook("Judg") }.meta.version)
-        assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("Ruth") }.meta.version)
+        assertEquals("0.1.28-poc", runBlocking { repo.ensureBook("Ruth") }.meta.version)
+        assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("1Sam") }.meta.version)
         for (book in listOf("Gen", "Exo", "Lev", "Num")) {
             assertEquals("0.1.24-poc", runBlocking { repo.ensureBook(book) }.meta.version)
         }
@@ -58,9 +60,9 @@ class ShippedCatalogPinTest {
     @Test
     fun catalogTotalsMatchTheShippedData() {
         val totals = repo.catalog.totals
-        assertEquals(listOf("Gen" to 50, "Exo" to 40, "Lev" to 27, "Num" to 36, "Deut" to 34, "Josh" to 24, "Judg" to 21, "Ruth" to 4), repo.bookSummaries.map { it.osis to it.chapters })
+        assertEquals(listOf("Gen" to 50, "Exo" to 40, "Lev" to 27, "Num" to 36, "Deut" to 34, "Josh" to 24, "Judg" to 21, "Ruth" to 4, "1Sam" to 31), repo.bookSummaries.map { it.osis to it.chapters })
         assertEquals(repo.bookSummaries.size, totals.books)
-        assertEquals(1530 + 1211 + 858 + 1288 + 959 + 658 + 618 + 85, totals.verses)
+        assertEquals(1530 + 1211 + 858 + 1288 + 959 + 658 + 618 + 85 + 811, totals.verses)
         assertEquals(totals.verses, repo.bookSummaries.sumOf { it.verses })
         assertEquals(totals.verses, repo.bookSummaries.sumOf { b -> repo.chaptersFor(b.osis).sumOf { it.verseIds.size } })
 
@@ -76,7 +78,7 @@ class ShippedCatalogPinTest {
         assertEquals(stubs, runBlocking { repo.ensureBook("Lev") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         assertEquals(stubs, runBlocking { repo.ensureBook("Num") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         assertEquals(stubs, runBlocking { repo.ensureBook("Deut") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
-        for (book in listOf("Josh", "Judg", "Ruth")) {
+        for (book in listOf("Josh", "Judg", "Ruth", "1Sam")) {
             assertEquals(stubs, runBlocking { repo.ensureBook(book) }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         }
         assertEquals(totals.glossCurated, curated)
@@ -96,6 +98,6 @@ class ShippedCatalogPinTest {
     @Test
     fun aboutLineShowsTheShippedTotals() {
         val totals = repo.catalog.totals
-        assertEquals("8 books · 7207 verses · ${totals.glosses} gloss entries", AboutCopy.totalsLine(totals))
+        assertEquals("9 books · 8018 verses · ${totals.glosses} gloss entries", AboutCopy.totalsLine(totals))
     }
 }
