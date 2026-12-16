@@ -6,7 +6,12 @@ object BookTitles {
         "Exo" to "Exodus",
         "Lev" to "Leviticus",
         "Num" to "Numbers",
-        "Deut" to "Deuteronomy"
+        "Deut" to "Deuteronomy",
+        "Josh" to "Joshua",
+        "Judg" to "Judges",
+        "Ruth" to "Ruth",
+        "1Sam" to "1 Kings",
+        "2Sam" to "2 Kings"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

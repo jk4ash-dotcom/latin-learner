@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Extract the Douay-Rheims verses of Genesis to 1 Kings from saved drbo.org chapter pages.
+"""Extract the Douay-Rheims verses of Genesis to 2 Kings from saved drbo.org chapter pages.
 
 Usage: extract_drbo_douay.py PAGES_DIR OUT_JSON
-PAGES_DIR holds the pages as https://www.drbo.org/chapter/BBCCC.htm saves them (01001.htm ... 09031.htm).
+PAGES_DIR holds the pages as https://www.drbo.org/chapter/BBCCC.htm saves them (01001.htm ... 10024.htm).
 Chapter notes (<p class=note>) are dropped; verse text is unescaped and its whitespace collapsed."""
 import hashlib
 import html
@@ -11,7 +11,7 @@ import re
 import sys
 from pathlib import Path
 
-BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36), ("Deut", 5, 34), ("Josh", 6, 24), ("Judg", 7, 21), ("Ruth", 8, 4), ("1Sam", 9, 31))
+BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36), ("Deut", 5, 34), ("Josh", 6, 24), ("Judg", 7, 21), ("Ruth", 8, 4), ("1Sam", 9, 31), ("2Sam", 10, 24))
 VERSE = re.compile(r'<a class=vn [^>]*l=(\d+)-#x">.*?</a>', re.S)
 
 

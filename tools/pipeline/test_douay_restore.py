@@ -13,9 +13,9 @@ import build_genesis_pack as B
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
 DRBO = B.load_drbo_douay()
-PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam")}
+PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam")}
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
-ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS), "Deut": B.parse_douay(B.DOUAY_DEUTERONOMY), "Josh": B.parse_douay(B.DOUAY_JOSHUA), "Judg": B.parse_douay(B.DOUAY_JUDGES), "Ruth": B.parse_douay(B.DOUAY_RUTH), "1Sam": B.parse_douay(B.DOUAY_FIRST_KINGS)}
+ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS), "Deut": B.parse_douay(B.DOUAY_DEUTERONOMY), "Josh": B.parse_douay(B.DOUAY_JOSHUA), "Judg": B.parse_douay(B.DOUAY_JUDGES), "Ruth": B.parse_douay(B.DOUAY_RUTH), "1Sam": B.parse_douay(B.DOUAY_FIRST_KINGS), "2Sam": B.parse_douay(B.DOUAY_SECOND_KINGS)}
 LEVITICUS_KEPT = {
     (22, 19): ("beeves", "calves"), (22, 21): ("beeves", "calves"), (9, 4): ("to day", "today"), (25, 18): ("fulfil", "fulfill"),
     (3, 14): ("parts :", "parts:"), (8, 12): ("him :", "him:"), (10, 9): ("generations :", "generations:"), (11, 11): ("detestable :", "detestable:"),
@@ -41,7 +41,7 @@ def whole_word(wrong: str, text: str) -> int:
 
 class DouayRestoreTest(unittest.TestCase):
     def test_source_tables_are_the_ones_sources_md_lists(self):
-        for title, table, size in (("### Source table, Genesis", B.GENESIS_DOUAY_SOURCE, 148), ("### Source table, Exodus", B.EXODUS_DOUAY_SOURCE, 3), ("### Source table, Deuteronomy", B.DEUTERONOMY_DOUAY_SOURCE, 78)):
+        for title, table, size in (("### Source table, Genesis", B.GENESIS_DOUAY_SOURCE, 148), ("### Source table, 2 Kings", B.SECOND_KINGS_DOUAY_SOURCE, 23), ("### Source table, Exodus", B.EXODUS_DOUAY_SOURCE, 3), ("### Source table, Deuteronomy", B.DEUTERONOMY_DOUAY_SOURCE, 78)):
             rows = re.findall(r"^\| (\d+)\.(\d+) \| (\d+)\.(\d+) \|$", section(title), re.M)
             self.assertEqual(table, {(int(a), int(b)): (int(c), int(d)) for a, b, c, d in rows})
             self.assertEqual(size, len(table))
@@ -55,6 +55,8 @@ class DouayRestoreTest(unittest.TestCase):
                 if text and not text.lower().startswith("dummy"):
                     chapters.setdefault(c, {})[k] = B.douay_tokens(text)
             for (c, v) in verses(osis):
+                if (c, v) in B.DOUAY_JOINED.get(osis, {}):
+                    continue
                 pinned = B.douay_tokens(DRBO[f"{osis}.{c}.{v}"])
                 scores = {k: B.douay_overlap(tokens, pinned) for k, tokens in chapters[c].items()}
                 if (osis, c, v) in RESTORED_OVER_ENG_DRA_TEXT:
@@ -69,17 +71,19 @@ class DouayRestoreTest(unittest.TestCase):
                 self.assertEqual(max(scores.values()), scores[src[1]], (osis, c, v, src))
 
     def test_restores_are_drbo_verbatim_and_the_only_gaps(self):
-        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}, "Josh": {(2, 10), (18, 21)}, "Judg": {(6, 10)}, "Ruth": set(), "1Sam": set()},
+        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}, "Josh": {(2, 10), (18, 21)}, "Judg": {(6, 10)}, "Ruth": set(), "1Sam": set(), "2Sam": {(5, 10)}},
                          {osis: set(table) for osis, table in B.DRBO_RESTORES.items()})
-        for osis in ("Gen", "Exo", "Lev", "Deut", "Josh", "Judg", "Ruth", "1Sam"):
-            gaps = [g["vulgate"] for g in PACKS[osis]["meta"]["gaps"]]
-            self.assertEqual([f"{osis}.{c}.{v}" for c, v in sorted(B.DRBO_RESTORES[osis])], gaps)
-            self.assertEqual({"drbo_restore"}, {g["resolution"] for g in PACKS[osis]["meta"]["gaps"]} or {"drbo_restore"})
+        for osis in ("Gen", "Exo", "Lev", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam"):
+            joined = B.DOUAY_JOINED.get(osis, {})
+            gaps = [g for g in PACKS[osis]["meta"]["gaps"] if g["resolution"] != "joined_with_previous"]
+            self.assertEqual([f"{osis}.{c}.{v}" for c, v in sorted(B.DRBO_RESTORES[osis])], [g["vulgate"] for g in gaps])
+            self.assertEqual({"drbo_restore"}, {g["resolution"] for g in gaps} or {"drbo_restore"})
+            self.assertEqual(sorted(f"{osis}.{c}.{v}" for c, v in joined), sorted(g["vulgate"] for g in PACKS[osis]["meta"]["gaps"] if g["resolution"] == "joined_with_previous"))
             for key, text in B.DRBO_RESTORES[osis].items():
                 self.assertEqual(DRBO[f"{osis}.{key[0]}.{key[1]}"], text)
                 self.assertEqual((text, B.DRBO_RESTORE_SOURCE), tuple(verses(osis)[key]["english"][f] for f in ("text", "source")))
                 self.assertIn(f"| {osis} {key[0]}.{key[1]} | https://www.drbo.org/chapter/", SOURCES)
-        self.assertEqual(98, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(100, CATALOG["totals"]["englishGaps"])
         self.assertEqual(86, len(PACKS["Num"]["meta"]["gaps"]))
 
     def test_deut_1_43_and_26_7_are_restored_from_drbo_where_eng_dra_holds_a_dummy_and_a_cut_off_verse(self):
@@ -114,13 +118,13 @@ class DouayRestoreTest(unittest.TestCase):
                         self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} | {count} |", SOURCES)
                 self.assertEqual(text, shipped[key]["english"]["text"], (osis, key))
         counts = {osis: [(len(t), sum(len(f) for f in t.values())) for t in tables] for osis, tables in B.DOUAY_FIXES.items()}
-        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)], "Deut": [(58, 59), (24, 25)], "Josh": [(37, 39), (21, 22)], "Judg": [(19, 19), (5, 6)], "Ruth": [(1, 1)], "1Sam": [(21, 23), (19, 20)]}, counts)
+        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)], "Deut": [(58, 59), (24, 25)], "Josh": [(37, 39), (21, 22)], "Judg": [(19, 19), (5, 6)], "Ruth": [(1, 1)], "1Sam": [(21, 23), (19, 20)], "2Sam": [(24, 25), (3, 4)]}, counts)
         self.assertEqual({(14, 36): (("after- wards", "afterwards", 1),), (25, 30): (("can- not", "cannot", 1),)}, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
         self.assertIn("### Douay line-break fixes, Leviticus", SOURCES)
 
     def test_douay_reads_as_drbo_apart_from_the_ruled_exceptions(self):
-        for osis in ("Gen", "Exo", "Deut", "Josh", "Judg", "Ruth", "1Sam"):
-            left = {key for key, v in verses(osis).items() if v["english"]["text"] != DRBO[v["id"]]}
+        for osis in ("Gen", "Exo", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam"):
+            left = {key for key, v in verses(osis).items() if key not in B.DOUAY_JOINED.get(osis, {}) and v["english"]["text"] != DRBO[v["id"]]}
             self.assertEqual(set(), left, osis)
         shipped = verses("Lev")
         self.assertEqual(set(LEVITICUS_KEPT), {key for key, v in shipped.items() if v["english"]["text"] != DRBO[v["id"]]})
@@ -129,8 +133,8 @@ class DouayRestoreTest(unittest.TestCase):
             self.assertEqual(DRBO[f"Lev.{key[0]}.{key[1]}"], text.replace(kept, drbo, 1), key)
             self.assertEqual(B.douay_fixed(*key, ENG["Lev"][key], B.LEVITICUS_DOUAY_FIXES), text, key)
             self.assertNotIn(key, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
-        for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam"):
-            self.assertFalse([v["id"] for v in PACKS[osis]["verses"] if B.DOUAY_PLACEHOLDER.search(v["english"]["text"]) or not v["english"]["text"]])
+        for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam"):
+            self.assertFalse([v["id"] for v in PACKS[osis]["verses"] if B.DOUAY_PLACEHOLDER.search(v["english"]["text"]) or (not v["english"]["text"] and "joinedWith" not in v["english"])])
 
     def test_the_guard_refuses_placeholder_dummy_empty_missing_and_neighbour_text(self):
         self.assertEqual(0.9, B.DOUAY_SAME_VERSE_OVERLAP)

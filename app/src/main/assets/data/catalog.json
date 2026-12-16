@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.29-poc",
+  "version": "0.1.30-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth and 1 Kings (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings and 2 Kings (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -95,18 +95,28 @@
       "verses": 811,
       "asset": "data/books/1Sam.json",
       "assetGz": "data/books/1Sam.json.gz"
+    },
+    {
+      "osis": "2Sam",
+      "title": "2 Kings",
+      "division": "Historical books",
+      "order": 9,
+      "chapters": 24,
+      "verses": 695,
+      "asset": "data/books/2Sam.json",
+      "assetGz": "data/books/2Sam.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 9,
-    "verses": 8018,
-    "glosses": 23372,
-    "glossHits": 142584,
-    "glossCurated": 127995,
+    "books": 10,
+    "verses": 8713,
+    "glosses": 25411,
+    "glossHits": 157307,
+    "glossCurated": 142141,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 98
+    "englishGaps": 100
   }
 }

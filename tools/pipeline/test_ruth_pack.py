@@ -177,8 +177,8 @@ class RuthPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.28-poc", RUTH["meta"]["version"])
-        self.assertEqual("0.1.29-poc", B.PACK_VERSION)
-        self.assertEqual(("0.1.29-poc", 9, 8018, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual("0.1.30-poc", B.PACK_VERSION)
+        self.assertEqual(("0.1.30-poc", 10, 8713, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         report = json.loads((ROOT / "reports" / "pack_ruth.json").read_text(encoding="utf-8"))
         self.assertEqual((4, 85, 1792, 950, 0), (report["chapters"], report["verses"], report["tokens"], report["scribaRows"], report["glossStubTokens"]))
 

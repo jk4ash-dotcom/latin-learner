@@ -1,5 +1,6 @@
 package com.latinpoc.learner
 
+import com.latinpoc.learner.data.Gloss
 import com.latinpoc.learner.data.PackRepository
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
@@ -79,11 +80,25 @@ class ScribaRound5NotesTest {
     @Test
     fun noShippedGlossNamesAnAgentOrCarriesProcessWording() {
         val offenders = runBlocking { repo.ensureGlosses() }.values.filter { g ->
-            val named = listOfNotNull(g.primary, g.definition, g.note, g.source) + g.senses
-            val process = named
-            named.any { agentNames.containsMatchIn(it) } || process.any { processWording.containsMatchIn(it) }
+            agentTextIn(g).isNotEmpty()
         }
         assertTrue(offenders.take(5).joinToString { "${it.id}: ${it.source} / ${it.note}" }, offenders.isEmpty())
+    }
+
+    private fun agentTextIn(g: Gloss): List<String> {
+        val nonLatin = listOfNotNull(g.id.replace(Regex("[:_]"), " "), g.primary, g.note, g.source) + g.senses
+        val process = listOfNotNull(g.primary, g.definition, g.note, g.source) + g.senses
+        return nonLatin.filter { agentNames.containsMatchIn(it) } + process.filter { processWording.containsMatchIn(it) }
+    }
+
+    @Test
+    fun theNameGuardReadsIdsAndEnglishButNotTheLatinLemma() {
+        val scribe = runBlocking { repo.ensureGlosses() }.getValue("curated:2sam_scribe")
+        assertEquals("scriba; noun m. nom. sg.", scribe.definition)
+        assertTrue(agentTextIn(scribe).isEmpty())
+        assertTrue(agentTextIn(scribe.copy(id = "curated:scriba_2sam")).isNotEmpty())
+        assertTrue(agentTextIn(scribe.copy(note = "Checked by Scriba.")).isNotEmpty())
+        assertTrue(agentTextIn(scribe.copy(definition = "Do not force.")).isNotEmpty())
     }
 
     @Test
@@ -149,7 +164,8 @@ class ScribaRound5NotesTest {
         assertEquals(72, hebrew.count { it.source == "curated Biblical Latin (Judges); Hebrew check" })
         assertEquals(43, hebrew.count { it.source == "curated Biblical Latin (Ruth); Hebrew check" })
         assertEquals(6, hebrew.count { it.source == "curated Biblical Latin (1 Kings); Hebrew check" })
-        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6, hebrew.size)
+        assertEquals(5, hebrew.count { it.source == "curated Biblical Latin (2 Kings); Hebrew check" })
+        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

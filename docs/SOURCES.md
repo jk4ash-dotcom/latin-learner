@@ -3,14 +3,14 @@
 ## Latin text
 - **Edition:** Clementine Vulgate
 - **Pin:** `https://raw.githubusercontent.com/seven1m/open-bibles/master/lat-clementine.usfx.xml`
-- **Local extracts:** `vendor/open-bibles/lat-clementine-genesis.usfx.xml`, `vendor/open-bibles/lat-clementine-exodus.usfx.xml`, `vendor/open-bibles/lat-clementine-leviticus.usfx.xml`, `vendor/open-bibles/lat-clementine-numbers.usfx.xml`, `vendor/open-bibles/lat-clementine-deuteronomy.usfx.xml`, `vendor/open-bibles/lat-clementine-joshua.usfx.xml`, `vendor/open-bibles/lat-clementine-judges.usfx.xml`, `vendor/open-bibles/lat-clementine-ruth.usfx.xml`, `vendor/open-bibles/lat-clementine-1kings.usfx.xml` (sha256 of the full file in `vendor/SOURCE_PINS.md`)
+- **Local extracts:** `vendor/open-bibles/lat-clementine-genesis.usfx.xml`, `vendor/open-bibles/lat-clementine-exodus.usfx.xml`, `vendor/open-bibles/lat-clementine-leviticus.usfx.xml`, `vendor/open-bibles/lat-clementine-numbers.usfx.xml`, `vendor/open-bibles/lat-clementine-deuteronomy.usfx.xml`, `vendor/open-bibles/lat-clementine-joshua.usfx.xml`, `vendor/open-bibles/lat-clementine-judges.usfx.xml`, `vendor/open-bibles/lat-clementine-ruth.usfx.xml`, `vendor/open-bibles/lat-clementine-1kings.usfx.xml`, `vendor/open-bibles/lat-clementine-2kings.usfx.xml` (sha256 of the full file in `vendor/SOURCE_PINS.md`)
 - **Attribution (About copy):** Latin text: Clementine Vulgate (PD; Clementine Vulgate Project / Michael Tweedale).
 - **License:** Public Domain
 
 ## English underlay
 - **Edition:** Douay–Rheims Challoner (eng-dra / DOUR) — **not KJV**
 - **Pin:** `https://raw.githubusercontent.com/seven1m/open-bibles/579eaba256c674beb652991bd04ad941af829532/eng-dra.zefania.xml` (deleted upstream on master on 2026-11-04)
-- **Local extracts:** `vendor/open-bibles/eng-dra-genesis.zefania.xml`, `vendor/open-bibles/eng-dra-exodus.zefania.xml`, `vendor/open-bibles/eng-dra-leviticus.zefania.xml`, `vendor/open-bibles/eng-dra-numbers.zefania.xml`, `vendor/open-bibles/eng-dra-deuteronomy.zefania.xml`, `vendor/open-bibles/eng-dra-joshua.zefania.xml`, `vendor/open-bibles/eng-dra-judges.zefania.xml`, `vendor/open-bibles/eng-dra-ruth.zefania.xml`, `vendor/open-bibles/eng-dra-1kings.zefania.xml`
+- **Local extracts:** `vendor/open-bibles/eng-dra-genesis.zefania.xml`, `vendor/open-bibles/eng-dra-exodus.zefania.xml`, `vendor/open-bibles/eng-dra-leviticus.zefania.xml`, `vendor/open-bibles/eng-dra-numbers.zefania.xml`, `vendor/open-bibles/eng-dra-deuteronomy.zefania.xml`, `vendor/open-bibles/eng-dra-joshua.zefania.xml`, `vendor/open-bibles/eng-dra-judges.zefania.xml`, `vendor/open-bibles/eng-dra-ruth.zefania.xml`, `vendor/open-bibles/eng-dra-1kings.zefania.xml`, `vendor/open-bibles/eng-dra-2kings.zefania.xml`
 - **License:** Public Domain
 - **Alignment:** verse-level by `(chapter, verse)` against Vulgate USFX ids.
 - **Versification:** each Vulgate verse takes its text from the eng-dra verse that holds it (source tables below); where eng-dra has no text the drbo.org text is restored. The build refuses a dummy, empty or placeholder English verse in any book and checks every verse against the pinned drbo.org text of the same number (`douay_guard`: token overlap at least `DOUAY_SAME_VERSE_OVERLAP`, and no other verse of the chapter closer).
@@ -351,8 +351,40 @@ In Judges chapters 2 and 6 eng-dra holds the text of 39 verses under other numbe
 | 6.39 | 6.40 |
 | 6.40 | 6.41 |
 
+### Source table, 2 Kings (Vulgate → eng-dra)
+eng-dra 2 Kings chapter 5 has no verse numbered 5:2: its 5:3-5:10 hold drbo.org 5:2-5:9, its 5:11 is a dummy verse ("dummy verses inserted by amos") that no verse uses, and its 5:12-5:26 hold drbo.org 5:11-5:25 (`SECOND_KINGS_DOUAY_SOURCE`, 23 entries). drbo.org 5:10 survives in eng-dra only as a chapter remark, so it ships as a drbo.org restore (below). Every mapping was matched text to text against the drbo.org chapter page. The book code is `2Sam`.
+
+| Vulgate | eng-dra |
+|---------|---------|
+| 5.2 | 5.3 |
+| 5.3 | 5.4 |
+| 5.4 | 5.5 |
+| 5.5 | 5.6 |
+| 5.6 | 5.7 |
+| 5.7 | 5.8 |
+| 5.8 | 5.9 |
+| 5.9 | 5.10 |
+| 5.11 | 5.12 |
+| 5.12 | 5.13 |
+| 5.13 | 5.14 |
+| 5.14 | 5.15 |
+| 5.15 | 5.16 |
+| 5.16 | 5.17 |
+| 5.17 | 5.18 |
+| 5.18 | 5.19 |
+| 5.19 | 5.20 |
+| 5.20 | 5.21 |
+| 5.21 | 5.22 |
+| 5.22 | 5.23 |
+| 5.23 | 5.24 |
+| 5.24 | 5.25 |
+| 5.25 | 5.26 |
+
+### Joined verse, 2 Kings 13:39 (`DOUAY_JOINED`)
+The Vulgate has 695 verses in 2 Kings; drbo.org and eng-dra have 694. Douay 13:38 prints the text of Latin 13:38 and 13:39 together ("And Absalom after he was fled, and come into Gessur, was there three years. And king David ceased to pursue after Absalom, because he was comforted concerning the death of Amnon."). The shared English ships once, on 13:38. Latin 13:39 ships with empty English and `english.joinedWith` = `2Sam.13.38`, and `meta.gaps` records it with resolution `joined_with_previous`. The app shows "Joined with verse 38" on 13:39 instead of repeating the text. `douay_guard` accepts a joined verse only right after its host, with empty text and the link set, checked by `test_2kings_pack`.
+
 ### drbo.org restores
-eng-dra has no text at all for these verses, so the build ships the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). They are the only `meta.gaps` entries of Genesis, Exodus and Deuteronomy (resolution `drbo_restore`). In Deuteronomy eng-dra 1:43 is a dummy verse (its text sits at eng-dra 1:45), eng-dra has no 11:32 (a garbled copy survives only in a chapter remark), and eng-dra 26:7 stops at "looked down upon our af". In Joshua eng-dra 2:10 lacks the opening "We have heard that", which sits alone at eng-dra 2:12, and eng-dra has no 18:21 (a garbled copy survives only in a chapter remark); both restores are approved on the Deuteronomy 11:32 and 26:7 precedent. In Judges eng-dra has no 6:10 (eng-dra 6:11 is a dummy verse), so 6:10 is a drbo.org restore.
+eng-dra has no text at all for these verses, so the build ships the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). They are the only `meta.gaps` entries of Genesis, Exodus and Deuteronomy (resolution `drbo_restore`). In Deuteronomy eng-dra 1:43 is a dummy verse (its text sits at eng-dra 1:45), eng-dra has no 11:32 (a garbled copy survives only in a chapter remark), and eng-dra 26:7 stops at "looked down upon our af". In Joshua eng-dra 2:10 lacks the opening "We have heard that", which sits alone at eng-dra 2:12, and eng-dra has no 18:21 (a garbled copy survives only in a chapter remark); both restores are approved on the Deuteronomy 11:32 and 26:7 precedent. In Judges eng-dra has no 6:10 (eng-dra 6:11 is a dummy verse), so 6:10 is a drbo.org restore. In 2 Kings eng-dra has 5:10 only as a chapter remark, so 5:10 is a drbo.org restore.
 
 | verse | drbo.org |
 |-------|----------|
@@ -368,6 +400,7 @@ eng-dra has no text at all for these verses, so the build ships the drbo.org tex
 | Josh 2.10 | https://www.drbo.org/chapter/06002.htm |
 | Josh 18.21 | https://www.drbo.org/chapter/06018.htm |
 | Judg 6.10 | https://www.drbo.org/chapter/07006.htm |
+| 2Sam 5.10 | https://www.drbo.org/chapter/10005.htm |
 
 ### Douay corrections, Genesis, Exodus and Leviticus (eng-dra → drbo.org)
 Each row is one fix in `GENESIS_DOUAY_FIXES`, `EXODUS_DOUAY_FIXES` or `LEVITICUS_DOUAY_FIXES`, applied after the source table to one verse as a whole-word match that must occur exactly the given number of times. Each fixes an OCR word, a dropped, duplicated or cut-off phrase, a line-break artefact or stray punctuation, so the verse reads as the drbo.org chapter page reads it. Gen 6:19, 24:10, 24:11, 24:16, 31:6 and 42:37 follow drbo.org. Lev 22:19 and 22:21 keep "beeves" (drbo.org reads "calves"; the Latin is bobus).
@@ -1202,6 +1235,47 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 | 27.10 | to day? | today? | 1 |
 | 28.19 | to morrow | tomorrow | 1 |
 
+### Douay corrections, 2 Kings (`SECOND_KINGS_DOUAY_FIXES`, eng-dra → drbo.org)
+Each fix is keyed to one verse and must match whole-word the counted number of times. 25 fixes in 24 verses: OCR errors, stray letters and two lines that drbo.org prints with other punctuation. "To morrow" at the start of a sentence sits here because the style table matches lower case only (as Joshua 22:24 does).
+
+| 2Sam | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 2.12 | Gabaon | Gabaon. | 1 |
+| 3.21 | bad | had | 1 |
+| 4.4 | bad | had | 1 |
+| 4.7 | be | he | 1 |
+| 5.12 | bad | had | 1 |
+| 7.8 | a I | I | 1 |
+| 12.11 | I and | and | 1 |
+| 12.24 | I and | and | 1 |
+| 14.10 | be | he | 1 |
+| 14.20 | ail | an | 1 |
+| 15.8 | avow, | a vow, | 1 |
+| 16.3 | To day | Today | 1 |
+| 17.24 | be | he | 1 |
+| 18.9 | met he | met the | 1 |
+| 18.9 | and he | and the | 1 |
+| 18.12 | hearing he | hearing the | 1 |
+| 18.16 | he | the | 1 |
+| 18.17 | stories | stones | 1 |
+| 18.18 | by is | by his | 1 |
+| 18.31 | bad | had | 1 |
+| 22.5 | sur rounded | surrounded | 1 |
+| 23.23 | riot | not | 1 |
+| 24.16 | thrashingfloor | threshingfloor | 1 |
+| 24.18 | thrashingfloor | threshingfloor | 1 |
+| 24.21 | thrashingfloor | threshingfloor | 1 |
+
+### Douay style fixes, 2 Kings (`SECOND_KINGS_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+2 Kings follows drbo.org word for word, style included: "to morrow" to "tomorrow", "to day" to "today", "fulfil" to "fulfill" and "skilful" to "skillful". 4 fixes in 3 verses. With both tables every 2 Kings verse equals the drbo.org pin (695 verses), checked by `test_2kings_pack`.
+
+| 2Sam | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 6.20 | to day, | today, | 1 |
+| 11.12 | to day, | today, | 1 |
+| 11.12 | to morrow | tomorrow | 1 |
+| 15.20 | to day | today | 1 |
+
 ## Phonetics
 - **Scheme id:** `ecclesiastical-italianate-v1`
 - **Documented rules (POC):**
@@ -1254,9 +1328,10 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 - **Judges:** extracted from the same pinned Vulgate and Douay files (`JDG 7 Judges`); 21 chapters, 618 verses, 12,696 tokens, 3,595 distinct forms. The book code is `Judg` (OSIS). The Douay text comes from the source table, the 6:10 restore and the 25 counted fixes above (19 in `JUDGES_DOUAY_FIXES`, 6 in `JUDGES_DOUAY_STYLE_FIXES`); every Judges verse equals the drbo.org pin. Every Judges token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`judges_scriba_final.json`, sha256 be6c14c3579e8d6d64cdb1c0450c67af25c554b10888a2ee7a2562b0d16f18ef, 3,890 rows on 12,696 tokens, all `final`, copied unchanged and pinned in the build as `JUDGES_SCRIBA_SHA256` and `JUDGES_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `judges_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_judg`. 2,031 Scriba rows ship on earlier ids; 1,859 new gloss entries. Judges ships at 0.1.27-poc, and the catalog at 0.1.27-poc.
 - **Ruth:** extracted from the same pinned Vulgate and Douay files (`RUT 8 Ruth`); 4 chapters, 85 verses, 1,792 tokens, 823 distinct forms. The book code is `Ruth` (OSIS). The Douay text is eng-dra with the one counted fix above (`RUTH_DOUAY_FIXES`); every Ruth verse equals the drbo.org pin. Every Ruth token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`ruth_scriba_final.json`, sha256 1205dbd9b3ac48fc986e3a2bbe9f97579a35401743aa7eb7ffaef7066510d53f, 950 rows on 1,792 tokens, all `final`, copied unchanged and pinned in the build as `RUTH_SCRIBA_SHA256` and `RUTH_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `ruth_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules, except the seven parse-fix keys (`RUTH_OWN_IDS`), which keep their own Ruth ids. A row whose key is already an earlier id with other text ships under `<key>_rut`. 422 Scriba rows ship on earlier ids; 528 new gloss entries. Ruth ships at 0.1.28-poc, and the catalog at 0.1.28-poc.
 - **1 Kings:** extracted from the same pinned Vulgate and Douay files (`1SA 9 1kings`); 31 chapters, 811 verses, 18,395 tokens, 3,996 distinct forms. The book code is `1Sam` (OSIS). The Douay text is eng-dra with the 43 counted fixes above (23 in `FIRST_KINGS_DOUAY_FIXES`, 20 in `FIRST_KINGS_DOUAY_STYLE_FIXES`); every 1 Kings verse equals the drbo.org pin. Every 1 Kings token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`1kings_scriba_final.json`, sha256 4312863dbdd640be94ab82c943192ad82960157a6206885e7457b7c3dde2f301, 4,444 rows on 18,395 tokens, all `final`, copied unchanged and pinned in the build as `FIRST_KINGS_SCRIBA_SHA256` and `FIRST_KINGS_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `1kings_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_1sam`. 1,922 Scriba rows ship on earlier ids; 2,522 new gloss entries. 1 Kings ships at 0.1.29-poc, and the catalog at 0.1.29-poc.
+- **2 Kings:** extracted from the same pinned Vulgate and Douay files (`2SA 10 2Kings`); 24 chapters, 695 verses, 14,723 tokens, 3,566 distinct forms. The book code is `2Sam` (OSIS). The Douay text comes from the source table, the 5:10 restore, the 13:39 join and the 29 counted fixes above (25 in `SECOND_KINGS_DOUAY_FIXES`, 4 in `SECOND_KINGS_DOUAY_STYLE_FIXES`); every 2 Kings verse but the joined 13:39 equals the drbo.org pin. The scribe row's key `curated:scriba_2sam` ships as `curated:2sam_scribe` (`SECOND_KINGS_IDS`), so no id names an agent; its Latin lemma stays in the definition. Every 2 Kings token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`2kings_scriba_final.json`, sha256 dbe1e290e1a50ad918ec86a3796c51130dac57ff64bfc91dd84bb23f191cca05, 3,704 rows on 14,723 tokens, all `final`, copied unchanged and pinned in the build as `SECOND_KINGS_SCRIBA_SHA256` and `SECOND_KINGS_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `2kings_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_2sam`. 1,665 Scriba rows ship on earlier ids; 2,039 new gloss entries. 2 Kings ships at 0.1.30-poc, and the catalog at 0.1.30-poc.
 
 ### drbo.org pin
-`vendor/drbo/drbo_douay.json` (sha256 230fc90347790467b00f986cfe20b95ff604698240e747bc9431bd647dce22a6, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth and 1 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 1 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
+`vendor/drbo/drbo_douay.json` (sha256 68c23426015be6a6f3999f3997ee6278b7e9282af198013208cef6b3ddd96883, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
 
 | page | sha256 |
 |------|--------|
@@ -1527,6 +1602,30 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 | https://www.drbo.org/chapter/09029.htm | 393b9d345772553fbc23b4d3ca513b2f2dd8d72d08bb3f58abb5d80d284065ff |
 | https://www.drbo.org/chapter/09030.htm | 793f8537967d0d488346bf8a72cd267ba282279364c515fb110d398e4a74eec9 |
 | https://www.drbo.org/chapter/09031.htm | be68cdc85184efc1cb481c2a200c93582dcf729a17d44f3b178a0375ffa9b793 |
+| https://www.drbo.org/chapter/10001.htm | 7ff86b90a0c148daf94b39fa0ac90107fca32ca3905f6fdd5457c2d146b356a7 |
+| https://www.drbo.org/chapter/10002.htm | 4c06249de8af5ce5686306508cc8b97670e2caa735e9ea56198d03498c4c190a |
+| https://www.drbo.org/chapter/10003.htm | 6b8c43df5342bd239781f845b60735810fbcad185e1de3fc7b591d74fd547273 |
+| https://www.drbo.org/chapter/10004.htm | 8d02bc097de0b355cb38934c19ca619169d09202f056b7a1e3098c15f6465394 |
+| https://www.drbo.org/chapter/10005.htm | 7e6188a8e952935f00814d869b91e2608a0fb004ecb031c667b6cfd6047d21e4 |
+| https://www.drbo.org/chapter/10006.htm | c91c84405dc484f9dd8e07aec926fd57ab8a01c327a72d8c4d3dd3fe9118fe89 |
+| https://www.drbo.org/chapter/10007.htm | 2c3f1cd6e1e85087c234915e3363b7b58adf1a475bd3b1ea8f08bbf487d69b77 |
+| https://www.drbo.org/chapter/10008.htm | dad091667c4e00ef358c69d6cde8304dec085be1c04ff825ba1c4f3287d83c8f |
+| https://www.drbo.org/chapter/10009.htm | b0b2f289dc01a3af66b0458f4534b4ffe45e10af9e8f7bda5a1873a5be6e7de8 |
+| https://www.drbo.org/chapter/10010.htm | 09bc8bfdf5339c86da5c83c4782a29cd886b604c0a809f6eb27262888c8a77c6 |
+| https://www.drbo.org/chapter/10011.htm | cb60c118b899ccf6b0cef9ff1dfdd0dd991cb63dab27eeaa14cf122b744875f0 |
+| https://www.drbo.org/chapter/10012.htm | 5c6aa4aa44ef18745d5555dcfa529c1ca549da7cb7d4a9c48f224e18cd64afc6 |
+| https://www.drbo.org/chapter/10013.htm | d57d0bbf2a4f7828b8a8b30ee49245e933a1769b8b99e08097f23a28bb78cd2a |
+| https://www.drbo.org/chapter/10014.htm | 6f4e30215168f3b4a17447a3c08ac13baecf79b399b375eab1746bfe62b3882a |
+| https://www.drbo.org/chapter/10015.htm | 4244658e735e3c692e3617001f3456f13dc51dc6cc13310a4e970a083dba2cb3 |
+| https://www.drbo.org/chapter/10016.htm | eccdf90b644eeba9798cf9f80cdbc192f1f656982ac82e88455a124deb37b50d |
+| https://www.drbo.org/chapter/10017.htm | cf6938f34e2f51ded02eb9f220e2e07f29d8524623f99d4a4f056be719a09573 |
+| https://www.drbo.org/chapter/10018.htm | cd77f47b5111fdf8ff4caa1ac4d107ea6ef690d8d6afde5bb636c1304ac7413b |
+| https://www.drbo.org/chapter/10019.htm | 74ad2c06e0ac535bce03fba275c9fcb5839cbde44da335a0a9f7669149fe13da |
+| https://www.drbo.org/chapter/10020.htm | b3f840feef73ab86884a90e901c810fd53a450c0cf1d7169b4bfdf7cc95b5fb5 |
+| https://www.drbo.org/chapter/10021.htm | b476d6f6baedd951c5e6362dc809324db080bc8561a114416a5e816e4cf38113 |
+| https://www.drbo.org/chapter/10022.htm | 933b39db98dedd569cff1f313065a00af2db14124e22dbf4e4f3c0c703847241 |
+| https://www.drbo.org/chapter/10023.htm | 259cdb767e6bc8d9751c8aec04c3e810527888d7fb193c40d1b889215df18afb |
+| https://www.drbo.org/chapter/10024.htm | c3be15eab2cff15f183935c01e0c9b8e118a5eb0b58ed07ef86ce3dcfe816c79 |
 
 ## Decisions
 - **Num 5:2 leprosum**: the Latin review of Dec 14, 2026, 10:32 PM ET changed the gloss from "leprous (one)" to "leprous person". The build applies it with `NUMBERS_GLOSS_FIXES`.

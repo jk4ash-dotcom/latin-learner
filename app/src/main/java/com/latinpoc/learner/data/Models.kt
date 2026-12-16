@@ -94,7 +94,8 @@ data class Verse(
 data class EnglishLine(
     val text: String,
     val source: String = "Douay-Rheims Challoner",
-    val license: String = "Public Domain"
+    val license: String = "Public Domain",
+    val joinedWith: String? = null
 )
 
 @Serializable

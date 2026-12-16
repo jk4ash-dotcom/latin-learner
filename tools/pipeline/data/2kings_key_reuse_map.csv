@@ -1,0 +1,794 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:factum_2sam,curated:factum_happened,happened,happened,True
+curated:postquam_2sam,w:postquam,after,after,True
+curated:mortuus_2sam,curated:mortuus,died (dead),died (dead),True
+curated:caede_2sam,curated:caede,slaughter,slaughter,True
+curated:et_2sam,curated:et,and,and,True
+curated:in_2sam,curated:in_in,in,in,True
+curated:duos_2sam,curated:duos,two,two,True
+curated:dies_2sam,curated:dies_days,days,days,True
+curated:tertia_2sam,curated:tertia,third,third,True
+curated:apparuit_2sam,curated:apparuit,appeared,appeared,True
+curated:homo_2sam,curated:homo,man (human being),man (human being),True
+curated:de_2sam,curated:de_from,from,from,True
+curated:castris_camp_2sam,curated:castris,camp,camp,True
+curated:veste_2sam,curated:veste_num,garment,garment,True
+curated:caput_2sam,w:caput,head,head,True
+curated:venit_2sam,curated:venit_num,came,came,True
+curated:ad_2sam,curated:ad_to,to,to,True
+curated:super_2sam,curated:super_on_upon,on (upon),on (upon),True
+curated:faciem_2sam,curated:faciem,face,face,True
+curated:suam_his_own_2sam,curated:suam_his_own,his (own),his (own),True
+curated:eum_2sam,curated:eum_him,him,him,True
+curated:ait_2sam,curated:ait_said,said,said,True
+curated:dixit_2sam,curated:dixit_said,said,said,True
+curated:verbum_2sam,w:verb,word,word,True
+curated:mihi_2sam,curated:mihi_to_me,to me,to me,True
+curated:fugit_2sam,curated:fugit,fled,fled,True
+curated:ex_2sam,curated:ex_from,from,from,True
+curated:sed_2sam,curated:sed,but,but,True
+curated:filius_2sam,w:fili,son,son,True
+curated:ejus_2sam,curated:ejus_his,his,his,True
+curated:qui_who_2sam,curated:qui_who,who,who,True
+curated:ei_2sam,curated:ei_to_him,to him,to him,True
+curated:quia_2sam,w:quia,because,because,True
+curated:montem_2sam,w:mont,mountain,mountain,True
+curated:currus_2sam,curated:currus,chariot,chariot,True
+curated:post_2sam,curated:post_after,after,after,True
+curated:suum_his_own_2sam,curated:suum_his_own,his (own),his (own),True
+curated:vidensque_2sam,curated:vidensque,and seeing,and seeing,True
+curated:me_2sam,curated:me_me,me,me,True
+curated:cui_2sam,curated:cui_to_him,to him,to him,True
+curated:es_2sam,curated:es,you are,you are,False
+curated:ego_2sam,curated:ego,I,I,True
+curated:locutus_2sam,curated:locutus_spoke,spoke,spoke,True
+curated:sta_2sam,curated:sta,stand!,stand!,True
+curated:interfice_2sam,w:interfic,kill,kill,True
+curated:adhuc_2sam,curated:adhuc_num,still,still,True
+curated:anima_2sam,curated:anima_soul_person,soul (person),soul (person),True
+curated:mea_2sam,curated:mea_my,my,my,True
+curated:enim_2sam,curated:enim,for,for,True
+curated:non_2sam,curated:non,not,not,True
+curated:ruinam_2sam,curated:ruinam,downfall (stumbling),downfall (stumbling),True
+curated:erat_2sam,curated:erat_was,was,was,True
+curated:capite_2sam,w:capit,head,head,True
+curated:te_2sam,curated:te_you,you,you,True
+curated:meum_2sam,curated:meum_my,my,my,True
+curated:huc_2sam,curated:huc,here (hither),here (hither),True
+curated:apprehendens_2sam,curated:apprehendens,seizing,seizing,True
+curated:vestimenta_2sam,curated:vestimenta,garments (clothes),garments (clothes),True
+curated:sua_his_own_2sam,curated:sua_his_own,his (own),his (own),True
+curated:viri_2sam,curated:viri_men,men,men,True
+curated:erant_2sam,curated:erant_num,were,were,True
+curated:eo_him_2sam,curated:eo_him,him,him,True
+curated:vesperam_2sam,w:vesper,evening,evening,True
+curated:filium_2sam,w:fili,son,son,True
+curated:domum_2sam,curated:domum_b1,house,house,True
+curated:respondit_2sam,curated:respondit_num,answered,answered,True
+curated:hominis_2sam,curated:hominis,of a man (human being),of a man (human being),True
+curated:quare_2sam,curated:quare,why,why,True
+curated:manum_2sam,curated:manum_b1,hand,hand,True
+curated:tuam_2sam,curated:tuam_b1,your,your,True
+curated:unum_2sam,curated:unum_one,one,one,True
+curated:sanguis_2sam,w:sanguis,blood,blood,True
+curated:tuum_2sam,curated:tuum_your,your,your,True
+curated:os_2sam,curated:exo_os,mouth,mouth,True
+curated:adversum_2sam,curated:adversum,against,against,True
+curated:dicens_2sam,curated:dicens,saying,saying,True
+curated:filios_2sam,curated:filios,sons (children),sons (children),True
+curated:considera_2sam,curated:considera,consider,consider,False
+curated:pro_2sam,curated:pro_offering,for,for,False
+curated:his_2sam,curated:his_these_those,these (those),these (those),True
+curated:tua_2sam,curated:tua_your,your,your,True
+curated:montes_2sam,curated:montes,mountains,mountains,True
+curated:tuos_2sam,curated:tuos_b1,your,your,True
+curated:quomodo_2sam,curated:quomodo_how,how,how,True
+curated:ceciderunt_2sam,curated:ceciderunt,fell,fell,True
+curated:nolite_2sam,curated:nolite,do not (pl.),do not (pl.),True
+curated:ne_not_do_not_2sam,curated:ne_command_lev,not (do not),not (do not),False
+curated:philisthiim_2sam,curated:philisthiim,Philisthiim (proper name: Philistines),Philisthiim (proper name: Philistines),True
+curated:nec_2sam,curated:nec,nor (and not),nor (and not),True
+curated:ros_2sam,curated:exo_ros_dew,dew,dew,True
+curated:vos_2sam,curated:vos,you (pl.),you (pl.),True
+curated:primitiarum_2sam,curated:primitiarum,of firstfruits,of firstfruits,False
+curated:ibi_2sam,curated:ibi,there,there,True
+curated:quasi_2sam,curated:quasi_like,like,like,True
+curated:esset_was_2sam,curated:esset_num,was,was,True
+curated:adipe_2sam,curated:adipe,fat,fat,True
+curated:numquam_2sam,w:numquam,never,never,True
+curated:gladius_2sam,curated:gladius,sword,sword,True
+curated:reversus_2sam,curated:reversus,returned,returned,True
+curated:vita_2sam,curated:vita,life,life,True
+curated:morte_2sam,w:mort,death,death,False
+curated:fortiores_2sam,curated:fortiores,stronger,stronger,True
+curated:frater_2sam,w:frater,brother,brother,True
+curated:mi_2sam,curated:mi_num,my,my,True
+curated:nimis_2sam,w:nimis,very much,very much,True
+curated:amorem_2sam,w:amor,love,love,True
+curated:mulierum_2sam,curated:mulierum,of women,of women,True
+curated:mater_2sam,curated:mater,mother,mother,True
+curated:ita_2sam,curated:ita_so,so,so,True
+curated:igitur_2sam,curated:igitur_num,so,so,True
+curated:dominum_the_lord_yhwh_2sam,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:ascendit_2sam,curated:ascendit,went up,went up,True
+curated:uxores_2sam,curated:uxores,wives,wives,True
+curated:uxor_2sam,w:uxor,wife,wife,True
+curated:viros_2sam,curated:viros,men,men,True
+curated:domo_house_2sam,curated:domo_num,house,house,True
+curated:veneruntque_2sam,curated:veneruntque,and came,and came,True
+curated:galaad_2sam,curated:galaad,Galaad (proper name: Gilead),Galaad (proper name: Gilead),True
+curated:misit_2sam,curated:misit,sent,sent,True
+curated:nuntios_2sam,curated:nuntios,messengers,messengers,True
+curated:hanc_2sam,curated:hanc_b1,this,this,True
+curated:nunc_2sam,curated:nunc,now,now,True
+curated:veritatem_truth_2sam,curated:veritatem,truth,truth,True
+curated:gratiam_2sam,curated:gratiam_num,favor,favor,True
+curated:filii_sons_2sam,curated:filii_sons,sons,sons,True
+curated:tamen_2sam,curated:tamen,yet (nevertheless),yet (nevertheless),True
+curated:domus_2sam,curated:domus_num,house (household),house (household),True
+curated:regem_2sam,w:reg,king,king,True
+curated:princeps_2sam,curated:princeps,leader (chief),leader (chief),True
+curated:tulit_2sam,curated:tulit_num,took,took,True
+curated:castra_camp_2sam,curated:exo_castra,camp,camp,False
+curated:constituit_2sam,curated:constituit_num,appointed,appointed,True
+curated:ephraim_2sam,curated:ephraim,Ephraim,Ephraim,False
+curated:benjamin_2sam,curated:benjamin,Benjamin,Benjamin,False
+curated:quadraginta_2sam,w:quadraginta,forty,forty,True
+curated:duobus_2sam,curated:duobus,two,two,True
+curated:annis_2sam,curated:annis_num,years,years,True
+curated:numerus_2sam,curated:numerus,number,number,True
+curated:septem_2sam,w:septem,seven,seven,True
+curated:sex_2sam,curated:sex,six,six,True
+curated:egressusque_2sam,curated:egressusque,and went out,and went out,True
+curated:castris_camp_2sam2,curated:castris,camp,camp,False
+curated:egressi_2sam,curated:egressi_went_out,went out,went out,True
+curated:eis_2sam,curated:eis_them,them,them,True
+curated:una_2sam,curated:una,one,one,True
+curated:surrexerunt_2sam,curated:surrexerunt,rose,rose,True
+curated:transierunt_2sam,curated:transierunt,passed,passed,True
+curated:duodecim_2sam,w:duodecim,twelve,twelve,True
+curated:unusquisque_2sam,curated:unusquisque,each one,each one,True
+curated:sui_2sam,curated:sui_his_own,his own,his own,True
+curated:gladium_2sam,w:gladi,sword,sword,True
+curated:simul_2sam,curated:simul_together,together,together,True
+curated:nomen_2sam,curated:nomen,name,name,True
+curated:loci_2sam,curated:loci_num,of (the) place,of (the) place,True
+curated:bellum_2sam,curated:bellum,war,war,True
+curated:tres_2sam,curated:tres,three,three,True
+curated:sinistram_2sam,curated:sinistram,left (hand),left (hand),True
+curated:persequi_2sam,curated:persequi,to pursue,to pursue,True
+curated:vade_2sam,curated:vade,go!,go!,True
+curated:sive_2sam,curated:sive_or,or,or,True
+curated:tolle_2sam,curated:tolle_levfix,take!,take!,True
+curated:tibi_2sam,curated:tibi_to_you,to you,to you,True
+curated:spolia_2sam,curated:spolia,spoils,spoils,True
+curated:noluit_2sam,curated:noluit,would not,would not,True
+curated:rursumque_2sam,curated:rursumque,and again,and again,True
+curated:potero_2sam,curated:potero,I will be able,I will be able,True
+curated:meam_2sam,curated:meam_b1,my,my,True
+curated:fratrem_2sam,w:fratr,brother,brother,True
+curated:contempsit_2sam,curated:contempsit,despised (scorned),despised (scorned),True
+curated:loco_2sam,curated:loco_num,place,place,True
+curated:quo_which_2sam,curated:quo_which_num,which,which,True
+curated:itineris_2sam,curated:itineris,of the journey,of the journey,True
+curated:congregatique_2sam,curated:congregatique,and (they) were gathered,and (they) were gathered,True
+curated:unius_2sam,curated:unius,of one,of one,True
+curated:an_2sam,curated:an_num,or,or,True
+curated:usquequo_2sam,curated:usquequo,how long?,how long?,True
+curated:dicis_2sam,curated:dicis,you say,you say,True
+curated:fratres_2sam,curated:fratres,brothers (brethren),brothers (brethren),True
+curated:suos_2sam,curated:suos_his_own,his (own),his (own),True
+curated:vivit_2sam,curated:vivit,lives,lives,True
+curated:dominus_the_lord_yhwh_2sam,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:mane_2sam,curated:mane_morning,morning,morning,True
+curated:recessisset_2sam,curated:recessisset,had withdrawn (gone up),had withdrawn (gone up),True
+curated:buccina_2sam,curated:buccina,trumpet,trumpet,True
+curated:stetit_2sam,curated:stetit,stood,stood,True
+curated:omnis_2sam,curated:omnis,all,all,True
+curated:ultra_2sam,curated:ultra_any_more,any more,any more,True
+curated:nocte_2sam,curated:nocte,night,night,True
+curated:congregavit_2sam,curated:congregavit,gathered,gathered,True
+curated:decem_2sam,w:decem,ten,ten,True
+curated:novem_2sam,w:novem,nine,nine,True
+curated:percusserunt_2sam,curated:percusserunt,struck (smote),struck (smote),True
+curated:viris_2sam,curated:viris,men,men,True
+curated:trecentos_2sam,w:trecent,three hundred,three hundred,True
+curated:sexaginta_2sam,w:sexaginta,sixty,sixty,True
+curated:sepelierunt_2sam,curated:sepelierunt,buried,buried,True
+curated:patris_2sam,curated:patris,of the father,of the father,True
+curated:bethlehem_2sam,curated:bethlehem,Bethlehem (proper name),Bethlehem (proper name),True
+curated:ambulaverunt_2sam,curated:ambulaverunt,walked,walked,True
+curated:ipso_2sam,curated:ipso,the very,the very,True
+curated:semper_2sam,w:semper,always,always,True
+curated:quotidie_2sam,curated:quotidie,daily,daily,True
+curated:uxore_2sam,w:uxor,wife,wife,True
+curated:tertius_2sam,curated:tertius,third,third,True
+curated:tholmai_2sam,curated:tholmai,Tholmai (proper name: Talmai),Tholmai (proper name: Talmai),True
+curated:quartus_2sam,curated:quartus,fourth,fourth,True
+curated:quintus_2sam,curated:quintus,fifth,fifth,True
+curated:sextus_2sam,curated:sextus,sixth,sixth,True
+curated:praelium_battle_2sam,curated:praelium,battle,battle,True
+curated:concubina_2sam,curated:concubina,concubine,concubine,True
+curated:nomine_2sam,curated:nomine_lev,name,name,False
+curated:filia_2sam,curated:filia_num,daughter,daughter,True
+curated:ingressus_2sam,curated:ingressus_num,entered (having gone in),entered (having gone in),True
+curated:mei_2sam,curated:mei_my,my,my,True
+curated:iratus_2sam,curated:iratus_angered,angered,angered,True
+curated:numquid_2sam,curated:numquid_num,"surely not? (expects ""no"")","surely not? (expects ""no"")",True
+curated:tui_2sam,curated:tui_your,your,your,True
+curated:proximos_2sam,curated:proximos,neighbors,neighbors,True
+curated:tradidi_2sam,curated:tradidi,I have given (handed over),I have given (handed over),True
+curated:muliere_2sam,curated:muliere,woman,woman,False
+curated:nisi_2sam,curated:nisi_except,except,except,True
+curated:juravit_2sam,curated:juravit,swore,swore,True
+curated:faciam_2sam,curated:faciam,I will make (do),I will make (do),True
+curated:regnum_2sam,curated:regnum,kingdom,kingdom,True
+curated:dan_2sam,curated:dan,Dan,Dan,True
+curated:potuit_2sam,curated:potuit,might (could),might (could),True
+curated:quidquam_2sam,curated:quidquam_num,anything,anything,True
+curated:se_himself_2sam,curated:se_himself,himself,himself,True
+curated:cujus_2sam,curated:cujus_num,whose,whose,True
+curated:fac_2sam,curated:fac,make (do)!,make (do)!,True
+curated:mecum_2sam,curated:mecum,with me,with me,True
+curated:erit_2sam,curated:erit_will_be,will be,will be,True
+curated:rem_2sam,curated:rem_thing,thing,thing,True
+curated:antequam_2sam,curated:antequam,before,before,True
+curated:filiam_2sam,curated:filiam_num,daughter,daughter,True
+curated:uxorem_2sam,w:uxor,wife,wife,True
+curated:suo_his_own_2sam,curated:suo_his_own,his (own),his (own),True
+curated:filio_2sam,w:fili,son,son,True
+curated:seniores_2sam,curated:seniores,elders,elders,True
+curated:heri_2sam,w:heri,yesterday,yesterday,True
+curated:manu_2sam,curated:manu_hand,hand,hand,True
+curated:omnium_2sam,curated:omnium,of all,of all,True
+curated:etiam_2sam,curated:etiam,also (even),also (even),True
+curated:abiit_2sam,curated:abiit_num,went (away),went (away),True
+curated:universo_2sam,curated:universo,whole (entire),whole (entire),True
+curated:venitque_2sam,curated:venitque,and came,and came,True
+curated:viginti_2sam,w:viginti,twenty,twenty,True
+curated:fecit_2sam,curated:fecit_did,did,did,True
+curated:venerant_2sam,curated:venerant,had come,had come,True
+curated:omnibus_2sam,curated:omnibus_num,all,all,True
+curated:ille_2sam,curated:ille_he,he,he,True
+curated:pace_2sam,curated:pace,peace,peace,True
+curated:statim_2sam,curated:statim,immediately,immediately,True
+curated:praeda_2sam,curated:praeda,plunder (spoil),plunder (spoil),True
+curated:jam_2sam,curated:jam_now,now,now,True
+curated:postea_2sam,w:postea,afterwards,afterwards,True
+curated:quid_2sam,curated:quid_what,what,what,True
+curated:ecce_2sam,curated:ecce_num,behold,behold,True
+curated:hoc_2sam,curated:hoc,this,this,True
+curated:agis_2sam,curated:agis,you do,you do,True
+curated:egressus_2sam,curated:egressus_went_out,went out,went out,True
+curated:cisterna_2sam,w:cistern,cistern,cistern,True
+curated:cumque_2sam,curated:cumque,and when,and when,True
+curated:seorsum_2sam,curated:seorsum,apart (separately),apart (separately),True
+curated:ultionem_2sam,curated:ultionem,vengeance,vengeance,True
+curated:fratris_2sam,curated:fratris,of the brother,of the brother,True
+curated:audisset_2sam,curated:audisset,had heard,had heard,False
+curated:mundus_2sam,curated:mundus,clean,clean,False
+curated:apud_2sam,curated:apud_with,with,with,True
+curated:sempiternum_2sam,curated:sempiternum,everlasting (perpetual),everlasting (perpetual),True
+curated:veniat_2sam,curated:veniat_deu,may come,may come,True
+curated:leprosus_2sam,curated:lepra_people_leprosus,leprous,leprous,False
+curated:tenens_2sam,curated:tenens,holding,holding,True
+curated:pane_2sam,w:pane,bread,bread,True
+curated:interfecerunt_2sam,curated:interfecerunt,killed,killed,True
+curated:eorum_2sam,curated:eorum_their,their,their,True
+curated:rex_2sam,w:rex,king,king,True
+curated:vocem_2sam,curated:vocem_b1,voice,voice,True
+curated:flevit_2sam,curated:flevit,wept,wept,True
+curated:nequaquam_2sam,w:nequaquam,by no means,by no means,True
+curated:solent_2sam,curated:solent,are accustomed,are accustomed,True
+curated:tuae_2sam,curated:tuae_num_b1,your,your,True
+curated:pedes_2sam,curated:pedes,feet,feet,True
+curated:venisset_2sam,curated:venisset,had come,had come,True
+curated:multitudo_2sam,curated:multitudo_deu,multitude,multitude,True
+curated:cibum_2sam,w:cib,food,food,True
+curated:panem_2sam,w:pan,bread,bread,True
+curated:vel_2sam,w:vel,or,or,True
+curated:aliud_2sam,curated:aliud_else,else,else,True
+curated:cuncta_2sam,curated:cuncta,all,all,True
+curated:conspectu_2sam,curated:conspectu_sight,sight,sight,True
+curated:populi_2sam,curated:populi_of_the_people,of the people,of the people,True
+curated:rege_2sam,w:reg,king,king,True
+curated:malum_2sam,curated:malum_num,evil,evil,True
+curated:duo_2sam,curated:duo,two,two,True
+curated:principes_2sam,curated:principes,leaders (chiefs),leaders (chiefs),True
+curated:fugerunt_2sam,curated:fugerunt,fled,fled,True
+curated:tempus_2sam,curated:tempus,time,time,True
+curated:nutrix_2sam,w:nutrix,nurse,nurse,True
+curated:habuitque_2sam,curated:habuitque,and had,and had,True
+curated:ingressi_2sam,curated:ingressi_num,entered,entered,True
+curated:triticum_2sam,w:tritic,wheat,wheat,True
+curated:tritici_2sam,w:tritici,of wheat,of wheat,True
+curated:fuissent_2sam,curated:fuissent,had (been),had (been),False
+curated:dixeruntque_2sam,curated:dixeruntque,and they said,and they said,True
+curated:inimici_2sam,curated:inimici_levfix,enemies,enemies,True
+curated:quaerebat_2sam,curated:quaerebat,sought,sought,True
+curated:dedit_2sam,curated:dedit,gave,gave,True
+curated:meo_2sam,curated:meo_num,my,my,True
+curated:semine_2sam,w:semin,seed,seed,True
+curated:respondens_2sam,curated:respondens,answering,answering,True
+curated:eruit_2sam,curated:eruit,delivered,delivered,True
+curated:dixerat_2sam,curated:dixerat,had said,had said,True
+curated:dare_2sam,curated:dare,to give,to give,True
+curated:homines_2sam,curated:homines,men (people),men (people),True
+curated:virum_2sam,w:vir,man,man,True
+curated:sanguinem_2sam,w:sanguin,blood,blood,True
+curated:tulerunt_2sam,curated:tulerunt,took,took,True
+curated:caro_2sam,curated:caro,flesh,flesh,True
+curated:triginta_2sam,w:triginta,thirty,thirty,True
+curated:mensibus_2sam,curated:mensibus,months,months,True
+curated:dictumque_2sam,curated:dictumque,and (it was) said,and (it was) said,True
+curated:idcirco_2sam,curated:idcirco,therefore (for that reason),therefore (for that reason),True
+curated:habitavit_2sam,curated:habitavit_num,dwelt,dwelt,True
+curated:aedificavit_2sam,curated:aedificavit,built,built,True
+curated:gyrum_2sam,curated:gyrum_num,circuit,circuit,True
+curated:lignorum_2sam,curated:lignorum_lev,of wood,of wood,True
+curated:alii_2sam,curated:alii,others,others,True
+curated:ascenderunt_2sam,curated:ascenderunt,came up,came up,True
+curated:universi_2sam,curated:universi_all,all,all,True
+curated:descendit_2sam,curated:descendit_num,came down,came down,True
+curated:praesidium_2sam,curated:praesidium,protection (defense),protection (defense),True
+curated:valle_2sam,curated:valle,valley,valley,True
+curated:dabo_2sam,curated:dabo,I will give,I will give,True
+curated:baal_2sam,curated:baal,Baal (proper name),Baal (proper name),True
+curated:inimicos_2sam,curated:inimicos,enemies,enemies,True
+curated:contra_2sam,curated:contra_against,against,against,True
+curated:praelium_battle_2sam2,curated:praelium,battle,battle,False
+curated:castra_camp_2sam2,curated:exo_castra,camp,camp,True
+curated:praeceperat_2sam,curated:praeceperat,had commanded,had commanded,True
+curated:rursum_2sam,curated:rursum,again,again,True
+curated:millia_2sam,curated:millia,thousands,thousands,True
+curated:surrexitque_2sam,curated:surrexitque,and rose up,and rose up,True
+curated:extendit_2sam,curated:extendit_stretched,stretched out,stretched out,True
+curated:tenuit_2sam,curated:tenuit,held (it),held (it),True
+curated:iratusque_2sam,curated:iratusque,and (was) angry,and (was) angry,True
+curated:nuntiatumque_2sam,curated:nuntiatumque,and (it was) told,and (it was) told,True
+curated:viribus_2sam,curated:viribus,strength,strength,True
+curated:ephod_2sam,curated:ephod,ephod (the priestly garment),ephod (the priestly garment),True
+curated:intrasset_2sam,curated:intrasset,had entered,had entered,False
+curated:vidit_2sam,curated:vidit_saw,saw,saw,True
+curated:corde_2sam,w:cord,heart,heart,True
+curated:tabernaculi_2sam,curated:exo_tabernaculi_a054,of the tent,of the tent,False
+curated:obtulit_2sam,curated:obtulit,offered,offered,True
+curated:offerens_2sam,curated:offerens,offering,offering,True
+curated:viro_man_2sam,w:vir,man,man,True
+curated:mulieri_2sam,curated:mulieri_num,to the woman,to the woman,True
+curated:suae_his_own_2sam,curated:suae_his_own,his (own),his (own),True
+curated:occursum_2sam,curated:occursum,meeting,meeting,True
+curated:elegit_2sam,curated:elegit,chose,chose,True
+curated:patrem_2sam,w:patr,father,father,True
+curated:ero_2sam,curated:ero,I will be,I will be,True
+curated:oculis_2sam,curated:oculis,eyes,eyes,True
+curated:meis_2sam,curated:meis_num,my,my,True
+curated:quibus_2sam,curated:quibus_which,which,which,True
+curated:locuta_2sam,curated:locuta_num,spoke,spoke,True
+curated:natus_2sam,curated:natus,born,born,True
+curated:prophetam_2sam,curated:prophetam,prophet,prophet,True
+curated:tuo_2sam,curated:tuo_b1,your,your,True
+curated:sermo_2sam,curated:sermo_num,word,word,True
+curated:loquere_2sam,curated:loquere,speak!,speak!,True
+curated:servum_2sam,curated:servum_b1,servant,servant,True
+curated:dicit_2sam,curated:dicit,says,says,True
+curated:aedificabis_2sam,curated:aedificabis_deu,you will build,you will build,True
+curated:qua_2sam,curated:qua_which,which,which,True
+curated:eduxi_2sam,curated:eduxi,I brought out (led out),I brought out (led out),True
+curated:tabernaculo_2sam,w:tabernacul,tent,tent,True
+curated:loca_2sam,curated:loca_num,places,places,True
+curated:loquens_2sam,curated:loquens,speaking,speaking,False
+curated:praecepi_2sam,curated:praecepi,I commanded,I commanded,True
+curated:greges_2sam,curated:greges,flocks,flocks,True
+curated:facie_2sam,curated:facie_b1,face,face,True
+curated:sub_2sam,w:sub,under,under,True
+curated:judices_2sam,curated:judices,judges,judges,True
+curated:utero_2sam,curated:utero,womb,womb,True
+curated:ipse_2sam,curated:ipse_he_himself,he himself,he himself,True
+curated:virorum_2sam,curated:virorum,of men,of men,True
+curated:hominum_2sam,curated:hominum,of men (people),of men (people),True
+curated:quem_2sam,curated:quem_whom,whom,whom,True
+curated:jugiter_2sam,curated:jugiter,continually,continually,True
+curated:secundum_2sam,curated:secundum,according to,according to,True
+curated:visionem_2sam,w:vision,vision,vision,True
+curated:sedit_2sam,curated:sedit,sat,sat,True
+curated:quis_2sam,curated:quis_who,who,who,True
+curated:domine_o_lord_2sam,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:deus_god_2sam,curated:deus_num,God,God,False
+curated:adam_2sam,curated:adam,Adam,Adam,True
+curated:cor_2sam,w:cor,heart,heart,True
+curated:similis_2sam,curated:similis_num,like (similar),like (similar),True
+curated:auribus_2sam,curated:auribus,ears,ears,True
+curated:ivit_2sam,curated:ivit,went,went,True
+curated:erunt_2sam,curated:erunt_will_be,will be,will be,True
+curated:bona_2sam,curated:bona_good,good,good,True
+curated:benedictione_blessing_2sam,w:benediction,blessing,blessing,True
+curated:humiliavit_2sam,curated:humiliavit,humbled,humbled,True
+curated:moab_2sam,curated:moab,Moab (proper name),Moab (proper name),True
+curated:factusque_2sam,curated:factusque,and became,and became,True
+curated:septingentis_2sam,w:septingent,seven hundred,seven hundred,True
+curated:millibus_2sam,curated:millibus,thousands,thousands,True
+curated:peditum_2sam,curated:peditum,of foot soldiers,of foot soldiers,True
+curated:robur_2sam,curated:robur,strength,strength,True
+curated:domino_to_the_lord_2sam,curated:exo_domino_a111,to the LORD (YHWH),to the LORD (YHWH),False
+curated:quas_2sam,curated:quas_b1,which,which,True
+curated:ammon_2sam,curated:ammon,Ammon,Ammon,True
+curated:octo_2sam,w:octo,eight,eight,True
+curated:faciebat_2sam,curated:faciebat,was doing,was doing,True
+curated:judicium_2sam,curated:judicium_num,judgment,judgment,True
+curated:aliquis_2sam,curated:aliquis,someone,someone,True
+curated:ubi_2sam,curated:ubi,where,where,True
+curated:faciens_2sam,curated:faciens_num,making,making,True
+curated:agros_2sam,curated:agros,fields,fields,True
+curated:mensa_2sam,curated:mensa,table,table,True
+curated:mortuum_2sam,curated:mortuum,dead (person),dead (person),True
+curated:fuerunt_2sam,curated:fuerunt_num,were,were,True
+curated:cibos_2sam,w:cib,food,food,True
+curated:quindecim_2sam,w:quindecim,fifteen,fifteen,True
+curated:domine_lord_master_2sam,curated:domine_lord_master_hc,lord (master),lord (master),False
+curated:habebat_2sam,curated:habebat_num,had,had,True
+curated:cognatio_2sam,curated:cognatio,family (clan),family (clan),True
+curated:habitabat_2sam,curated:habitabat_num,dwelt,dwelt,True
+curated:pede_2sam,w:ped,foot,foot,True
+curated:pater_2sam,w:pater,father,father,True
+curated:venissent_2sam,curated:venissent,had come,had come,True
+curated:ideo_2sam,curated:ideo,therefore,therefore,True
+curated:valde_2sam,curated:valde,very (greatly),very (greatly),True
+curated:mandavit_2sam,curated:mandavit_num,commanded,commanded,True
+curated:barba_2sam,curated:barba,beard,beard,False
+curated:videntes_2sam,curated:videntes,seeing,seeing,True
+curated:fecissent_2sam,curated:fecissent,had done,had done,True
+curated:miserunt_2sam,curated:miserunt,sent,sent,True
+curated:direxerunt_2sam,curated:direxerunt_drew,drew up (battle line),drew up (battle line),True
+curated:aciem_2sam,curated:aciem,battle line,battle line,True
+curated:videns_seeing_2sam,curated:videns,seeing,seeing,True
+curated:reliquam_2sam,curated:reliquam,remaining (the rest),remaining (the rest),True
+curated:tradidit_2sam,curated:tradidit_handed_over,handed over,handed over,True
+curated:adversus_2sam,curated:adversus,against,against,True
+curated:vir_man_2sam,w:vir,man,man,True
+curated:civitate_2sam,curated:civitate,city,city,True
+curated:nostri_2sam,curated:nostri_our_num,our,our,True
+curated:ipsi_2sam,curated:ipsi_they_themselves,they themselves,they themselves,True
+curated:congregati_2sam,curated:congregati,gathered together,gathered together,True
+curated:pariter_2sam,curated:pariter_num,together,together,True
+curated:misitque_2sam,curated:misitque,and sent,and sent,True
+curated:eduxit_2sam,curated:eduxit_num,brought out,brought out,True
+curated:pugnaverunt_2sam,curated:pugnaverunt,fought,fought,True
+curated:occidit_2sam,curated:occidit,killed,killed,True
+curated:principem_2sam,curated:principem,leader (chief),leader (chief),True
+curated:esse_2sam,curated:esse,to be,to be,True
+curated:quinquaginta_2sam,w:quinquaginta,fifty,fifty,True
+curated:fecerunt_2sam,curated:fecerunt_did,did,did,True
+curated:servierunt_2sam,curated:servierunt,served,served,True
+curated:tempore_2sam,curated:tempore,time,time,True
+curated:bella_2sam,curated:bella,wars,wars,True
+curated:procedere_2sam,curated:procedere,to go forth,to go forth,True
+curated:viditque_2sam,curated:viditque,and saw,and saw,True
+curated:mulierem_2sam,curated:mulierem,woman,woman,False
+curated:mulier_2sam,curated:mulier,woman,woman,False
+curated:dormivit_2sam,curated:dormivit,slept,slept,True
+curated:statimque_2sam,curated:statimque,and immediately,and immediately,True
+curated:reversa_2sam,curated:reversa,returned,returned,True
+curated:recte_2sam,curated:recte,rightly,rightly,True
+curated:cibus_2sam,curated:cibus,food,food,True
+curated:via_2sam,curated:via_way,way,way,True
+curated:venisti_2sam,curated:venisti,you came,you came,True
+curated:meus_2sam,curated:meus_num,my,my,True
+curated:hic_here_2sam,curated:hic_here,here,here,True
+curated:cras_2sam,w:cras,tomorrow,tomorrow,True
+curated:mansit_2sam,curated:mansit,remained (stayed),remained (stayed),True
+curated:vespere_2sam,w:vesper,evening,evening,True
+curated:urbem_2sam,w:urb,city,city,True
+curated:fortissimos_2sam,curated:fortissimos,very strong,very strong,True
+curated:egressique_2sam,curated:egressique_and_having_gone,and having gone out,and having gone out,True
+curated:praecepitque_2sam,curated:praecepitque,and commanded,and commanded,True
+curated:sermones_2sam,curated:sermones,words,words,True
+curated:videris_2sam,curated:videris_b1,you will have seen,you will have seen,False
+curated:desuper_2sam,curated:desuper,above (on top),above (on top),True
+curated:nonne_2sam,curated:nonne,"not? (expects ""yes"")","not? (expects ""yes"")",True
+curated:interfecit_2sam,curated:interfecit,killed,killed,True
+curated:agrum_2sam,curated:agrum,field,field,True
+curated:impetu_2sam,curated:impetu,swiftness (rush),swiftness (rush),True
+curated:civitatis_2sam,curated:civitatis,of the city,of the city,True
+curated:res_2sam,curated:res,thing (matter),thing (matter),True
+curated:hunc_2sam,curated:hunc,this,this,True
+curated:conforta_2sam,curated:conforta,encourage (strengthen),encourage (strengthen),True
+curated:alter_2sam,curated:alter_the_other,the other,the other,True
+curated:oves_2sam,curated:oves,sheep,sheep,True
+curated:nihil_2sam,w:nihil,nothing,nothing,True
+curated:praeter_2sam,curated:praeter_besides,besides,besides,True
+curated:comedens_2sam,curated:comedens,eating,eating,True
+curated:bibens_2sam,curated:bibens,drinking,drinking,True
+curated:sinu_2sam,curated:sinu,bosom (lap),bosom (lap),True
+curated:eratque_2sam,curated:eratque,and was,and was,True
+curated:hominem_2sam,curated:hominem,man (human being),man (human being),True
+curated:ob_2sam,curated:ob,because of (for),because of (for),True
+curated:recedet_2sam,curated:recedet,will depart,will depart,True
+curated:peccatum_2sam,curated:peccatum,sin,sin,True
+curated:morieris_2sam,curated:morieris,you will die,you will die,True
+curated:dominum_the_lord_yhwh_2sam2,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:comedit_2sam,curated:comedit,ate,ate,True
+curated:audiebat_2sam,curated:audiebat,heard (was hearing),heard (was hearing),True
+curated:nostram_2sam,curated:nostram,our,our,True
+curated:puer_2sam,curated:puer,boy (young man),boy (young man),True
+curated:affliget_2sam,curated:affliget,shall afflict (oppress),shall afflict (oppress),False
+curated:vidisset_2sam,curated:vidisset_num,had seen,had seen,True
+curated:intellexit_2sam,curated:intellexit,understood,understood,True
+curated:surrexit_2sam,curated:surrexit_num,rose,rose,True
+curated:vadam_2sam,curated:vadam_i_will_go,I will go,I will go,True
+curated:ingressusque_2sam,curated:ingressusque,and having entered,and having entered,True
+curated:genuit_2sam,curated:genuit_begot,begot,begot,True
+curated:domino_to_the_lord_2sam2,curated:exo_domino_a111,to the LORD (YHWH),to the LORD (YHWH),False
+curated:diligeret_2sam,curated:diligeret,loved,loved,False
+curated:pugnabat_2sam,curated:pugnabat,was fighting,was fighting,True
+curated:congrega_2sam,curated:congrega,gather!,gather!,True
+curated:fuerit_will_have_been_2sam,curated:fuerit_is_b1,will have been,will have been,False
+curated:pondo_2sam,curated:pondo,by weight (weighing),by weight (weighing),True
+curated:auri_2sam,curated:auri,of gold,of gold,True
+curated:habens_2sam,curated:habens,having,having,True
+curated:divisitque_2sam,curated:divisitque,and (he) divided,and (he) divided,True
+curated:sororem_2sam,w:soror,sister,sister,True
+curated:fili_2sam,w:fili,son,son,True
+curated:cur_2sam,curated:cur,why,why,True
+curated:venerit_2sam,curated:venerit,will have come,will have come,False
+curated:oro_2sam,curated:oro,I beg (pray),I beg (pray),True
+curated:soror_2sam,w:soror,sister,sister,True
+curated:coepit_2sam,curated:coepit,began,began,True
+curated:obsecro_2sam,curated:obsecro,I beseech (pray),I beseech (pray),True
+curated:duas_2sam,curated:duas,two,two,True
+curated:veni_come_2sam,curated:veni_come,come!,come!,True
+curated:coxit_2sam,curated:coxit,cooked,cooked,True
+curated:acquiescere_2sam,curated:acquiescere,to yield (comply),to yield (comply),True
+curated:habuit_2sam,curated:habuit,had,had,True
+curated:surge_2sam,curated:surge,rise (arise)!,rise (arise)!,True
+curated:foras_2sam,curated:foras,outside (out),outside (out),True
+curated:fores_2sam,curated:fores_num,doors,doors,True
+curated:aspergens_2sam,curated:aspergens,sprinkling,sprinkling,True
+curated:manibus_2sam,curated:manibus_b1,hands,hands,True
+curated:re_2sam,curated:re,matter (thing),matter (thing),True
+curated:spiritum_2sam,curated:spiritum,spirit,spirit,True
+curated:veniamus_2sam,curated:veniamus_deu,we come,we come,False
+curated:ire_2sam,curated:ire,to go,to go,True
+curated:vis_2sam,curated:vis,you want (will),you want (will),True
+curated:venire_2sam,curated:venire,to come,to come,True
+curated:nobiscum_2sam,curated:nobiscum,with us,with us,True
+curated:saltem_2sam,curated:saltem,at least,at least,True
+curated:vadat_2sam,curated:vadat,let him go,let him go,True
+curated:fuerit_will_have_been_2sam2,curated:fuerit_is_b1,will have been,will have been,False
+curated:percutite_2sam,curated:percutite,strike!,strike!,True
+curated:timere_2sam,curated:timere,to fear,to fear,True
+curated:singuli_2sam,curated:singuli_num,each,each,True
+curated:pergerent_2sam,curated:pergerent,were going,were going,False
+curated:solus_2sam,curated:solus,alone,alone,True
+curated:oculos_2sam,curated:oculos,eyes,eyes,True
+curated:veniebat_2sam,curated:veniebat,was coming,was coming,True
+curated:latere_2sam,w:later,side,side,True
+curated:fugiens_2sam,curated:fugiens,fleeing,fleeing,True
+curated:diebus_2sam,curated:diebus_b1,days,days,True
+curated:sis_you_may_be_2sam,curated:sis,you may be,you may be,True
+curated:loqueris_2sam,curated:loqueris,you shall speak,you shall speak,True
+curated:heu_2sam,curated:heu,alas,alas,True
+curated:vidua_2sam,w:vidu,widow,widow,True
+curated:agro_2sam,curated:agro,field,field,True
+curated:consurgens_2sam,curated:consurgens,rising,rising,True
+curated:reliquiae_2sam,curated:reliquiae,remains (stores),remains (stores),True
+curated:vult_2sam,curated:vult,wants,wants,True
+curated:penitus_2sam,curated:penitus,utterly (completely),utterly (completely),True
+curated:haereditate_inheritance_hc_2sam,curated:haereditate,inheritance,inheritance,False
+curated:dicat_2sam,curated:dicat,may say,may say,True
+curated:sacrificium_2sam,curated:sacrificium,sacrifice,sacrifice,False
+curated:angelus_2sam,w:angel,angel,angel,True
+curated:benedictione_blessing_2sam2,w:benediction,blessing,blessing,False
+curated:maledictione_2sam,curated:maledictione,curse,curse,True
+curated:istis_2sam,curated:istis_these,these,these,True
+curated:praecepit_commanded_2sam,curated:praecepit_num,commanded,commanded,False
+curated:habet_2sam,curated:habet,has,has,True
+curated:feci_2sam,curated:feci,I have done (made),I have done (made),True
+curated:inveni_2sam,curated:inveni,I found,I found,True
+curated:revertatur_2sam,curated:revertatur,let him return,let him return,True
+curated:verticem_2sam,curated:verticem_num,top,top,True
+curated:ulla_2sam,curated:ulla,any,any,True
+curated:capillum_2sam,curated:capillum,hair,hair,True
+curated:semel_2sam,curated:semel,once,once,True
+curated:capitis_2sam,curated:capitis,of the head,of the head,True
+curated:ducentis_2sam,w:ducent,two hundred,two hundred,True
+curated:secundo_2sam,curated:secundo_num,second,second,True
+curated:habentem_2sam,curated:habentem,having,having,True
+curated:ite_2sam,curated:ite,go!,go!,True
+curated:agri_of_the_field_2sam,curated:agri,of the field,of the field,False
+curated:melius_2sam,curated:melius,better,better,True
+curated:meae_2sam,curated:meae_num,my,my,True
+curated:stabat_2sam,curated:stabat,was standing,was standing,True
+curated:dicebat_2sam,curated:dicebat,was saying,was saying,True
+curated:audiat_2sam,curated:audiat_num,may hear (obey),may hear (obey),True
+curated:annos_2sam,curated:annos,years,years,True
+curated:vovit_2sam,curated:vovit,vowed,vowed,True
+curated:syriae_2sam,curated:syriae,of Syria,of Syria,True
+curated:ierunt_2sam,curated:ierunt,went,went,True
+curated:euntes_2sam,w:eunt,going,going,True
+curated:causam_2sam,curated:causam_deu,cause (case),cause (case),True
+curated:surgite_2sam,curated:surgite,arise!,arise!,True
+curated:nobis_to_us_2sam,curated:nobis_to_us,to us,to us,True
+curated:noster_2sam,w:noster,our,our,True
+curated:libenter_2sam,w:libenter,willingly,willingly,True
+curated:dereliquit_forsook_2sam,curated:dereliquit,forsook,forsook,True
+curated:mulieres_2sam,curated:mulieres,women,women,True
+curated:procul_2sam,curated:procul,far (away),far (away),True
+curated:domo_house_2sam2,curated:domo_num,house,house,False
+curated:pugnatores_2sam,curated:pugnatores,fighters (fighting men),fighters (fighting men),True
+curated:sexcenti_2sam,curated:sexcenti,six hundred,six hundred,True
+curated:fueris_2sam,curated:fueris_num_b1,you will have been,you will have been,False
+curated:reliqua_2sam,curated:reliqua,the rest,the rest,True
+curated:flebant_2sam,curated:flebant,were weeping,were weeping,True
+curated:voce_2sam,curated:voce_deu,voice,voice,True
+curated:sacerdos_2sam,curated:sacerdos_levfix,priest,priest,True
+curated:levitae_2sam,curated:levitae,Levites,Levites,True
+curated:tabernaculum_2sam,w:tabernacul,tent,tent,True
+curated:sacerdotem_2sam,curated:sacerdotem,priest,priest,True
+curated:ascenderet_2sam,curated:ascenderet,was going up,was going up,False
+curated:occurrit_2sam,curated:occurrit,met,met,True
+curated:veneris_2sam,curated:veneris_b1,you will have come,you will have come,False
+curated:revertaris_2sam,curated:revertaris_deu,you return,you return,False
+curated:dixeris_2sam,curated:dixeris_deu,you will have said,you will have said,False
+curated:quodcumque_2sam,curated:quodcumque,whatever,whatever,True
+curated:amico_2sam,curated:amico,friend,friend,True
+curated:asini_2sam,curated:asini,donkeys,donkeys,True
+curated:vinum_2sam,w:vin,wine,wine,True
+curated:cognatione_2sam,curated:cognatione_num,kindred (family),kindred (family),True
+curated:gera_2sam,curated:gera,Gera (proper name),Gera (proper name),True
+curated:dextro_2sam,curated:dextro,right,right,True
+curated:loquebatur_2sam,curated:loquebatur,was speaking,was speaking,True
+curated:egredere_2sam,curated:egredere,go out!,go out!,True
+curated:belial_2sam,curated:belial,Belial (proper name),Belial (proper name),True
+curated:mala_2sam,curated:mala_num,bad (evil),bad (evil),True
+curated:dicere_2sam,curated:dicere,to say,to say,True
+curated:mittens_2sam,curated:mittens,sending,sending,True
+curated:patri_2sam,curated:patri_num,to the father,to the father,True
+curated:debeamus_2sam,curated:debeamus,we should (ought to),we should (ought to),True
+curated:audierit_2sam,curated:audierit_num_b1,will have heard,will have heard,False
+curated:illis_2sam,curated:illis_those,those,those,True
+curated:percutiam_i_will_strike_2sam,curated:percutiam,I will strike,I will strike,False
+curated:audiamus_2sam,curated:audiamus,we may hear,we may hear,True
+curated:forsitan_2sam,w:forsitan,perhaps,perhaps,True
+curated:aut_2sam,curated:aut,or,or,True
+curated:ceciderit_2sam,curated:ceciderit_num_b1,will have fallen,will have fallen,False
+curated:principio_2sam,w:principi,beginning,beginning,True
+curated:leonis_2sam,curated:leonis,of a lion,of a lion,True
+curated:fuerit_will_have_been_2sam3,curated:fuerit_is_b1,will have been,will have been,False
+curated:funes_2sam,curated:funes,cords (ropes),cords (ropes),True
+curated:tale_2sam,curated:tale,such (a thing),such (a thing),True
+curated:cito_2sam,curated:cito,quickly,quickly,True
+curated:absque_2sam,curated:absque_without,without,without,True
+curated:profecti_2sam,curated:profecti_num,set out (departed),set out (departed),True
+curated:poterant_2sam,curated:poterant_num,were able,were able,True
+curated:puteum_2sam,w:pute,well,well,True
+curated:latuit_2sam,curated:latuit,was hidden (from),was hidden (from),True
+curated:aqua_2sam,curated:aqua,water,water,True
+curated:at_2sam,curated:at,but,but,True
+curated:puteo_2sam,w:pute,well,well,True
+curated:sepultus_2sam,curated:sepultus,buried,buried,True
+curated:vocabatur_2sam,curated:vocabatur,was called,was called,True
+curated:castrametatus_2sam,curated:castrametatus,encamped,encamped,True
+curated:obtulerunt_2sam,curated:obtulerunt,presented,presented,True
+curated:mel_2sam,curated:mel,honey,honey,True
+curated:dederuntque_2sam,curated:dederuntque,and they gave,and they gave,True
+curated:fame_2sam,w:fam,hunger,hunger,True
+curated:siti_2sam,curated:siti,thirst,thirst,True
+curated:egrediar_2sam,curated:egrediar,I will go out,I will go out,True
+curated:sis_you_should_be_2sam,curated:sis_you_should_be,you should be,you should be,True
+curated:urbe_2sam,w:urb,city,city,True
+curated:turmas_2sam,curated:turmas_num,companies (troops),companies (troops),True
+curated:plures_2sam,curated:plures_num,more,more,True
+curated:sedens_2sam,curated:sedens,sitting,sitting,True
+curated:subter_2sam,curated:subter,beneath,beneath,True
+curated:audientibus_2sam,curated:audientibus,hearing,hearing,True
+curated:eas_2sam,curated:eas_b1,them,them,True
+curated:juvenes_2sam,curated:juvenes,young men,young men,True
+curated:volens_2sam,curated:volens,wishing,wishing,True
+curated:tabernacula_2sam,curated:tabernacula_tents_tabernacles,tents (tabernacles),tents (tabernacles),True
+curated:habeo_2sam,curated:habeo,I have,I have,True
+curated:appellatur_2sam,curated:appellatur,is called,is called,True
+curated:alia_2sam,curated:alia_lev,other,other,True
+curated:cucurrit_2sam,curated:cucurrit,ran,ran,True
+curated:rursus_2sam,curated:rursus,again,again,True
+curated:sedebat_2sam,curated:sedebat,sat,sat,True
+curated:solum_2sam,curated:solum,only (alone),only (alone),True
+curated:portans_2sam,curated:portans,carrying,carrying,True
+curated:benedictus_2sam,curated:benedictus,blessed,blessed,True
+curated:pax_2sam,w:pax,peace,peace,True
+curated:vadens_2sam,curated:vadens,going,going,True
+curated:versa_2sam,curated:versa,turned (into),turned (into),True
+curated:operuit_2sam,curated:operuit,covered,covered,True
+curated:diligis_2sam,curated:diligis,you love,you love,True
+curated:vere_2sam,curated:vere,truly,truly,True
+curated:exieris_2sam,curated:exieris,you will have gone out,you will have gone out,False
+curated:praesens_2sam,w:praesens,present,present,False
+curated:porta_2sam,curated:porta,gate,gate,True
+curated:liberavit_2sam,curated:liberavit,delivered,delivered,True
+curated:bello_2sam,curated:bello,war,war,True
+curated:loquimini_2sam,curated:loquimini,speak!,speak!,True
+curated:ac_2sam,curated:ac,and,and,True
+curated:primus_2sam,curated:primus,first,first,True
+curated:verbis_2sam,curated:verbis,words,words,True
+curated:morti_2sam,curated:morti,to death,to death,True
+curated:possum_2sam,curated:possum,I am able (can),I am able (can),True
+curated:possessiones_2sam,curated:possessiones,possessions,possessions,False
+curated:descendens_2sam,curated:descendens,descending,descending,True
+curated:id_2sam,curated:id_num,that,that,True
+curated:quot_2sam,w:quot,how many,how many,True
+curated:revertar_2sam,curated:revertar,I will return,I will return,True
+curated:matris_2sam,curated:matris,of the mother,of the mother,True
+curated:quidquid_2sam,curated:quidquid,whatever,whatever,True
+curated:placuerit_2sam,curated:placuerit_deu,will have pleased,will have pleased,False
+curated:tantum_2sam,curated:tantum_num,only,only,True
+curated:munera_2sam,curated:munera_lev,gifts (offerings),gifts (offerings),True
+curated:haereditas_inheritance_hc_2sam,curated:haereditas,inheritance,inheritance,False
+curated:essent_2sam,curated:essent_num,were,were,False
+curated:lapidem_2sam,w:lapid,stone,stone,True
+curated:mensuram_2sam,w:mensur,measure,measure,True
+curated:percutere_to_strike_2sam,curated:percutere,to strike,to strike,False
+curated:dextera_2sam,curated:dextera,right hand,right hand,True
+curated:interea_2sam,w:interea,meanwhile,meanwhile,True
+curated:quidam_certain_ones_2sam,curated:quidam,certain (ones),certain (ones),True
+curated:transeuntes_2sam,curated:transeuntes,passing through,passing through,True
+curated:illo_that_2sam,curated:illo_that,that,that,True
+curated:sequens_2sam,curated:sequens,following (next),following (next),True
+curated:audite_2sam,curated:audite,hear!,hear!,True
+curated:veritatem_truth_2sam2,curated:veritatem,truth,truth,False
+curated:monte_2sam,w:mont,mountain,mountain,True
+curated:recedemus_2sam,curated:recedemus,we will depart,we will depart,True
+curated:vultis_2sam,curated:vultis,you want,you want,True
+curated:finibus_2sam,curated:finibus_num,borders,borders,True
+curated:quinque_2sam,w:quinque,five,five,True
+curated:genuerat_2sam,curated:genuerat,had borne,had borne,True
+curated:supra_2sam,curated:supra_deu,above,above,True
+curated:petram_2sam,curated:petram_rock,rock,rock,True
+curated:noctem_2sam,curated:noctem,night,night,True
+curated:feceruntque_2sam,curated:feceruntque,and did,and did,True
+curated:ferrum_2sam,curated:ferrum,iron,iron,True
+curated:juraverunt_2sam,curated:juraverunt,swore,swore,True
+curated:quatuor_2sam,w:quatuor,four,four,True
+curated:petra_2sam,curated:petra,rock,rock,True
+curated:fortis_strong_2sam,curated:fortis,strong,strong,False
+curated:montium_2sam,curated:montium,of the mountains,of the mountains,True
+curated:dabit_2sam,curated:dabit,will give,will give,True
+curated:consumpsit_2sam,curated:consumpsit,consumed,consumed,True
+curated:spiritus_2sam,curated:spiritus_num,spirit,spirit,True
+curated:aquis_2sam,curated:aquis_b1,waters,waters,True
+curated:manuum_2sam,curated:manuum,of hands (gen. pl.),of hands (gen. pl.),False
+curated:facies_2sam,curated:facies_make,you will make,you will make,True
+curated:igne_2sam,curated:igne,fire,fire,True
+curated:nostrum_2sam,curated:nostrum_our_of_us,our (of us),our (of us),True
+curated:fortitudine_2sam,curated:fortitudine,strength,strength,True
+curated:excelsa_high_lofty_2sam,curated:excelsa_high_lofty,high (lofty),high (lofty),True
+curated:dedisti_2sam,curated:dedisti,you gave,you gave,True
+curated:conteram_2sam,curated:conteram,I will crush,I will crush,True
+curated:gentium_2sam,curated:gentium,of the nations,of the nations,True
+curated:deus_god_2sam2,curated:deus_num,God,God,False
+curated:populos_2sam,curated:populos,peoples (clans),peoples (clans),True
+curated:linguam_2sam,w:lingu,tongue,tongue,True
+curated:timore_2sam,w:timor,fear,fear,True
+curated:lux_2sam,curated:lux,light,light,True
+curated:sole_2sam,curated:sole,sun,sun,True
+curated:patrui_2sam,curated:patrui,of the uncle (father's brother),of the uncle (father's brother),True
+curated:illuc_2sam,curated:illuc,to that place,to that place,True
+curated:gladio_sword_2sam,w:gladi,sword,sword,True
+curated:percussitque_2sam,curated:percussitque,and struck,and struck,True
+curated:speluncam_2sam,w:spelunc,cave,cave,True
+curated:daret_2sam,curated:daret_deu,he might give,he might give,True
+curated:aquam_2sam,curated:aquam_b1,water,water,True
+curated:bibere_2sam,curated:bibere,to drink,to drink,True
+curated:descendisset_2sam,curated:descendisset,had come down,had come down,True
+curated:furor_2sam,curated:furor,fury (anger),fury (anger),True
+curated:principum_2sam,curated:principum,of the leaders (chiefs),of the leaders (chiefs),True
+curated:chananaei_2sam,curated:chananaei,of a Canaanite,of a Canaanite,True
+curated:pugnatorum_2sam,curated:pugnatorum,of the fighters (warriors),of the fighters (warriors),True
+curated:stulte_2sam,w:stulte,foolishly,foolishly,True
+curated:certe_2sam,curated:certe,indeed,indeed,True
+curated:septuaginta_2sam,w:septuaginta,seventy,seventy,True
+curated:angelum_2sam,w:angel,angel,angel,True
+curated:area_2sam,curated:area,threshing floor,threshing floor,True
+curated:transire_2sam,curated:transire,to cross over,to cross over,True
+curated:placet_2sam,curated:placet,it pleases,it pleases,True
+curated:holocaustum_2sam,curated:holocaustum,burnt offering,burnt offering,True
+curated:votum_2sam,curated:votum,vow,vow,True

@@ -40,6 +40,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.latinpoc.learner.data.BookTitles
+import com.latinpoc.learner.data.DouayCopy
 import com.latinpoc.learner.data.Gloss
 import com.latinpoc.learner.data.GlossDisplay
 import com.latinpoc.learner.data.Token
@@ -143,7 +144,7 @@ fun VerseScreen(
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
             Spacer(Modifier.height(6.dp))
-            Text(verse.english.text, style = MaterialTheme.typography.bodyLarge)
+            Text(DouayCopy.joinedLine(verse.english) ?: verse.english.text, style = MaterialTheme.typography.bodyLarge)
             Text(
                 "${verse.english.source} · ${verse.english.license}",
                 style = MaterialTheme.typography.bodySmall,
