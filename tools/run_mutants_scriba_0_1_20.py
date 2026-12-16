@@ -204,7 +204,7 @@ MUTANTS = [
     ('DG02 a Genesis source-table entry points one verse off', PIPE, '(41, 8): (41, 10)', '(41, 8): (41, 9)'),
     ('DG03 Lev 1:2 takes its neighbour 1:3', PIPE, '    src = DOUAY_SOURCES[book].get((c, v), (c, v))\n', '    src = DOUAY_SOURCES[book].get((c, v), (c, v + 1) if (book, c, v) == ("Lev", 1, 2) else (c, v))\n'),
     ('DG04 the guard no longer needs the same verse to score highest', PIPE, ' and same == max(scores.values())', ''),
-    ('DG05 the drbo pin hash is edited', PIPE, 'DRBO_DOUAY_SHA256 = "0d29dd96fa', 'DRBO_DOUAY_SHA256 = "0d29dd96fb'),
+    ('DG05 the drbo pin hash is edited', PIPE, 'DRBO_DOUAY_SHA256 = "a44c26b813', 'DRBO_DOUAY_SHA256 = "a44c26b814'),
     ('DG06 the Gen 2:5 OCR fix is dropped', PIPE, '    (2, 5): (("spring", "sprung", 1),),\n', ''),
     ('DG07 the Gen 12:16 style fix is dropped', PIPE, '    (12, 16): (("menservants", "men servants", 1),),\n', ''),
     ('DG08 the Lev 14:36 line-break fix is dropped', PIPE, '(14, 36): (("after- wards", "afterwards", 1),),\n', ''),

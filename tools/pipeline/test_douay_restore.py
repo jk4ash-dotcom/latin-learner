@@ -69,7 +69,7 @@ class DouayRestoreTest(unittest.TestCase):
                 self.assertEqual(max(scores.values()), scores[src[1]], (osis, c, v, src))
 
     def test_restores_are_drbo_verbatim_and_the_only_gaps(self):
-        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}},
+        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}, "Josh": {(2, 10), (18, 21)}},
                          {osis: set(table) for osis, table in B.DRBO_RESTORES.items()})
         for osis in ("Gen", "Exo", "Lev", "Deut"):
             gaps = [g["vulgate"] for g in PACKS[osis]["meta"]["gaps"]]
@@ -102,6 +102,8 @@ class DouayRestoreTest(unittest.TestCase):
 
     def test_every_fix_is_counted_logged_and_rebuilds_the_shipped_verse(self):
         for osis, tables in B.DOUAY_FIXES.items():
+            if osis not in PACKS:
+                continue
             shipped = verses(osis)
             for key in set().union(*tables):
                 text = ENG[osis][B.DOUAY_SOURCES[osis].get(key, key)]
@@ -112,7 +114,7 @@ class DouayRestoreTest(unittest.TestCase):
                         self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} | {count} |", SOURCES)
                 self.assertEqual(text, shipped[key]["english"]["text"], (osis, key))
         counts = {osis: [(len(t), sum(len(f) for f in t.values())) for t in tables] for osis, tables in B.DOUAY_FIXES.items()}
-        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)], "Deut": [(58, 59), (24, 25)]}, counts)
+        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)], "Deut": [(58, 59), (24, 25)], "Josh": [(37, 39), (21, 22)]}, counts)
         self.assertEqual({(14, 36): (("after- wards", "afterwards", 1),), (25, 30): (("can- not", "cannot", 1),)}, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
         self.assertIn("### Douay line-break fixes, Leviticus", SOURCES)
 

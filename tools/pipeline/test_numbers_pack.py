@@ -117,7 +117,7 @@ DRBO_OCR_FIXED = {
     (36, 11): "And Maala, and Thersa, and Hegla, and Melcha, and Noa were married to the sons of their uncle by their father,",
 }
 
-EARLIER_VERSE_BOUND = build_genesis_pack.VERSE_BOUND_SOURCES - {build_genesis_pack.NUMBERS_HEBREW_SOURCE}
+EARLIER_VERSE_BOUND = build_genesis_pack.VERSE_BOUND_SOURCES - {build_genesis_pack.NUMBERS_HEBREW_SOURCE, build_genesis_pack.DEUTERONOMY_HEBREW_SOURCE}
 SIDES_THE_REAL_WORD = {(8, 4), (22, 27), (33, 55)}
 
 
@@ -296,7 +296,8 @@ class NumbersPackTest(unittest.TestCase):
 
     def test_no_numbers_token_reuses_a_verse_bound_hebrew_check_gloss(self):
         self.assertEqual(
-            {"curated Biblical Latin (Exodus); Hebrew check", "curated Biblical Latin (Leviticus); Hebrew check", "curated Biblical Latin (Numbers); Hebrew check"},
+            {"curated Biblical Latin (Exodus); Hebrew check", "curated Biblical Latin (Leviticus); Hebrew check", "curated Biblical Latin (Numbers); Hebrew check",
+            "curated Biblical Latin (Deuteronomy); Hebrew check"},
             set(build_genesis_pack.VERSE_BOUND_SOURCES),
         )
         self.assertEqual([], [w["glossId"] for w in words(NUMBERS) if GLOSSES[w["glossId"]]["source"] in EARLIER_VERSE_BOUND])

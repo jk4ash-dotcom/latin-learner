@@ -147,7 +147,8 @@ class DeuteronomyPackTest(unittest.TestCase):
 
     def test_no_deuteronomy_token_reuses_a_verse_bound_hebrew_check_gloss(self):
         self.assertIn(B.NUMBERS_HEBREW_SOURCE, B.VERSE_BOUND_SOURCES)
-        self.assertEqual([], [w["glossId"] for w in words(DEUTERONOMY) if GLOSSES[w["glossId"]]["source"] in B.VERSE_BOUND_SOURCES])
+        earlier_bound = B.VERSE_BOUND_SOURCES - {B.DEUTERONOMY_HEBREW_SOURCE}
+        self.assertEqual([], [w["glossId"] for w in words(DEUTERONOMY) if GLOSSES[w["glossId"]]["source"] in earlier_bound])
         hebrew = {"source": B.NUMBERS_HEBREW_SOURCE, "primary": "plains", "note": None}
         self.assertEqual("curated:new", B.scriba_row_id("curated:new", "curated:old", "plains", None, {"curated:old": hebrew}, set(), "_deut"))
         self.assertEqual("curated:old_deut", B.scriba_row_id("curated:old", None, "plains", None, {"curated:old": hebrew}, set(), "_deut"))

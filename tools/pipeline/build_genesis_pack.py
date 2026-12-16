@@ -47,9 +47,11 @@ VULGATE_NUMBERS = VENDOR / "open-bibles" / "lat-clementine-numbers.usfx.xml"
 DOUAY_NUMBERS = VENDOR / "open-bibles" / "eng-dra-numbers.zefania.xml"
 VULGATE_DEUTERONOMY = VENDOR / "open-bibles" / "lat-clementine-deuteronomy.usfx.xml"
 DOUAY_DEUTERONOMY = VENDOR / "open-bibles" / "eng-dra-deuteronomy.zefania.xml"
+VULGATE_JOSHUA = VENDOR / "open-bibles" / "lat-clementine-joshua.usfx.xml"
+DOUAY_JOSHUA = VENDOR / "open-bibles" / "eng-dra-joshua.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "0d29dd96fa7b1f15324266fa4d63510ad72f191750bc414c41e724a40b42e0f5"
+DRBO_DOUAY_SHA256 = "a44c26b81336dea7edc8b254b7864a5967189e3e1113d2117d70400e67626aa9"
 
 PACK_VERSION = "0.1.25-poc"
 BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc"}
@@ -82,7 +84,13 @@ DEUTERONOMY_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     **{(11, v): (11, v + 1) for v in range(7, 32)},
     **{(26, v): (26, v + 1) for v in range(8, 20)},
 }
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE}
+JOSHUA_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (2, 9): (2, 11),
+    **{(2, v): (2, v + 2) for v in range(11, 25)},
+    **{(18, v): (18, v + 1) for v in range(3, 21)},
+    **{(18, v): (18, v + 1) for v in range(22, 29)},
+}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -101,6 +109,10 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
         (1, 43): "I spoke, and you hearkened not: but resisting the commandment of the Lord, and swelling with pride, you went up into the mountain.",
         (11, 32): "See therefore that you fulfill the ceremonies and judgments, which I shall set this day before you.",
         (26, 7): "And we cried to the Lord God of our fathers: who heard us, and looked down upon our affliction, and labour, and distress:",
+    },
+    "Josh": {
+        (2, 10): "We have heard that the Lord dried up the water of the Red Sea at your going in, when you came out of Egypt: and what things you did to the two kings of the Amorrhites, that were beyond the Jordan: Sehon and Og whom you slew.",
+        (18, 21): "And their cities were, Jericho and Bethhagla and Vale-Casis,",
     },
 }
 
@@ -4094,11 +4106,74 @@ DEUTERONOMY_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int],
     (33, 7): (("people :", "people:", 1),),
     (33, 8): (("contradiction :", "contradiction:", 1),),
 }
+JOSHUA_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 9): (("end", "and", 1),),
+    (2, 1): (("Jericho. n", "Jericho.", 1),),
+    (2, 13): (("end", "and", 1),),
+    (3, 14): (("covenant.", "covenant,", 1),),
+    (4, 6): (("end", "and", 1),),
+    (4, 7): (("atones", "stones", 1),),
+    (5, 6): (("Luring", "During", 1),),
+    (5, 15): (("add:", "said:", 1),),
+    (6, 20): (("forth- with", "forthwith", 1), ("him: s", "him:", 1),),
+    (7, 4): (("thou- sand", "thousand", 1),),
+    (7, 21): (("sides", "sicles", 2),),
+    (8, 20): (("end", "and", 1),),
+    (8, 34): (("hook", "book", 1),),
+    (9, 5): (("leaves", "loaves", 1),),
+    (9, 12): (("leaves", "loaves", 1),),
+    (9, 20): (("mill", "will", 1),),
+    (10, 24): (("Drought", "brought", 1),),
+    (11, 3): (("ease", "east", 1),),
+    (11, 19): (("hot", "not", 1),),
+    (12, 4): (("herders", "borders", 1),),
+    (13, 9): (("Amen,", "Arnon,", 1),),
+    (13, 31): (("one?", "one", 1),),
+    (14, 7): (("Bears", "years", 1), ("me m", "me", 1),),
+    (15, 14): (("Ehac,", "Enac,", 1),),
+    (17, 16): (("iron", "iron.", 1),),
+    (18, 18): (("Been", "Boen", 1),),
+    (18, 26): ((",26And", "And", 1),),
+    (20, 2): (("refuge, a", "refuge,", 1),),
+    (20, 8): (("Cad,", "Gad,", 1),),
+    (21, 7): (("or Cad", "of Gad", 1),),
+    (21, 31): ((",31And", "And", 1),),
+    (22, 11): (("Cad,", "Gad,", 1),),
+    (22, 34): (("Cad", "Gad", 1),),
+    (23, 11): ((",11This", "This", 1),),
+    (23, 13): (("be- fore", "before", 1),),
+    (24, 29): (("Null", "Nun", 1),),
+    (24, 31): ((",31And", "And", 1),),
+}
+JOSHUA_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (2, 2): (("said :", "said:", 1),),
+    (3, 5): (("to morrow", "tomorrow", 1),),
+    (4, 6): (("to morrow,", "tomorrow,", 1),),
+    (4, 21): (("to morrow,", "tomorrow,", 1),),
+    (4, 24): (("through :", "through:", 1),),
+    (7, 5): (("men :", "men:", 1),),
+    (7, 13): (("to morrow:", "tomorrow:", 1),),
+    (9, 5): (("show", "shew", 1),),
+    (11, 2): (("side :", "side:", 1),),
+    (11, 6): (("to morrow", "tomorrow", 1),),
+    (14, 11): (("land :", "land:", 1),),
+    (15, 49): (("Dabir :", "Dabir:", 1),),
+    (16, 3): (("Gazer :and", "Gazer: and", 1),),
+    (19, 45): (("Gethremmon :", "Gethremmon:", 1),),
+    (21, 16): (("suburbs :", "suburbs:", 1),),
+    (22, 5): (("fulfil", "fulfill", 1),),
+    (22, 8): (("them :", "them:", 1),),
+    (22, 18): (("to day,", "today,", 1), ("to morrow", "tomorrow", 1),),
+    (22, 24): (("To morrow", "Tomorrow", 1),),
+    (22, 27): (("to morrow", "tomorrow", 1),),
+    (23, 16): (("them :", "them:", 1),),
+}
 DOUAY_FIXES = {
     "Gen": (GENESIS_DOUAY_FIXES, GENESIS_DOUAY_STYLE_FIXES),
     "Exo": (EXODUS_DOUAY_FIXES, EXODUS_DOUAY_STYLE_FIXES),
     "Lev": (LEVITICUS_DOUAY_FIXES, LEVITICUS_DOUAY_LINE_BREAK_FIXES),
     "Deut": (DEUTERONOMY_DOUAY_FIXES, DEUTERONOMY_DOUAY_STYLE_FIXES),
+    "Josh": (JOSHUA_DOUAY_FIXES, JOSHUA_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|^\[English underlay missing")
@@ -7047,7 +7122,7 @@ NUMBERS_KEY_REUSE = scriba_v0119.DATA / "numbers_num_key_reuse_map.csv"
 NUMBERS_CAMPESTRIBUS_PATCH = scriba_v0119.DATA / "numbers_campestribus_patch.json"
 NUMBERS_SOURCE = "curated Biblical Latin (Numbers); reviewed"
 NUMBERS_HEBREW_SOURCE = "curated Biblical Latin (Numbers); Hebrew check"
-VERSE_BOUND_SOURCES = frozenset({user_notes.HEBREW_CHECK_SOURCE, LEVITICUS_HEBREW_SOURCE, NUMBERS_HEBREW_SOURCE})
+VERSE_BOUND_SOURCES = frozenset({user_notes.HEBREW_CHECK_SOURCE, LEVITICUS_HEBREW_SOURCE, NUMBERS_HEBREW_SOURCE, "curated Biblical Latin (Deuteronomy); Hebrew check"})
 NUMBERS_LATIN_FIXES = {(35, 1): ("in campes tribus Moab", "in campestribus Moab")}
 NUMBERS_DOUAY_REMAP: dict[tuple[int, int], tuple[int, int] | None] = {
     (7, v): (7, 6) if v == 31 else (7, v + 3) for v in range(4, 90)
