@@ -91,10 +91,10 @@ class JoshuaPackTest(unittest.TestCase):
 
     def test_catalog_lists_joshua_after_deuteronomy(self):
         books = CATALOG["books"]
-        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh"], [b["osis"] for b in books])
-        josh = books[-1]
+        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg"], [b["osis"] for b in books])
+        josh = books[-2]
         self.assertEqual(("Joshua", 5, 24, 658, "data/books/Josh.json.gz"), (josh["title"], josh["order"], josh["chapters"], josh["verses"], josh["assetGz"]))
-        self.assertEqual((6, 6504, 0), (CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual((7, 7122, 0), (CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual(("Josh", "Joshua"), (JOSHUA["meta"]["book"], JOSHUA["meta"]["title"]))
         self.assertEqual(["Josh"], sorted({v["book"] for v in JOSHUA["verses"]} | {c["book"] for c in JOSHUA["chapters"]}))
         self.assertTrue(all(v["id"] == f"Josh.{v['chapter']}.{v['verse']}" for v in JOSHUA["verses"]))

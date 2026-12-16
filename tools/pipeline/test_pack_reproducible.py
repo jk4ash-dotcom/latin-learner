@@ -21,6 +21,10 @@ GENERATED = [
     "reports/pack_numbers.json",
     "app/src/main/assets/data/books/Deut.json.gz",
     "reports/pack_deuteronomy.json",
+    "app/src/main/assets/data/books/Josh.json.gz",
+    "reports/pack_joshua.json",
+    "app/src/main/assets/data/books/Judg.json.gz",
+    "reports/pack_judges.json",
 ]
 
 
