@@ -41,6 +41,7 @@ class ShippedCatalogPinTest {
     @Test
     fun catalogVersionIsPinnedAndMatchesTheApp() {
         assertEquals("0.1.25-poc", repo.metaVersion)
+        assertEquals(26, BuildConfig.VERSION_CODE)
         assertEquals(BuildConfig.VERSION_NAME, repo.metaVersion)
         assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("Deut") }.meta.version)
         for (book in listOf("Gen", "Exo", "Lev", "Num")) {

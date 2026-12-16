@@ -1,7 +1,6 @@
 import gzip
 import hashlib
 import json
-import re
 import sys
 import tempfile
 import unittest
@@ -151,6 +150,14 @@ class DeuteronomyPackTest(unittest.TestCase):
         hebrew = {"source": B.NUMBERS_HEBREW_SOURCE, "primary": "plains", "note": None}
         self.assertEqual("curated:new", B.scriba_row_id("curated:new", "curated:old", "plains", None, {"curated:old": hebrew}, set(), "_deut"))
         self.assertEqual("curated:old_deut", B.scriba_row_id("curated:old", None, "plains", None, {"curated:old": hebrew}, set(), "_deut"))
+
+    def test_a_deuteronomy_key_that_names_an_earlier_id_ships_under_the_deut_suffix(self):
+        suffixed = sorted(gid for gid in GLOSSES if gid.endswith("_deut"))
+        self.assertEqual(["curated:animis_deut", "curated:caelorum_deut", "curated:eras_deut", "curated:illae_deut",
+                          "curated:stellae_deut", "curated:tenebrarum_deut", "curated:terrarum_deut"], suffixed)
+        used = {w["glossId"] for w in words(DEUTERONOMY)}
+        self.assertTrue(set(suffixed) <= used)
+        self.assertEqual([], [gid for gid in used - {w["glossId"] for b in EARLIER for w in words(b)} if gid.endswith("_num")])
 
     def test_lepra_reads_leprosy_on_people(self):
         found = {(v["id"], i): GLOSSES[w["glossId"]]["primary"] for v in DEUTERONOMY["verses"] for i, w in enumerate(v["words"]) if "lepr" in w["la"].lower()}
