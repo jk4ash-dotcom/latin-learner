@@ -7323,6 +7323,7 @@ DEUTERONOMY_SCRIBA_ROWS = 4789
 DEUTERONOMY_KEY_REUSE = scriba_v0119.DATA / "deuteronomy_key_reuse_map.csv"
 DEUTERONOMY_SOURCE = "curated Biblical Latin (Deuteronomy); reviewed"
 DEUTERONOMY_HEBREW_SOURCE = "curated Biblical Latin (Deuteronomy); Hebrew check"
+DEUTERONOMY_GLOSS_FIXES = {"curated:possidendam": ("to possess (as a possession)", "to possess (to be possessed)")}
 
 
 def deuteronomy_rows() -> list[dict]:
@@ -7349,6 +7350,10 @@ def deuteronomy_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], t
         lepra = row["swapGroup"] in LEPRA_GROUPS
         primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
         note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        if row["glossKey"] in DEUTERONOMY_GLOSS_FIXES:
+            wrong, right = DEUTERONOMY_GLOSS_FIXES[row["glossKey"]]
+            assert primary == wrong, (row["glossKey"], primary)
+            primary = right
         gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_deut")
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:

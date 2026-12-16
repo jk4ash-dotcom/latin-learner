@@ -136,7 +136,8 @@ class DeuteronomyPackTest(unittest.TestCase):
             w = by_ref[ref]
             gloss = GLOSSES[w["glossId"]]
             self.assertIn(w["la"], row["surfaceForms"], ref)
-            self.assertEqual(row["proposedPrimary"], gloss["primary"], ref)
+            fixed = B.DEUTERONOMY_GLOSS_FIXES.get(row["glossKey"])
+            self.assertEqual(fixed[1] if fixed and row["proposedPrimary"] == fixed[0] else row["proposedPrimary"], gloss["primary"], ref)
             if gloss["source"] in (B.DEUTERONOMY_SOURCE, B.DEUTERONOMY_HEBREW_SOURCE):
                 self.assertEqual(row["note"] or scriba_v0119.NOTE, gloss["note"], ref)
                 self.assertEqual(row["hebrewCheck"] == "applied", gloss["source"] == B.DEUTERONOMY_HEBREW_SOURCE, ref)
@@ -154,10 +155,21 @@ class DeuteronomyPackTest(unittest.TestCase):
     def test_a_deuteronomy_key_that_names_an_earlier_id_ships_under_the_deut_suffix(self):
         suffixed = sorted(gid for gid in GLOSSES if gid.endswith("_deut"))
         self.assertEqual(["curated:animis_deut", "curated:caelorum_deut", "curated:eras_deut", "curated:illae_deut",
-                          "curated:stellae_deut", "curated:tenebrarum_deut", "curated:terrarum_deut"], suffixed)
+                          "curated:possidendam_deut", "curated:stellae_deut", "curated:tenebrarum_deut", "curated:terrarum_deut"], suffixed)
         used = {w["glossId"] for w in words(DEUTERONOMY)}
         self.assertTrue(set(suffixed) <= used)
         self.assertEqual([], [gid for gid in used - {w["glossId"] for b in EARLIER for w in words(b)} if gid.endswith("_num")])
+
+    def test_every_possidendam_in_deuteronomy_reads_to_possess_to_be_possessed(self):
+        found = {(v["id"], i): w["glossId"] for v in DEUTERONOMY["verses"] for i, w in enumerate(v["words"]) if w["la"].lower() == "possidendam"}
+        self.assertEqual(13, len(found))
+        self.assertEqual({("Deut.19.10", 14), ("Deut.24.4", 28), ("Deut.29.8", 6)}, {k for k, gid in found.items() if gid == "curated:possidendam_to_possess_as_hc"})
+        self.assertEqual({("Deut.6.1", 23), ("Deut.11.10", 5), ("Deut.19.14", 23), ("Deut.23.20", 26), ("Deut.26.1", 10),
+                          ("Deut.28.21", 12), ("Deut.28.63", 26), ("Deut.30.16", 30), ("Deut.30.18", 16), ("Deut.32.47", 24)},
+                         {k for k, gid in found.items() if gid == "curated:possidendam_deut"})
+        self.assertEqual({"to possess (to be possessed)"}, {GLOSSES[gid]["primary"] for gid in found.values()})
+        self.assertEqual("to possess (as a possession)", GLOSSES["curated:possidendam"]["primary"])
+        self.assertNotIn("curated:possidendam", {w["glossId"] for w in words(DEUTERONOMY)})
 
     def test_lepra_reads_leprosy_on_people(self):
         found = {(v["id"], i): GLOSSES[w["glossId"]]["primary"] for v in DEUTERONOMY["verses"] for i, w in enumerate(v["words"]) if "lepr" in w["la"].lower()}

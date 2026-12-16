@@ -906,7 +906,7 @@ Each row is one fix, applied after the source table to one verse as a whole-word
 | 33.17 | earth These | earth. These | 1 |
 
 ### Douay style fixes, Deuteronomy (`DEUTERONOMY_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
-Deuteronomy follows drbo.org word for word, style included: "fulfil" to "fulfill" in 10 verses, "to morrow" to "tomorrow", "porphirion" to "porphyrion", and the space eng-dra puts before a colon in 13 verses, which drbo.org does not have. drbo.org's own spaces before punctuation (1:28 "sky ,", 13:9 "death ." and others) are already in eng-dra and stay. With both tables every Deuteronomy verse equals the drbo.org pin.
+Deuteronomy follows drbo.org word for word, style included: "fulfil" to "fulfill" in 10 verses, "to morrow" to "tomorrow", "porphirion" to "porphyrion", and the space eng-dra puts before a colon in 13 verses, which drbo.org does not have. drbo.org has no space before punctuation in Deuteronomy: the fresh pages of Dec 16, 2026 match the pin byte for byte, and 1:28 reads "sky," and 13:9 "death.". With both tables every Deuteronomy verse equals the drbo.org pin.
 
 | Deut | shipped (eng-dra) | drbo.org | count |
 |------|-------------------|----------|-------|
