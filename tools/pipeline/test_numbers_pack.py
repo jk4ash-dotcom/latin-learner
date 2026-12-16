@@ -117,6 +117,7 @@ DRBO_OCR_FIXED = {
     (36, 11): "And Maala, and Thersa, and Hegla, and Melcha, and Noa were married to the sons of their uncle by their father,",
 }
 
+EARLIER_VERSE_BOUND = build_genesis_pack.VERSE_BOUND_SOURCES - {build_genesis_pack.NUMBERS_HEBREW_SOURCE}
 SIDES_THE_REAL_WORD = {(8, 4), (22, 27), (33, 55)}
 
 
@@ -295,26 +296,26 @@ class NumbersPackTest(unittest.TestCase):
 
     def test_no_numbers_token_reuses_a_verse_bound_hebrew_check_gloss(self):
         self.assertEqual(
-            {"curated Biblical Latin (Exodus); Hebrew check", "curated Biblical Latin (Leviticus); Hebrew check"},
+            {"curated Biblical Latin (Exodus); Hebrew check", "curated Biblical Latin (Leviticus); Hebrew check", "curated Biblical Latin (Numbers); Hebrew check"},
             set(build_genesis_pack.VERSE_BOUND_SOURCES),
         )
-        self.assertEqual([], [w["glossId"] for w in words(NUMBERS) if GLOSSES[w["glossId"]]["source"] in build_genesis_pack.VERSE_BOUND_SOURCES])
+        self.assertEqual([], [w["glossId"] for w in words(NUMBERS) if GLOSSES[w["glossId"]]["source"] in EARLIER_VERSE_BOUND])
         for gid in ("curated:affligetis", "curated:separationis", "curated:lepra_people_lepra"):
             self.assertNotIn(gid, {w["glossId"] for w in words(NUMBERS)})
 
     def test_an_older_id_is_reused_only_when_its_wording_and_note_match(self):
         older = {"primary": "plains", "note": "older note", "source": "curated Biblical Latin (Genesis POC); reviewed"}
         ids = {"curated:old": older}
-        reuse = lambda note: build_genesis_pack.numbers_row_id("curated:new", "curated:old", "plains", note, dict(ids), set())
+        reuse = lambda note: build_genesis_pack.scriba_row_id("curated:new", "curated:old", "plains", note, dict(ids), set(), "_num")
         self.assertEqual("curated:old", reuse(None))
         self.assertEqual("curated:old", reuse("older note"))
         self.assertEqual("curated:new", reuse("a note of its own"))
         hebrew = {"curated:old": {**older, "source": build_genesis_pack.LEVITICUS_HEBREW_SOURCE}}
-        self.assertEqual("curated:new", build_genesis_pack.numbers_row_id("curated:new", "curated:old", "plains", None, hebrew, set()))
+        self.assertEqual("curated:new", build_genesis_pack.scriba_row_id("curated:new", "curated:old", "plains", None, hebrew, set(), "_num"))
 
     def test_an_exodus_per_verse_amendment_id_is_never_reused(self):
         amendment = {"id": "curated:exo_aquae_m10a", "primary": "waters", "note": "aqua declined.", "source": "curated Biblical Latin (Genesis POC)"}
-        reuse = lambda older: build_genesis_pack.numbers_row_id("curated:aquae_waters", older, "waters", None, {older: dict(amendment)}, set())
+        reuse = lambda older: build_genesis_pack.scriba_row_id("curated:aquae_waters", older, "waters", None, {older: dict(amendment)}, set(), "_num")
         self.assertEqual("curated:aquae_waters", reuse("curated:exo_aquae_m10a"))
         self.assertEqual("curated:exo_aquae", reuse("curated:exo_aquae"))
         refs = [(v["id"], i) for v in NUMBERS["verses"] for i, w in enumerate(v["words"]) if w["glossId"] == "curated:aquae_waters"]
@@ -345,7 +346,7 @@ class NumbersPackTest(unittest.TestCase):
         self.assertEqual(rows, again)
         report = json.loads((ROOT / "reports" / "pack_numbers.json").read_text(encoding="utf-8"))
         self.assertEqual((1288, 19410, 4879, 4877, 0), (report["verses"], report["tokens"], report["scribaRows"], report["scribaRowsApplied"], report["glossStubTokens"]))
-        self.assertEqual((1397, 3480, 14426), (report["scribaRowsOnEarlierIds"], report["newGlossEntries"], len(GLOSSES)))
+        self.assertEqual((1397, 3480, 14426), (report["scribaRowsOnEarlierIds"], report["newGlossEntries"], sum("Deuteronomy" not in g["source"] for g in GLOSSES.values())))
 
     def test_the_campestribus_patch_describes_how_the_build_applies_it(self):
         patch = json.loads(build_genesis_pack.NUMBERS_CAMPESTRIBUS_PATCH.read_text(encoding="utf-8"))
@@ -420,7 +421,7 @@ class NumbersPackTest(unittest.TestCase):
                 build_genesis_pack.numbers_scriba_glosses({})
 
     def test_the_hebrew_check_exclusion_covers_16_reuse_map_ids_and_4_colliding_keys(self):
-        bound = {gid for gid, g in GLOSSES.items() if g["source"] in build_genesis_pack.VERSE_BOUND_SOURCES}
+        bound = {gid for gid, g in GLOSSES.items() if g["source"] in EARLIER_VERSE_BOUND}
         self.assertEqual(964, len(bound))
         with build_genesis_pack.NUMBERS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
             older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
@@ -446,7 +447,6 @@ class NumbersPackTest(unittest.TestCase):
         for book in (GENESIS, EXODUS, LEVITICUS, NUMBERS):
             self.assertEqual(build_genesis_pack.BOOK_VERSIONS[book["meta"]["book"]], book["meta"]["version"])
         self.assertEqual("0.1.24-poc", NUMBERS["meta"]["version"])
-        self.assertEqual("0.1.24-poc", build_genesis_pack.PACK_VERSION)
         self.assertEqual((0, 1, 24), build_genesis_pack.pack_version_key("0.1.24-poc"))
         self.assertGreater(build_genesis_pack.pack_version_key("0.1.100-poc"), build_genesis_pack.pack_version_key("0.1.24-poc"))
 
@@ -454,7 +454,7 @@ class NumbersPackTest(unittest.TestCase):
         num = CATALOG["books"][3]
         self.assertEqual(("Num", "Numbers", 3, 36, 1288), (num["osis"], num["title"], num["order"], num["chapters"], num["verses"]))
         self.assertEqual("data/books/Num.json.gz", num["assetGz"])
-        self.assertEqual(("0.1.24-poc", 4, 4887, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.25-poc", 5, 5846, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
 
 
 if __name__ == "__main__":

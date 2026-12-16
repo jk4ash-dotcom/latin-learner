@@ -27,17 +27,17 @@ class DrboPinTest(unittest.TestCase):
         self.assertIn(build_genesis_pack.DRBO_DOUAY_SHA256, SOURCES)
         expected = [extract_drbo_douay.url(n, c) for _, n, chapters in extract_drbo_douay.BOOKS for c in range(1, chapters + 1)]
         self.assertEqual(expected, list(PIN["pages"]))
-        self.assertEqual(153, len(expected))
+        self.assertEqual(187, len(expected))
         for url, digest in PIN["pages"].items():
             self.assertRegex(digest, r"^[0-9a-f]{64}$")
             self.assertIn(f"| {url} | {digest} |", SOURCES)
 
     def test_the_pin_has_exactly_the_verses_the_packs_ship(self):
-        for osis, count in (("Gen", 1530), ("Exo", 1211), ("Lev", 858), ("Num", 1288)):
+        for osis, count in (("Gen", 1530), ("Exo", 1211), ("Lev", 858), ("Num", 1288), ("Deut", 959)):
             ids = [v["id"] for v in book(osis)["verses"]]
             self.assertEqual(count, len(ids))
             self.assertEqual(ids, [k for k in DRBO if k.startswith(f"{osis}.")])
-        self.assertEqual(4887, len(DRBO))
+        self.assertEqual(5846, len(DRBO))
         self.assertFalse([k for k, t in DRBO.items() if not t or t != t.strip() or "  " in t or re.search(r"<|&\w+;", t)])
 
     def test_chapter_notes_are_dropped_from_a_page(self):

@@ -16,6 +16,14 @@ class BuildGuardsTest(unittest.TestCase):
             self.assertIn("relies on assert checks; do not run it with python -O", run.stderr)
             self.assertEqual([], list(Path(tmp).iterdir()))
 
+    def test_calling_build_under_python_O_refuses_too(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            code = f"import sys; sys.path.insert(0, {str(BUILD.parent)!r}); import build_genesis_pack; build_genesis_pack.build(__import__('pathlib').Path({tmp!r}))"
+            run = subprocess.run([sys.executable, "-O", "-c", code], capture_output=True, text=True)
+            self.assertNotEqual(0, run.returncode)
+            self.assertIn("relies on assert checks; do not run it with python -O", run.stderr)
+            self.assertEqual([], list(Path(tmp).iterdir()))
+
 
 if __name__ == "__main__":
     unittest.main()

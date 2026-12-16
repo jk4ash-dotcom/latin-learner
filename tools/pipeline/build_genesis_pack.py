@@ -45,12 +45,14 @@ VULGATE_LEVITICUS = VENDOR / "open-bibles" / "lat-clementine-leviticus.usfx.xml"
 DOUAY_LEVITICUS = VENDOR / "open-bibles" / "eng-dra-leviticus.zefania.xml"
 VULGATE_NUMBERS = VENDOR / "open-bibles" / "lat-clementine-numbers.usfx.xml"
 DOUAY_NUMBERS = VENDOR / "open-bibles" / "eng-dra-numbers.zefania.xml"
+VULGATE_DEUTERONOMY = VENDOR / "open-bibles" / "lat-clementine-deuteronomy.usfx.xml"
+DOUAY_DEUTERONOMY = VENDOR / "open-bibles" / "eng-dra-deuteronomy.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "111aa5161b52334f16573967955df8cc17e19810bd8564302712cf16e4e74de0"
+DRBO_DOUAY_SHA256 = "0d29dd96fa7b1f15324266fa4d63510ad72f191750bc414c41e724a40b42e0f5"
 
-PACK_VERSION = "0.1.24-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc"}
+PACK_VERSION = "0.1.25-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -73,7 +75,14 @@ EXODUS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (9, 22): (9, 21), (9, 23): (9, 22),
     (28, 43): (28, 44),
 }
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}}
+DEUTERONOMY_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (1, 5): (1, 7),
+    **{(1, v): (1, v + 2) for v in (*range(6, 41), 42, 44, 45, 46)},
+    (1, 41): (1, 6),
+    **{(11, v): (11, v + 1) for v in range(7, 32)},
+    **{(26, v): (26, v + 1) for v in range(8, 20)},
+}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -88,6 +97,11 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
         (9, 21): "But he that regarded not the word of the Lord, left his servants and his cattle in the fields:",
     },
     "Lev": {},
+    "Deut": {
+        (1, 43): "I spoke, and you hearkened not: but resisting the commandment of the Lord, and swelling with pride, you went up into the mountain.",
+        (11, 32): "See therefore that you fulfill the ceremonies and judgments, which I shall set this day before you.",
+        (26, 7): "And we cried to the Lord God of our fathers: who heard us, and looked down upon our affliction, and labour, and distress:",
+    },
 }
 
 # Biblical Latin curated glosses — force correct primary for high-freq / false Whitaker.
@@ -3994,10 +4008,97 @@ LEVITICUS_DOUAY_LINE_BREAK_FIXES: dict[tuple[int, int], tuple[tuple[str, str, in
     (14, 36): (("after- wards", "afterwards", 1),),
     (25, 30): (("can- not", "cannot", 1),),
 }
+DEUTERONOMY_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 28): (("td", "to", 1),),
+    (1, 41): (("l And", "And", 1),),
+    (1, 45): (("to ;your", "to; your", 1),),
+    (2, 36): (("Amen", "Arnon", 1),),
+    (3, 5): (("be- sides", "besides", 1),),
+    (3, 8): (("Amen", "Arnon", 1),),
+    (3, 12): (("Amen", "Arnon", 1),),
+    (3, 14): (("d Argob", "Argob", 1),),
+    (3, 16): (("Cad", "Gad", 1), ("Amen", "Arnon", 1)),
+    (3, 21): (("king- dome", "kingdoms", 1),),
+    (4, 4): (("Cad", "God", 1),),
+    (4, 28): (("shah", "shall", 1),),
+    (4, 48): (("Amen", "Arnon", 1),),
+    (4, 49): (("see", "sea", 1),),
+    (5, 6): (("of bondage", "of bondage.", 1),),
+    (5, 25): (("Are", "fire", 1),),
+    (7, 11): ((",11 Keep", "Keep", 1),),
+    (8, 3): (("m not", "not", 1),),
+    (9, 7): (("then", "thou", 1),),
+    (9, 10): (("Are", "fire", 1),),
+    (9, 18): (("se", "as", 1),),
+    (9, 26): (("0", "O", 1),),
+    (10, 1): (("mood", "wood", 1),),
+    (10, 17): (("a who", "who", 1),),
+    (11, 2): (("God.", "God,", 1),),
+    (11, 7): (("greet", "great", 1),),
+    (11, 19): (("end", "and", 1),),
+    (11, 28): (("your.", "your", 1),),
+    (12, 12): (("maid- servants", "maid-servants", 1),),
+    (12, 21): (("docks", "flocks", 1),),
+    (14, 1): (("no,", "nor", 1),),
+    (15, 18): (("tree", "free", 1),),
+    (18, 18): (("m I", "I", 1),),
+    (19, 21): ((",21Thou", "Thou", 1),),
+    (21, 14): (("Rut", "But", 1),),
+    (22, 19): (("sides", "sicles", 1),),
+    (22, 29): (("sides", "sicles", 1),),
+    (23, 4): (("hand", "and", 1),),
+    (23, 16): (("ill", "in", 1),),
+    (24, 7): (("ally", "any", 1),),
+    (24, 19): (("tabs", "take", 1),),
+    (26, 2): (("then?", "them", 1),),
+    (26, 10): (("ford", "Lord", 1),),
+    (26, 14): (("them is", "them in", 1),),
+    (26, 17): (("end", "and", 1),),
+    (28, 22): (("miser- able", "miserable", 1),),
+    (28, 52): (("end", "and", 1),),
+    (29, 4): (("al", "a", 1),),
+    (29, 7): (("sand", "and", 1),),
+    (29, 8): (("h Ruben", "Ruben", 1),),
+    (29, 11): ((", 11Your", "Your", 1),),
+    (31, 13): (("lire", "live", 1),),
+    (31, 15): (("en try", "entry", 1),),
+    (31, 18): (("gods..", "gods.", 1),),
+    (31, 21): (("de", "do", 1),),
+    (32, 5): (("nose", "not", 1),),
+    (32, 50): (("Her", "Hor", 1),),
+    (33, 17): (("earth These", "earth. These", 1),),
+}
+DEUTERONOMY_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (4, 6): (("fulfil", "fulfill", 1),),
+    (5, 1): (("fulfil", "fulfill", 1),),
+    (6, 20): (("to morrow", "tomorrow", 1),),
+    (8, 18): (("fulfil", "fulfill", 1),),
+    (14, 17): (("porphirion", "porphyrion", 1),),
+    (14, 25): (("choose :", "choose:", 1),),
+    (19, 1): (("thereof :", "thereof:", 1),),
+    (22, 5): (("apparel :", "apparel:", 1),),
+    (22, 26): (("death :", "death:", 1),),
+    (22, 28): (("judgment :", "judgment:", 1),),
+    (24, 8): (("fulfil", "fulfill", 1),),
+    (24, 10): (("pledge :", "pledge:", 1),),
+    (26, 6): (("burdens :", "burdens:", 1),),
+    (26, 16): (("fulfil", "fulfill", 1),),
+    (28, 27): (("itch :", "itch:", 1),),
+    (28, 58): (("fulfil", "fulfill", 1),),
+    (29, 9): (("fulfil", "fulfill", 1),),
+    (29, 27): (("volume :", "volume:", 1),),
+    (30, 12): (("fulfil", "fulfill", 1),),
+    (31, 12): (("fulfil", "fulfill", 1),),
+    (32, 36): (("servants :", "servants:", 1),),
+    (32, 46): (("them :", "them:", 1), ("fulfil", "fulfill", 1)),
+    (33, 7): (("people :", "people:", 1),),
+    (33, 8): (("contradiction :", "contradiction:", 1),),
+}
 DOUAY_FIXES = {
     "Gen": (GENESIS_DOUAY_FIXES, GENESIS_DOUAY_STYLE_FIXES),
     "Exo": (EXODUS_DOUAY_FIXES, EXODUS_DOUAY_STYLE_FIXES),
     "Lev": (LEVITICUS_DOUAY_FIXES, LEVITICUS_DOUAY_LINE_BREAK_FIXES),
+    "Deut": (DEUTERONOMY_DOUAY_FIXES, DEUTERONOMY_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|^\[English underlay missing")
@@ -6946,7 +7047,7 @@ NUMBERS_KEY_REUSE = scriba_v0119.DATA / "numbers_num_key_reuse_map.csv"
 NUMBERS_CAMPESTRIBUS_PATCH = scriba_v0119.DATA / "numbers_campestribus_patch.json"
 NUMBERS_SOURCE = "curated Biblical Latin (Numbers); reviewed"
 NUMBERS_HEBREW_SOURCE = "curated Biblical Latin (Numbers); Hebrew check"
-VERSE_BOUND_SOURCES = frozenset({user_notes.HEBREW_CHECK_SOURCE, LEVITICUS_HEBREW_SOURCE})
+VERSE_BOUND_SOURCES = frozenset({user_notes.HEBREW_CHECK_SOURCE, LEVITICUS_HEBREW_SOURCE, NUMBERS_HEBREW_SOURCE})
 NUMBERS_LATIN_FIXES = {(35, 1): ("in campes tribus Moab", "in campestribus Moab")}
 NUMBERS_DOUAY_REMAP: dict[tuple[int, int], tuple[int, int] | None] = {
     (7, v): (7, 6) if v == 31 else (7, v + 3) for v in range(4, 90)
@@ -7094,7 +7195,9 @@ def numbers_rows() -> list[dict]:
     return rows
 
 
-def numbers_row_id(key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str]) -> str:
+def scriba_row_id(
+    key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str], suffix: str
+) -> str:
     for candidate in (older, key):
         known = gloss_ids.get(candidate) if candidate else None
         if (
@@ -7106,7 +7209,7 @@ def numbers_row_id(key: str, older: str | None, primary: str, note: str | None, 
         ):
             return candidate
     taken = gloss_ids.keys() | {f"curated:{k}" for k in CURATED_GLOSS_DEFS}
-    own = key if key not in taken else f"{key}_num"
+    own = key if key not in taken else f"{key}{suffix}"
     assert own not in taken and (own == key or own not in scriba_keys), own
     return own
 
@@ -7131,7 +7234,7 @@ def numbers_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple
             wrong, right = NUMBERS_GLOSS_FIXES[row["glossKey"]]
             assert primary == wrong, (row["glossKey"], primary)
             primary = lepra_gloss(right)
-        gid = numbers_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_num")
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
             definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
@@ -7214,11 +7317,127 @@ def build_numbers(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, st
     return pack, stats, notes
 
 
+DEUTERONOMY_SCRIBA_FINAL = scriba_v0119.DATA / "deuteronomy_scriba_final.json"
+DEUTERONOMY_SCRIBA_SHA256 = "3b41ffab84df8b506f66087b6dedb3f7d0832a3c91fcc4d515bb58947c2376df"
+DEUTERONOMY_SCRIBA_ROWS = 4789
+DEUTERONOMY_KEY_REUSE = scriba_v0119.DATA / "deuteronomy_key_reuse_map.csv"
+DEUTERONOMY_SOURCE = "curated Biblical Latin (Deuteronomy); reviewed"
+DEUTERONOMY_HEBREW_SOURCE = "curated Biblical Latin (Deuteronomy); Hebrew check"
+
+
+def deuteronomy_rows() -> list[dict]:
+    raw = DEUTERONOMY_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == DEUTERONOMY_SCRIBA_SHA256, DEUTERONOMY_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == DEUTERONOMY_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Deuteronomy row status: {sorted(unknown)}")
+    return rows
+
+
+def deuteronomy_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = deuteronomy_rows()
+    with DEUTERONOMY_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        lepra = row["swapGroup"] in LEPRA_GROUPS
+        primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
+        note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_deut")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = DEUTERONOMY_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else DEUTERONOMY_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_deuteronomy(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_DEUTERONOMY, "DEU")
+    eng = parse_douay(DOUAY_DEUTERONOMY)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = deuteronomy_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Deut", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Deut.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Deut",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"},
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Deut"],
+            "scope": "Deuteronomy (Clementine Vulgate)",
+            "book": "Deut",
+            "title": "Deuteronomy",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Deut", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": DEUTERONOMY_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def pack_version_key(version: str) -> tuple[int, ...]:
     return tuple(int(part) for part in version.removesuffix("-poc").split("."))
 
 
 def build(out_root: Path = ROOT):
+    if not __debug__:
+        raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
     ASSETS = out_root / ASSETS_REL
     TEST_RES = out_root / TEST_RES_REL
     REPORTS = out_root / REPORTS_REL
@@ -7364,14 +7583,16 @@ def build(out_root: Path = ROOT):
     reviewed_notes = {**reviewed_notes, **leviticus_notes}
     numbers_pack, numbers_stats, numbers_notes = build_numbers(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **numbers_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats)
+    deuteronomy_pack, deuteronomy_stats, deuteronomy_notes = build_deuteronomy(gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **deuteronomy_notes}
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus, Leviticus and Numbers (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers)",
+        "scope": "Genesis, Exodus, Leviticus, Numbers and Deuteronomy (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -7414,6 +7635,16 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Num.json",
                 "assetGz": "data/books/Num.json.gz",
             },
+            {
+                "osis": "Deut",
+                "title": "Deuteronomy",
+                "division": "Pentateuch",
+                "order": 4,
+                "chapters": deuteronomy_stats["chapters"],
+                "verses": deuteronomy_stats["verses"],
+                "asset": "data/books/Deut.json",
+                "assetGz": "data/books/Deut.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -7431,7 +7662,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -7450,6 +7681,7 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Exo.json", exodus_pack)
     write_json_gz(ASSETS / "books" / "Lev.json", leviticus_pack)
     write_json_gz(ASSETS / "books" / "Num.json", numbers_pack)
+    write_json_gz(ASSETS / "books" / "Deut.json", deuteronomy_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -7604,18 +7836,18 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_exodus.json").write_text(json.dumps(exodus_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_leviticus.json").write_text(json.dumps(leviticus_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_numbers.json").write_text(json.dumps(numbers_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_deuteronomy.json").write_text(json.dumps(deuteronomy_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))
     print(json.dumps(numbers_stats, indent=2))
+    print(json.dumps(deuteronomy_stats, indent=2))
     print("Assets written under", ASSETS)
 
 
 def main() -> None:
-    if not __debug__:
-        raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
     if os.environ.get("PYTHONHASHSEED") != HASH_SEED and not os.environ.get("PACK_KEEP_HASH_SEED"):
-        os.execve(sys.executable, [sys.executable, *sys.argv], {**os.environ, "PYTHONHASHSEED": HASH_SEED})
+        os.execve(sys.executable, [sys.executable, *["-O"] * sys.flags.optimize, *sys.argv], {**os.environ, "PYTHONHASHSEED": HASH_SEED})
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", type=Path, default=ROOT, help="repo-shaped directory to write the pack into")
     build(parser.parse_args().out.resolve())
