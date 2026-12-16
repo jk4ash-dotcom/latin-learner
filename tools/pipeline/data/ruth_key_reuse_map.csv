@@ -10,12 +10,17 @@ curated:ne_noteven,curated:ne_not_even,not even,not even,True
 curated:reversa_returned_hc,curated:reversa,returned,returned,True
 curated:veneris_youwillhavecome,curated:veneris_b1,you will have come,you will have come,True
 curated:domine_rut,curated:domine_lord_master_hc,lord (master),lord (master),True
+curated:fuerit_rut,curated:fuerit_is_b1,will have been,will have been,True
+curated:fuerit_rut,curated:fuerit_is_b12,will have been,will have been,True
+curated:fuerit_rut,curated:fuerit_has_been_b1,will have been,will have been,True
+curated:fuerit_rut,curated:fuerit_will_have_been,will have been,will have been,True
 curated:misertus_havingpitied_hc,curated:misertus,having pitied,having pitied,True
 curated:viri_oftheman_rut,curated:viri_of_the_man,of the man,of the man,True
 curated:pedum_ofthefeet_hc,curated:pedum,of the feet,of the feet,True
 curated:pedibus_feet_hc,curated:pedibus,feet,feet,True
 curated:pedes_feet_hc,curated:pedes,feet,feet,True
 curated:pedes_feet_hc,curated:exo_pedes,feet,feet,True
+curated:dixeris_rut,curated:dixeris_deu,you will have said,you will have said,True
 curated:quid_what_hc,curated:quid_what,what,what,True
 curated:vocans_calling_hc,curated:vocans,calling,calling,True
 curated:possidere_topossess_hc,curated:possidere,to possess,to possess,True

@@ -206,7 +206,7 @@ curated:principes_leaders_chiefs_hc_jdg,curated:principes,leaders (chiefs),leade
 curated:choris_jdg,curated:choris,dances / choirs,dances,False
 curated:epulas_jdg,curated:epulas,feast / banquet,feast,False
 curated:filio,w:fili,son,son,True
-curated:potueris_jdg,curated:potueris,you will have been able,you will have been able,True
+curated:potueris_jdg,curated:potueris,you will have been able,you will have been able,False
 curated:quatuor,w:quatuor,four,four,True
 curated:errore_jdg,curated:errore,mistake / error,mistake,False
 curated:urbe,w:urb,city,city,True
@@ -229,7 +229,7 @@ curated:esse_to_be,curated:esse,to be,to be,True
 curated:majores,curated:major_greater_elder,greater / elder,elder,False
 curated:compulsi_jdg,curated:compulsi,compelled / forced,compelled,False
 curated:proficiscaris_jdg,curated:proficiscaris,(that) you go,you may go,False
-curated:tradideritque_jdg,curated:tradideritque,and will have handed over,and will have handed over,True
+curated:tradideritque_jdg,curated:tradideritque,and will have handed over,and will have handed over,False
 curated:princeps_leader_chief_hc,curated:princeps,leader (chief),leader (chief),False
 curated:mare,w:mare,sea,sea,True
 curated:quippe_jdg,curated:quippe,for / indeed,for,False
@@ -291,7 +291,7 @@ curated:tota_jdg,curated:tota,whole / all,whole,False
 curated:fortitudinem_jdg,curated:fortitudinem,strength / might,strength,False
 curated:sit_is_jdg2,curated:sit_is,is,is,False
 curated:nequeas_jdg,curated:nequeas,you cannot,you cannot,False
-curated:fuero_i_will_have_jdg,curated:fuero_deu,I will have been,I will have been,True
+curated:fuero_i_will_have_jdg,curated:fuero_deu,I will have been,I will have been,False
 curated:ceteri_jdg,curated:ceteri,the rest / the others,the rest,False
 curated:eam_her_jdg,curated:eam_her,her,her,False
 curated:numquam,w:numquam,never,never,True
@@ -381,4 +381,4 @@ curated:interficite_devote_to_destruction_hc,curated:interficite,kill!,devote to
 curated:virgines_jdg,curated:virgines,maidens / virgins,maidens,False
 curated:dederit_jdg,curated:dederit,(if) he gives,will have given,False
 curated:choros_jdg,curated:choros,dances / choruses,dances,False
-curated:venerint_jdg,curated:venerint,will have come,will have come,True
+curated:venerint_jdg,curated:venerint,will have come,will have come,False

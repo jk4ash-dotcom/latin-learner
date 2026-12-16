@@ -7438,7 +7438,7 @@ def build_numbers(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, st
 
 
 JOSHUA_SCRIBA_FINAL = scriba_v0119.DATA / "joshua_scriba_final.json"
-JOSHUA_SCRIBA_SHA256 = "49aa961601058b53394fc07ca2a0a590d3882a770b2c02966ebf4693a9affc83"
+JOSHUA_SCRIBA_SHA256 = "207ffc25d82ea9995a62d6057757ea9d60e2d8913dde6c052cd4da716312fc42"
 JOSHUA_SCRIBA_ROWS = 3427
 JOSHUA_KEY_REUSE = scriba_v0119.DATA / "joshua_key_reuse_map.csv"
 JOSHUA_SOURCE = "curated Biblical Latin (Joshua); reviewed"
@@ -7551,7 +7551,7 @@ def build_joshua(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str
 
 
 JUDGES_SCRIBA_FINAL = scriba_v0119.DATA / "judges_scriba_final.json"
-JUDGES_SCRIBA_SHA256 = "83effa2462368bf507b9a2f1a0a21fe7235e9432e000bec20b6916b55658c30a"
+JUDGES_SCRIBA_SHA256 = "be6c14c3579e8d6d64cdb1c0450c67af25c554b10888a2ee7a2562b0d16f18ef"
 JUDGES_SCRIBA_ROWS = 3890
 JUDGES_KEY_REUSE = scriba_v0119.DATA / "judges_key_reuse_map.csv"
 JUDGES_SOURCE = "curated Biblical Latin (Judges); reviewed"
@@ -7664,7 +7664,7 @@ def build_judges(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str
 
 
 RUTH_SCRIBA_FINAL = scriba_v0119.DATA / "ruth_scriba_final.json"
-RUTH_SCRIBA_SHA256 = "0e9a1841df4db5a37d3302e2008a03585c55247767b4bfee4c26db6a0856edaf"
+RUTH_SCRIBA_SHA256 = "1205dbd9b3ac48fc986e3a2bbe9f97579a35401743aa7eb7ffaef7066510d53f"
 RUTH_SCRIBA_ROWS = 950
 RUTH_KEY_REUSE = scriba_v0119.DATA / "ruth_key_reuse_map.csv"
 RUTH_OWN_IDS = {"curated:marito_rut", "curated:manus_hand_rut", "curated:manus_hands_rut", "curated:viri_ofhusband_rut",

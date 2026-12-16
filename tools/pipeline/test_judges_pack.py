@@ -59,7 +59,7 @@ def gloss_of(ref: str, index: int) -> dict:
 class JudgesPackTest(unittest.TestCase):
     def test_scriba_file_is_pinned_by_hash_and_row_count(self):
         raw = B.JUDGES_SCRIBA_FINAL.read_bytes()
-        self.assertEqual("83effa2462368bf507b9a2f1a0a21fe7235e9432e000bec20b6916b55658c30a", hashlib.sha256(raw).hexdigest())
+        self.assertEqual("be6c14c3579e8d6d64cdb1c0450c67af25c554b10888a2ee7a2562b0d16f18ef", hashlib.sha256(raw).hexdigest())
         self.assertEqual(B.JUDGES_SCRIBA_SHA256, hashlib.sha256(raw).hexdigest())
         self.assertEqual(3890, len(json.loads(raw)["rows"]))
         self.assertEqual(3890, B.JUDGES_SCRIBA_ROWS)

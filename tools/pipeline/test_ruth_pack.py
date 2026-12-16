@@ -100,7 +100,7 @@ class RuthPackTest(unittest.TestCase):
 
     def test_scriba_file_is_pinned_by_hash_and_row_count(self):
         raw = B.RUTH_SCRIBA_FINAL.read_bytes()
-        self.assertEqual("0e9a1841df4db5a37d3302e2008a03585c55247767b4bfee4c26db6a0856edaf", hashlib.sha256(raw).hexdigest())
+        self.assertEqual("1205dbd9b3ac48fc986e3a2bbe9f97579a35401743aa7eb7ffaef7066510d53f", hashlib.sha256(raw).hexdigest())
         self.assertEqual(B.RUTH_SCRIBA_SHA256, hashlib.sha256(raw).hexdigest())
         self.assertEqual(950, B.RUTH_SCRIBA_ROWS)
         self.assertEqual(950, len(json.loads(raw)["rows"]))
