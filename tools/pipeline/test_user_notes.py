@@ -205,13 +205,29 @@ class LeftoverGuardTest(unittest.TestCase):
                 self.assertEqual(1, text.count(EXODUS_STUB_POLICY), str(path))
                 text = text.replace(EXODUS_STUB_POLICY, b"")
             if path.name.endswith((".json", ".json.gz")):
-                text = json.dumps(user_notes.without_latin(json.loads(text)), ensure_ascii=False).encode()
+                data = json.loads(text)
+                if isinstance(data, dict) and "verses" in data:
+                    for verse in data["verses"]:
+                        verse.pop("latin", None)
+                        for word in verse["words"]:
+                            word.pop("la", None)
+                            word.pop("lemmaId", None)
+                text = json.dumps(data, ensure_ascii=False).encode()
+            if path.name == "glosses.json.gz":
+                glosses = json.loads(text)
+                for (gid, field), value in user_notes.AGENT_EXEMPT_FIELDS.items():
+                    if glosses.get(gid, {}).get(field) == value:
+                        del glosses[gid][field]
+                text = json.dumps(glosses, ensure_ascii=False).encode()
             self.assertIsNone(re.search(user_notes.AGENT_NAMES.pattern.encode(), text, re.I), str(path))
 
-    def test_the_asset_scan_skips_only_latin_fields(self):
-        verse = {"id": "2Sam.8.17", "latin": "Saraias scriba", "english": {"text": "Saraias was scribe"}, "words": [{"la": "scriba", "lemmaId": "scriba", "glossId": "curated:2sam_scribe"}]}
-        self.assertEqual({"id": "2Sam.8.17", "english": {"text": "Saraias was scribe"}, "words": [{"glossId": "curated:2sam_scribe"}]}, user_notes.without_latin(verse))
-        self.assertEqual({"note": "Scriba"}, user_notes.without_latin({"note": "Scriba", "definition": "scriba; noun"}))
+    def test_the_agent_exemption_is_the_scribe_definition_only(self):
+        self.assertEqual({("curated:scribe_2sam", "definition"): "scriba; noun m. nom. sg."}, user_notes.AGENT_EXEMPT_FIELDS)
+        scribe = shipped_glosses()["curated:scribe_2sam"]
+        self.assertEqual([], user_notes.agent_text_in(scribe))
+        self.assertEqual(["scriba; noun"], user_notes.agent_text_in({**scribe, "definition": "scriba; noun"}))
+        self.assertEqual(["scriba; noun m. nom. sg."], user_notes.agent_text_in({**scribe, "id": "curated:scribe_2sam_x"}))
+        self.assertEqual(["scriba"], user_notes.agent_text_in({**scribe, "note": "scriba"}))
 
     def test_no_shipped_gloss_names_an_agent_or_carries_process_wording_in_any_field(self):
         self.assertEqual({}, {gid: user_notes.agent_text_in(g) for gid, g in shipped_glosses().items() if user_notes.agent_text_in(g)})
@@ -324,10 +340,11 @@ class ScribaRound5NoteTest(unittest.TestCase):
 
 
 class AgentNameScopeTest(unittest.TestCase):
-    def test_the_guard_reads_ids_notes_sources_and_english_but_not_latin(self):
-        gloss = {"id": "curated:2sam_scribe", "primary": "scribe", "senses": ["scribe"], "definition": "scriba; noun m. nom. sg.", "note": "Gloss ≠ verse translation.", "source": "curated Biblical Latin (2 Kings); reviewed"}
+    def test_the_guard_reads_definition_note_source_primary_and_senses_but_not_ids(self):
+        gloss = {"id": "curated:scribe_2sam", "primary": "scribe", "senses": ["scribe"], "definition": "scriba; noun m. nom. sg.", "note": "Gloss ≠ verse translation.", "source": "curated Biblical Latin (2 Kings); reviewed"}
         self.assertEqual([], user_notes.agent_text_in(gloss))
-        for field, value in (("id", "curated:scriba_2sam"), ("note", "Scriba's reading."), ("source", "Sofer check"), ("primary", "scriba"), ("senses", ["Andy's sense"])):
+        self.assertEqual(["scriba; noun m. nom. sg."], user_notes.agent_text_in({**gloss, "id": "curated:scriba_2sam"}))
+        for field, value in (("definition", "scriba; noun"), ("note", "Scriba's reading."), ("source", "Sofer check"), ("primary", "scriba"), ("senses", ["Andy's sense"])):
             with self.subTest(field=field):
                 self.assertTrue(user_notes.agent_text_in({**gloss, field: value}))
         self.assertEqual(["Do not force."], user_notes.agent_text_in({**gloss, "definition": "Do not force."}))

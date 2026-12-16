@@ -86,17 +86,18 @@ class ScribaRound5NotesTest {
     }
 
     private fun agentTextIn(g: Gloss): List<String> {
-        val nonLatin = listOfNotNull(g.id.replace(Regex("[:_]"), " "), g.primary, g.note, g.source) + g.senses
-        val process = listOfNotNull(g.primary, g.definition, g.note, g.source) + g.senses
-        return nonLatin.filter { agentNames.containsMatchIn(it) } + process.filter { processWording.containsMatchIn(it) }
+        val exempt = g.id == "curated:scribe_2sam" && g.definition == "scriba; noun m. nom. sg."
+        val named = listOfNotNull(g.primary, if (exempt) null else g.definition, g.note, g.source) + g.senses
+        return named.filter { agentNames.containsMatchIn(it) || processWording.containsMatchIn(it) }
     }
 
     @Test
-    fun theNameGuardReadsIdsAndEnglishButNotTheLatinLemma() {
-        val scribe = runBlocking { repo.ensureGlosses() }.getValue("curated:2sam_scribe")
+    fun theNameGuardReadsTheDefinitionAndExemptsOnlyTheScribeLemma() {
+        val scribe = runBlocking { repo.ensureGlosses() }.getValue("curated:scribe_2sam")
         assertEquals("scriba; noun m. nom. sg.", scribe.definition)
         assertTrue(agentTextIn(scribe).isEmpty())
-        assertTrue(agentTextIn(scribe.copy(id = "curated:scriba_2sam")).isNotEmpty())
+        assertTrue(agentTextIn(scribe.copy(definition = "scriba; noun")).isNotEmpty())
+        assertTrue(agentTextIn(scribe.copy(id = "curated:scribe_2sam_x")).isNotEmpty())
         assertTrue(agentTextIn(scribe.copy(note = "Checked by Scriba.")).isNotEmpty())
         assertTrue(agentTextIn(scribe.copy(definition = "Do not force.")).isNotEmpty())
     }

@@ -99,22 +99,17 @@ def learner_note(note: str) -> str:
     return note
 
 
-LATIN_FIELDS = frozenset({"latin", "la", "lemmaId", "definition"})
-
-
-def without_latin(value):
-    if isinstance(value, dict):
-        return {k: without_latin(v) for k, v in value.items() if k not in LATIN_FIELDS}
-    if isinstance(value, list):
-        return [without_latin(v) for v in value]
-    return value
+AGENT_EXEMPT_FIELDS = {("curated:scribe_2sam", "definition"): "scriba; noun m. nom. sg."}
 
 
 def agent_text_in(gloss: dict) -> list[str]:
-    gid = gloss.get("id")
-    non_latin = [gid and re.sub(r"[:_]", " ", gid), gloss.get("primary"), gloss.get("note"), gloss.get("source"), *gloss.get("senses", [])]
-    named = [t for t in non_latin if t and AGENT_NAMES.search(t)]
-    process = [t for t in [*non_latin[1:], gloss.get("definition")] if t and PROCESS_WORDING.search(t)]
+    learner_text = [
+        gloss.get(field)
+        for field in ("primary", "definition", "note", "source")
+        if (gloss.get("id"), field) not in AGENT_EXEMPT_FIELDS or gloss.get(field) != AGENT_EXEMPT_FIELDS[(gloss.get("id"), field)]
+    ] + list(gloss.get("senses", []))
+    named = [t for t in learner_text if t and AGENT_NAMES.search(t)]
+    process = [t for t in learner_text if t and PROCESS_WORDING.search(t)]
     return named + process
 
 

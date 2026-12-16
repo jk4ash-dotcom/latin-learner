@@ -129,7 +129,10 @@ class RuthPackTest(unittest.TestCase):
             gloss = GLOSSES[w["glossId"]]
             self.assertIn(w["la"], row["surfaceForms"], ref)
             self.assertEqual(row["proposedPrimary"], gloss["primary"], ref)
-            if gloss["source"] in (B.RUTH_SOURCE, B.RUTH_HEBREW_SOURCE):
+            if w["glossId"] == "curated:reliqueris_rut":
+                self.assertEqual(("Ruth.2.11", 17), ref)
+                self.assertEqual("Future perfect.", gloss["note"], ref)
+            elif gloss["source"] in (B.RUTH_SOURCE, B.RUTH_HEBREW_SOURCE):
                 self.assertEqual(row["note"] or scriba_v0119.NOTE, gloss["note"], ref)
                 self.assertEqual(row["hebrewCheck"] == "applied", gloss["source"] == B.RUTH_HEBREW_SOURCE, ref)
             else:

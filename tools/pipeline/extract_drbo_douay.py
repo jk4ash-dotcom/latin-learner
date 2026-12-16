@@ -33,12 +33,26 @@ def chapter_verses(page: str) -> dict[int, str]:
     return verses
 
 
+PIN_PATH = Path(__file__).resolve().parents[2] / "vendor" / "drbo" / "drbo_douay.json"
+PINNED_PAGES: dict[str, str] = json.loads(PIN_PATH.read_text(encoding="utf-8"))["pages"] if PIN_PATH.is_file() else {}
+
+
+def page_sha256(raw: bytes, pinned: str | None) -> str:
+    digest = hashlib.sha256(raw).hexdigest()
+    if digest != pinned:
+        without_bom = hashlib.sha256(raw.removeprefix(b"\xef\xbb\xbf")).hexdigest()
+        if without_bom == pinned:
+            return without_bom
+    return digest
+
+
 def extract(pages_dir: Path) -> dict:
     pages, verses = {}, {}
     for book, number, chapters in BOOKS:
         for chapter in range(1, chapters + 1):
             raw = (pages_dir / f"{number:02d}{chapter:03d}.htm").read_bytes()
-            pages[url(number, chapter)] = hashlib.sha256(raw).hexdigest()
+            pinned = PINNED_PAGES.get(url(number, chapter))
+            pages[url(number, chapter)] = page_sha256(raw, pinned)
             found = chapter_verses(raw.decode("utf-8"))
             assert list(found) == list(range(1, len(found) + 1)), (book, chapter)
             for verse, text in found.items():

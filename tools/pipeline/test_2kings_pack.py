@@ -108,18 +108,25 @@ class SecondKingsPackTest(unittest.TestCase):
                 built[name] = ({k: gid for k, (gid, _) in by_token.items()}, glosses)
         self.assertEqual(built["lf"], built["crlf"])
 
-    def test_the_reuse_map_is_read_with_csv_newline_handling(self):
-        opened = []
-        real_open = Path.open
+    def test_the_reuse_map_parses_the_same_with_lf_crlf_or_cr_line_endings(self):
+        raw = B.SECOND_KINGS_KEY_REUSE.read_bytes().replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+        built = {}
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, data in (("lf", raw), ("crlf", raw.replace(b"\n", b"\r\n")), ("cr", raw.replace(b"\n", b"\r"))):
+                path = Path(tmp) / f"{name}.csv"
+                path.write_bytes(data)
+                with mock.patch.object(B, "SECOND_KINGS_KEY_REUSE", path):
+                    glosses = {}
+                    by_token, _, _ = B.second_kings_scriba_glosses(glosses)
+                built[name] = ({k: gid for k, (gid, _) in by_token.items()}, glosses)
+        self.assertEqual(built["lf"], built["crlf"])
+        self.assertEqual(built["lf"], built["cr"])
 
-        def spy(path, *args, **kwargs):
-            if path == B.SECOND_KINGS_KEY_REUSE:
-                opened.append(kwargs.get("newline"))
-            return real_open(path, *args, **kwargs)
-
-        with mock.patch.object(Path, "open", spy):
-            B.second_kings_scriba_glosses({})
-        self.assertEqual([""], opened)
+    def test_2sam_owned_ids_end_with_the_2sam_suffix(self):
+        owned = [gid for gid, g in GLOSSES.items() if g.get("source", "").startswith("curated Biblical Latin (2 Kings)")]
+        self.assertEqual(2039, len(owned))
+        self.assertIn("curated:scribe_2sam", owned)
+        self.assertEqual([], [gid for gid in owned if not re.search(r"_2sam\d*$", gid)])
 
     def test_learner_text_has_no_agent_or_process_words(self):
         ids = {w["glossId"] for w in words(SECOND_KINGS)}
@@ -203,14 +210,14 @@ class SecondKingsPackTest(unittest.TestCase):
         self.assertEqual(694, len(DRBO))
 
     def test_the_scribe_row_ships_under_a_neutral_id_with_its_latin_lemma(self):
-        self.assertEqual({"curated:scriba_2sam": "curated:2sam_scribe"}, B.SECOND_KINGS_IDS)
+        self.assertEqual({"curated:scriba_2sam": "curated:scribe_2sam"}, B.SECOND_KINGS_IDS)
         self.assertNotIn("curated:scriba_2sam", GLOSSES)
-        g = GLOSSES["curated:2sam_scribe"]
+        g = GLOSSES["curated:scribe_2sam"]
         self.assertEqual(("scribe", "scriba; noun m. nom. sg."), (g["primary"], g["definition"]))
         self.assertEqual([], user_notes.agent_text_in(g))
         for ref in ("8.17", "20.25"):
             self.assertEqual(g, tok(ref, "scriba"))
-        self.assertTrue(user_notes.agent_text_in({**g, "id": "curated:scriba_2sam"}))
+        self.assertEqual(["scriba; noun m. nom. sg."], user_notes.agent_text_in({**g, "id": "curated:scriba_2sam"}))
         self.assertTrue(user_notes.agent_text_in({**g, "note": "Checked by Scriba."}))
 
     def test_line_read_senses(self):

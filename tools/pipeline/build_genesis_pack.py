@@ -4333,7 +4333,7 @@ DOUAY_FIXES = {
     "2Sam": (SECOND_KINGS_DOUAY_FIXES, SECOND_KINGS_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
-DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|^\[English underlay missing")
+DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
 
 
 def douay_fixed(c: int, v: int, text: str, fixes: dict[tuple[int, int], tuple[tuple[str, str, int], ...]]) -> str:
@@ -7146,6 +7146,12 @@ def lepra_gloss(text: object) -> str:
     return text
 
 
+def scriba_row_text(row: dict) -> tuple[str, str | None]:
+    if row["swapGroup"] not in LEPRA_GROUPS:
+        return row["proposedPrimary"], row["note"] or None
+    return lepra_gloss(row["proposedPrimary"]), lepra_gloss(row["note"]) if row["note"] else None
+
+
 def lepra_nfkc(text: str) -> str:
     return "".join(c if c.isspace() else re.sub(r"\s", "", unicodedata.normalize("NFKC", c)) for c in text).casefold()
 
@@ -7185,9 +7191,7 @@ def leviticus_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tup
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        lepra = row["swapGroup"] in LEPRA_GROUPS
-        primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
-        note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        primary, note = scriba_row_text(row)
         gid = leviticus_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys)
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
@@ -7445,6 +7449,36 @@ def numbers_rows() -> list[dict]:
     return rows
 
 
+def own_book_id(key: str, gloss_ids: dict, scriba_keys: set[str], suffix: str) -> str:
+    taken = gloss_ids.keys() | {f"curated:{k}" for k in CURATED_GLOSS_DEFS}
+    own = key if key not in taken else f"{key}{suffix}"
+    assert own not in taken and (own == key or own not in scriba_keys), own
+    return own
+
+
+JOSHUA_OWN_KEYS = {"curated:calcaverit", "curated:confugerit"}
+JUDGES_OWN_KEYS = {
+    "curated:jerusalem", "curated:ahiman", "curated:litterarum", "curated:quae_she", "curated:superius",
+    "curated:inferius", "curated:illius_that", "curated:subvertere", "curated:eglon", "curated:jabin",
+    "curated:se_itself", "curated:fugientibus", "curated:tu", "curated:abiezer", "curated:de_by",
+    "curated:videbatur", "curated:regalium", "curated:interfectis", "curated:veteribus", "curated:pugnante",
+    "curated:circuiens", "curated:sociis", "curated:abdon", "curated:parentes", "curated:frustra_pieces",
+    "curated:junior", "curated:complesset", "curated:missi", "curated:dominus_lord_master", "curated:vertentes",
+    "curated:simulantes", "curated:insidiae", "curated:bellatores", "curated:prostrati", "curated:consurgentes",
+    "curated:datae", "curated:aedificantes",
+}
+RUTH_CLASH_KEYS = {
+    "curated:obed", "curated:in_toward", "curated:quae_what", "curated:jacentem", "curated:melior",
+    "curated:flere", "curated:ingressis", "curated:quod_which", "curated:vocabulum", "curated:majores",
+    "curated:reliqueris",
+}
+OWN_BOOK_ENTRIES = {
+    "curated:calcaverit_josh": ("will have trodden", "calco; fut. perf. 3 sg."),
+    "curated:confugerit_josh": ("will have fled (for refuge)", "confugio; fut. perf. 3 sg."),
+    "curated:reliqueris_rut": ("you will have left", "relinquo; fut. perf. 2 sg."),
+}
+
+
 def scriba_row_id(
     key: str, older: str | None, primary: str, note: str | None, gloss_ids: dict, scriba_keys: set[str], suffix: str
 ) -> str:
@@ -7477,9 +7511,7 @@ def numbers_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        lepra = row["swapGroup"] in LEPRA_GROUPS
-        primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
-        note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        primary, note = scriba_row_text(row)
         if row["glossKey"] in NUMBERS_GLOSS_FIXES:
             wrong, right = NUMBERS_GLOSS_FIXES[row["glossKey"]]
             assert primary == wrong, (row["glossKey"], primary)
@@ -7596,14 +7628,20 @@ def joshua_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        primary = row["proposedPrimary"]
-        note = row["note"] or None
-        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_josh")
+        primary, note = scriba_row_text(row)
+        if row["glossKey"] in JOSHUA_OWN_KEYS:
+            gid = own_book_id(row["glossKey"], gloss_ids, scriba_keys, "_josh")
+        else:
+            gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_josh")
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
             definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
             source = JOSHUA_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else JOSHUA_SOURCE
-            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            if gid in OWN_BOOK_ENTRIES:
+                primary, definition = OWN_BOOK_ENTRIES[gid]
+                gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, "Future perfect."), "source": source}
+            else:
+                gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
             notes[gid] = gloss_ids[gid]["note"]
         for ref in row["tokenRefs"].split():
             verse, index = ref.split("#")
@@ -7709,9 +7747,11 @@ def judges_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        primary = row["proposedPrimary"]
-        note = row["note"] or None
-        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_judg")
+        primary, note = scriba_row_text(row)
+        if row["glossKey"] in JUDGES_OWN_KEYS:
+            gid = own_book_id(row["glossKey"], gloss_ids, scriba_keys, "_judg")
+        else:
+            gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_judg")
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
             definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
@@ -7824,14 +7864,20 @@ def ruth_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[st
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        primary = row["proposedPrimary"]
-        note = row["note"] or None
-        gid = scriba_row_id(row["glossKey"], None if row["glossKey"] in RUTH_OWN_IDS else older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_rut")
+        primary, note = scriba_row_text(row)
+        if row["glossKey"] in RUTH_CLASH_KEYS:
+            gid = own_book_id(row["glossKey"], gloss_ids, scriba_keys, "_rut")
+        else:
+            gid = scriba_row_id(row["glossKey"], None if row["glossKey"] in RUTH_OWN_IDS else older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_rut")
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
             definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
             source = RUTH_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else RUTH_SOURCE
-            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            if gid in OWN_BOOK_ENTRIES:
+                primary, definition = OWN_BOOK_ENTRIES[gid]
+                gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, "Future perfect."), "source": source}
+            else:
+                gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
             notes[gid] = gloss_ids[gid]["note"]
         for ref in row["tokenRefs"].split():
             verse, index = ref.split("#")
@@ -7937,8 +7983,7 @@ def first_kings_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], t
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        primary = row["proposedPrimary"]
-        note = row["note"] or None
+        primary, note = scriba_row_text(row)
         gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_1sam")
         on_earlier_ids += gid in earlier_ids
         if gid not in gloss_ids:
@@ -8025,7 +8070,7 @@ SECOND_KINGS_SCRIBA_FINAL = scriba_v0119.DATA / "2kings_scriba_final.json"
 SECOND_KINGS_SCRIBA_SHA256 = "dbe1e290e1a50ad918ec86a3796c51130dac57ff64bfc91dd84bb23f191cca05"
 SECOND_KINGS_SCRIBA_ROWS = 3704
 SECOND_KINGS_KEY_REUSE = scriba_v0119.DATA / "2kings_key_reuse_map.csv"
-SECOND_KINGS_IDS = {"curated:scriba_2sam": "curated:2sam_scribe"}
+SECOND_KINGS_IDS = {"curated:scriba_2sam": "curated:scribe_2sam"}
 SECOND_KINGS_SOURCE = "curated Biblical Latin (2 Kings); reviewed"
 SECOND_KINGS_HEBREW_SOURCE = "curated Biblical Latin (2 Kings); Hebrew check"
 
@@ -8051,8 +8096,7 @@ def second_kings_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], 
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        primary = row["proposedPrimary"]
-        note = row["note"] or None
+        primary, note = scriba_row_text(row)
         key = SECOND_KINGS_IDS.get(row["glossKey"], row["glossKey"])
         gid = scriba_row_id(key, older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_2sam")
         on_earlier_ids += gid in earlier_ids
@@ -8166,9 +8210,7 @@ def deuteronomy_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], t
     notes: dict[str, str] = {}
     on_earlier_ids = 0
     for row in rows:
-        lepra = row["swapGroup"] in LEPRA_GROUPS
-        primary = lepra_gloss(row["proposedPrimary"]) if lepra else row["proposedPrimary"]
-        note = lepra_gloss(row["note"]) if lepra and row["note"] else row["note"] or None
+        primary, note = scriba_row_text(row)
         if row["glossKey"] in DEUTERONOMY_GLOSS_FIXES:
             wrong, right = DEUTERONOMY_GLOSS_FIXES[row["glossKey"]]
             assert primary == wrong, (row["glossKey"], primary)
