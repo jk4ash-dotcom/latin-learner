@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.25-poc",
+  "version": "0.1.26-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers and Deuteronomy (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy and Joshua (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -55,18 +55,28 @@
       "verses": 959,
       "asset": "data/books/Deut.json",
       "assetGz": "data/books/Deut.json.gz"
+    },
+    {
+      "osis": "Josh",
+      "title": "Joshua",
+      "division": "Historical books",
+      "order": 5,
+      "chapters": 24,
+      "verses": 658,
+      "asset": "data/books/Josh.json",
+      "assetGz": "data/books/Josh.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 5,
-    "verses": 5846,
-    "glosses": 16830,
-    "glossHits": 97442,
-    "glossCurated": 84183,
+    "books": 6,
+    "verses": 6504,
+    "glosses": 18462,
+    "glossHits": 109701,
+    "glossCurated": 95978,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 95
+    "englishGaps": 97
   }
 }

@@ -1,0 +1,214 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:et_josh,curated:et,and,and,True
+curated:mortem,w:mort,death,death,True
+curated:filium,w:fili,son,son,True
+curated:omnis_josh,curated:omnis,all,all,True
+curated:tecum_josh,curated:tecum,with you (sg.),with you (sg.),True
+curated:dabo_josh,curated:dabo,I will give,I will give,True
+curated:mare,w:mare,sea,sea,True
+curated:ero_josh,curated:ero,I will be,I will be,True
+curated:enim_josh,curated:enim,for,for,True
+curated:vel,w:vel,or,or,True
+curated:cuncta_josh,curated:cuncta,all,all,True
+curated:timere_josh,curated:timere,to fear,to fear,True
+curated:tuus_josh,curated:tuus,your (sg.),your (sg.),True
+curated:praecepitque_josh,curated:praecepitque,and commanded,and commanded,True
+curated:dicens_josh,curated:dicens,saying,saying,True
+curated:possidendam_josh,curated:possidendam_to_possess_as_hc,to possess (to be possessed),to possess (to be possessed),False
+curated:manasse,w:manass,Manasses,Manasses,True
+curated:dedit_josh,curated:dedit,gave,gave,True
+curated:vos_josh,curated:vos,you (pl.),you (pl.),True
+curated:misit_josh,curated:misit,sent,sent,True
+curated:filius,w:fili,son,son,True
+curated:rex,w:rex,king,king,True
+curated:abscondit_josh,curated:abscondit,hid,hid,True
+curated:essent_were,curated:essent_num,were,were,False
+curated:cumque_josh,curated:cumque,and when,and when,True
+curated:porta_josh,curated:porta,gate,gate,True
+curated:aegypto,w:aegypt,Egypt,Egypt,True
+curated:interfecistis_you_have_killed,curated:interfecistis,you have killed,you have killed,False
+curated:cor,w:cor,heart,heart,True
+curated:patrem,w:patr,father,father,True
+curated:morte,w:mort,death,death,True
+curated:erimus_josh,curated:erimus,we will be,we will be,True
+curated:juramento_oath,w:jurament,oath,oath,True
+curated:hoc_josh,curated:hoc,this,this,True
+curated:fuerit_josh,curated:fuerit_is_b1,will have been,will have been,False
+curated:ostium,w:osti,doorway,doorway,True
+curated:sanguis,w:sanguis,blood,blood,True
+curated:caput,w:caput,head,head,True
+curated:cunctorum_josh,curated:cunctorum,of all,of all,True
+curated:tetigerit_josh,curated:tetigerit_num_b1,will have touched,will have touched,False
+curated:urbem,w:urb,city,city,True
+curated:monte,w:mont,mountain,mountain,True
+curated:timore,w:timor,fear,fear,True
+curated:spatium,w:spati,space,space,True
+curated:cras,w:cras,tomorrow,tomorrow,True
+curated:sim_i_may_be,curated:sim,I may be,I may be,True
+curated:verbum,w:verb,word,word,True
+curated:duodecim,w:duodecim,twelve,twelve,True
+curated:una_one,curated:una,one,one,True
+curated:urbe,w:urb,city,city,True
+curated:ubi_josh,curated:ubi,where,where,True
+curated:praesentem,w:praesent,present,present,True
+curated:praeceperat_josh,curated:praeceperat,had commanded,had commanded,True
+curated:quadraginta,w:quadraginta,forty,forty,True
+curated:postquam,w:postquam,after,after,True
+curated:annos_josh,curated:annos,years,years,True
+curated:lacte,w:lacte,milk,milk,True
+curated:nomen_josh,curated:nomen,name,name,True
+curated:esset_was,curated:esset_num,was,was,False
+curated:virum,w:vir,man,man,True
+curated:gladium,w:gladi,sword,sword,True
+curated:noster,w:noster,our,our,True
+curated:es_you_are,curated:es,you are,you are,True
+curated:nequaquam,w:nequaquam,by no means,by no means,True
+curated:dominus_lord_master,curated:dominus_lord_master_hc,lord (master),lord (master),False
+curated:locus_josh,curated:locus,place,place,True
+curated:dedi_josh,curated:dedi,I have given,I have given,True
+curated:regem,w:reg,king,king,True
+curated:sex_josh,curated:sex,six,six,True
+curated:septimo_josh,curated:septimo,seventh,seventh,True
+curated:septem,w:septem,seven,seven,True
+curated:vox_josh,curated:vox,voice,voice,True
+curated:dies_day,curated:dies,day,day,True
+curated:septies,w:septies,seven times,seven times,True
+curated:meretrix,curated:meretrix_harlot_hc,harlot,harlot,False
+curated:vivat_josh,curated:vivat,may live,may live,True
+curated:sub,w:sub,under,under,True
+curated:clangentibus_josh,curated:clangentibus,sounding (blaring),sounding (blaring),False
+curated:tubis_josh,curated:tubis,trumpets,trumpets,False
+curated:interfecerunt_killed,curated:interfecerunt,killed,killed,False
+curated:viro_man,w:vir,man,man,True
+curated:oves_josh,curated:oves,sheep,sheep,True
+curated:maledictus_josh,curated:maledictus,cursed,cursed,True
+curated:vir,w:vir,man,man,True
+curated:juda,w:juda,Judah,Judah,True
+curated:bethel_josh,curated:bethel,Bethel,Bethel,False
+curated:duo_josh,curated:duo,two,two,True
+curated:quare_josh,curated:quare,why,why,True
+curated:triginta,w:triginta,thirty,thirty,True
+curated:vesperam,w:vesper,evening,evening,True
+curated:videns_josh,curated:videns,seeing,seeing,True
+curated:crastinum_josh,curated:crastinum,the next day (morrow),the next day (morrow),False
+curated:scelere,w:sceler,crime,crime,True
+curated:invenerit_josh,curated:invenerit_b1,will have found,will have found,False
+curated:coccineum_scarlet,curated:coccineum,scarlet,scarlet,False
+curated:quinquaginta,w:quinquaginta,fifty,fifty,True
+curated:tabernaculum_tent_josh,w:tabernacul,tent,tent,True
+curated:argentum,w:argent,silver,silver,True
+curated:oppidum,w:oppid,town,town,True
+curated:eritis_josh,curated:eritis,you (pl.) will be,you (pl.) will be,True
+curated:quinque,w:quinque,five,five,True
+curated:esset_was_josh,curated:esset_num,was,was,False
+curated:ascenderet_josh,curated:ascenderet,was going up,was going up,False
+curated:aedificavit_josh,curated:aedificavit,built,built,True
+curated:montem,w:mont,mountain,mountain,True
+curated:nihil,w:nihil,nothing,nothing,True
+curated:multitudine_assembly_hc_josh,curated:multitudine_assembly_hc,assembly,assembly,False
+curated:multitudinis_of_the_congregation_hc_josh,curated:multitudinis_of_the_congregation_hc,of the congregation,of the congregation,False
+curated:futuri,w:futur,about to be,about to be,True
+curated:essent_were_josh,curated:essent_num,were,were,False
+curated:esse_josh,curated:esse,to be,to be,True
+curated:praesens,w:praesens,present,present,True
+curated:audisset_josh,curated:audisset,had heard,had heard,True
+curated:una_one_josh,curated:una,one,one,True
+curated:essent_were_josh2,curated:essent_num,were,were,False
+curated:postea,w:postea,afterwards,afterwards,True
+curated:spelunca,w:spelunc,cave,cave,True
+curated:nolite_josh,curated:nolite,do not (pl.),do not (pl.),True
+curated:occumberet_josh,curated:occumberet,was setting,was setting,False
+curated:speluncam,w:spelunc,cave,cave,True
+curated:interfecit_killed,curated:interfecit,killed,killed,False
+curated:rege,w:reg,king,king,True
+curated:ullas,w:ull,any,any,True
+curated:campestrem,curated:campestrem_flat_of_the_hc,flat (of the plain),flat (of the plain),False
+curated:occidente,w:occident,west,west,True
+curated:ibidem,w:ibidem,in that very place,in that very place,True
+curated:internecionem_utter_destruction,curated:internecionem,utter destruction,utter destruction,False
+curated:planitiem,curated:planitiem_plain_hc,plain,plain,False
+curated:partem_part_josh,curated:partem_part,part,part,False
+curated:possessionem_inheritance_hc_josh,curated:possessionem_inheritance_hc,inheritance,inheritance,False
+curated:secundum_josh,curated:secundum,according to,according to,True
+curated:dominatus_josh,curated:dominatus,ruled (lorded it),ruled (lorded it),False
+curated:ripam,w:rip,bank,bank,True
+curated:australi,w:austral,southern,southern,True
+curated:latere,w:later,side,side,True
+curated:aegyptum,w:aegypt,Egypt,Egypt,True
+curated:partem_portion_share_josh,curated:partem_portion_share,portion (share),portion (share),False
+curated:novem,w:novem,nine,nine,True
+curated:possederunt_possessed,curated:possederunt,possessed,possessed,False
+curated:ripa,w:rip,bank,bank,True
+curated:sacrificia_food_offerings_offerings_hc_josh,curated:sacrificia_food_offerings_offerings_hc,food offerings (offerings by fire),food offerings (offerings by fire),False
+curated:possessio_inheritance_hc_josh,curated:possessio_inheritance_hc,inheritance,inheritance,False
+curated:deditque_josh,curated:deditque,and gave,and gave,True
+curated:sexaginta,w:sexaginta,sixty,sixty,True
+curated:possessionem_inheritance_hc_josh2,curated:possessionem_inheritance_hc,inheritance,inheritance,False
+curated:pes,w:pes,foot,foot,True
+curated:octoginta,w:octoginta,eighty,eighty,True
+curated:filio,w:fili,son,son,True
+curated:adam_josh,curated:adam,Adam,Adam,True
+curated:lingua,w:lingu,tongue,tongue,True
+curated:lapidem_stone,w:lapid,stone,stone,True
+curated:solis_of_the_sun,curated:solis_deu,of the sun,of the sun,False
+curated:occidentem,w:occident,west,west,True
+curated:ephron_josh,curated:ephron,Ephron,Ephron,False
+curated:civitas_city,curated:civitas,city,city,False
+curated:percusserit_josh,curated:percusserit_num_b1,will have struck,will have struck,False
+curated:uxorem,w:uxor,wife,wife,True
+curated:frater,w:frater,brother,brother,True
+curated:pergerent_were_going,curated:pergerent,were going,were going,False
+curated:patre,w:patr,father,father,True
+curated:benedictionem,w:benediction,blessing,blessing,True
+curated:australem,w:austral,southern,southern,True
+curated:viginti,w:viginti,twenty,twenty,True
+curated:quatuordecim,w:quatuordecim,fourteen,fourteen,True
+curated:sedecim,w:sedecim,sixteen,sixteen,True
+curated:undecim,w:undecim,eleven,eleven,True
+curated:decem,w:decem,ten,ten,True
+curated:manasses,w:manass,Manasses,Manasses,True
+curated:imperium,w:imperi,command,command,True
+curated:sichem_josh,curated:sichem,Shechem,Shechem,False
+curated:sit_is_josh,curated:sit_is,is,is,False
+curated:judas,w:jud,Judah,Judah,True
+curated:fontem_spring_fountain,curated:fontem,spring (fountain),spring (fountain),False
+curated:lapidem_stone_josh,w:lapid,stone,stone,False
+curated:linguam,w:lingu,tongue,tongue,True
+curated:vallis_valley,curated:vallis,valley,valley,False
+curated:tredecim,w:tredecim,thirteen,thirteen,True
+curated:quatuor,w:quatuor,four,four,True
+curated:possessione_inheritance_hc_josh,curated:possessione_inheritance_hc,inheritance,inheritance,False
+curated:civitas_city_josh,curated:civitas,city,city,False
+curated:solis_of_the_sun_josh,curated:solis_deu,of the sun,of the sun,False
+curated:quicumque_whoever,curated:quicumque,whoever,whoever,False
+curated:eum_him_josh,curated:eum_him,him,him,False
+curated:stet_josh,curated:stet,stands,stands,False
+curated:moriatur_dies_josh,curated:moriatur_dies,dies,dies,False
+curated:homicida_manslayer_hc_josh,curated:homicida_manslayer_hc,manslayer,manslayer,False
+curated:sanguinem,w:sanguin,blood,blood,True
+curated:familiam,w:famili,household,household,True
+curated:octo,w:octo,eight,eight,True
+curated:pax,w:pax,peace,peace,True
+curated:corde,w:cord,heart,heart,True
+curated:altari,w:altari,altar,altar,True
+curated:sacrificium_grain_offering_hc_josh,curated:sacrificium_lev_hc1,grain offering,grain offering,False
+curated:testimonium,w:testimoni,testimony,testimony,True
+curated:nostram_josh,curated:nostram,our,our,True
+curated:sacrificia_grain_offerings_hc_josh,curated:sacrificia_grain_offerings_hc,grain offerings,grain offerings,False
+curated:sit_is_josh2,curated:sit_is,is,is,False
+curated:declinetis,curated:declinetis_f1,you (pl.) should turn aside,you (pl.) should turn aside,False
+curated:futurae,w:futur,about to be,about to be,True
+curated:faciem_josh,curated:faciem,face,face,True
+curated:pater,w:pater,father,father,True
+curated:nachor_josh,curated:nachor,Nahor,Nahor,False
+curated:semen,w:semen,seed,seed,True
+curated:jacob,w:jacob,Jacob,Jacob,True
+curated:gladio_sword,w:gladi,sword,sword,True
+curated:utrum,w:utrum,whether,whether,True
+curated:signa_josh,curated:signa,signs,signs,True
+curated:praeceptis_josh,curated:praeceptis,precepts (commands),precepts (commands),False
+curated:praecepta_statutes_hc_josh,curated:praecepta_statutes_hc,statutes,statutes,False
+curated:lapis,w:lapis,stone,stone,True
+curated:audierit_josh,curated:audierit,has heard,has heard,False
+curated:centum,w:centum,one hundred,one hundred,True
+curated:agri_josh,curated:agri,of the field,of the field,False

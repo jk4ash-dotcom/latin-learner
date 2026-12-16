@@ -90,9 +90,9 @@ class JoshuaDouayTest(unittest.TestCase):
         self.assertEqual(2, sum(s == B.DRBO_RESTORE_SOURCE for s in sources.values()))
         self.assertEqual(40, sum(s.startswith("Douay-Rheims Challoner (eng-dra Josh.") for s in sources.values()))
 
-    def test_the_catalog_stays_at_0_1_25_until_the_joshua_pack_exists(self):
-        self.assertEqual("0.1.25-poc", B.PACK_VERSION)
-        self.assertNotIn("Josh", B.BOOK_VERSIONS)
+    def test_joshua_ships_at_0_1_26_and_the_catalog_takes_it(self):
+        self.assertEqual("0.1.26-poc", B.PACK_VERSION)
+        self.assertEqual("0.1.26-poc", B.BOOK_VERSIONS["Josh"])
 
 
     def test_the_deuteronomy_hebrew_check_is_verse_bound_for_later_books(self):

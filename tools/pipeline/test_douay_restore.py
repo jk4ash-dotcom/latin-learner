@@ -13,9 +13,9 @@ import build_genesis_pack as B
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
 DRBO = B.load_drbo_douay()
-PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num", "Deut")}
+PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh")}
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
-ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS), "Deut": B.parse_douay(B.DOUAY_DEUTERONOMY)}
+ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS), "Deut": B.parse_douay(B.DOUAY_DEUTERONOMY), "Josh": B.parse_douay(B.DOUAY_JOSHUA)}
 LEVITICUS_KEPT = {
     (22, 19): ("beeves", "calves"), (22, 21): ("beeves", "calves"), (9, 4): ("to day", "today"), (25, 18): ("fulfil", "fulfill"),
     (3, 14): ("parts :", "parts:"), (8, 12): ("him :", "him:"), (10, 9): ("generations :", "generations:"), (11, 11): ("detestable :", "detestable:"),
@@ -23,7 +23,7 @@ LEVITICUS_KEPT = {
 }
 
 
-RESTORED_OVER_ENG_DRA_TEXT = {("Deut", 1, 43), ("Deut", 26, 7)}
+RESTORED_OVER_ENG_DRA_TEXT = {("Deut", 1, 43), ("Deut", 26, 7), ("Josh", 2, 10)}
 
 
 def verses(osis: str) -> dict[tuple[int, int], dict]:
@@ -71,7 +71,7 @@ class DouayRestoreTest(unittest.TestCase):
     def test_restores_are_drbo_verbatim_and_the_only_gaps(self):
         self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}, "Josh": {(2, 10), (18, 21)}},
                          {osis: set(table) for osis, table in B.DRBO_RESTORES.items()})
-        for osis in ("Gen", "Exo", "Lev", "Deut"):
+        for osis in ("Gen", "Exo", "Lev", "Deut", "Josh"):
             gaps = [g["vulgate"] for g in PACKS[osis]["meta"]["gaps"]]
             self.assertEqual([f"{osis}.{c}.{v}" for c, v in sorted(B.DRBO_RESTORES[osis])], gaps)
             self.assertEqual({"drbo_restore"}, {g["resolution"] for g in PACKS[osis]["meta"]["gaps"]} or {"drbo_restore"})
@@ -79,7 +79,7 @@ class DouayRestoreTest(unittest.TestCase):
                 self.assertEqual(DRBO[f"{osis}.{key[0]}.{key[1]}"], text)
                 self.assertEqual((text, B.DRBO_RESTORE_SOURCE), tuple(verses(osis)[key]["english"][f] for f in ("text", "source")))
                 self.assertIn(f"| {osis} {key[0]}.{key[1]} | https://www.drbo.org/chapter/", SOURCES)
-        self.assertEqual(95, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(97, CATALOG["totals"]["englishGaps"])
         self.assertEqual(86, len(PACKS["Num"]["meta"]["gaps"]))
 
     def test_deut_1_43_and_26_7_are_restored_from_drbo_where_eng_dra_holds_a_dummy_and_a_cut_off_verse(self):
@@ -119,7 +119,7 @@ class DouayRestoreTest(unittest.TestCase):
         self.assertIn("### Douay line-break fixes, Leviticus", SOURCES)
 
     def test_douay_reads_as_drbo_apart_from_the_ruled_exceptions(self):
-        for osis in ("Gen", "Exo", "Deut"):
+        for osis in ("Gen", "Exo", "Deut", "Josh"):
             left = {key for key, v in verses(osis).items() if v["english"]["text"] != DRBO[v["id"]]}
             self.assertEqual(set(), left, osis)
         shipped = verses("Lev")
@@ -129,7 +129,7 @@ class DouayRestoreTest(unittest.TestCase):
             self.assertEqual(DRBO[f"Lev.{key[0]}.{key[1]}"], text.replace(kept, drbo, 1), key)
             self.assertEqual(B.douay_fixed(*key, ENG["Lev"][key], B.LEVITICUS_DOUAY_FIXES), text, key)
             self.assertNotIn(key, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
-        for osis in ("Gen", "Exo", "Lev", "Num", "Deut"):
+        for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh"):
             self.assertFalse([v["id"] for v in PACKS[osis]["verses"] if B.DOUAY_PLACEHOLDER.search(v["english"]["text"]) or not v["english"]["text"]])
 
     def test_the_guard_refuses_placeholder_dummy_empty_missing_and_neighbour_text(self):
