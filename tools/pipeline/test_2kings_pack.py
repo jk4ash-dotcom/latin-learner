@@ -108,6 +108,19 @@ class SecondKingsPackTest(unittest.TestCase):
                 built[name] = ({k: gid for k, (gid, _) in by_token.items()}, glosses)
         self.assertEqual(built["lf"], built["crlf"])
 
+    def test_the_reuse_map_is_read_with_csv_newline_handling(self):
+        opened = []
+        real_open = Path.open
+
+        def spy(path, *args, **kwargs):
+            if path == B.SECOND_KINGS_KEY_REUSE:
+                opened.append(kwargs.get("newline"))
+            return real_open(path, *args, **kwargs)
+
+        with mock.patch.object(Path, "open", spy):
+            B.second_kings_scriba_glosses({})
+        self.assertEqual([""], opened)
+
     def test_learner_text_has_no_agent_or_process_words(self):
         ids = {w["glossId"] for w in words(SECOND_KINGS)}
         self.assertEqual({}, {gid: user_notes.agent_text_in(GLOSSES[gid]) for gid in ids if user_notes.agent_text_in(GLOSSES[gid])})
