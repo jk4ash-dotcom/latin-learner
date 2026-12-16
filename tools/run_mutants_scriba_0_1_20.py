@@ -232,7 +232,7 @@ MUTANTS = [
     ('DT11 the Deut style table is not applied', PIPE, '"Deut": (DEUTERONOMY_DOUAY_FIXES, DEUTERONOMY_DOUAY_STYLE_FIXES)', '"Deut": (DEUTERONOMY_DOUAY_FIXES,)'),
     ('DT12 the Deut 4:6 fulfil fix is dropped', PIPE, '    (4, 6): (("fulfil", "fulfill", 1),),\n', ''),
     ('DT13 the Deut 14:25 spacing fix is dropped', PIPE, '    (14, 25): (("choose :", "choose:", 1),),\n', ''),
-    ('DT14 the Deut gloss file hash pin is edited', PIPE, 'DEUTERONOMY_SCRIBA_SHA256 = "3b41ffab84', 'DEUTERONOMY_SCRIBA_SHA256 = "3b41ffab85'),
+    ('DT14 the Deut gloss file hash pin is edited', PIPE, 'DEUTERONOMY_SCRIBA_SHA256 = "862731a840', 'DEUTERONOMY_SCRIBA_SHA256 = "862731a841'),
     ('DT15 the Deut gloss file hash is not checked', PIPE, '    assert hashlib.sha256(raw).hexdigest() == DEUTERONOMY_SCRIBA_SHA256, DEUTERONOMY_SCRIBA_FINAL\n', ''),
     ('DT16 the Deut row-count pin is edited', PIPE, 'DEUTERONOMY_SCRIBA_ROWS = 4789', 'DEUTERONOMY_SCRIBA_ROWS = 4788'),
     ('DT17 the Deut row-status check is dropped', PIPE, '        raise ValueError(f"unknown Deuteronomy row status: {sorted(unknown)}")\n', '        pass\n'),

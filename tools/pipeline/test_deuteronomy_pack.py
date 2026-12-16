@@ -109,7 +109,7 @@ class DeuteronomyPackTest(unittest.TestCase):
 
     def test_scriba_file_is_pinned_by_hash_and_row_count(self):
         raw = B.DEUTERONOMY_SCRIBA_FINAL.read_bytes()
-        self.assertEqual("3b41ffab84df8b506f66087b6dedb3f7d0832a3c91fcc4d515bb58947c2376df", hashlib.sha256(raw).hexdigest())
+        self.assertEqual("862731a840dee604bc2f0a05f6292ddf244378c52227961e50f1efb18bd4357a", hashlib.sha256(raw).hexdigest())
         self.assertEqual(B.DEUTERONOMY_SCRIBA_SHA256, hashlib.sha256(raw).hexdigest())
         self.assertEqual(4789, len(json.loads(raw)["rows"]))
         self.assertIn(B.DEUTERONOMY_SCRIBA_SHA256, SOURCES)

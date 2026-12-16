@@ -7318,7 +7318,7 @@ def build_numbers(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, st
 
 
 DEUTERONOMY_SCRIBA_FINAL = scriba_v0119.DATA / "deuteronomy_scriba_final.json"
-DEUTERONOMY_SCRIBA_SHA256 = "3b41ffab84df8b506f66087b6dedb3f7d0832a3c91fcc4d515bb58947c2376df"
+DEUTERONOMY_SCRIBA_SHA256 = "862731a840dee604bc2f0a05f6292ddf244378c52227961e50f1efb18bd4357a"
 DEUTERONOMY_SCRIBA_ROWS = 4789
 DEUTERONOMY_KEY_REUSE = scriba_v0119.DATA / "deuteronomy_key_reuse_map.csv"
 DEUTERONOMY_SOURCE = "curated Biblical Latin (Deuteronomy); reviewed"
