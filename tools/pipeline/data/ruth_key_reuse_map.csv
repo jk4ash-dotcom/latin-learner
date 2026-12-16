@@ -1,0 +1,29 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:regione_region,curated:regione,region,region,True
+curated:uxor_rut,w:uxor,wife,wife,True
+curated:id_that,curated:id_num,that,that,True
+curated:viro,curated:viro_husband,husband,husband,True
+curated:consanguineus_kinsmanbloodrelative_hc,curated:consanguineus,kinsman (blood relative),kinsman (blood relative),True
+curated:haberet_rut,curated:haberet,had,had,True
+curated:ne_noteven,curated:ne_quidem,not even,not even,True
+curated:ne_noteven,curated:ne_not_even,not even,not even,True
+curated:reversa_returned_hc,curated:reversa,returned,returned,True
+curated:veneris_youwillhavecome,curated:veneris_b1,you will have come,you will have come,True
+curated:domine_rut,curated:domine_lord_master_hc,lord (master),lord (master),True
+curated:misertus_havingpitied_hc,curated:misertus,having pitied,having pitied,True
+curated:viri_oftheman_rut,curated:viri_of_the_man,of the man,of the man,True
+curated:pedum_ofthefeet_hc,curated:pedum,of the feet,of the feet,True
+curated:pedibus_feet_hc,curated:pedibus,feet,feet,True
+curated:pedes_feet_hc,curated:pedes,feet,feet,True
+curated:pedes_feet_hc,curated:exo_pedes,feet,feet,True
+curated:quid_what_hc,curated:quid_what,what,what,True
+curated:vocans_calling_hc,curated:vocans,calling,calling,True
+curated:possidere_topossess_hc,curated:possidere,to possess,to possess,True
+curated:eme_buy_hc,curated:eme,buy!,buy!,True
+curated:posside_possess_hc,curated:posside,possess,possess,True
+curated:mulieris_ofthewoman_hc,curated:mulieris,of the woman,of the woman,True
+curated:pede_foot_hc,w:ped,foot,foot,True
+curated:uxorem_rut,w:uxor,wife,wife,True
+curated:dederit_rut,curated:dederit_num_b1,will have given,will have given,True
+curated:uxorem_wife,w:uxor,wife,wife,True
+curated:filius_rut,w:fili,son,son,True

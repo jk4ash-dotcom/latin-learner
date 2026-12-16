@@ -347,7 +347,7 @@ class NumbersPackTest(unittest.TestCase):
         self.assertEqual(rows, again)
         report = json.loads((ROOT / "reports" / "pack_numbers.json").read_text(encoding="utf-8"))
         self.assertEqual((1288, 19410, 4879, 4877, 0), (report["verses"], report["tokens"], report["scribaRows"], report["scribaRowsApplied"], report["glossStubTokens"]))
-        self.assertEqual((1397, 3480, 14426), (report["scribaRowsOnEarlierIds"], report["newGlossEntries"], sum("Deuteronomy" not in g["source"] and "Joshua" not in g["source"] and "Judges" not in g["source"] for g in GLOSSES.values())))
+        self.assertEqual((1397, 3480, 14426), (report["scribaRowsOnEarlierIds"], report["newGlossEntries"], sum("Deuteronomy" not in g["source"] and "Joshua" not in g["source"] and "Judges" not in g["source"] and "Ruth" not in g["source"] for g in GLOSSES.values())))
 
     def test_the_campestribus_patch_describes_how_the_build_applies_it(self):
         patch = json.loads(build_genesis_pack.NUMBERS_CAMPESTRIBUS_PATCH.read_text(encoding="utf-8"))
@@ -455,7 +455,7 @@ class NumbersPackTest(unittest.TestCase):
         num = CATALOG["books"][3]
         self.assertEqual(("Num", "Numbers", 3, 36, 1288), (num["osis"], num["title"], num["order"], num["chapters"], num["verses"]))
         self.assertEqual("data/books/Num.json.gz", num["assetGz"])
-        self.assertEqual(("0.1.27-poc", 7, 7122, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.28-poc", 8, 7207, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
 
 
 if __name__ == "__main__":
