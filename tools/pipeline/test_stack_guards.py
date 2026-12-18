@@ -12,8 +12,8 @@ import build_genesis_pack as B
 import scriba_v0119
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
-BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"))
-STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)")
+BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"))
+STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)")
 OWN_BOOK_NOTES = {"curated:calcaverit_josh", "curated:confugerit_josh", "curated:reliqueris_rut"}
 
 
@@ -192,6 +192,8 @@ LOADERS = (
     ("4kings", "fourth_kings_rows", "fourth_kings_scriba_glosses"),
     ("1paralipomenon", "first_par_rows", "first_par_scriba_glosses"),
     ("2paralipomenon", "second_par_rows", "second_par_scriba_glosses"),
+    ("1esdras", "first_esdras_rows", "first_esdras_scriba_glosses"),
+    ("2esdras", "second_esdras_rows", "second_esdras_scriba_glosses"),
 )
 
 

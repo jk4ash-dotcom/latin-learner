@@ -134,15 +134,14 @@ class FirstParPackTest(unittest.TestCase):
             text = " ".join(filter(None, [g["primary"], g.get("note"), g.get("definition"), *g.get("senses", [])]))
             if gid in exempt and (g["primary"], g.get("definition")) == exempt[gid]:
                 text = " ".join(filter(None, [g["primary"], g.get("note"), *g.get("senses", [])]))
-            self.assertNotRegex(text, r"(?i)\b(scriba|sofer|grammateus|sleuth|draft|todo|fixme|redraft)\b", gid)
+            self.assertNotRegex(text, user_notes.DRAFT_OR_AGENT_WORDS, gid)
             self.assertNotIn("MY CALL", text, gid)
 
     def test_the_agent_name_scan_matches_a_known_banned_word(self):
-        source = Path(__file__).read_text(encoding="utf-8")
-        scan = re.search(r'self\.assertNotRegex\(text, r"([^"]+)"', source).group(1)
+        self.assertNotIn("\x08", user_notes.DRAFT_OR_AGENT_WORDS.pattern)
         for sample in ("redraft pending", "see Scriba note", "(TODO)"):
-            self.assertRegex(sample, scan)
-        self.assertNotRegex("draftsman", scan)
+            self.assertRegex(sample, user_notes.DRAFT_OR_AGENT_WORDS)
+        self.assertNotRegex("draftsman", user_notes.DRAFT_OR_AGENT_WORDS)
 
     def test_scriba_exemptions_are_exact_id_and_field(self):
         self.assertEqual("curated:scriba_1chr", user_notes.AGENT_EXEMPT_FIELDS[("curated:scriba_1chr", "id")])
@@ -161,10 +160,10 @@ class FirstParPackTest(unittest.TestCase):
 
     def test_catalog_lists_1chr_after_4kings(self):
         books = CATALOG["books"]
-        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr"], [b["osis"] for b in books])
+        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "1Chr")
         self.assertEqual(("1 Paralipomenon", 12, 29, 940, "data/books/1Chr.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.34-poc", "0.1.34-poc", 14, 12011, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.36-poc", "0.1.36-poc", 16, 12695, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.33-poc", FIRST_PAR["meta"]["version"])
         self.assertEqual(("1Chr", "1 Paralipomenon"), (FIRST_PAR["meta"]["book"], FIRST_PAR["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"1Chr.{v['chapter']}.{v['verse']}" for v in FIRST_PAR["verses"]))

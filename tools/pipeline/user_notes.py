@@ -10,6 +10,7 @@ AGENT_NAMES = re.compile(
     r"(?i)\b(?:sofer|scriba|mahomes|andy|critic|argus|grammateus|producer|profiler|sleuth|scenery|narrative|"
     r"designer|systems|eggbot|balance and qa|james|kelly|pending[\s_-]+(?:james|review))\b|(?-i:\bTerrain\b)"
 )
+DRAFT_OR_AGENT_WORDS = re.compile(r"(?i)\b(scriba|sofer|grammateus|sleuth|draft|todo|fixme|redraft)\b")
 PROCESS_WORDING = re.compile(
     r"(?i)\bflags?\s+\d|and sweep\b|do not force|marked the line|companion row|\bwave-?\s?\d|curated:"
 )
@@ -110,6 +111,8 @@ AGENT_EXEMPT_FIELDS = {
     ("curated:scriba_1chr", "definition"): "scriba; noun m. nom. sg.",
     ("curated:scribarum_1chr", "definition"): "scriba; noun m. gen. pl.",
     ("curated:scribae_gen_2chr", "definition"): "scriba; noun m. gen. sg.",
+    ("curated:scribae_ezra", "definition"): "scriba; noun m. dat. sg.",
+    ("curated:scribaeque_neh", "definition"): "scriba; noun m. gen. sg. + -que",
 }
 
 

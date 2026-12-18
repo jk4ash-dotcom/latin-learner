@@ -1331,7 +1331,7 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 - **2 Kings:** extracted from the same pinned Vulgate and Douay files (`2SA 10 2Kings`); 24 chapters, 695 verses, 14,723 tokens, 3,566 distinct forms. The book code is `2Sam` (OSIS). The Douay text comes from the source table, the 5:10 restore, the 13:39 join and the 29 counted fixes above (25 in `SECOND_KINGS_DOUAY_FIXES`, 4 in `SECOND_KINGS_DOUAY_STYLE_FIXES`); every 2 Kings verse but the joined 13:39 equals the drbo.org pin. The scribe row's key `curated:scriba_2sam` ships as `curated:scribe_2sam` (`SECOND_KINGS_IDS`), so no id names an agent; its Latin lemma stays in the definition. Every 2 Kings token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`2kings_scriba_final.json`, sha256 dbe1e290e1a50ad918ec86a3796c51130dac57ff64bfc91dd84bb23f191cca05, 3,704 rows on 14,723 tokens, all `final`, copied unchanged and pinned in the build as `SECOND_KINGS_SCRIBA_SHA256` and `SECOND_KINGS_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `2kings_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_2sam`. 1,665 Scriba rows ship on earlier ids; 2,039 new gloss entries. 2 Kings ships at 0.1.30-poc, and the catalog at 0.1.30-poc.
 
 ### drbo.org pin
-`vendor/drbo/drbo_douay.json` (sha256 791bf430e9ff8e74bcaabb018b69d081c575b114562d77a9855650bb9b27c217, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
+`vendor/drbo/drbo_douay.json` (sha256 1d4e96940970375587e46598c015240a820091505a114f4d84c12a1c08f5d0f8, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
 
 | page | sha256 |
 |------|--------|
@@ -2153,3 +2153,136 @@ Each row is one word-level difference between the eng-dra verse and the drbo.org
 | 20.17 | to morrow | tomorrow | 1 |
 | 34.12 | skilful | skillful | 1 |
 | 36.22 | fulfil | fulfill | 1 |
+## 1 Esdras (`Ezra`, 0.1.35-poc)
+  - `tools/pipeline/data/1esdras_scriba_final.json` sha256 `dffd270641d3a755a35c9de92584cea72485b8fdccbc9edb8e36624e469bc116` (1,723 rows, 280 verses, 5,134 tokens, 0 stubs). Every new 1 Esdras gloss id ends in `_ezra`.
+  - `vendor/open-bibles/lat-clementine-1esdras.usfx.xml` sha256 `2481589a8b7eba193f77816c324d27d38ffb79c587215f850a899ac602c722e3`; `vendor/open-bibles/eng-dra-1esdras.zefania.xml` sha256 `2b24795088e48f0512870fccadcea0f9fe4a0638fbe05712f7bb7ece8f66cde1`.
+  - Douay English: no chapter or verse shift in eng-dra, 21 counted error fixes in 21 verses and 1 counted style fix in 1 verse, so all 280 verses match drbo.org word for word. The drbo.org text of 1 Esdras is in the single pin `vendor/drbo/drbo_douay.json`.
+### drbo.org chapter pages (1 Esdras)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/15001.htm | c90f4ed7171f59d6043ee5d69c214c9bd95d811e41c0b6b0644a5802846a3148 |
+| https://www.drbo.org/chapter/15002.htm | 3f52b17c3655d0b88ce4a26fdc864f817bec37cce94e2fda6efaebf07a3e9040 |
+| https://www.drbo.org/chapter/15003.htm | 934f2b2ccccf72a8bdb3cea95bc9e46cbbcda13b3f2b966d0e52138ead260eae |
+| https://www.drbo.org/chapter/15004.htm | 7b861c5ffd959610510330f60a48072b5cfe04f75e8566046461aa732081f7e7 |
+| https://www.drbo.org/chapter/15005.htm | d36f249b9691b3ba8f3edc69e1744814fdd78f4887a587823cda663538ba09bf |
+| https://www.drbo.org/chapter/15006.htm | 453d5dedf8889f66bbd4da0267a6240be0688ba2c33cc7053e94302f117fafb1 |
+| https://www.drbo.org/chapter/15007.htm | 0177d40dbb9a330f33749d93280f4531e9a317aab45c2b6fd44f56b768fee651 |
+| https://www.drbo.org/chapter/15008.htm | 7054fb81d000962232b8aa6d31f915866883923b3babde9e10826b2363604ac5 |
+| https://www.drbo.org/chapter/15009.htm | 577ed177ac9c8ed74dab5ef339e79c3955cd2ad6545e782e5bfefa0b1d2b4749 |
+| https://www.drbo.org/chapter/15010.htm | 5e13c60ca32d688f944960255a3376bb7cb6c2c6478458c9e939f21ffcc6488d |
+### Douay numbering, 1 Esdras
+1 Esdras (Vulgate Esdras = Hebrew Ezra) has 10 chapters and 280 verses in the Clementine Vulgate and on drbo.org. eng-dra agrees verse for verse in every chapter. Nothing is missing and there are no dummy verses, so nothing is restored from drbo.org.
+### Douay corrections, 1 Esdras (`FIRST_ESDRAS_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 21 edits in 21 verses.
+| Ezra | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 1.3 | Jndert, | Judea, | 1 |
+| 1.4 | restin | rest in | 1 |
+| 2.48 | Basin, | Rasin, | 1 |
+| 2.65 | thirty-seven : | thirty-seven: | 1 |
+| 2.66 | thirty- six, | thirty-six, | 1 |
+| 2.69 | sixty- one | sixty-one | 1 |
+| 3.2 | mall | man | 1 |
+| 3.6 | Brat | first | 1 |
+| 4.7 | Persians : | Persians: | 1 |
+| 4.13 | fail | fall | 1 |
+| 4.20 | hare | have | 1 |
+| 5.13 | al decree, | a decree, | 1 |
+| 6.5 | Cod, | God, | 1 |
+| 6.11 | ii any | if any | 1 |
+| 6.19 | 0 on | on | 1 |
+| 8.29 | beep | keep | 1 |
+| 8.35 | seventy- seven | seventy-seven | 1 |
+| 10.10 | sine | sins | 1 |
+| 10.13 | me are | we are | 1 |
+| 10.24 | Telem, and | Telem, and Uri. | 1 |
+| 10.26 | annd | and | 1 |
+### Douay style fixes, 1 Esdras (`FIRST_ESDRAS_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+1 Esdras follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built 1 Esdras English.
+| Ezra | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 3.5 | freewill | free-will | 1 |
+## 2 Esdras (`Neh`, 0.1.36-poc)
+  - `tools/pipeline/data/2esdras_scriba_final.json` sha256 `62c3a056671998527405841d982841b139527df94ac0d564b6c1b4b72880aa34` (2,364 rows, 404 verses, 7,379 tokens, 0 stubs). Every new 2 Esdras gloss id ends in `_neh`.
+  - `vendor/open-bibles/lat-clementine-2esdras.usfx.xml` sha256 `6e9fb0fa779874faee465bde3a8ce35b472875867c9a1426b888ed94ad9d8d03`; `vendor/open-bibles/eng-dra-2esdras.zefania.xml` sha256 `04c90ddeb40b49bcac496d113ba2afc10707f3564c19fa5a95b86b4b2d6a851f`.
+  - Douay English: no chapter or verse shift in eng-dra, 53 counted error fixes in 46 verses and 1 counted style fix in 1 verse, so all 404 verses match drbo.org word for word. The drbo.org text of 2 Esdras is in the single pin `vendor/drbo/drbo_douay.json`.
+### drbo.org chapter pages (2 Esdras)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/16001.htm | 81640f27cc987508be21c0388171a2f759117e2d99d39690d06d81a1c62befa9 |
+| https://www.drbo.org/chapter/16002.htm | d58dd36629741519f16b5381ef0563931f9f627c4aa4e9071ae9c130ae403818 |
+| https://www.drbo.org/chapter/16003.htm | 3d00c76fb68ad7a43c3fdc07dd45fff1f91ef1af94ad7aff7c3618ff310a1e66 |
+| https://www.drbo.org/chapter/16004.htm | 2e1271e97402da9b1a3cc8785192e51283037facfdb1fb9de49046d678f00b69 |
+| https://www.drbo.org/chapter/16005.htm | 7fec7dc88541775b3798404672f8800375b5c2fbfd7acbbbd94828b30195e8f1 |
+| https://www.drbo.org/chapter/16006.htm | 08e3936f527b268c5156f21bcbfb8fd8c110db667072b57a26d3a7af9c3ef247 |
+| https://www.drbo.org/chapter/16007.htm | 2a8dd827269ff90eed9acfd086a9405dcf1b1977796ba2f6e1cb4bc261d6d522 |
+| https://www.drbo.org/chapter/16008.htm | de213cea5c3fd875705a1bc13051bf825c83eddd62df64661d7a34e53e2f139f |
+| https://www.drbo.org/chapter/16009.htm | c77150fd5a3de3c76844ba6558b6ef7d7251020699fffba63c8a45f33da1cc14 |
+| https://www.drbo.org/chapter/16010.htm | f945261448b93ad20613e3d96a0de89a05193809c675f86e0f50809049f841ca |
+| https://www.drbo.org/chapter/16011.htm | fa47daaa17b48f31a9a9beb3213db4b2dd40dfdb4a2386d4c79ca375a5356840 |
+| https://www.drbo.org/chapter/16012.htm | cd7d17a364681eee5f2af6b5530be9faba46b0c33f69312e0750b140e5b9e374 |
+| https://www.drbo.org/chapter/16013.htm | e0083b8d0e16c27a166b2db2dc08f426b4eadd20aa9c1cbd89c3d6dfe161f0ef |
+### Douay numbering, 2 Esdras
+2 Esdras (Vulgate Nehemias = Hebrew Nehemiah) has 13 chapters and 404 verses in the Clementine Vulgate and on drbo.org. eng-dra agrees verse for verse in every chapter. Nothing is missing and there are no dummy verses, so nothing is restored from drbo.org.
+### Douay corrections, 2 Esdras (`SECOND_ESDRAS_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 53 edits in 46 verses.
+| Neh | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.5 | WI beseech | I beseech | 1 |
+| 1.5 | 0 Lord | O Lord | 1 |
+| 1.5 | commandments : | commandments: | 1 |
+| 1.10 | people : | people: | 1 |
+| 2.9 | wish | with | 1 |
+| 3.4 | tile | the | 1 |
+| 3.4 | sell | son | 1 |
+| 3.11 | ,11Melchias | Melchias | 1 |
+| 3.11 | Ha- sub | Hasub | 1 |
+| 3.14 | Bethacharam : | Bethacharam: | 1 |
+| 3.15 | bare, | bars, | 1 |
+| 3.23 | house : | house: | 1 |
+| 3.31 | dock | flock | 1 |
+| 4.3 | said : | said: | 1 |
+| 5.2 | Yet | let | 1 |
+| 5.3 | be- cause | because | 1 |
+| 5.7 | ex- act | exact | 1 |
+| 5.7 | brethren ? | brethren? | 1 |
+| 5.8 | them ? | them? | 1 |
+| 5.15 | sides: | sicles: | 1 |
+| 5.18 | be- sides | besides | 1 |
+| 6.2 | Rent | sent | 1 |
+| 6.6 | them : | them: | 1 |
+| 6.11 | Bee? | flee? | 1 |
+| 7.3 | mall | man | 1 |
+| 7.29 | end | and | 1 |
+| 7.36 | forty-Ave. | forty-five. | 1 |
+| 7.41 | ,41The | The | 1 |
+| 7.64 | re- cord, | record, | 1 |
+| 7.68 | thirty- six: | thirty-six: | 1 |
+| 7.69 | thirty- five, | thirty-five, | 1 |
+| 8.1 | mall | man | 1 |
+| 8.7 | end | and | 1 |
+| 9.10 | land : | land: | 1 |
+| 9.12 | Are | fire | 1 |
+| 9.18 | hail | had | 1 |
+| 9.18 | blasphemies : | blasphemies: | 1 |
+| 9.25 | vine- yards, | vineyards, | 1 |
+| 9.25 | de- light | delight | 1 |
+| 9.26 | thee : | thee: | 1 |
+| 9.28 | sight : | sight: | 1 |
+| 9.29 | re turn | return | 1 |
+| 9.38 | and because | And because | 1 |
+| 10.33 | leaves | loaves | 1 |
+| 10.34 | Moses : | Moses: | 1 |
+| 10.35 | first- | first | 1 |
+| 11.12 | twenty- two. | twenty-two. | 1 |
+| 11.16 | Cod, | God, | 1 |
+| 11.22 | Cod. | God. | 1 |
+| 12.12 | were : | were: | 1 |
+| 12.24 | ac- cording | according | 1 |
+| 13.26 | m and | and | 1 |
+| 13.30 | ministry : | ministry: | 1 |
+### Douay style fixes, 2 Esdras (`SECOND_ESDRAS_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+2 Esdras follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built 2 Esdras English.
+| Neh | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 7.65 | skilful. | skillful. | 1 |

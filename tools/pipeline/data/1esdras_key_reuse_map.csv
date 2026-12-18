@@ -1,0 +1,73 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:verbum_ezra,w:verb,word,word,False
+curated:caeli_ezra,curated:caeli_josh,of heaven,of heaven,True
+curated:offerunt_ezra,curated:offerunt,offer,offer,False
+curated:templo_ezra,curated:templo_1sam,temple,temple,False
+curated:templum_ezra,curated:templum_1sam,temple,temple,False
+curated:templi_ezra,curated:templi_1sam,of the temple,of the temple,False
+curated:hic_ezra,curated:hic,this,this,False
+curated:trecenti_ezra,w:trecent,three hundred,three hundred,False
+curated:septingenti_ezra,w:septingent,seven hundred,seven hundred,False
+curated:octingenti_ezra,w:octingent,eight hundred,eight hundred,False
+curated:quatuor_ezra,w:quatuor,four,four,False
+curated:nongenti_ezra,w:nongent,nine hundred,nine hundred,False
+curated:nonaginta_ezra,w:nonaginta,ninety,ninety,False
+curated:alterius_ezra,curated:alterius,of the other,of the other,False
+curated:sisara_ezra,curated:sisara,Sisara (proper name),Sisara (proper name),False
+curated:ejecti_ezra,curated:ejecti,were driven out,were driven out,False
+curated:doctus_ezra,curated:doctus_1chr,taught (skilled),taught (skilled),False
+curated:perfectus_ezra,curated:perfectus_2sam,blameless,blameless,False
+curated:multitudo_ezra,curated:multitudo_assembly_hc_3kgs,assembly,assembly,True
+curated:secundum_ezra,curated:secundum,according to,according to,False
+curated:tabernaculorum_ezra,curated:tabernaculorum_of_booths_hc,of booths,of booths,False
+curated:pecunias_ezra,w:pecuni,money,money,False
+curated:cibum_ezra,w:cib,food,food,False
+curated:praeceperat_ezra,curated:praeceperat,had commanded,had commanded,False
+curated:principio_ezra,w:principi,beginning,beginning,False
+curated:consilio_ezra,curated:consilio_jdg,counsel,counsel,False
+curated:syriace_ezra,curated:syriace_4kgs,in Syriac (Aramaic),in Syriac (Aramaic),False
+curated:syro_ezra,curated:syro_4kgs,Syrian,Syrian,False
+curated:flumen_ezra,curated:flumen,river,river,False
+curated:fluvium_ezra,curated:fluvium,river,river,False
+curated:vectigal_ezra,curated:vectigal_2chr,tax,tax,False
+curated:reditus_ezra,curated:reditus_1sam,revenues,revenues,False
+curated:domini_ezra,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:secundum_2_ezra,curated:secundum_jdg,second,second,False
+curated:templum_2_ezra,curated:templum_1sam,temple,temple,False
+curated:consiliarii_ezra,curated:consiliarii_2chr,counselor,counselor,False
+curated:muros_ezra,curated:muros,walls,walls,False
+curated:transtulit_2_ezra,curated:transtulit_carried_away_4kgs,carried away,carried away,True
+curated:templi_2_ezra,curated:templi_1sam,of the temple,of the temple,False
+curated:templo_2_ezra,curated:templo_1sam,temple,temple,False
+curated:ritum_ezra,curated:ritum_3kgs,custom,custom,False
+curated:praeceperat_2_ezra,curated:praeceperat,had commanded,had commanded,False
+curated:sextus_ezra,curated:sextus,sixth,sixth,False
+curated:peccato_ezra,curated:peccato_lev_hc2,sin offering,sin offering,False
+curated:domini_2_ezra,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:velox_ezra,curated:velox,swift,swift,False
+curated:praeceptum_ezra,curated:praeceptum_statute_hc_1chr,statute,statute,False
+curated:erudito_ezra,curated:erudito_1chr,learned,learned,False
+curated:caeremoniis_ezra,curated:caeremoniis_num,rites,rites,False
+curated:voluerit_ezra,curated:voluerit_deu,will have wished,will have wished,False
+curated:sacrificia_ezra,curated:sacrificia_grain_offerings_hc,grain offerings,grain offerings,False
+curated:publicae_ezra,w:public,public,public,False
+curated:ritum_2_ezra,curated:ritum_3kgs,custom,custom,False
+curated:fecerit_ezra,curated:fecerit_does_b1,will have done,will have done,False
+curated:vel_ezra,w:vel,or,or,False
+curated:domino_ezra,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:consecrata_ezra,curated:consecrata,consecrated (holy things),consecrated (holy things),False
+curated:peccato_2_ezra,curated:peccato_lev_hc2,sin offering,sin offering,False
+curated:flumen_2_ezra,curated:flumen,river,river,False
+curated:sacrificium_ezra,curated:sacrificium_lev_hc1,grain offering,grain offering,False
+curated:sacrificio_ezra,curated:sacrificio,grain offering,grain offering,False
+curated:delicta_ezra,curated:delicta,offenses (wrongs),offenses (wrongs),False
+curated:delicto_ezra,curated:delicto_offense_num,offense,offense,False
+curated:flevit_ezra,curated:flevit,wept,wept,False
+curated:domini_3_ezra,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:domini_4_ezra,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:panem_ezra,w:pan,bread,bread,False
+curated:peccato_3_ezra,curated:peccato,sin,sin,False
+curated:delictum_ezra,curated:delictum,offense (guilt),offense (guilt),False
+curated:duxerunt_ezra,curated:duxerunt,took (as wives),took (as wives),False
+curated:duxerant_ezra,curated:duxerant_1sam,had led,had led,False
+curated:offerrent_ezra,curated:offerrent_1chr,they should offer,they should offer,False

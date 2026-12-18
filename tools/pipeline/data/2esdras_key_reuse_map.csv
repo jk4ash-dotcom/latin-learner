@@ -1,0 +1,80 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:filii_neh,curated:filii_of_the_son,of the son,of the son,True
+curated:misericordiam_neh,curated:misericordiam_josh,mercy,mercy,False
+curated:caeremonias_neh,curated:caeremonias,ceremonies (rites),ceremonies (rites),False
+curated:ea_neh,curated:ea_them,them,them,True
+curated:quem_neh,curated:quem_which,which,which,False
+curated:juxta_neh,curated:juxta_rut,beside,beside,True
+curated:flumen_neh,curated:flumen,river,river,False
+curated:turris_neh,curated:turris_of_the_tower,of the tower,of the tower,False
+curated:veni_neh,curated:veni_i_came,I came,I came,False
+curated:surrexi_neh,curated:surrexi_ezra,I rose,I rose,True
+curated:quo_neh,curated:quo_where_1sam,where,where,False
+curated:aut_neh,curated:aut,or,or,True
+curated:simus_neh,curated:simus,we may be,we may be,False
+curated:aedificavit_neh,curated:aedificavit,built,built,False
+curated:aedificaverunt_neh,curated:aedificaverunt,built,built,False
+curated:domini_neh,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:dimiserunt_neh,curated:dimiserunt,let go (sent away),let go (sent away),False
+curated:mediae_neh,curated:mediae_3kgs,of half,of half,True
+curated:filiae_neh,curated:filiae_daughters,daughters,daughters,True
+curated:anguli_neh,curated:anguli_4kgs,of the corner,of the corner,True
+curated:porta_neh,curated:porta,gate,gate,False
+curated:templi_neh,curated:templi_1sam,of the temple,of the temple,False
+curated:aedificare_neh,curated:aedificare,to build,to build,False
+curated:lapideum_neh,w:lapide,of stone,of stone,False
+curated:altera_neh,curated:altera_the_other,the other,the other,False
+curated:famulae_neh,curated:famulae,handmaids,handmaids,True
+curated:secundum_neh,curated:secundum,according to,according to,False
+curated:multitudo_neh,curated:multitudo_assembly_hc_3kgs,assembly,assembly,True
+curated:dux_neh,curated:dux_ezra,governor,governor,False
+curated:annonas_neh,curated:annonas_ezra,allowances (food rations),allowances (food rations),False
+curated:ducibus_neh,curated:ducibus_ezra,governors,governors,False
+curated:pane_neh,w:pane,bread,bread,False
+curated:timorem_neh,w:timor,fear,fear,False
+curated:foedus_neh,curated:foedus,covenant,covenant,False
+curated:domine_neh,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:juramentum_neh,w:jurament,oath,oath,False
+curated:area_neh,curated:area_ezra,Area (proper name),Area (proper name),True
+curated:fratri_neh,w:fratr,brother,brother,False
+curated:filio_neh,w:fili,son,son,False
+curated:cherub_neh,curated:cherub_ezra,Cherub (proper name),Cherub (proper name),True
+curated:sanctorum_neh,curated:sanctorum_ezra,of holy things,of holy things,True
+curated:cantatrices_neh,curated:cantatrices_ezra,singing women,singing women,True
+curated:scribae_neh,curated:scribae_ezra,scribe,scribe,True
+curated:multitudine_neh,curated:multitudine_assembly_hc,assembly,assembly,False
+curated:eo_neh,curated:eo_it,it,it,False
+curated:fecerat_neh,curated:fecerat_had_made_3kgs,had made,had made,False
+curated:silentium_neh,curated:silentium,silence,silence,False
+curated:sibi_neh,curated:sibi_for_themselves,for themselves,for themselves,False
+curated:interpretaretur_neh,curated:interpretaretur,could interpret,could interpret,False
+curated:tabernaculis_neh,curated:tabernaculis_lev_hc1,booths,booths,False
+curated:consurrexerunt_neh,curated:consurrexerunt_1chr,rose up,rose up,True
+curated:benedictione_neh,w:benediction,blessing,blessing,False
+curated:maria_neh,curated:maria,seas,seas,False
+curated:signa_neh,curated:signa,signs,signs,False
+curated:lapidem_neh,w:lapid,stone,stone,False
+curated:miserationis_neh,curated:miserationis,of compassion,of compassion,False
+curated:dixissent_neh,curated:dixissent_1sam,they had said,they had said,False
+curated:misericordiis_neh,curated:misericordiis_1sam,mercies,mercies,False
+curated:sortes_neh,curated:sortes,lots,lots,False
+curated:foedus_2_neh,curated:foedus,covenant,covenant,False
+curated:sacrificium_neh,curated:sacrificium_lev_hc1,grain offering,grain offering,False
+curated:peccato_neh,curated:peccato_lev_hc2,sin offering,sin offering,False
+curated:primogenita_neh,curated:primogenita,firstborn (ones),firstborn (ones),False
+curated:primitiva_neh,curated:primitiva,first (portions),first (portions),False
+curated:libaminum_neh,curated:libaminum,of drink offerings,of drink offerings,False
+curated:primitias_neh,curated:primitias,firstfruits,firstfruits,False
+curated:sanctificata_neh,curated:sanctificata,made holy,made holy,False
+curated:templi_2_neh,curated:templi_1sam,of the temple,of the temple,False
+curated:gratiarum_neh,curated:gratiarum,of thanks,of thanks,False
+curated:libamina_neh,curated:libamina,drink offerings (libations),drink offerings (libations),False
+curated:lectum_neh,curated:lectum_ezra,read,read,False
+curated:aqua_neh,curated:aqua,water,water,False
+curated:miserationes_neh,curated:miserationes_1chr,mercies,mercies,False
+curated:caeremoniis_neh,curated:caeremoniis_num,rites,rites,False
+curated:pisces_neh,w:pisc,fish,fish,False
+curated:feceritis_neh,curated:feceritis_you_do_b1,you (pl.) will have done,you (pl.) will have done,False
+curated:ducentes_neh,curated:ducentes_1sam,leading,leading,False
+curated:judaice_neh,curated:judaice_4kgs,in the Jews' language,in the Jews' language,False
+curated:ipsum_neh,curated:ipsum_him_1sam,him,him,True

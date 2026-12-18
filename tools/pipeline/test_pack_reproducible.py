@@ -33,7 +33,11 @@ GENERATED = [
     "app/src/main/assets/data/books/1Chr.json.gz",
     "reports/pack_1paralipomenon.json",
     "app/src/main/assets/data/books/2Chr.json.gz",
+    "app/src/main/assets/data/books/Ezra.json.gz",
+    "app/src/main/assets/data/books/Neh.json.gz",
     "reports/pack_2paralipomenon.json",
+    "reports/pack_1esdras.json",
+    "reports/pack_2esdras.json",
     "reports/pack_ruth.json",
 ]
 

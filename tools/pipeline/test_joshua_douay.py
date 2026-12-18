@@ -91,7 +91,7 @@ class JoshuaDouayTest(unittest.TestCase):
         self.assertEqual(40, sum(s.startswith("Douay-Rheims Challoner (eng-dra Josh.") for s in sources.values()))
 
     def test_joshua_ships_at_0_1_26_and_the_catalog_takes_it(self):
-        self.assertEqual("0.1.34-poc", B.PACK_VERSION)
+        self.assertEqual("0.1.36-poc", B.PACK_VERSION)
         self.assertEqual("0.1.26-poc", B.BOOK_VERSIONS["Josh"])
 
 
