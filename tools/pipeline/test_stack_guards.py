@@ -33,6 +33,10 @@ def rows(name):
     return json.loads((ROOT / "tools" / "pipeline" / "data" / f"{name}_scriba_final.json").read_text(encoding="utf-8"))["rows"]
 
 
+def future_perfect_parse(parse: str | None) -> bool:
+    return bool(re.search(r"fut\. ?perf", parse or ""))
+
+
 class StackingGuardTest(unittest.TestCase):
     def test_no_token_ships_another_stacked_books_entry_with_different_content(self):
         wrong = []
@@ -77,7 +81,7 @@ class FuturePerfectGuardTest(unittest.TestCase):
                 note = row["note"] or ""
                 refs = row["tokenRefs"].split()
                 marked_row = (
-                    bool(re.search(r"fut\. ?perf", row["parse"] or ""))
+                    future_perfect_parse(row["parse"])
                     or "future perfect" in note.lower()
                     or any(tok[r]["glossId"] in OWN_BOOK_NOTES for r in refs)
                 )
@@ -107,6 +111,72 @@ class FuturePerfectGuardTest(unittest.TestCase):
         self.assertEqual("curated:reliqueris_rut", ruth["2.11#17"]["glossId"])
         for gid in ("curated:calcaverit", "curated:confugerit", "curated:reliqueris"):
             self.assertEqual("Future perfect; English often uses the present or present perfect in if/when clauses.", GLOSSES[gid]["note"])
+
+
+LATER_BOOKS = BOOKS[[osis for osis, _ in BOOKS].index("2Sam") + 1:]
+
+
+class LaterBooksFuturePerfectNoteTest(unittest.TestCase):
+    def test_later_book_glosses_never_say_usually_uses(self):
+        used = set()
+        for osis, _ in LATER_BOOKS:
+            used |= {w["glossId"] for w in tokens(osis).values()}
+        self.assertEqual([], sorted(g for g in used if "usually uses" in (GLOSSES[g].get("note") or "")))
+
+    def test_later_book_future_perfect_glosses_carry_exactly_the_future_perfect_note(self):
+        checked = 0
+        bad = []
+        for osis, name in LATER_BOOKS:
+            tok = tokens(osis)
+            for row in rows(name):
+                note = row["note"] or ""
+                parse = row["parse"] or ""
+                if not (future_perfect_parse(parse) or "future perfect" in note.lower()):
+                    continue
+                if "not a future perfect" in note or note.endswith("past.") or "part." in parse or "conj." in parse:
+                    continue
+                for ref in row["tokenRefs"].split():
+                    checked += 1
+                    gid = tok[ref]["glossId"]
+                    if GLOSSES[gid].get("note") != "Future perfect.":
+                        bad.append((osis, ref, gid, GLOSSES[gid].get("note")))
+        self.assertEqual([], bad)
+        self.assertGreater(checked, 50)
+
+    def test_4kgs_7_4_voluerint_ships_its_own_entry_and_the_shared_entry_is_unchanged(self):
+        tok = tokens("2Kgs")
+        self.assertEqual("curated:voluerint_4kgs", tok["7.4#26"]["glossId"])
+        self.assertEqual("Future perfect.", GLOSSES["curated:voluerint_4kgs"]["note"])
+        self.assertEqual(
+            "Future perfect. In if, when and whoever clauses English usually uses the present or the present perfect.",
+            GLOSSES["curated:voluerint_b1"]["note"],
+        )
+        for osis, ref in (("Num", "6.2#18"), ("Josh", "22.28#2")):
+            self.assertEqual("curated:voluerint_b1", tokens(osis)[ref]["glossId"], (osis, ref))
+
+
+class FuturePerfectParseTest(unittest.TestCase):
+    def test_a_future_perfect_parse_is_found_wherever_it_sits_in_the_parse(self):
+        for parse in ("fut. perf. 3 sg.", "3 sg. fut. perf.", "3 pl. fut. perf.", "3 pl. fut.perf."):
+            with self.subTest(parse=parse):
+                self.assertTrue(future_perfect_parse(parse))
+        for parse in ("perf. 3 sg.", "fut. 3 pl.", "", None):
+            with self.subTest(parse=parse):
+                self.assertFalse(future_perfect_parse(parse))
+
+    def test_the_guard_checks_a_synthetic_reversed_order_future_perfect_row(self):
+        glosses = {**GLOSSES, "curated:synthetic_fp": {**GLOSSES["curated:voluerint_4kgs"], "id": "curated:synthetic_fp", "primary": "they wish"}}
+        row = {"parse": "3 pl. fut. perf.", "note": "", "tokenRefs": "7.4#26"}
+        module = sys.modules[__name__]
+        with (
+            mock.patch.object(module, "BOOKS", (("2Kgs", "4kings"),)),
+            mock.patch.object(module, "rows", lambda name: [row]),
+            mock.patch.object(module, "tokens", lambda osis: {"7.4#26": {"glossId": "curated:synthetic_fp"}}),
+            mock.patch.object(module, "GLOSSES", glosses),
+        ):
+            with self.assertRaises(AssertionError) as caught:
+                FuturePerfectGuardTest("test_every_token_marked_future_perfect_reads_will_have").test_every_token_marked_future_perfect_reads_will_have()
+        self.assertIn("they wish", str(caught.exception))
 
 
 LOADERS = (

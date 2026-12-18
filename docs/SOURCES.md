@@ -1649,7 +1649,7 @@ python3 tools/pipeline/build_genesis_pack.py
   - `vendor/open-bibles/lat-clementine-3kings.usfx.xml` sha256 `ad9b38d0ecfc965eda81512612a59e7f773e7733e82c2ba519b63c6c004711ca`; `vendor/open-bibles/eng-dra-3kings.zefania.xml` sha256 `086c4addc88c5b7543e761378077b831f5dc2b5826526869bd2febed3ef700e3`.
   - Douay English: ch. 6 remapped (`6:25 -> 6:26`, `6:26..38 -> 6:28..40`, dropping the Zefania 6:25 dummy), 81 counted error fixes and 4 counted style fixes so all 817 verses match drbo.org word for word.
 - **4 Kings (`2Kgs`, 0.1.32-poc):**
-  - `tools/pipeline/data/4kings_scriba_final.json` sha256 `88850344040d6d2e3d8bd70e9e8bc5456c6d4f84d5a7173af91562dfa433bc8a` (3,706 rows, 719 verses, 16,061 tokens, 0 stubs).
+  - `tools/pipeline/data/4kings_scriba_final.json` sha256 `845445043e8fadcffd75b16faf6f8486eb961d5d75cc48ea5eff82ef87032336` (3,706 rows, 719 verses, 16,061 tokens, 0 stubs).
   - `vendor/open-bibles/lat-clementine-4kings.usfx.xml` sha256 `640f161f7009b0a765227c7204544caa5c203d0bee33e96b56913c72185e217d`; `vendor/open-bibles/eng-dra-4kings.zefania.xml` sha256 `cb09fbd00878b213a0035207ad280053e28765671f76089f56567c9dd86d5149`.
   - Douay English: no verse shifts, 75 counted error fixes and 5 counted style fixes so all 719 verses match drbo.org word for word.
   - 4 Kings 15:13 (`trigesimo novo anno`) stays glossed as printed (`novo` -> "new", note `As printed: novo ("new"), between trigesimo and anno.`).

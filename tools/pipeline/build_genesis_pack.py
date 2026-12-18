@@ -8601,7 +8601,7 @@ def build_third_kings(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str
 
 
 FOURTH_KINGS_SCRIBA_FINAL = scriba_v0119.DATA / "4kings_scriba_final.json"
-FOURTH_KINGS_SCRIBA_SHA256 = "88850344040d6d2e3d8bd70e9e8bc5456c6d4f84d5a7173af91562dfa433bc8a"
+FOURTH_KINGS_SCRIBA_SHA256 = "845445043e8fadcffd75b16faf6f8486eb961d5d75cc48ea5eff82ef87032336"
 FOURTH_KINGS_SCRIBA_ROWS = 3706
 FOURTH_KINGS_KEY_REUSE = scriba_v0119.DATA / "4kings_key_reuse_map.csv"
 FOURTH_KINGS_SOURCE = "curated Biblical Latin (4 Kings); reviewed"

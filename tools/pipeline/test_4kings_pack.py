@@ -57,7 +57,7 @@ def tok(ref: str, form: str, n: int = 0) -> dict:
 class FourthKingsPackTest(unittest.TestCase):
     def test_scriba_file_is_pinned_by_hash_and_row_count(self):
         raw = B.FOURTH_KINGS_SCRIBA_FINAL.read_bytes()
-        self.assertEqual("88850344040d6d2e3d8bd70e9e8bc5456c6d4f84d5a7173af91562dfa433bc8a", hashlib.sha256(raw).hexdigest())
+        self.assertEqual("845445043e8fadcffd75b16faf6f8486eb961d5d75cc48ea5eff82ef87032336", hashlib.sha256(raw).hexdigest())
         self.assertEqual(B.FOURTH_KINGS_SCRIBA_SHA256, hashlib.sha256(raw).hexdigest())
         self.assertEqual(3706, len(json.loads(raw)["rows"]))
         self.assertEqual(3706, B.FOURTH_KINGS_SCRIBA_ROWS)

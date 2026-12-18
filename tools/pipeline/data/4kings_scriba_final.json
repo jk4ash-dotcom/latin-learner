@@ -38956,7 +38956,7 @@
   },
   {
    "section": "4kgs_accepted",
-   "glossKey": "curated:voluerint_b1",
+   "glossKey": "curated:voluerint_4kgs",
    "surface": "voluerint",
    "surfaceForms": [
     "voluerint"
@@ -38969,15 +38969,15 @@
    "proposedPrimary": "they will have wished",
    "confidence": "high",
    "tradition": "Clementine Vulgate (Sixto-Clementine) as in pack (USFX seven1m/open-bibles lat-clementine)",
-   "note": "",
+   "note": "Future perfect.",
    "provisional": false,
    "provisionalReason": "",
    "stubStatus": "reused_from_earlier_books",
    "swapGroup": "",
    "status": "final",
    "oldKey": "curated:voluerint_b1",
-   "replacesShippedGlossKey": "",
-   "replacesShippedGloss": "",
+   "replacesShippedGlossKey": "curated:voluerint_b1",
+   "replacesShippedGloss": "they will have wished",
    "allRefs": "7.4",
    "inReuseFixList": false,
    "hebrewCheck": ""
