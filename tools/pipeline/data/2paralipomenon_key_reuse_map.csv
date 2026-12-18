@@ -1,0 +1,165 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:filius_2chr,w:fili,son,son,False
+curated:praecepitque_2chr,curated:praecepitque,and commanded,and commanded,False
+curated:multitudine_2chr,curated:multitudine_assembly_hc,assembly,assembly,False
+curated:tabernaculo_2chr,curated:tabernaculo_tabernacle_1chr,tabernacle,tabernacle,True
+curated:hostias_2chr,curated:hostias_burnt_offerings_hc,burnt offerings,burnt offerings,False
+curated:patre_2chr,w:patr,father,father,False
+curated:misericordiam_2chr,curated:misericordiam_josh,mercy,mercy,False
+curated:regem_2chr,w:reg,king,king,False
+curated:fuerit_2chr,curated:fuerit_has_been_1sam,has been,has been,True
+curated:duodecim_2chr,w:duodecim,twelve,twelve,False
+curated:rege_2chr,w:reg,king,king,False
+curated:rex_2chr,w:rex,king,king,False
+curated:argentum_2chr,w:argent,silver,silver,False
+curated:quinquaginta_2chr,w:quinquaginta,fifty,fifty,False
+curated:septuaginta_2chr,w:septuaginta,seventy,seventy,False
+curated:octoginta_2chr,w:octoginta,eighty,eighty,False
+curated:caederent_2chr,curated:caederent,slew (cut down),slew (cut down),False
+curated:vespere_2chr,w:vesper,evening,evening,False
+curated:noster_2chr,w:noster,our,our,False
+curated:pater_2chr,w:pater,father,father,False
+curated:tritici_2chr,w:tritici,of wheat,of wheat,False
+curated:viginti_2chr,w:viginti,twenty,twenty,False
+curated:filium_2chr,w:fili,son,son,False
+curated:patrem_2chr,w:patr,father,father,False
+curated:triticum_2chr,w:tritic,wheat,wheat,False
+curated:oleum_2chr,w:ole,oil,oil,False
+curated:vinum_2chr,w:vin,wine,wine,False
+curated:domine_2chr,curated:domine_lord_master_hc,lord (master),lord (master),False
+curated:quot_2chr,w:quot,how many,how many,False
+curated:habueris_2chr,curated:habueris_deu,you will have had,you will have had,False
+curated:mare_2chr,w:mare,sea,sea,False
+curated:monte_2chr,w:mont,mountain,mountain,False
+curated:mense_2chr,w:mens,month,month,False
+curated:sexaginta_2chr,w:sexaginta,sixty,sixty,False
+curated:mensuram_2chr,w:mensur,measure,measure,False
+curated:quinque_2chr,w:quinque,five,five,False
+curated:triginta_2chr,w:triginta,thirty,thirty,False
+curated:decem_2chr,w:decem,ten,ten,False
+curated:occidentem_2chr,w:occident,west,west,False
+curated:sub_2chr,w:sub,under,under,False
+curated:vel_2chr,w:vel,or,or,False
+curated:praesentem_2chr,w:praesent,present,present,False
+curated:aeternum_2chr,curated:aeternum,eternity,eternity,False
+curated:misericordia_2chr,curated:misericordia,mercy,mercy,False
+curated:lumbis_2chr,w:lumb,loins,loins,False
+curated:multitudinis_2chr,curated:multitudinis_of_the_assembly_hc,of the assembly,of the assembly,False
+curated:multitudinem_2chr,curated:multitudinem_assembly_hc,assembly,assembly,False
+curated:corde_2chr,w:cord,heart,heart,False
+curated:praesens_2chr,w:praesens,present,present,False
+curated:constrinxerit_2chr,curated:constrinxerit_b1,will have bound,will have bound,False
+curated:iniquo_2chr,curated:iniquo_2sam,wicked,wicked,False
+curated:bruchus_2chr,curated:bruchus,bruchus (a kind of locust),bruchus (a kind of locust),False
+curated:peccet_2chr,curated:peccet_2sam,he sins,he sins,False
+curated:christi_2chr,curated:christi_1sam,of the anointed,of the anointed,False
+curated:sacrificia_2chr,curated:sacrificia_grain_offerings_hc,grain offerings,grain offerings,False
+curated:septem_2chr,w:septem,seven,seven,False
+curated:cor_2chr,w:cor,heart,heart,False
+curated:ambulaverit_2chr,curated:ambulaverit_3kgs,has walked,has walked,False
+curated:postquam_2chr,w:postquam,after,after,False
+curated:uxor_2chr,w:uxor,wife,wife,False
+curated:tabernaculorum_2chr,curated:tabernaculorum_of_booths_hc,of booths,of booths,False
+curated:victimas_2chr,curated:victimas_victims_sacrifices_hc,victims (sacrifices),victims (sacrifices),False
+curated:numquam_2chr,w:numquam,never,never,False
+curated:excepta_2chr,curated:excepta_3kgs,besides,besides,False
+curated:ducentas_2chr,w:ducent,two hundred,two hundred,False
+curated:trecentorum_2chr,w:trecent,three hundred,three hundred,False
+curated:quadraginta_2chr,w:quadraginta,forty,forty,False
+curated:servitutem_2chr,w:servitut,slavery,slavery,False
+curated:uxorem_2chr,w:uxor,wife,wife,False
+curated:octo_2chr,w:octo,eight,eight,False
+curated:duxerat_2chr,curated:duxerat_3kgs,had married,had married,False
+curated:ducentis_2chr,w:ducent,two hundred,two hundred,False
+curated:propheta_2chr,w:prophet,prophet,prophet,False
+curated:urbe_2chr,w:urb,city,city,False
+curated:montem_2chr,w:mont,mountain,mountain,False
+curated:dederit_2chr,curated:dederit_1chr,has given,has given,True
+curated:dominum_2chr,curated:dominum_lord_master,lord (master),lord (master),False
+curated:mundissima_2chr,curated:mundissima,most clean (completely clean),most clean (completely clean),False
+curated:semper_2chr,w:semper,always,always,False
+curated:vesperam_2chr,w:vesper,evening,evening,False
+curated:judas_2chr,w:jud,Judah,Judah,False
+curated:quatuordecim_2chr,w:quatuordecim,fourteen,fourteen,False
+curated:sedecim_2chr,w:sedecim,sixteen,sixteen,False
+curated:aras_2chr,curated:aras,altars,altars,False
+curated:trecentis_2chr,w:trecent,three hundred,three hundred,False
+curated:utrum_2chr,w:utrum,whether,whether,False
+curated:an_2chr,curated:an_num,or,or,True
+curated:pax_2chr,w:pax,peace,peace,False
+curated:manasse_2chr,w:manass,Manasses,Manasses,False
+curated:luco_2chr,curated:luco_3kgs,grove,grove,False
+curated:priapi_2chr,curated:priapi_3kgs,of Priapus (proper name),of Priapus (proper name),False
+curated:rupto_2chr,curated:rupto,broken open (torn),broken open (torn),False
+curated:quadringentos_2chr,w:quadringent,four hundred,four hundred,False
+curated:conteras_2chr,curated:conteras,you crush,you crush,False
+curated:iterum_2chr,w:iterum,again,again,False
+curated:prophetaret_2chr,curated:prophetaret_1sam,he prophesied,he prophesied,False
+curated:aut_2chr,curated:aut,or,or,True
+curated:occidente_2chr,w:occident,west,west,False
+curated:timor_2chr,w:timor,fear,fear,False
+curated:timore_2chr,w:timor,fear,fear,False
+curated:transirent_2chr,curated:transirent,they passed over,they passed over,False
+curated:residui_2chr,w:residu,remaining (to be done),remaining (to be done),False
+curated:timere_2chr,curated:timere,to fear,to fear,False
+curated:cras_2chr,w:cras,tomorrow,tomorrow,False
+curated:deditque_2chr,curated:deditque,and gave,and gave,False
+curated:turmis_2chr,curated:turmis_josh,companies,companies,False
+curated:confirmasset_2chr,curated:confirmasset_2sam,had established,had established,False
+curated:transisset_2chr,curated:transisset_1sam,had passed on,had passed on,False
+curated:circulus_2chr,curated:circulus,circle (cycle),circle (cycle),False
+curated:vita_2chr,curated:vita,life,life,False
+curated:mortem_2chr,w:mort,death,death,False
+curated:interficerentur_2chr,curated:interficerentur,were killed,were killed,False
+curated:soror_2chr,w:soror,sister,sister,False
+curated:multitudo_2chr,curated:multitudo_assembly_hc_3kgs,assembly,assembly,True
+curated:testimonium_2chr,w:testimoni,testimony,testimony,False
+curated:vivat_2chr,curated:vivat,may live,may live,False
+curated:gradum_2chr,w:grad,step,step,False
+curated:pecuniam_2chr,w:pecuni,money,money,False
+curated:pecunia_2chr,w:pecuni,money,money,False
+curated:peccatum_2chr,curated:peccatum,sin,sin,False
+curated:misericordiae_2chr,curated:misericordiae,of mercy,of mercy,False
+curated:evolutus_2chr,curated:evolutus,rolled round (completed),rolled round (completed),False
+curated:novem_2chr,w:novem,nine,nine,False
+curated:irati_2chr,w:irati,angry,angry,False
+curated:quadringentis_2chr,w:quadringent,four hundred,four hundred,False
+curated:vixit_2chr,curated:vixit,lived,lived,False
+curated:quindecim_2chr,w:quindecim,fifteen,fifteen,False
+curated:ditioni_2chr,w:dition,power,power,False
+curated:videntis_2chr,curated:videntis_1sam,of the seer,of the seer,False
+curated:quingentorum_2chr,w:quingent,five hundred,five hundred,False
+curated:grandia_2chr,curated:grandia,great,great,False
+curated:lepra_2chr,curated:lepra_people_lepra,leprosy,leprosy,False
+curated:lepram_2chr,curated:lepra_people_lepram,leprosy,leprosy,False
+curated:leprosus_2chr,curated:lepra_people_leprosus,leprous,leprous,False
+curated:lepra_2_2chr,curated:lepra_people_lepra,leprosy,leprosy,False
+curated:nequaquam_2chr,w:nequaquam,by no means,by no means,False
+curated:peccastis_2chr,curated:peccastis,you have sinned,you have sinned,False
+curated:peccata_2chr,curated:peccata,sins,sins,False
+curated:nihil_2chr,w:nihil,nothing,nothing,False
+curated:peccato_2chr,curated:peccato_lev_hc2,sin offering,sin offering,False
+curated:sanguinem_2chr,w:sanguin,blood,blood,False
+curated:piaculo_2chr,curated:piaculo_expiation,expiation (atonement),expiation (atonement),True
+curated:comedit_2chr,curated:comedit,ate,ate,False
+curated:laudantes_2chr,curated:laudantes_1chr,praising,praising,False
+curated:vox_2chr,curated:vox,voice,voice,False
+curated:frater_2chr,w:frater,brother,brother,False
+curated:secundus_2chr,curated:secundus,second,second,False
+curated:consecratis_2chr,curated:exo_consecratis_a514,consecrated (installation offering),consecrated (installation offering),False
+curated:urbem_2chr,w:urb,city,city,False
+curated:fame_2chr,w:fam,hunger,hunger,False
+curated:postea_2chr,w:postea,afterwards,afterwards,False
+curated:manasses_2chr,w:manass,Manasses,Manasses,False
+curated:magos_2chr,curated:magos,magicians (mediums),magicians (mediums),False
+curated:pedem_2chr,w:ped,foot,foot,False
+curated:deliquit_2chr,curated:deliquit,did wrong (has offended),did wrong (has offended),True
+curated:commentariis_2chr,curated:commentariis_2sam,records,records,False
+curated:scientes_2chr,curated:scientes,knowing,knowing,False
+curated:trecentos_2chr,w:trecent,three hundred,three hundred,False
+curated:cibos_2chr,w:cib,food,food,False
+curated:pugnandum_2chr,curated:pugnandum_1sam,fighting,fighting,False
+curated:fratrem_2chr,w:fratr,brother,brother,False
+curated:undecim_2chr,w:undecim,eleven,eleven,False
+curated:gladium_2chr,w:gladi,sword,sword,False
+curated:complerentur_2chr,curated:complerentur,were fulfilled,were fulfilled,False

@@ -236,6 +236,10 @@ class LeftoverGuardTest(unittest.TestCase):
             ("curated:scriba_4kgs", "definition"): "scriba; noun m. nom. sg.",
             ("curated:scribam_4kgs", "definition"): "scriba; noun m. acc. sg.",
             ("curated:scribae_4kgs", "definition"): "scriba; noun m. dat. sg.",
+            ("curated:scriba_1chr", "id"): "curated:scriba_1chr",
+            ("curated:scriba_1chr", "definition"): "scriba; noun m. nom. sg.",
+            ("curated:scribarum_1chr", "definition"): "scriba; noun m. gen. pl.",
+            ("curated:scribae_gen_2chr", "definition"): "scriba; noun m. gen. sg.",
         }, user_notes.AGENT_EXEMPT_FIELDS)
         scribe = shipped_glosses()["curated:scribe_2sam"]
         self.assertEqual([], user_notes.agent_text_in(scribe))

@@ -92,9 +92,12 @@ class ScribaRound5NotesTest {
             "curated:scriba_4kgs" to "scriba; noun m. nom. sg.",
             "curated:scribam_4kgs" to "scriba; noun m. acc. sg.",
             "curated:scribae_4kgs" to "scriba; noun m. dat. sg.",
+            "curated:scriba_1chr" to "scriba; noun m. nom. sg.",
+            "curated:scribarum_1chr" to "scriba; noun m. gen. pl.",
+            "curated:scribae_gen_2chr" to "scriba; noun m. gen. sg.",
         )
         val exemptDef = exemptDefs[g.id] == g.definition
-        val normalizedId = if (g.id == "curated:scriba_4kgs") null else g.id.replace(':', ' ').replace('_', ' ')
+        val normalizedId = if (g.id == "curated:scriba_4kgs" || g.id == "curated:scriba_1chr") null else g.id.replace(':', ' ').replace('_', ' ')
         val named = listOfNotNull(normalizedId, g.primary, if (exemptDef) null else g.definition, g.note, g.source) + g.senses
         return named.filter { agentNames.containsMatchIn(it) || processWording.containsMatchIn(it) }
     }
@@ -176,7 +179,9 @@ class ScribaRound5NotesTest {
         assertEquals(5, hebrew.count { it.source == "curated Biblical Latin (2 Kings); Hebrew check" })
         assertEquals(4, hebrew.count { it.source == "curated Biblical Latin (3 Kings); Hebrew check" })
         assertEquals(10, hebrew.count { it.source == "curated Biblical Latin (4 Kings); Hebrew check" })
-        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10, hebrew.size)
+        assertEquals(9, hebrew.count { it.source == "curated Biblical Latin (1 Paralipomenon); Hebrew check" })
+        assertEquals(34, hebrew.count { it.source == "curated Biblical Latin (2 Paralipomenon); Hebrew check" })
+        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

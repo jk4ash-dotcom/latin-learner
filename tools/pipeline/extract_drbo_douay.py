@@ -11,7 +11,7 @@ import re
 import sys
 from pathlib import Path
 
-BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36), ("Deut", 5, 34), ("Josh", 6, 24), ("Judg", 7, 21), ("Ruth", 8, 4), ("1Sam", 9, 31), ("2Sam", 10, 24), ("1Kgs", 11, 22), ("2Kgs", 12, 25))
+BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36), ("Deut", 5, 34), ("Josh", 6, 24), ("Judg", 7, 21), ("Ruth", 8, 4), ("1Sam", 9, 31), ("2Sam", 10, 24), ("1Kgs", 11, 22), ("2Kgs", 12, 25), ("1Chr", 13, 29), ("2Chr", 14, 36))
 VERSE = re.compile(r'<a class=vn [^>]*l=(\d+)-#x">.*?</a>', re.S)
 
 

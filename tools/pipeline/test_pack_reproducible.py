@@ -30,6 +30,10 @@ GENERATED = [
     "app/src/main/assets/data/books/2Sam.json.gz",
     "app/src/main/assets/data/books/1Kgs.json.gz",
     "app/src/main/assets/data/books/2Kgs.json.gz",
+    "app/src/main/assets/data/books/1Chr.json.gz",
+    "reports/pack_1paralipomenon.json",
+    "app/src/main/assets/data/books/2Chr.json.gz",
+    "reports/pack_2paralipomenon.json",
     "reports/pack_ruth.json",
 ]
 

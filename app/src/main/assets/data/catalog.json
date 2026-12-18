@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.32-poc",
+  "version": "0.1.34-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings and 4 Kings (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon and 2 Paralipomenon (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -125,16 +125,36 @@
       "verses": 719,
       "asset": "data/books/2Kgs.json",
       "assetGz": "data/books/2Kgs.json.gz"
+    },
+    {
+      "osis": "1Chr",
+      "title": "1 Paralipomenon",
+      "division": "Historical books",
+      "order": 12,
+      "chapters": 29,
+      "verses": 940,
+      "asset": "data/books/1Chr.json",
+      "assetGz": "data/books/1Chr.json.gz"
+    },
+    {
+      "osis": "2Chr",
+      "title": "2 Paralipomenon",
+      "division": "Historical books",
+      "order": 13,
+      "chapters": 36,
+      "verses": 822,
+      "asset": "data/books/2Chr.json",
+      "assetGz": "data/books/2Chr.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 12,
-    "verses": 10249,
-    "glosses": 29732,
-    "glossHits": 190687,
-    "glossCurated": 174199,
+    "books": 14,
+    "verses": 12011,
+    "glosses": 33239,
+    "glossHits": 223106,
+    "glossCurated": 205978,
     "glossStubs": 0,
     "phoneticPending": 0,
     "englishGaps": 100

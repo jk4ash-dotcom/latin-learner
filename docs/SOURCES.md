@@ -1331,7 +1331,7 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 - **2 Kings:** extracted from the same pinned Vulgate and Douay files (`2SA 10 2Kings`); 24 chapters, 695 verses, 14,723 tokens, 3,566 distinct forms. The book code is `2Sam` (OSIS). The Douay text comes from the source table, the 5:10 restore, the 13:39 join and the 29 counted fixes above (25 in `SECOND_KINGS_DOUAY_FIXES`, 4 in `SECOND_KINGS_DOUAY_STYLE_FIXES`); every 2 Kings verse but the joined 13:39 equals the drbo.org pin. The scribe row's key `curated:scriba_2sam` ships as `curated:scribe_2sam` (`SECOND_KINGS_IDS`), so no id names an agent; its Latin lemma stays in the definition. Every 2 Kings token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`2kings_scriba_final.json`, sha256 dbe1e290e1a50ad918ec86a3796c51130dac57ff64bfc91dd84bb23f191cca05, 3,704 rows on 14,723 tokens, all `final`, copied unchanged and pinned in the build as `SECOND_KINGS_SCRIBA_SHA256` and `SECOND_KINGS_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `2kings_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_2sam`. 1,665 Scriba rows ship on earlier ids; 2,039 new gloss entries. 2 Kings ships at 0.1.30-poc, and the catalog at 0.1.30-poc.
 
 ### drbo.org pin
-`vendor/drbo/drbo_douay.json` (sha256 0c3559293ecbdfb5609ecb6f09df85a442f433d9f1c796976e5a3f87b89c8e86, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
+`vendor/drbo/drbo_douay.json` (sha256 791bf430e9ff8e74bcaabb018b69d081c575b114562d77a9855650bb9b27c217, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
 
 | page | sha256 |
 |------|--------|
@@ -1902,3 +1902,254 @@ Each row is one fix, applied to one verse as a whole-word match that must occur 
 | 7.18 | to morrow | tomorrow | 1 |
 | 10.6 | to morrow | tomorrow | 1 |
 
+## 1 Paralipomenon (`1Chr`, 0.1.33-poc)
+
+- **1 Paralipomenon (`1Chr`, 0.1.33-poc):** (Vulgate 1 Paralipomenon = Hebrew 1 Chronicles) extracted from the same pinned Vulgate and Douay files (`1CH 13 1Paralipomenon`); 29 chapters, 940 verses, 14,400 tokens. The book code is `1Chr` (OSIS); the title follows the Vulgate and Douay.
+  - `tools/pipeline/data/1paralipomenon_scriba_final.json` sha256 `93a3442fae0e8198a2100353dfa1abad1747ec9062575e051d10617c455997d4` (3,892 rows, 940 verses, 14,400 tokens, 0 stubs). Every new 1 Paralipomenon gloss id ends in `_1chr`.
+  - `vendor/open-bibles/lat-clementine-1paralipomenon.usfx.xml` sha256 `49930825ea05eba429234a064fe1c25c74b94c3c3bd1a58663256ae3867d752e`; `vendor/open-bibles/eng-dra-1paralipomenon.zefania.xml` sha256 `bfdda06ce5d23160fa25a2a0b8b2a0d1884fd1e1ef25424179b361c8d87f50aa`.
+  - Douay English: chapter 21 shifted in eng-dra (`FIRST_PAR_DOUAY_SOURCE` maps (21, v) to (21, v+1) for v = 9..30), 58 counted error fixes and 3 counted style fixes so all 940 verses match drbo.org word for word. The drbo.org text of 1 Paralipomenon is in the single pin `vendor/drbo/drbo_douay.json`.
+
+### drbo.org chapter pages (1 Paralipomenon)
+
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/13001.htm | 4fe953488371268227c5009f9919bb2ce640cf582d52dc2f5db75c33de7b8de3 |
+| https://www.drbo.org/chapter/13002.htm | d4e8257d0cf0ec196c94202c733eee10a887622b87b79fa5f5541aaa572fff25 |
+| https://www.drbo.org/chapter/13003.htm | b523ac41aab23c811b3851195ede75ae84978f1cb5ae13db2c43c027744d13c2 |
+| https://www.drbo.org/chapter/13004.htm | be03d207979dad5868fd36e0ea2f944307f1bfcaa46e6b05937cd65bbd454611 |
+| https://www.drbo.org/chapter/13005.htm | 3f5d961f1fb895485efd3850917d37505efc5d0fac2e8256bc341b6afca81510 |
+| https://www.drbo.org/chapter/13006.htm | 853794d79c091fc417c7055a688044adc25a52753ee8d27d9e4f49265bbb4af0 |
+| https://www.drbo.org/chapter/13007.htm | 848ea6bba12aabb0c68f46c0937e041aea97bce602b66a8a3ac1d443fc9ecba8 |
+| https://www.drbo.org/chapter/13008.htm | 891895696fc65b039e230efc3fa6e33988b1f47dec873aa613b913b237370d30 |
+| https://www.drbo.org/chapter/13009.htm | 6574141ddb2ca347cd813ee94835646bcceefc0567cbd150d36030607319e60a |
+| https://www.drbo.org/chapter/13010.htm | fb8b23a008a2e5f4de69661e1bcd18031c8e7d741f27b246834ecebd705df2bc |
+| https://www.drbo.org/chapter/13011.htm | 655dd32af8f7404a83baf193e3d4434b7a61ed48130ec7f739e970ea894ed2e4 |
+| https://www.drbo.org/chapter/13012.htm | 4753f2cc7ad782901561850c25c741ef3f06ff381199ce9474a059c4b5f9ec57 |
+| https://www.drbo.org/chapter/13013.htm | 75d88e522747518c0b5c6f781b3c991eb4e2791bdfa0fe425e7edf56084eed5a |
+| https://www.drbo.org/chapter/13014.htm | 8be1f0ae4543b27a6d25581d6d7a59e409895f0a092cfe51f7b4b20655463142 |
+| https://www.drbo.org/chapter/13015.htm | 712cee49d76d18955efce1f226e1ccf64d27fe665ad3c5ecae7d4d5bbc1b1032 |
+| https://www.drbo.org/chapter/13016.htm | 230c813392cc0b65a6c1a77b7145dee63e083b0cfe4222bca6f16199863c8cbb |
+| https://www.drbo.org/chapter/13017.htm | f7dbeaf0eb482961ce403b0fd389a9f89b8f9bf85ed0766093ca96a684a02c8d |
+| https://www.drbo.org/chapter/13018.htm | 0faab2d7aacb978e203b49bf62facbcb6b43996704082ecf388860ac9974d313 |
+| https://www.drbo.org/chapter/13019.htm | c36d50f5b3a724f7191c50c88e985b12fac8ec83eabd4fe126ce86be5137067c |
+| https://www.drbo.org/chapter/13020.htm | 8b221bf85d09e4f0705a96caf584183d6633c37607b427085786015270c17658 |
+| https://www.drbo.org/chapter/13021.htm | 5fee8fceeb8b387df37270f0deff4255ad5da0fece22a62380c381d048e9460b |
+| https://www.drbo.org/chapter/13022.htm | f4a13f7a4c97393a21a6b6ecb9157f97969ba96307c4a227f8ff8ded1e1a63aa |
+| https://www.drbo.org/chapter/13023.htm | 7374014b6429df433e1dea028dd2793b82043fa29a40a453a62177cb5e7736e8 |
+| https://www.drbo.org/chapter/13024.htm | bff6b45d001f1c715282e3cc71fa35824942e9d1b5647822a7cce2a0f7ba132d |
+| https://www.drbo.org/chapter/13025.htm | 1b4105fcef6b7b0b2bee46f451fb112adb5294255d663c4b2d01d5499c608f23 |
+| https://www.drbo.org/chapter/13026.htm | 4a20c8531b2eb1978e8c6c6600c945c8dd3c6ebe31193bf425891febb79d1f9d |
+| https://www.drbo.org/chapter/13027.htm | c81ac027ad0ac020b0ee4eb597208b1b1199f44c04a1e332c9e32a2aca2d939d |
+| https://www.drbo.org/chapter/13028.htm | eb9173fc0a18a1b05fb5775a4ec91e4bdfe4232c3bd901f5b45ee172250529c5 |
+| https://www.drbo.org/chapter/13029.htm | 90893dc7e808ff45df494cf62507a382c07c5df993f05350b6f842b61b93437f |
+
+### Douay numbering, 1 Paralipomenon
+1 Paralipomenon (Vulgate 1 Paralipomenon = Hebrew 1 Chronicles) has 29 chapters and 940 verses in the Clementine Vulgate and on drbo.org. eng-dra agrees verse for verse except in chapter 21: from verse 9 on, eng-dra verse v+1 holds the Vulgate/drbo verse v (21:9-30), so `FIRST_PAR_DOUAY_SOURCE` maps (21, v) to (21, v+1) for v = 9..30. Nothing is missing and there are no dummy verses, so nothing is restored or merged. Hebrew numbering differs; the Douay follows the Vulgate: Latin 6:1-15 = Hebrew 5:27-41, 6:16-81 = Hebrew 6:1-66, 11:32 = Hebrew 11:32-33, 11:33-34 = Hebrew 11:34-35, 11:46 = Hebrew 11:46-47, 12:4 = Hebrew 12:4-5, 12:5-40 = Hebrew 12:6-41, 20:7 = Hebrew 20:7-8.
+
+### Douay corrections, 1 Paralipomenon (`FIRST_PAR_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 58 edits in 54 verses.
+
+| 1Chr | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 1.53 | ,53Duke | Duke | 1 |
+| 2.7 | a Charmi: | Charmi: | 1 |
+| 2.11 | Boot. | Booz. | 1 |
+| 2.12 | Boot | Booz | 1 |
+| 2.32 | Semei : | Semei: | 1 |
+| 3.11 | be- got | begot | 1 |
+| 4.13 | Othoniel,. | Othoniel, | 1 |
+| 4.21 | h Sela | Sela | 1 |
+| 5.22 | slain : | slain: | 1 |
+| 6.18 | Caath : | Caath: | 1 |
+| 6.31 | p ark | ark | 1 |
+| 6.62 | cities. their | cities. | 1 |
+| 6.63 | Merari by | Merari by their | 1 |
+| 7.6 | s Benjamin | Benjamin | 1 |
+| 7.31 | ,31And | And | 1 |
+| 8.17 | ,17And | And | 1 |
+| 9.13 | re | a | 1 |
+| 9.22 | mere | were | 1 |
+| 9.32 | leaves | loaves | 1 |
+| 9.44 | heel | he | 1 |
+| 11.41 | ,41Urias | Urias | 1 |
+| 12.1 | Cia, | Cis, | 1 |
+| 12.20 | m there | there | 1 |
+| 12.40 | leaves | loaves | 1 |
+| 15.12 | brine | bring | 1 |
+| 15.28 | comet, | cornet, | 1 |
+| 16.1 | it : | it: | 1 |
+| 16.10 | I of | of | 1 |
+| 16.30 | presence : | presence: | 1 |
+| 17.1 | cedar : | cedar: | 1 |
+| 17.17 | best | hast | 1 |
+| 19.9 | city : | city: | 1 |
+| 19.14 | battle : | battle: | 1 |
+| 20.3 | Ammon : | Ammon: | 1 |
+| 20.3 | alibis | all his | 1 |
+| 21.3 | are : | are: | 1 |
+| 21.15 | thrashing | thrashing floor of Ornan the Jebusite. | 1 |
+| 21.18 | thrashingfloor | threshingfloor | 1 |
+| 21.19 | and | And | 1 |
+| 21.21 | thrashingfloor | threshingfloor | 1 |
+| 21.22 | thrashingfloor, | threshingfloor, | 1 |
+| 21.24 | se | as | 1 |
+| 21.25 | sides | sicles | 1 |
+| 21.26 | Are | fire | 1 |
+| 21.28 | thrashingfloor | threshingfloor | 1 |
+| 21.28 | Oman | Ornan | 1 |
+| 22.18 | be- fore | before | 1 |
+| 23.29 | leaves | loaves | 1 |
+| 25.1 | chief .officers | chief. officers | 1 |
+| 25.1 | Idithun : | Idithun: | 1 |
+| 25.11 | ,11The | The | 1 |
+| 25.31 | ,31The | The | 1 |
+| 27.16 | Maacha : | Maacha: | 1 |
+| 27.19 | Adias : | Adias: | 1 |
+| 28.9 | "for | for | 1 |
+| 28.9 | under- standeth | understandeth | 1 |
+| 28.14 | ac- cording | according | 1 |
+| 29.22 | end | and | 1 |
+
+### Douay style fixes, 1 Paralipomenon (`FIRST_PAR_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+1 Paralipomenon follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built 1 Paralipomenon English.
+
+| 1Chr | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 15.22 | skilful. | skillful. | 1 |
+| 22.15 | skilful | skillful | 1 |
+| 29.5 | to day, | today, | 1 |
+
+## 2 Paralipomenon (`2Chr`, 0.1.34-poc)
+  - `tools/pipeline/data/2paralipomenon_scriba_final.json` sha256 `334536a82fcbe74814d31687a76d1cd1afade1dcabe3ab664a0fe4f6e913cb6f` (4,531 rows, 822 verses, 18,019 tokens, 0 stubs). Every new 2 Paralipomenon gloss id ends in `_2chr`.
+  - `vendor/open-bibles/lat-clementine-2paralipomenon.usfx.xml` sha256 `66d28e55b47f251a50852d8fb5a8c7419817581b9f61b3ac24c2d732cd087113`; `vendor/open-bibles/eng-dra-2paralipomenon.zefania.xml` sha256 `1595fce4da440107c3391d5b4c918f1c64ab27e6b543afb1201b6bc6eaa60d27`.
+  - Douay English: chapters 4 and 30 shifted in eng-dra (`SECOND_PAR_DOUAY_SOURCE` maps (4, v) to (4, v+1) for v = 2..22 and (30, v) to (30, v+1) for v = 2..27), 72 counted error fixes and 9 counted style fixes so all 822 verses match drbo.org word for word. The drbo.org text of 2 Paralipomenon is in the single pin `vendor/drbo/drbo_douay.json`.
+### drbo.org chapter pages (2 Paralipomenon)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/14001.htm | 0bfaff557c446cc8ea5592f8144a9ecca5173c777ca361b5cd53d2847c4772e8 |
+| https://www.drbo.org/chapter/14002.htm | 04dd430fd87288271cdd1cdf2d03a6b423090ea11b01f1c47e9f78e021ec87fe |
+| https://www.drbo.org/chapter/14003.htm | 086aa93d36412c392485d21d36077a95ab6d44e452b03c3a720c3f05480970da |
+| https://www.drbo.org/chapter/14004.htm | 9d1547803d4f04eccf7b47829e1de6e970a437c6109ee3c3ebe7283923ad35db |
+| https://www.drbo.org/chapter/14005.htm | 5956578070def78ff0ed7eefb74693c207cb0267bda22526cb1251858ee4cbe2 |
+| https://www.drbo.org/chapter/14006.htm | a3c8f9f7f0af8e4e00b5f6516e24ba6e3558760c5109a55f4bc735f954374404 |
+| https://www.drbo.org/chapter/14007.htm | 99e0cd9178e333a9b75795c2ec1a74c898befc970061c96255b4a5b05c63030f |
+| https://www.drbo.org/chapter/14008.htm | fe6a9284c56d5f6135c6a747412f38b276b3ee508ec8a2d85b4102eccfc40248 |
+| https://www.drbo.org/chapter/14009.htm | 7356772269d507894ce7dc8a682681bf180f70763e8cd2b5716494afa3cd6c1a |
+| https://www.drbo.org/chapter/14010.htm | 3d0eb2dae049c9c8076cb8afd7647f754f61776daee936122445e20911f32dec |
+| https://www.drbo.org/chapter/14011.htm | 66776d7998ac13440246558a81d0d502d5d54c605384c3c06dd6b53fb547677a |
+| https://www.drbo.org/chapter/14012.htm | ca55f18ac996d50d8b9fea087b39cfa4577bbbd1b3a82ed6e5dad4ea464a0152 |
+| https://www.drbo.org/chapter/14013.htm | 7ec85352f407cd38c3db0766855cfddc21061a6e195854f5e419dc8cd2160858 |
+| https://www.drbo.org/chapter/14014.htm | 0c6b2972603564991a31e80157577d0d894a1eb9c302160e5611a3c87a9d1bc4 |
+| https://www.drbo.org/chapter/14015.htm | c4679006710d4633f95a136d9c70a487e48602006d76e765183cd73bd33ec94e |
+| https://www.drbo.org/chapter/14016.htm | 15e65680dc20e71da76322432778571bdbbf99b90174154cab0f4cb755962c2f |
+| https://www.drbo.org/chapter/14017.htm | fd405308261164064a42186ccbd33cabc68a0758700914e983cf92861934c3ac |
+| https://www.drbo.org/chapter/14018.htm | 17f843be0f007b9544700c37484692f46c6b8e19e68d103814c9ab051b605c1c |
+| https://www.drbo.org/chapter/14019.htm | 4fe274e0a02f5e56e0398d1a3f293bcddf6c49f3b3638efcd6f52e9d61617444 |
+| https://www.drbo.org/chapter/14020.htm | ce4a58c6e2418c89c76f96612505afa95ffc4de2d7959eb613e12c8a0c2bec91 |
+| https://www.drbo.org/chapter/14021.htm | 0ceb498b1f37f1d2476b4a56e32e32d968411b365c30ca520a3e7d1e0da6b071 |
+| https://www.drbo.org/chapter/14022.htm | e65aa74372cf2a94724180d7e7d6d02a36b03597d7df86a5cb80a195fe174721 |
+| https://www.drbo.org/chapter/14023.htm | 57551afc3adf958a2430850e30e2dbbae221d97321bd1946e31f6c5bb0394c2f |
+| https://www.drbo.org/chapter/14024.htm | ea85e95b9466c23e826f4544f69ef756aba8d96a0e851c3c50e8749b90c83d53 |
+| https://www.drbo.org/chapter/14025.htm | f2a3c5c571f648ad86c6da368d511ff5b2e563460bb35dbe7e3bfbfe641ecfc0 |
+| https://www.drbo.org/chapter/14026.htm | 7a63701c85088e00098405bcefa0f0907657d23441a10b7d6a0dcc04d4023a9b |
+| https://www.drbo.org/chapter/14027.htm | 43624b40c673b728519fadcf05798a75aa616cda8e094fb4b357899d560ed1b7 |
+| https://www.drbo.org/chapter/14028.htm | d6d97752a6ff025549f0c7f6321acbc4dbb2437afdfac27561efeb50db546eb8 |
+| https://www.drbo.org/chapter/14029.htm | d90b78e38a477f7d83c9faa613cdf8e2deb73d1d6971e15e149feafcaf1189ac |
+| https://www.drbo.org/chapter/14030.htm | 589463c610c211c388e00245264c8cf13c75a7255cb831010f57c5ae711afcd4 |
+| https://www.drbo.org/chapter/14031.htm | bc53e4f46d327b85b50e528148cf4b3a4ac692bdbc4a0b92fdeed2359f7a3b3a |
+| https://www.drbo.org/chapter/14032.htm | 7338ad11497f8d631eb73146214b2263b8e227ca2285979830e73db259f7c506 |
+| https://www.drbo.org/chapter/14033.htm | 37a76e1852b30b5db9f01efd44d04e32e31f36eabf4e618771984c2d47b22d5a |
+| https://www.drbo.org/chapter/14034.htm | 16d359c52152baa89ebee59d66b0204711bcd37d4981ab22d601b4348dc12d28 |
+| https://www.drbo.org/chapter/14035.htm | 24c8824ea4926dcaa77277a41f402ad01e9c0eb85ca5926d266ec8c5e60b37dc |
+| https://www.drbo.org/chapter/14036.htm | 248fcbbe4b6328b15d81f2e76b02a48778331b9aa7ec879b164cba7ba7da7b7b |
+### Douay numbering, 2 Paralipomenon
+2 Paralipomenon (Vulgate 2 Paralipomenon = Hebrew 2 Chronicles) has 36 chapters and 822 verses in the Clementine Vulgate and on drbo.org. eng-dra agrees verse for verse except in chapters 4 and 30: from verse 2 on, eng-dra verse v+1 holds the Vulgate/drbo verse v, so `SECOND_PAR_DOUAY_SOURCE` maps (4, v) to (4, v+1) for v = 2..22 and (30, v) to (30, v+1) for v = 2..27. Nothing is missing and there are no dummy verses, so nothing is restored from drbo.org.
+### Douay corrections, 2 Paralipomenon (`SECOND_PAR_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 72 edits in 68 verses.
+| 2Chr | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 2.2 | over- see | oversee | 1 |
+| 3.1 | thrashingfloor | threshingfloor | 1 |
+| 3.17 | Boot. | Booz. | 1 |
+| 4.4 | in- ward | inward | 1 |
+| 4.6 | see | set | 1 |
+| 4.6 | mere | were | 1 |
+| 4.19 | leaves | loaves | 1 |
+| 4.22 | which So | which Solomon made in the house of the Lord. | 1 |
+| 5.11 | mere | were | 1 |
+| 5.13 | high : | high: | 1 |
+| 6.10 | promised : | promised: | 1 |
+| 6.12 | I Lord, | Lord, | 1 |
+| 6.26 | sine | sins | 1 |
+| 6.27 | sine | sins | 1 |
+| 6.37 | / captive, | captive, | 1 |
+| 7.1 | Are | fire | 1 |
+| 7.1 | tilled | filled | 1 |
+| 7.12 | said : | said: | 1 |
+| 7.14 | sine | sins | 1 |
+| 7.17 | judgments : | judgments: | 1 |
+| 9.5 | add | said | 1 |
+| 9.29 | boobs | books | 1 |
+| 9.31 | d with | with | 1 |
+| 9.31 | stead | stead. | 1 |
+| 10.8 | end | and | 1 |
+| 10.14 | men : | men: | 1 |
+| 10.18 | gee | get | 1 |
+| 11.16 | be- fore | before | 1 |
+| 12.5 | them : | them: | 1 |
+| 13.3 | thou- sand | thousand | 1 |
+| 13.6 | m and | and | 1 |
+| 13.11 | leaves | loaves | 1 |
+| 15.7 | he weakened: | be weakened: | 1 |
+| 15.15 | mere | were | 1 |
+| 17.8 | end | and | 1 |
+| 18.5 | forbear ? | forbear? | 1 |
+| 18.8 | him : | him: | 1 |
+| 18.16 | shepherd : | shepherd: | 1 |
+| 18.24 | said :Thou | said: Thou | 1 |
+| 19.7 | a nor | nor | 1 |
+| 19.11 | shell | shall | 1 |
+| 19.11 | office : | office: | 1 |
+| 20.18 | hat on | flat on | 1 |
+| 22.5 | Galaad : | Galaad: | 1 |
+| 23.6 | sanctified : | sanctified: | 1 |
+| 23.8 | bad | had | 1 |
+| 23.21 | ,21And | And | 1 |
+| 24.1 | Jerusalem : | Jerusalem: | 1 |
+| 24.14 | silver : | silver: | 1 |
+| 24.23 | end | and | 1 |
+| 24.25 | him, | against him, | 1 |
+| 25.19 | pride : | pride: | 1 |
+| 26.11 | end | and | 1 |
+| 27.5 | Ho fought | He fought | 1 |
+| 27.6 | be- cause | because | 1 |
+| 28.9 | Be- hold | Behold | 1 |
+| 28.10 | done : | done: | 1 |
+| 29.7 | tile | the | 1 |
+| 29.18 | is to | in to | 1 |
+| 30.10 | ZabuloI | Zabulon, whilst they laughed at them and mocked them. | 1 |
+| 30.14 | sway | away | 1 |
+| 32.4 | And | find | 1 |
+| 32.29 | docks | flocks | 1 |
+| 32.30 | David : | David: | 1 |
+| 32.33 | m and | and | 1 |
+| 33.8 | hare | have | 1 |
+| 34.21 | ,21Go, | Go, | 1 |
+| 35.3 | built : | built: | 1 |
+| 35.21 | haste : | haste: | 1 |
+| 35.22 | I but | but | 1 |
+| 36.13 | Re also | He also | 1 |
+| 36.22 | d of Cyrus | of Cyrus | 1 |
+### Douay style fixes, 2 Paralipomenon (`SECOND_PAR_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+2 Paralipomenon follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built 2 Paralipomenon English.
+| 2Chr | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 2.7 | skilful | skillful | 1 |
+| 2.8 | skilful | skillful | 1 |
+| 2.13 | skilful | skillful | 1 |
+| 6.16 | fulfil | fulfill | 1 |
+| 8.18 | skilful | skillful | 1 |
+| 20.16 | To morrow | Tomorrow | 1 |
+| 20.17 | to morrow | tomorrow | 1 |
+| 34.12 | skilful | skillful | 1 |
+| 36.22 | fulfil | fulfill | 1 |
