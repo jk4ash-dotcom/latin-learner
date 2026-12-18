@@ -1,0 +1,252 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:imperio_jdt,curated:imperio_3kgs,rule,rule,False
+curated:potens_jdt,curated:potens,mighty,mighty,False
+curated:potentia_jdt,curated:potentia_1chr,power,power,False
+curated:quadrigarum_jdt,curated:quadrigarum,of chariots (four-horse teams),of chariots (four-horse teams),False
+curated:regnum_jdt,curated:regnum,kingdom,kingdom,False
+curated:rex_jdt,w:rex,king,king,False
+curated:nabuchodonosor_jdt,curated:nabuchodonosor_4kgs,Nabuchodonosor (proper name: Nebuchadnezzar),Nabuchodonosor (proper name: Nebuchadnezzar),False
+curated:regis_jdt,curated:regis,of the king,of the king,False
+curated:imperio_2_jdt,curated:imperio_3kgs,rule,rule,False
+curated:regnum_2_jdt,curated:regnum,kingdom,kingdom,False
+curated:regno_jdt,curated:regno_1sam,kingdom,kingdom,False
+curated:urbem_jdt,w:urb,city,city,False
+curated:exercitibus_jdt,curated:exercitibus,armies,armies,False
+curated:assyriorum_jdt,curated:assyriorum_4kgs,of the Assyrians,of the Assyrians,False
+curated:civitatem_jdt,curated:civitatem,city,city,False
+curated:gladii_jdt,curated:gladii,of the sword,of the sword,False
+curated:urbium_jdt,curated:urbium,of the cities,of the cities,False
+curated:reges_jdt,curated:reges,kings,kings,False
+curated:principes_jdt,curated:principes,leaders (chiefs),leaders (chiefs),False
+curated:indignatio_jdt,w:indignatio,indignation,indignation,False
+curated:dominus_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:equitibus_jdt,curated:equitibus,horsemen,horsemen,False
+curated:urbium_2_jdt,curated:urbium,of the cities,of the cities,False
+curated:principes_2_jdt,curated:principes,leaders (chiefs),leaders (chiefs),False
+curated:populis_jdt,curated:populis,peoples,peoples,False
+curated:rex_2_jdt,w:rex,king,king,False
+curated:potentia_2_jdt,curated:potentia_1chr,power,power,False
+curated:civitatibus_jdt,curated:civitatibus_cities,cities,cities,False
+curated:templis_jdt,curated:templis_1chr,to the temples,to the temples,False
+curated:eliachim_jdt,curated:eliachim_neh,Eliachim (proper name),Eliachim (proper name),False
+curated:juxta_jdt,curated:juxta_near_2sam,near,near,True
+curated:jerusalem_jdt,curated:jerusalem,Jerusalem (proper name),Jerusalem (proper name),False
+curated:secundum_jdt,curated:secundum,according to,according to,False
+curated:domini_jdt,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:orationibus_jdt,curated:orationibus_tob,prayers,prayers,False
+curated:sacerdotes_jdt,curated:sacerdotes,priests,priests,False
+curated:domini_2_jdt,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:eliachim_2_jdt,curated:eliachim_neh,Eliachim (proper name),Eliachim (proper name),False
+curated:sacerdos_2_jdt,curated:sacerdos_levfix,priest,priest,False
+curated:domini_3_jdt,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:israel_jdt,curated:israel,Israel,Israel,False
+curated:dominus_2_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:preces_jdt,curated:preces_1sam,prayers,prayers,False
+curated:orationibus_2_jdt,curated:orationibus_tob,prayers,prayers,False
+curated:domini_4_jdt,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:virtute_jdt,curated:virtute,might (power),might (power),False
+curated:potentia_3_jdt,curated:potentia_1chr,power,power,False
+curated:exercitu_jdt,curated:exercitu_josh,army,army,False
+curated:curribus_jdt,curated:curribus,chariots,chariots,False
+curated:equitibus_2_jdt,curated:equitibus,horsemen,horsemen,False
+curated:ferro_jdt,curated:ferro_josh,iron,iron,False
+curated:precibus_jdt,curated:precibus,entreaties (prayers),entreaties (prayers),False
+curated:sanctis_jdt,curated:sanctis,holy (things),holy (things),False
+curated:dominum_jdt,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:cinis_jdt,w:cinis,ashes,ashes,False
+curated:aut_jdt,curated:aut,or,or,True
+curated:vel_jdt,w:vel,or,or,False
+curated:mesopotamia_jdt,curated:mesopotamia_1chr,Mesopotamia (proper name),Mesopotamia (proper name),False
+curated:exercitus_jdt,curated:exercitus_army_host,army (host),army (host),False
+curated:urbium_3_jdt,curated:urbium,of the cities,of the cities,False
+curated:pede_jdt,w:ped,foot,foot,False
+curated:exercitus_2_jdt,curated:exercitus_army_host,army (host),army (host),False
+curated:arcu_jdt,curated:arcu,bow,bow,False
+curated:sagitta_jdt,curated:sagitta_1sam,arrow,arrow,False
+curated:gladio_jdt,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:deus_jdt,curated:deus_num,God,God,False
+curated:pugnavit_jdt,curated:pugnavit,fought,fought,False
+curated:populo_jdt,curated:populo_people,people,people,False
+curated:deum_jdt,curated:deum_num,God,God,False
+curated:praedam_jdt,curated:praedam_spoil,spoil,spoil,False
+curated:gladium_jdt,w:gladi,sword,sword,False
+curated:dei_jdt,curated:dei_num,of God,of God,False
+curated:virtutem_jdt,curated:virtutem_1chr,strength,strength,False
+curated:regem_jdt,w:reg,king,king,False
+curated:potentes_jdt,curated:potentes_1chr,mighty,mighty,False
+curated:civitates_jdt,curated:civitates,cities,cities,False
+curated:deus_2_jdt,curated:deus_num,God,God,False
+curated:jugo_jdt,curated:jugo,yoke,yoke,False
+curated:potentiae_jdt,curated:potentiae,of power,of power,False
+curated:deo_jdt,curated:exo_deo_m07,God,God,False
+curated:regi_jdt,curated:exo_regi,to the king,to the king,False
+curated:nabuchodonosor_2_jdt,curated:nabuchodonosor_4kgs,Nabuchodonosor (proper name: Nebuchadnezzar),Nabuchodonosor (proper name: Nebuchadnezzar),False
+curated:achior_jdt,curated:achior_tob,Achior (proper name),Achior (proper name),False
+curated:potentes_2_jdt,curated:potentes_1chr,mighty,mighty,False
+curated:gladio_2_jdt,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:nabuchodonosor_3_jdt,curated:nabuchodonosor_4kgs,Nabuchodonosor (proper name: Nebuchadnezzar),Nabuchodonosor (proper name: Nebuchadnezzar),False
+curated:assyriorum_2_jdt,curated:assyriorum_4kgs,of the Assyrians,of the Assyrians,False
+curated:gladio_3_jdt,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:israel_2_jdt,curated:israel,Israel,Israel,False
+curated:dominus_3_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:israel_3_jdt,curated:israel,Israel,Israel,False
+curated:principes_3_jdt,curated:principes,leaders (chiefs),leaders (chiefs),False
+curated:achior_2_jdt,curated:achior_tob,Achior (proper name),Achior (proper name),False
+curated:deus_3_jdt,curated:deus_num,God,God,False
+curated:achior_3_jdt,curated:achior_tob,Achior (proper name),Achior (proper name),False
+curated:domino_jdt,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:virtute_2_jdt,curated:virtute,might (power),might (power),False
+curated:oratione_jdt,curated:oratione_2sam,prayer,prayer,False
+curated:populorum_jdt,curated:populorum,of peoples,of peoples,False
+curated:dominus_4_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:dederit_jdt,curated:dederit_num_b1,will have given,will have given,False
+curated:libertatem_jdt,curated:libertatem_tob,freedom,freedom,False
+curated:presbyteris_jdt,curated:presbyteris_ezra,ancients (elders),ancients (elders),False
+curated:jejunio_jdt,curated:jejunio_2sam,fast,fast,False
+curated:populus_jdt,curated:populus,people,people,False
+curated:urbibus_jdt,curated:urbibus,cities,cities,False
+curated:pugnam_jdt,curated:pugnam,battle,battle,False
+curated:israel_4_jdt,curated:israel,Israel,Israel,False
+curated:cinerem_jdt,curated:cinerem,ashes,ashes,False
+curated:deus_4_jdt,curated:deus_num,God,God,False
+curated:israel_5_jdt,curated:israel,Israel,Israel,False
+curated:misericordiam_jdt,curated:misericordiam_josh,mercy,mercy,False
+curated:populum_jdt,curated:populum,people,people,False
+curated:australi_jdt,w:austral,southern,southern,False
+curated:israel_6_jdt,curated:israel,Israel,Israel,False
+curated:lancea_jdt,curated:lancea_1sam,spear,spear,False
+curated:sagitta_2_jdt,curated:sagitta_1sam,arrow,arrow,False
+curated:pugnae_jdt,curated:pugnae,of battle,of battle,False
+curated:gladio_4_jdt,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:populis_2_jdt,curated:populis,peoples,peoples,False
+curated:deus_5_jdt,curated:deus_num,God,God,False
+curated:dominum_2_jdt,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:civitatem_2_jdt,curated:civitatem,city,city,False
+curated:militiae_jdt,curated:militiae_1sam,of the army,of the army,False
+curated:gladii_2_jdt,curated:gladii,of the sword,of the sword,False
+curated:miserere_jdt,curated:miserere_tob,have mercy!,have mercy!,False
+curated:populo_2_jdt,curated:populo_people,people,people,False
+curated:vidua_jdt,w:vidu,widow,widow,False
+curated:filii_jdt,curated:filii_of_the_son,of the son,of the son,True
+curated:vidua_2_jdt,w:vidu,widow,widow,False
+curated:puellis_jdt,curated:puellis_togirls,to girls,to girls,False
+curated:cilicium_jdt,curated:cilicium_2sam,haircloth,haircloth,False
+curated:ozias_jdt,curated:ozias_4kgs,Ozias (proper name: Uzziah),Ozias (proper name: Uzziah),False
+curated:misericordiam_2_jdt,curated:misericordiam_josh,mercy,mercy,False
+curated:dominus_5_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:domino_2_jdt,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:superbia_jdt,curated:superbia,with pride,with pride,False
+curated:deum_2_jdt,curated:deum_num,God,God,False
+curated:scelere_jdt,w:sceler,crime,crime,False
+curated:humiles_jdt,curated:humiles_4kgs,weak (lowly),weak (lowly),False
+curated:consolationem_jdt,w:consolation,consolation,consolation,False
+curated:dominus_6_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:deus_6_jdt,curated:deus_num,God,God,False
+curated:populo_3_jdt,curated:populo_people,people,people,False
+curated:dei_2_jdt,curated:dei_num,of God,of God,False
+curated:deum_3_jdt,curated:deum_num,God,God,False
+curated:dei_3_jdt,curated:dei_num,of God,of God,False
+curated:deo_2_jdt,curated:exo_deo_m07,God,God,False
+curated:timore_jdt,w:timor,fear,fear,False
+curated:domini_5_jdt,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:improperium_jdt,curated:improperium_tob,reproach,reproach,True
+curated:domini_6_jdt,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:dei_4_jdt,curated:dei_num,of God,of God,False
+curated:deo_3_jdt,curated:exo_deo_m07,God,God,False
+curated:orate_jdt,curated:orate_2chr,pray!,pray!,False
+curated:deus_7_jdt,curated:deus_num,God,God,False
+curated:orate_2_jdt,curated:orate_2chr,pray!,pray!,False
+curated:populum_2_jdt,curated:populum,people,people,False
+curated:oratio_jdt,curated:oratio_2chr,speech,speech,False
+curated:dominum_3_jdt,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:deum_4_jdt,curated:deum_num,God,God,False
+curated:domino_3_jdt,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:domine_jdt,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:castra_jdt,curated:exo_castra,camp,camp,False
+curated:castra_2_jdt,curated:exo_castra,camp,camp,False
+curated:armati_jdt,curated:armati,armed,armed,False
+curated:quadrigis_jdt,curated:quadrigis_1chr,chariots,chariots,False
+curated:castra_3_jdt,curated:exo_castra,camp,camp,False
+curated:tenebrae_jdt,curated:tenebrae,darkness,darkness,False
+curated:curribus_2_jdt,curated:curribus,chariots,chariots,False
+curated:lanceis_jdt,curated:lanceis_neh,spears,spears,False
+curated:deus_8_jdt,curated:deus_num,God,God,False
+curated:polluere_jdt,curated:polluere,to defile,to defile,False
+curated:domine_2_jdt,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:gladio_5_jdt,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:deprecatio_jdt,curated:deprecatio_ezra,prayer (supplication),prayer (supplication),False
+curated:misericordia_jdt,curated:misericordia,mercy,mercy,False
+curated:domine_3_jdt,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:dominum_4_jdt,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:dominus_7_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:virtute_3_jdt,curated:virtute,might (power),might (power),False
+curated:dominus_8_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:virtute_4_jdt,curated:virtute,might (power),might (power),False
+curated:sanctorum_jdt,curated:sanctorum_1sam,of the holy ones,of the holy ones,False
+curated:futurum_jdt,w:futur,about to be,about to be,False
+curated:misericordiam_3_jdt,curated:misericordiam_josh,mercy,mercy,False
+curated:pugnare_jdt,curated:pugnare,to fight,to fight,False
+curated:judith_jdt,curated:judith,Judith (proper name),Judith (proper name),False
+curated:domino_4_jdt,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:dominus_9_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:israel_7_jdt,curated:israel,Israel,Israel,False
+curated:deus_9_jdt,curated:deus_num,God,God,False
+curated:frumento_jdt,w:frument,grain,grain,False
+curated:deberent_jdt,curated:deberent,they ought,they ought,False
+curated:israel_8_jdt,curated:israel,Israel,Israel,False
+curated:deus_10_jdt,curated:deus_num,God,God,False
+curated:fecerit_jdt,curated:fecerit_does_b1,will have done,will have done,False
+curated:dominum_5_jdt,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:deum_5_jdt,curated:deum_num,God,God,False
+curated:assyrios_jdt,curated:assyrios,Assyrians,Assyrians,False
+curated:judith_2_jdt,curated:judith,Judith (proper name),Judith (proper name),False
+curated:optimum_jdt,curated:optimum,best,best,False
+curated:israel_9_jdt,curated:israel,Israel,Israel,False
+curated:civitatem_3_jdt,curated:civitatem,city,city,False
+curated:luminaria_jdt,curated:luminaria,lights,lights,False
+curated:judith_3_jdt,curated:judith,Judith (proper name),Judith (proper name),False
+curated:ancilla_jdt,curated:ancilla_rut,handmaid,handmaid,False
+curated:populi_jdt,curated:populi_of_the_people,of the people,of the people,False
+curated:deus_11_jdt,curated:deus_num,God,God,False
+curated:dominus_10_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:ancillam_jdt,curated:ancillam_1sam,handmaid,handmaid,False
+curated:misericordia_2_jdt,curated:misericordia,mercy,mercy,False
+curated:virtute_5_jdt,curated:virtute,might (power),might (power),False
+curated:princeps_jdt,curated:princeps,leader (chief),leader (chief),False
+curated:populi_2_jdt,curated:populi_of_the_people,of the people,of the people,False
+curated:israel_10_jdt,curated:israel,Israel,Israel,False
+curated:populus_2_jdt,curated:populus,people,people,False
+curated:judith_4_jdt,curated:judith,Judith (proper name),Judith (proper name),False
+curated:deus_12_jdt,curated:deus_num,God,God,False
+curated:deum_6_jdt,curated:deum_num,God,God,False
+curated:israel_11_jdt,curated:israel,Israel,Israel,False
+curated:israel_12_jdt,curated:israel,Israel,Israel,False
+curated:gladio_6_jdt,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:deo_4_jdt,curated:exo_deo_m07,God,God,False
+curated:deus_13_jdt,curated:deus_num,God,God,False
+curated:israel_13_jdt,curated:israel,Israel,Israel,False
+curated:populum_3_jdt,curated:populum,people,people,False
+curated:pugnam_2_jdt,curated:pugnam,battle,battle,False
+curated:dominus_11_jdt,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:virtutem_2_jdt,curated:virtutem_1chr,strength,strength,False
+curated:virtutis_jdt,curated:virtutis_ofvirtue,of virtue,of virtue,False
+curated:assyriorum_3_jdt,curated:assyriorum_4kgs,of the Assyrians,of the Assyrians,False
+curated:duces_jdt,curated:duces_leaders_chiefs,leaders (chiefs),leaders (chiefs),False
+curated:tribuni_jdt,curated:tribuni,tribunes (captains of thousands),tribunes (captains of thousands),False
+curated:exercitus_3_jdt,curated:exercitus_army_host,army (host),army (host),False
+curated:assyriorum_4_jdt,curated:assyriorum_4kgs,of the Assyrians,of the Assyrians,False
+curated:timor_jdt,w:timor,fear,fear,False
+curated:exercitus_4_jdt,curated:exercitus_army_host,army (host),army (host),False
+curated:urbs_jdt,curated:urbs,city,city,False
+curated:gladii_3_jdt,curated:gladii,of the sword,of the sword,False
+curated:viriliter_jdt,curated:viriliter,manfully (bravely),manfully (bravely),False
+curated:assyriorum_5_jdt,curated:assyriorum_4kgs,of the Assyrians,of the Assyrians,False
+curated:vestibus_jdt,curated:vestibus_num,garments,garments,False
+curated:vestimento_jdt,curated:vestimento_num,cloth,cloth,False
+curated:castra_4_jdt,curated:exo_castra,camp,camp,False
+curated:assyriorum_6_jdt,curated:assyriorum_4kgs,of the Assyrians,of the Assyrians,False
+curated:dei_5_jdt,curated:dei_num,of God,of God,False
+curated:deo_5_jdt,curated:exo_deo_m07,God,God,False
+curated:adonai_jdt,curated:adonai,"Adonai — divine title (Hebrew ""Lord"")","Adonai — divine title (Hebrew ""Lord"")",False
+curated:israel_14_jdt,curated:israel,Israel,Israel,False
+curated:sanctorum_2_jdt,curated:sanctorum_1sam,of the holy ones,of the holy ones,False

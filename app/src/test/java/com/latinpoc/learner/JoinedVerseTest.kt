@@ -17,7 +17,10 @@ class JoinedVerseTest {
             val file = File("src/main/assets", path)
             if (!file.isFile) throw FileNotFoundException(path)
             file.inputStream()
-        }.also { it.ensureBook("2Sam") }
+        }.also {
+            it.ensureBook("2Sam")
+            it.ensureBook("Jdt")
+        }
     }
 
     @Test
@@ -35,8 +38,23 @@ class JoinedVerseTest {
     }
 
     @Test
+    fun judith4_6ShowsTheJoinLineAndJudith4_5CarriesTheSharedEnglishOnce() {
+        val host = repo.verse("Jdt.4.5")!!.english
+        val joined = repo.verse("Jdt.4.6")!!.english
+        assertTrue(host.text.endsWith("where the way was narrow between the mountains."))
+        assertNull(host.joinedWith)
+        assertNull(DouayCopy.joinedLine(host))
+        assertEquals("", joined.text)
+        assertEquals("Jdt.4.5", joined.joinedWith)
+        assertEquals("Joined with verse 5: the Douay–Rheims prints this verse's English there.", DouayCopy.joinedLine(joined))
+        val chapter = repo.chaptersFor("Jdt").first { it.chapter == 4 }.verseIds
+        assertEquals(listOf("Jdt.4.5", "Jdt.4.6"), chapter.subList(4, 6))
+    }
+
+    @Test
     fun aVerseWithoutTheFieldStillParses() {
         assertNull(EnglishLine(text = "x").joinedWith)
-        assertTrue(repo.chaptersFor("2Sam").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null } == 1)
+        assertEquals(1, repo.chaptersFor("2Sam").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
+        assertEquals(1, repo.chaptersFor("Jdt").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
     }
 }

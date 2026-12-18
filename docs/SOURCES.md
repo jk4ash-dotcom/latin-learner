@@ -1331,7 +1331,7 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 - **2 Kings:** extracted from the same pinned Vulgate and Douay files (`2SA 10 2Kings`); 24 chapters, 695 verses, 14,723 tokens, 3,566 distinct forms. The book code is `2Sam` (OSIS). The Douay text comes from the source table, the 5:10 restore, the 13:39 join and the 29 counted fixes above (25 in `SECOND_KINGS_DOUAY_FIXES`, 4 in `SECOND_KINGS_DOUAY_STYLE_FIXES`); every 2 Kings verse but the joined 13:39 equals the drbo.org pin. The scribe row's key `curated:scriba_2sam` ships as `curated:scribe_2sam` (`SECOND_KINGS_IDS`), so no id names an agent; its Latin lemma stays in the definition. Every 2 Kings token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`2kings_scriba_final.json`, sha256 dbe1e290e1a50ad918ec86a3796c51130dac57ff64bfc91dd84bb23f191cca05, 3,704 rows on 14,723 tokens, all `final`, copied unchanged and pinned in the build as `SECOND_KINGS_SCRIBA_SHA256` and `SECOND_KINGS_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `2kings_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_2sam`. 1,665 Scriba rows ship on earlier ids; 2,039 new gloss entries. 2 Kings ships at 0.1.30-poc, and the catalog at 0.1.30-poc.
 
 ### drbo.org pin
-`vendor/drbo/drbo_douay.json` (sha256 1d4e96940970375587e46598c015240a820091505a114f4d84c12a1c08f5d0f8, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
+`vendor/drbo/drbo_douay.json` (sha256 f88268177609bf97d00a30df29bfc151ecb2e141e7f9bb6678711db4643154fb, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
 
 | page | sha256 |
 |------|--------|
@@ -2286,3 +2286,94 @@ Each row is one word-level difference between the eng-dra verse and the drbo.org
 | Neh | shipped (eng-dra) | drbo.org | count |
 |-----|-------------------|----------|-------|
 | 7.65 | skilful. | skillful. | 1 |
+## Tobias (`Tob`, 0.1.37-poc)
+  - `tools/pipeline/data/tobit_scriba_final.json` sha256 `3e053dd7214d7cbb85c0fd48b557cb168f81ab2e0dacef645622f57adb9fe971` (2,100 rows, 298 verses, 5,041 tokens, 0 stubs). Every new Tobias gloss id ends in `_tob`.
+  - `vendor/open-bibles/lat-clementine-tobit.usfx.xml` sha256 `476150d899841c8ce0619ea62e646c2e50b6ad988049139d78fa687e2c6a038b`; `vendor/open-bibles/eng-dra-tobit.zefania.xml` sha256 `d784a105c337ee7f6b68033f3e05ba1e6a90d3c65a46b9ce76f0aca6a626f18d`.
+  - eng-dra Zefania book number 79 holds Tobias but is labelled "Letter of Jeremiah"; book number 69 is labelled "Tobit" but holds Ecclesiasticus. The extract uses book number 79.
+  - Douay English: no chapter or verse shift in eng-dra, 1 counted error fix in 1 verse and 3 counted style fixes in 2 verses, so all 298 verses match drbo.org word for word. The drbo.org text of Tobias is in the single pin `vendor/drbo/drbo_douay.json`.
+### drbo.org chapter pages (Tobias)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/17001.htm | 0be68f47b9229cc18a52941d9fe303d0ea41ec435c4f33256b217739c843f13c |
+| https://www.drbo.org/chapter/17002.htm | fa29ba00b22ca9c638392f29fc3ea6253ae73af5061feaa1b0d8bd3627a92e89 |
+| https://www.drbo.org/chapter/17003.htm | 77c062f13fd2383908d523494b1d610a83698d4af84f1b86c827fc0d649802df |
+| https://www.drbo.org/chapter/17004.htm | 82335198d39d410f4cc83abd7a0b385a0cf7e4d536518fd83b7fe8bd5fb85a59 |
+| https://www.drbo.org/chapter/17005.htm | 34b43a5a708466e6711686dea4f59da3e1a527341db0c19de21657e9131329be |
+| https://www.drbo.org/chapter/17006.htm | 4b6411134e9bb0196d3ef5f7a254190f28ad60b7171fcc983e04b3a3413144d9 |
+| https://www.drbo.org/chapter/17007.htm | 3810437689b3004a49f3d428dc87b5159c3657c77f6b9a50022985d238339053 |
+| https://www.drbo.org/chapter/17008.htm | fbaf906628a9e26ea74591ce960638e9e8723ba678d7c277461718ee6b2e7d83 |
+| https://www.drbo.org/chapter/17009.htm | dd60ad52896edc8ac9fcff83df24ce62044d4a0548bb598cf0bcc28a25150226 |
+| https://www.drbo.org/chapter/17010.htm | 173da46678d7551223b497ae35b016772bd4efaded1e8103a245faf2ae6edb82 |
+| https://www.drbo.org/chapter/17011.htm | 5e4bfe3f815db3e67f453545e5deb4cc17f83b9d9b693fb44715b954bd68b1d7 |
+| https://www.drbo.org/chapter/17012.htm | 0f510a8173a92b75c994caf8a4ad042c5f07cb3853304d4ceddce85a6557c1c1 |
+| https://www.drbo.org/chapter/17013.htm | cda9793fd0cee76feaa9e2d969d040f5c75db649ad8234aaada5a1d6236efdbe |
+| https://www.drbo.org/chapter/17014.htm | 8ca0d1da75ec011721ddd9a6373a1095dde883fd2de5e4f9647d6380cf317554 |
+### Douay numbering, Tobias
+Tobias (Vulgate Tobiæ) has 14 chapters and 298 verses in the Clementine Vulgate and on drbo.org. eng-dra agrees verse for verse in every chapter. Nothing is missing and there are no dummy verses, so nothing is restored from drbo.org.
+### Douay corrections, Tobias (`TOBIT_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 1 edit in 1 verse.
+| Tob | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 7.4 | captiveof | captivity of | 1 |
+### Douay style fixes, Tobias (`TOBIT_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+Tobias follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built Tobias English.
+| Tob | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 7.15 | fulfil | fulfill | 1 |
+| 8.4 | to day, | today, | 1 |
+| 8.4 | to morrow, | tomorrow, | 1 |
+
+## Judith (`Jdt`, 0.1.38-poc)
+  - `tools/pipeline/data/judith_scriba_final.json` sha256 `4c89230066e17cc6e143ef4cff3ab248a303db55d512a945428fa23614da5c79` (2,587 rows, 346 verses, 6,643 tokens, 0 stubs). Every new Judith gloss id ends in `_jdt`.
+  - `vendor/open-bibles/lat-clementine-judith.usfx.xml` sha256 `127ecd864af161b117ca00e963b1dd4c0a847c15303cb1a9ab71ae76596917dd`; `vendor/open-bibles/eng-dra-judith.zefania.xml` sha256 `d7df245f87b80268bbe83c811d9be3c1c5fe4db4389afac3c91a8327df03e37b`.
+  - eng-dra Zefania book number 71 holds Judith but is labelled "Baruch"; book number 67 is labelled "Judith" but holds Baruch 1:1. The extract uses book number 71.
+  - Douay English: Vulgate `Jdt.4.6` is printed together with `Jdt.4.5` on drbo.org and in eng-dra (`DOUAY_JOINED["Jdt"] = {(4, 6): (4, 5)}`), shifting Vulgate `4.7`–`4.17` to Douay `4.6`–`4.16` (`JUDITH_DOUAY_SOURCE`, 11 verses). 18 counted error fixes in 18 verses and 2 counted style fixes in 2 verses, so all 345 non-joined verses match drbo.org word for word. The drbo.org text of Judith is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `de5e3b323572a875de3961b5b1fca0088a290eb12548d831ead958ce0a3c099d`).
+### drbo.org chapter pages (Judith)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/18001.htm | 81a22bf8eb6499d7aa49132336a049a0be6d2d830bb81e1fff1cc5b5514d305f |
+| https://www.drbo.org/chapter/18002.htm | f3e707b43a78718b106b10769ed9de6eb9dfab0725c7f8deb34d6dca4ba9f462 |
+| https://www.drbo.org/chapter/18003.htm | 7d868108b429b50019836d34e89f63623747ad48dd7faa2ca4b2ede9d1f1bd5c |
+| https://www.drbo.org/chapter/18004.htm | c2610933c32ab3958ac15c5add93d5d1817ff58758020a60e7530c588c1c4793 |
+| https://www.drbo.org/chapter/18005.htm | ab53c4d40e48d2c760510587fe6a1cb0ad08b170d13d2f1d3f1c3eb88272ca65 |
+| https://www.drbo.org/chapter/18006.htm | 2b21380ebce5acbd8ba1f3b97b27f76ea352017de4a6737b4636b3e429936e02 |
+| https://www.drbo.org/chapter/18007.htm | dbd3af330b8a472a49d985fbc268684b0327cddffa8a9a7d17c757a4c2a80d8f |
+| https://www.drbo.org/chapter/18008.htm | 52a6800d9376174b2e4c3f9150b4a23d0177bc2d96f6c368518dc077bc9baeb8 |
+| https://www.drbo.org/chapter/18009.htm | 0b4637b19348cc4ddaf9aadaf3f1ec0e74b2a0bbf71219330312d251cbf568c8 |
+| https://www.drbo.org/chapter/18010.htm | b2d07da466658109264a8616fe035c07d193d732f3daedfa12e27c19dd255d35 |
+| https://www.drbo.org/chapter/18011.htm | 434bf02e7dc119c2322892cf5b3b59aaabcaea0cafd905482bc5631153324490 |
+| https://www.drbo.org/chapter/18012.htm | 9259ac04646f453d46fd697bf9505736f178d660833702998cccd1f4e7b6b81f |
+| https://www.drbo.org/chapter/18013.htm | a0e58c2cc5b79f4f44cc59185656cbcd844797c729f9bab4b10dca72038ea718 |
+| https://www.drbo.org/chapter/18014.htm | d302e3530170c10f5f3cab54122ca831b6eee46b43fb78cf18fcad5032ec86b5 |
+| https://www.drbo.org/chapter/18015.htm | b10827c44a5158c6ce30ba6ca21e456805b0a253c659784f7fcd0148dc5fc979 |
+| https://www.drbo.org/chapter/18016.htm | a1be173ecff6bc5d0b5477f8b08965f3b0aa87af680823bd2ba6d90c384d2294 |
+### Douay numbering, Judith
+Judith has 16 chapters and 346 verses in the Clementine Vulgate, and 345 verses on drbo.org and in eng-dra: Douay 4.5 combines Vulgate 4.5 and 4.6, so `Jdt.4.6` is marked `joinedWith: "Jdt.4.5"` and Vulgate 4.7–4.17 map to Douay 4.6–4.16. Nothing is missing and there are no dummy verses, so nothing is restored from drbo.org.
+### Douay corrections, Judith (`JUDITH_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 18 edits in 18 verses.
+| Jdt | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 2.17 | cut down | cut down. | 1 |
+| 2.18 | alit | all | 1 |
+| 3.3 | cheep, | sheep, | 1 |
+| 3.10 | tumbrels, | timbrels, | 1 |
+| 5.23 | holies are | holies are. | 1 |
+| 6.2 | Nabuehodonosor: | Nabuchodonosor: | 1 |
+| 7.6 | to he cut | to be cut | 1 |
+| 8.3 | field ; | field; | 1 |
+| 8.23 | go Isaac, | So Isaac, | 1 |
+| 8.26 | we suffer | we suffer. | 1 |
+| 9.3 | to he made | to be made | 1 |
+| 10.4 | lent from | but from | 1 |
+| 12.10 | eunuch: so, | eunuch: Go, | 1 |
+| 13.10 | and out off | and cut off | 1 |
+| 14.11 | the chamberlains | the chamberlains: | 1 |
+| 15.4 | flight ; | flight; | 1 |
+| 15.12 | So be it, so be it | So be it, so be it. | 1 |
+| 16.18 | rooks | rocks | 1 |
+### Douay style fixes, Judith (`JUDITH_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+Judith follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built Judith English.
+| Jdt | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 14.9 | endeavoring | endeavouring | 1 |
+| 15.2 | neighbor, | neighbour, | 1 |

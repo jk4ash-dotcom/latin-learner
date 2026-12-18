@@ -191,6 +191,18 @@ class ScribaRound5NotesTest {
     }
 
     @Test
+    fun everyGreekCheckGlossKeepsANote() {
+        val glosses = runBlocking { repo.ensureGlosses() }.values
+        val greekSource = glosses.filter { it.source.endsWith("Greek check") }
+        assertEquals(17, greekSource.count { it.source == "curated Biblical Latin (Tobias); Greek check" })
+        assertEquals(4, greekSource.count { it.source == "curated Biblical Latin (Judith); Greek check" })
+        assertEquals(17 + 4, greekSource.size)
+        val greekNotes = glosses.filter { it.note?.contains("Greek check:") == true }
+        assertEquals(559, greekNotes.size)
+        assertTrue(greekSource.all { !it.note.isNullOrBlank() && it.note!!.contains("Greek check:") })
+    }
+
+    @Test
     fun theGuardFlagsEveryKnownLeftover() {
         val bad = listOf(
             "esse 3sg future — fill stub.", "Fill Stub.", "not Whitaker miss", "Noun aqua — NEVER aquor.", "/3.13 me — accusative of ego.",

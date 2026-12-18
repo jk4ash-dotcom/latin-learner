@@ -17,7 +17,9 @@ object BookTitles {
         "1Chr" to "1 Paralipomenon",
         "2Chr" to "2 Paralipomenon",
         "Ezra" to "1 Esdras",
-        "Neh" to "2 Esdras"
+        "Neh" to "2 Esdras",
+        "Tob" to "Tobias",
+        "Jdt" to "Judith"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

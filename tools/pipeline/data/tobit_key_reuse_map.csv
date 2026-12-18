@@ -1,0 +1,261 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:salmanasar_tob,curated:salmanasar_4kgs,Salmanasar (proper name: Shalmaneser),Salmanasar (proper name: Shalmaneser),False
+curated:vitulos_tob,curated:vitulos,calves,calves,False
+curated:aureos_tob,curated:aureos_golden_1sam,golden,golden,True
+curated:quos_tob,curated:quos_which,which,which,True
+curated:domini_tob,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:dominum_tob,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:deum_tob,curated:deum_num,God,God,False
+curated:decimas_tob,curated:decimas_tithes,tithes,tithes,True
+curated:secundum_tob,curated:secundum,according to,according to,False
+curated:legem_tob,curated:legem,law,law,False
+curated:dei_tob,curated:dei_num,of God,of God,False
+curated:infantia_tob,w:infanti,infancy,infancy,False
+curated:deum_2_tob,curated:deum_num,God,God,False
+curated:peccato_tob,curated:peccato,sin,sin,False
+curated:uxore_tob,w:uxor,wife,wife,False
+curated:filio_tob,w:fili,son,son,False
+curated:domini_2_tob,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:captivitate_tob,curated:captivitate,captivity,captivity,False
+curated:salutis_tob,curated:salutis_2sam,of salvation,of salvation,False
+curated:tribu_tob,curated:tribu,tribe,tribe,False
+curated:facultatibus_tob,w:facultat,means,means,False
+curated:mortuis_tob,curated:mortuis,dead,dead,False
+curated:deus_2_tob,curated:deus_num,God,God,False
+curated:uxore_2_tob,w:uxor,wife,wife,False
+curated:nudus_tob,curated:nudus_1sam,naked,naked,False
+curated:domini_3_tob,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:tribu_2_tob,curated:tribu,tribe,tribe,False
+curated:deum_3_tob,curated:deum_num,God,God,False
+curated:occulte_tob,w:occulte,secretly,secretly,False
+curated:dum_tob,curated:dum,until,until,True
+curated:dominus_tob,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:mortis_tob,curated:mortis,of death,of death,False
+curated:deum_4_tob,curated:deum_num,God,God,False
+curated:ea_tob,curated:ea_them,them,them,True
+curated:juxta_tob,curated:juxta_rut,beside,beside,True
+curated:caecus_tob,curated:caecus,blind,blind,False
+curated:dominus_2_tob,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:sancti_tob,curated:sancti,holy,holy,False
+curated:deum_5_tob,curated:deum_num,God,God,False
+curated:timuerit_tob,curated:timuerit,feared,feared,False
+curated:mandata_tob,curated:exo_mandata,commandments,commandments,False
+curated:dei_2_tob,curated:dei_num,of God,of God,False
+curated:timore_tob,w:timor,fear,fear,False
+curated:deo_tob,curated:exo_deo_m07,God,God,False
+curated:sanctorum_tob,curated:sanctorum_1sam,of the holy ones,of the holy ones,False
+curated:deus_3_tob,curated:deus_num,God,God,False
+curated:unde_tob,curated:unde_rut,whence,whence,False
+curated:furto_tob,w:furt,theft,theft,False
+curated:uxor_tob,w:uxor,wife,wife,False
+curated:modo_tob,curated:modo,now,now,True
+curated:sunt_tob,curated:sunt_are,are,are,False
+curated:domine_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:vel_tob,w:vel,or,or,False
+curated:domine_2_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:domine_3_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:pace_tob,curated:pace,peace,peace,False
+curated:ipsa_tob,curated:ipsa_she_herself,she herself,she herself,True
+curated:ei_tob,curated:ei_to_her,to her,to her,False
+curated:terram_tob,curated:terram_earth,earth,earth,True
+curated:dum_2_tob,curated:dum_josh,while,while,True
+curated:deus_4_tob,curated:deus_num,God,God,False
+curated:misericordiam_tob,curated:misericordiam_josh,mercy,mercy,False
+curated:peccata_tob,curated:peccata,sins,sins,False
+curated:domine_4_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:mundam_tob,curated:mundam,clean,clean,False
+curated:animam_tob,curated:animam_num,soul (self),soul (self),False
+curated:timore_2_tob,w:timor,fear,fear,False
+curated:forsitan_tob,w:forsitan,perhaps,perhaps,False
+curated:misericordiam_2_tob,curated:misericordiam_josh,mercy,mercy,False
+curated:deus_5_tob,curated:deus_num,God,God,False
+curated:benedictum_tob,curated:benedictum_1sam,blessed,blessed,False
+curated:amborum_tob,curated:amborum,of both,of both,False
+curated:dei_3_tob,curated:dei_num,of God,of God,False
+curated:angelus_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:domini_4_tob,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:sanctus_tob,curated:sanctus,holy,holy,False
+curated:orationem_2_tob,curated:orationem_3kgs,prayer,prayer,False
+curated:corde_tob,w:cord,heart,heart,False
+curated:acceperit_tob,curated:acceperit_deu,will have taken,will have taken,False
+curated:deus_6_tob,curated:deus_num,God,God,False
+curated:animam_2_tob,curated:animam_num,soul (self),soul (self),False
+curated:eam_tob,curated:eam_her,her,her,True
+curated:dei_4_tob,curated:dei_num,of God,of God,False
+curated:facies_tob,curated:facies,face,face,False
+curated:libenter_tob,w:libenter,willingly,willingly,False
+curated:peccato_2_tob,curated:peccato,sin,sin,False
+curated:morte_tob,w:mort,death,death,False
+curated:animam_3_tob,curated:animam_num,soul (self),soul (self),False
+curated:fiducia_tob,curated:fiducia_4kgs,confidence,confidence,False
+curated:pauperem_tob,curated:pauperem_1sam,poor,poor,False
+curated:fecerimus_tob,curated:fecerimus,we will have done,we will have done,False
+curated:dei_5_tob,curated:dei_num,of God,of God,False
+curated:medorum_tob,curated:medorum_4kgs,of the Medes,of the Medes,False
+curated:ecbatanis_tob,curated:ecbatanis_ezra,Ecbatanis (proper name: Ecbatana),Ecbatanis (proper name: Ecbatana),False
+curated:ipsa_2_tob,curated:ipsa_same_1sam,same,same,False
+curated:deo_3_tob,curated:exo_deo_m07,God,God,False
+curated:medorum_2_tob,curated:medorum_4kgs,of the Medes,of the Medes,False
+curated:mercedem_tob,curated:mercedem,reward (pay),reward (pay),False
+curated:angelus_2_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:angelus_3_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:an_tob,curated:an_num,or,or,True
+curated:ipsum_tob,curated:ipsum_him_1sam,him,him,True
+curated:angelus_4_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:deus_7_tob,curated:deus_num,God,God,False
+curated:angelus_5_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:dei_6_tob,curated:dei_num,of God,of God,False
+curated:canis_tob,curated:canis,dog,dog,False
+curated:domine_5_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:medorum_3_tob,curated:medorum_4kgs,of the Medes,of the Medes,False
+curated:angelum_tob,curated:angelum,angel (messenger),angel (messenger),False
+curated:frater_tob,w:frater,brother,brother,False
+curated:ista_tob,curated:ista_these,these,these,False
+curated:angelus_6_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:tribu_3_tob,curated:tribu,tribe,tribe,False
+curated:feminam_tob,curated:feminam,female,female,False
+curated:substantia_2_tob,curated:substantia_num_b1,property (substance),property (substance),False
+curated:mortui_tob,curated:mortui_died_dead,died (dead),died (dead),False
+curated:inferos_tob,curated:inferos_3kgs,the dead (the netherworld),the dead (the netherworld),False
+curated:conjugium_tob,curated:conjugium,marriage,marriage,False
+curated:deum_6_tob,curated:deum_num,God,God,False
+curated:ea_2_tob,curated:ea_her,her,her,True
+curated:sanctorum_2_tob,curated:sanctorum_1sam,of the holy ones,of the holy ones,False
+curated:benedictionem_tob,curated:benedictionem_1sam,blessing (present),blessing (present),False
+curated:timore_3_tob,w:timor,fear,fear,False
+curated:amore_tob,curated:amore_3kgs,love,love,True
+curated:semine_tob,w:semin,seed,seed,False
+curated:benedictionem_2_tob,curated:benedictionem_1sam,blessing (present),blessing (present),False
+curated:tribu_4_tob,curated:tribu,tribe,tribe,False
+curated:angelus_7_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:benedictio_tob,w:benedictio,blessing,blessing,False
+curated:anna_tob,curated:anna_1sam,Anna (proper name: Hannah),Anna (proper name: Hannah),False
+curated:uxor_2_tob,w:uxor,wife,wife,False
+curated:sciens_tob,curated:sciens,knowing,knowing,False
+curated:angelus_8_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:preces_tob,curated:preces_1sam,prayers,prayers,False
+curated:lacrimas_tob,curated:lacrimas,tears,tears,False
+curated:legem_2_tob,curated:legem,law,law,False
+curated:filiae_tob,curated:filiae_of_the_daughter,of the daughter,of the daughter,True
+curated:deus_8_tob,curated:deus_num,God,God,False
+curated:benedicentes_tob,curated:benedicentes_3kgs,blessing,blessing,False
+curated:deum_7_tob,curated:deum_num,God,God,False
+curated:annam_tob,curated:annam_1sam,Anna (proper name: Hannah),Anna (proper name: Hannah),False
+curated:angeli_tob,curated:angeli_1chr,of the angel,of the angel,False
+curated:deum_8_tob,curated:deum_num,God,God,False
+curated:deo_4_tob,curated:exo_deo_m07,God,God,False
+curated:conjugio_tob,curated:conjugio_3kgs,marriage,marriage,False
+curated:sanctorum_3_tob,curated:sanctorum_1sam,of the holy ones,of the holy ones,False
+curated:deum_9_tob,curated:deum_num,God,God,False
+curated:domine_6_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:sororem_tob,w:soror,sister,sister,False
+curated:conjugem_tob,curated:conjugem,wife,wife,False
+curated:benedicatur_tob,curated:benedicatur,may (she) be blessed,may (she) be blessed,False
+curated:domine_7_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:sani_tob,curated:sani,safe,safe,False
+curated:uxorem_tob,w:uxor,wife,wife,False
+curated:mortuus_tob,curated:mortuus,died (dead),died (dead),False
+curated:illa_tob,curated:illa_she,she,she,True
+curated:dominum_2_tob,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:anna_2_tob,curated:anna_1sam,Anna (proper name: Hannah),Anna (proper name: Hannah),False
+curated:uxor_3_tob,w:uxor,wife,wife,False
+curated:sacrificium_tob,curated:sacrificium,sacrifice,sacrifice,False
+curated:deus_9_tob,curated:deus_num,God,God,False
+curated:priusquam_tob,w:priusquam,before,before,False
+curated:angelum_2_tob,curated:angelum,angel (messenger),angel (messenger),False
+curated:frater_2_tob,w:frater,brother,brother,False
+curated:anima_tob,curated:anima_soul_person,soul (person),soul (person),False
+curated:medorum_4_tob,curated:medorum_4kgs,of the Medes,of the Medes,False
+curated:reddidit_tob,curated:reddidit_gave_back,gave back,gave back,False
+curated:pecuniam_2_tob,w:pecuni,money,money,False
+curated:nuptias_tob,curated:nuptias,wedding,wedding,False
+curated:deum_10_tob,curated:deum_num,God,God,False
+curated:deus_10_tob,curated:deus_num,God,God,False
+curated:justi_tob,curated:justi_2sam,just,just,False
+curated:deum_11_tob,curated:deum_num,God,God,False
+curated:benedictio_2_tob,w:benedictio,blessing,blessing,False
+curated:semen_tob,curated:semen_1sam,seed (offspring),seed (offspring),False
+curated:deo_5_tob,curated:exo_deo_m07,God,God,False
+curated:timore_4_tob,w:timor,fear,fear,False
+curated:domini_5_tob,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:anna_3_tob,curated:anna_1sam,Anna (proper name: Hannah),Anna (proper name: Hannah),False
+curated:uxor_4_tob,w:uxor,wife,wife,False
+curated:mane_tob,curated:mane_stay_1sam2,stay!,stay!,False
+curated:salutis_2_tob,curated:salutis_2sam,of salvation,of salvation,False
+curated:spiritus_tob,curated:spiritus_num,spirit,spirit,False
+curated:dimisit_tob,curated:dimisit_sent_away,sent away,sent away,True
+curated:angelus_9_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:sanctus_2_tob,curated:sanctus,holy,holy,False
+curated:familiam_tob,w:famili,household,household,False
+curated:contra_tob,curated:contra_toward_1sam,toward,toward,True
+curated:angelus_10_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:dominum_3_tob,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:deum_12_tob,curated:deum_num,God,God,False
+curated:caecus_2_tob,curated:caecus,blind,blind,False
+curated:uxore_3_tob,w:uxor,wife,wife,False
+curated:deum_13_tob,curated:deum_num,God,God,False
+curated:uxor_5_tob,w:uxor,wife,wife,False
+curated:uxor_6_tob,w:uxor,wife,wife,False
+curated:filii_tob,curated:filii_of_the_son,of the son,of the son,True
+curated:pecunia_2_tob,w:pecuni,money,money,False
+curated:uxoris_tob,curated:uxoris_of_the_wife,of the wife,of the wife,False
+curated:deus_11_tob,curated:deus_num,God,God,False
+curated:mercedem_2_tob,curated:mercedem,reward (pay),reward (pay),False
+curated:misericordiam_3_tob,curated:misericordiam_josh,mercy,mercy,False
+curated:confiteri_tob,curated:confiteri,to acknowledge (confess),to acknowledge (confess),False
+curated:veritatem_tob,curated:veritatem,truth,truth,False
+curated:domino_tob,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:deo_6_tob,curated:exo_deo_m07,God,God,False
+curated:necesse_tob,curated:necesse_2sam,necessary,necessary,False
+curated:dominus_3_tob,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:uxorem_2_tob,w:uxor,wife,wife,False
+curated:dominum_4_tob,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:angelus_11_tob,curated:angelus,angel (messenger),angel (messenger),False
+curated:benedicite_tob,curated:benedicite,bless!,bless!,False
+curated:dominum_5_tob,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:domine_8_tob,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:domino_2_tob,curated:exo_domino_a144,the LORD (YHWH),the LORD (YHWH),False
+curated:inter_tob,curated:inter_among,among,among,True
+curated:timore_5_tob,w:timor,fear,fear,False
+curated:confitemini_3_tob,curated:confitemini_1chr,give thanks!,give thanks!,False
+curated:captivitatis_tob,curated:captivitatis,of the captivity,of the captivity,False
+curated:confitebor_tob,curated:confitebor,I will praise,I will praise,False
+curated:majestatem_tob,curated:majestatem,majesty (glory),majesty (glory),False
+curated:peccatores_tob,curated:peccatores_1sam,sinners,sinners,False
+curated:deo_7_tob,curated:exo_deo_m07,God,God,False
+curated:misericordiam_5_tob,curated:misericordiam_josh,mercy,mercy,False
+curated:anima_2_tob,curated:anima_soul_person,soul (person),soul (person),False
+curated:benedicite_2_tob,curated:benedicite,bless!,bless!,False
+curated:dominum_6_tob,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:jerusalem_tob,curated:jerusalem,Jerusalem (proper name),Jerusalem (proper name),False
+curated:tabernaculum_tob,curated:tabernaculum_tabernacle,tabernacle,tabernacle,False
+curated:captivos_tob,curated:captivos,captives,captives,False
+curated:sanctificationem_tob,curated:sanctificationem,consecration,consecration,False
+curated:pace_2_tob,curated:pace,peace,peace,False
+curated:anima_3_tob,curated:anima_soul_person,soul (person),soul (person),False
+curated:jerusalem_2_tob,curated:jerusalem,Jerusalem (proper name),Jerusalem (proper name),False
+curated:reliquiae_tob,curated:reliquiae_ezra,remnant,remnant,True
+curated:seminis_tob,curated:seminis_2sam,of seed,of seed,False
+curated:jerusalem_3_tob,curated:jerusalem,Jerusalem (proper name),Jerusalem (proper name),False
+curated:portae_tob,curated:portae_neh,gates,gates,True
+curated:suorum_tob,curated:suorum_his_own,his (own),his (own),False
+curated:sepultus_tob,curated:sepultus,buried,buried,False
+curated:ninive_tob,curated:ninive_4kgs,Ninive (proper name: Nineveh),Ninive (proper name: Nineveh),False
+curated:pace_3_tob,curated:pace,peace,peace,False
+curated:mortis_2_tob,curated:mortis,of death,of death,False
+curated:jerusalem_4_tob,curated:jerusalem,Jerusalem (proper name),Jerusalem (proper name),False
+curated:domino_3_tob,curated:exo_domino_a111,to the LORD (YHWH),to the LORD (YHWH),False
+curated:veritate_tob,curated:veritate_1sam,truth,truth,False
+curated:dei_7_tob,curated:dei_num,of God,of God,False
+curated:benedicant_tob,curated:benedicant,may bless,may bless,False
+curated:veritate_2_tob,curated:veritate_1sam,truth,truth,False
+curated:sepulchro_tob,curated:sepulchro,tomb (sepulchre),tomb (sepulchre),False
+curated:iniquitas_tob,curated:iniquitas_1sam,iniquity,iniquity,False
+curated:senectute_tob,w:senectut,old age,old age,False
+curated:viditque_tob,curated:viditque,and saw,and saw,False
+curated:timore_6_tob,w:timor,fear,fear,False
+curated:domini_6_tob,curated:exo_domini_a126,of the LORD (YHWH),of the LORD (YHWH),False
+curated:sepelierunt_tob,curated:sepelierunt,buried,buried,False
+curated:cognatio_tob,curated:cognatio,family (clan),family (clan),False
+curated:sancta_tob,curated:sancta,holy,holy,False
+curated:deo_8_tob,curated:exo_deo_m07,God,God,False

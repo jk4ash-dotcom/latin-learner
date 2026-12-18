@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.36-poc",
+  "version": "0.1.38-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras and 2 Esdras (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias and Judith (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -165,18 +165,38 @@
       "verses": 404,
       "asset": "data/books/Neh.json",
       "assetGz": "data/books/Neh.json.gz"
+    },
+    {
+      "osis": "Tob",
+      "title": "Tobias",
+      "division": "Historical books",
+      "order": 16,
+      "chapters": 14,
+      "verses": 298,
+      "asset": "data/books/Tob.json",
+      "assetGz": "data/books/Tob.json.gz"
+    },
+    {
+      "osis": "Jdt",
+      "title": "Judith",
+      "division": "Historical books",
+      "order": 17,
+      "chapters": 16,
+      "verses": 346,
+      "asset": "data/books/Jdt.json",
+      "assetGz": "data/books/Jdt.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 16,
-    "verses": 12695,
-    "glosses": 34514,
-    "glossHits": 235619,
-    "glossCurated": 218491,
+    "books": 18,
+    "verses": 13339,
+    "glosses": 36333,
+    "glossHits": 247303,
+    "glossCurated": 230175,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 100
+    "englishGaps": 101
   }
 }
