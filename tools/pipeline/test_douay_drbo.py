@@ -29,7 +29,7 @@ class DrboPinTest(unittest.TestCase):
         self.assertIn(build_genesis_pack.DRBO_DOUAY_SHA256, SOURCES)
         expected = [extract_drbo_douay.url(n, c) for _, n, chapters in extract_drbo_douay.BOOKS for c in range(1, chapters + 1)]
         self.assertEqual(expected, list(PIN["pages"]))
-        self.assertEqual(291, len(expected))
+        self.assertEqual(338, len(expected))
         for url, digest in PIN["pages"].items():
             self.assertRegex(digest, r"^[0-9a-f]{64}$")
             self.assertIn(f"| {url} | {digest} |", SOURCES)
@@ -44,7 +44,9 @@ class DrboPinTest(unittest.TestCase):
         self.assertEqual(85, len([k for k in DRBO if k.startswith("Ruth.")]))
         self.assertEqual(811, len([k for k in DRBO if k.startswith("1Sam.")]))
         self.assertEqual(694, len([k for k in DRBO if k.startswith("2Sam.")]))
-        self.assertEqual(8712, len(DRBO))
+        self.assertEqual(817, len([k for k in DRBO if k.startswith("1Kgs.")]))
+        self.assertEqual(719, len([k for k in DRBO if k.startswith("2Kgs.")]))
+        self.assertEqual(10248, len(DRBO))
         self.assertFalse([k for k, t in DRBO.items() if not t or t != t.strip() or "  " in t or re.search(r"<|&\w+;", t)])
 
     def test_chapter_notes_are_dropped_from_a_page(self):
@@ -54,20 +56,25 @@ class DrboPinTest(unittest.TestCase):
 
 
     def test_a_leading_byte_order_mark_does_not_change_a_page_hash(self):
-        saved = Path("/workspace/josh-work/drbo_all")
-        self.assertTrue(saved.is_dir(), saved)
-        self.assertEqual(PIN["pages"], extract_drbo_douay.extract(saved)["pages"])
+        from unittest import mock
+        raw = b'<td class=textarea><p><a class=vn href="/x?l=1-#x">1</a>In the beginning.</table>'
+        url = extract_drbo_douay.url(7, 1)
+        pinned = hashlib.sha256(raw).hexdigest()
+        self.assertEqual(pinned, extract_drbo_douay.page_sha256(raw, pinned))
+        self.assertEqual(pinned, extract_drbo_douay.page_sha256(b"\xef\xbb\xbf" + raw, pinned))
+        self.assertNotEqual(pinned, extract_drbo_douay.page_sha256(b"\xef\xbb\xbf" + raw + b" ", pinned))
         with tempfile.TemporaryDirectory() as tmp:
+            plain = Path(tmp) / "plain"
             marked = Path(tmp) / "marked"
+            plain.mkdir()
             marked.mkdir()
-            for page in sorted(saved.glob("*.htm")):
-                (marked / page.name).write_bytes(b"\xef\xbb\xbf" + page.read_bytes().removeprefix(b"\xef\xbb\xbf"))
-            self.assertEqual(PIN["pages"], extract_drbo_douay.extract(marked)["pages"])
-            changed = marked / "07001.htm"
-            changed.write_bytes(changed.read_bytes() + b" ")
-            after = extract_drbo_douay.extract(marked)["pages"]
-        judges = extract_drbo_douay.url(7, 1)
-        self.assertNotEqual(PIN["pages"][judges], after[judges])
+            (plain / "07001.htm").write_bytes(raw)
+            (marked / "07001.htm").write_bytes(b"\xef\xbb\xbf" + raw)
+            with mock.patch.object(extract_drbo_douay, "BOOKS", (("Judg", 7, 1),)), mock.patch.object(extract_drbo_douay, "PINNED_PAGES", {url: pinned}):
+                self.assertEqual({url: pinned}, extract_drbo_douay.extract(plain)["pages"])
+                self.assertEqual({url: pinned}, extract_drbo_douay.extract(marked)["pages"])
+                (marked / "07001.htm").write_bytes(b"\xef\xbb\xbf" + raw + b" ")
+                self.assertNotEqual(pinned, extract_drbo_douay.extract(marked)["pages"][url])
         self.assertEqual(21, len([u for u in PIN["pages"] if "/chapter/07" in u]))
 
 

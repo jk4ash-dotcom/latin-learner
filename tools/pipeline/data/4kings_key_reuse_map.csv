@@ -1,0 +1,754 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:moab_4kgs,curated:moab,Moab (proper name),Moab (proper name),True
+curated:in_4kgs,curated:in_in,in,in,True
+curated:postquam_4kgs,w:postquam,after,after,True
+curated:mortuus_4kgs,curated:mortuus,died (dead),died (dead),True
+curated:sui_his_own_4kgs,curated:sui_his_own,his own,his own,True
+curated:habebat_4kgs,curated:habebat_num,had,had,True
+curated:et_4kgs,curated:et,and,and,True
+curated:misitque_4kgs,curated:misitque,and sent,and sent,True
+curated:nuntios_4kgs,curated:nuntios,messengers,messengers,True
+curated:dicens_4kgs,curated:dicens,saying,saying,True
+curated:ad_4kgs,curated:ad_to,to,to,True
+curated:ite_4kgs,curated:ite,go!,go!,True
+curated:utrum_4kgs,w:utrum,whether,whether,True
+curated:de_4kgs,curated:de_from,from,from,True
+curated:mea_4kgs,curated:mea_my,my,my,True
+curated:angelus_4kgs,w:angel,angel,angel,True
+curated:locutus_spoke_4kgs,curated:locutus_spoke,spoke,spoke,True
+curated:surge_4kgs,curated:surge,rise (arise)!,rise (arise)!,True
+curated:occursum_4kgs,curated:occursum,meeting,meeting,True
+curated:numquid_4kgs,curated:numquid_num,"surely not? (expects ""no"")","surely not? (expects ""no"")",True
+curated:non_4kgs,curated:non,not,not,True
+curated:ob_4kgs,curated:ob,because of (for),because of (for),True
+curated:rem_4kgs,curated:rem_thing,thing,thing,True
+curated:dicit_4kgs,curated:dicit,says,says,True
+curated:super_4kgs,curated:super_on_upon,on (upon),on (upon),True
+curated:descendes_4kgs,curated:descendes,you will go down,you will go down,True
+curated:sed_4kgs,curated:sed,but,but,True
+curated:morte_4kgs,w:mort,death,death,False
+curated:morieris_4kgs,curated:morieris,you will die,you will die,True
+curated:abiit_4kgs,curated:abiit_num,went (away),went (away),True
+curated:dixit_4kgs,curated:dixit_said,said,said,True
+curated:eis_them_4kgs,curated:eis_them,them,them,True
+curated:quare_4kgs,curated:quare,why,why,True
+curated:at_4kgs,curated:at,but,but,True
+curated:ei_to_him_4kgs,curated:ei_to_him,to him,to him,True
+curated:vir_4kgs,w:vir,man,man,True
+curated:occurrit_4kgs,curated:occurrit,met,met,True
+curated:nobis_to_us_4kgs,curated:nobis_to_us,to us,to us,True
+curated:regem_king_4kgs,w:reg,king,king,True
+curated:qui_who_4kgs,curated:qui_who,who,who,True
+curated:misit_4kgs,curated:misit,sent,sent,True
+curated:vos_4kgs,curated:vos,you (pl.),you (pl.),True
+curated:quia_because_4kgs,w:quia,because,because,True
+curated:erat_4kgs,curated:erat_was,was,was,True
+curated:idcirco_4kgs,curated:idcirco,therefore (for that reason),therefore (for that reason),True
+curated:cujus_4kgs,curated:cujus_num,whose,whose,True
+curated:ille_he_4kgs,curated:ille_he,he,he,True
+curated:ait_4kgs,curated:ait_said,said,said,True
+curated:eum_him_4kgs,curated:eum_him,him,him,True
+curated:principem_4kgs,curated:principem,leader (chief),leader (chief),True
+curated:quinquaginta_4kgs,w:quinquaginta,fifty,fifty,True
+curated:erant_4kgs,curated:erant_num,were,were,True
+curated:sub_4kgs,w:sub,under,under,True
+curated:eo_him_4kgs,curated:eo_him,him,him,True
+curated:ascendit_4kgs,curated:ascendit,went up,went up,True
+curated:vertice_4kgs,curated:vertice_num,top (summit),top (summit),True
+curated:homo_4kgs,curated:homo,man (human being),man (human being),True
+curated:rex_4kgs,w:rex,king,king,True
+curated:praecepit_commanded_4kgs,curated:praecepit_num,commanded,commanded,False
+curated:te_4kgs,curated:te_you,you,you,True
+curated:tuos_4kgs,curated:tuos_b1,your,your,True
+curated:descendit_4kgs,curated:descendit_num,came down,came down,True
+curated:rursumque_4kgs,curated:rursumque,and again,and again,True
+curated:descende_4kgs,curated:descende,go down,go down,True
+curated:respondens_4kgs,curated:respondens,answering,answering,True
+curated:ego_4kgs,curated:ego,I,I,True
+curated:ejus_his_4kgs,curated:ejus_his,his,his,True
+curated:iterum_4kgs,w:iterum,again,again,True
+curated:venisset_4kgs,curated:venisset,had come,had come,True
+curated:contra_4kgs,curated:contra_against,against,against,True
+curated:meam_4kgs,curated:meam_b1,my,my,True
+curated:mecum_4kgs,curated:mecum,with me,with me,True
+curated:ecce_4kgs,curated:ecce_num,behold,behold,True
+curated:duos_4kgs,curated:duos,two,two,True
+curated:principes_4kgs,curated:principes,leaders (chiefs),leaders (chiefs),True
+curated:nunc_4kgs,curated:nunc,now,now,True
+curated:obsecro_4kgs,curated:obsecro,I beseech (pray),I beseech (pray),True
+curated:meae_4kgs,curated:meae_num,my,my,True
+curated:ne_not_do_not_4kgs,curated:ne_command_lev,not (do not),not (do not),False
+curated:surrexit_4kgs,curated:surrexit_num,rose,rose,True
+curated:igitur_4kgs,curated:igitur_num,so,so,True
+curated:misisti_4kgs,curated:misisti,you have sent,you have sent,True
+curated:quasi_4kgs,curated:quasi_like,like,like,True
+curated:esset_was_4kgs,curated:esset_num,was,was,True
+curated:ideo_4kgs,curated:ideo,therefore,therefore,True
+curated:frater_4kgs,w:frater,brother,brother,True
+curated:pro_4kgs,curated:pro_offering,for,for,False
+curated:secundo_4kgs,curated:secundo_num,second,second,True
+curated:judae_of_judah_4kgs,curated:judae,of Judah,of Judah,True
+curated:enim_4kgs,curated:enim,for,for,True
+curated:filium_4kgs,w:fili,son,son,True
+curated:reliqua_4kgs,curated:reliqua,the rest,the rest,True
+curated:operatus_4kgs,curated:operatus_num,worked (done),worked (done),True
+curated:nonne_4kgs,curated:nonne,"not? (expects ""yes"")","not? (expects ""yes"")",True
+curated:factum_4kgs,curated:factum_happened,happened,happened,True
+curated:vellet_4kgs,curated:vellet_num,wished,wished,True
+curated:hic_4kgs,curated:hic_here,here,here,True
+curated:me_4kgs,curated:me_me,me,me,True
+curated:cui_to_him_4kgs,curated:cui_to_him,to him,to him,True
+curated:vivit_4kgs,curated:vivit,lives,lives,True
+curated:anima_4kgs,curated:anima_soul_person,soul (person),soul (person),True
+curated:tua_4kgs,curated:tua_your,your,your,True
+curated:cumque_4kgs,curated:cumque,and when,and when,True
+curated:egressi_went_out_4kgs,curated:egressi_went_out,went out,went out,True
+curated:filii_sons_4kgs,curated:filii_sons,sons,sons,True
+curated:tuum_4kgs,curated:tuum_your,your,your,True
+curated:respondit_4kgs,curated:respondit_num,answered,answered,True
+curated:venissent_4kgs,curated:venissent,had come,had come,True
+curated:ierunt_4kgs,curated:ierunt,went,went,True
+curated:pariter_4kgs,curated:pariter_num,together,together,True
+curated:viri_men_4kgs,curated:viri_men,men,men,True
+curated:suum_his_own_4kgs,curated:suum_his_own,his (own),his (own),True
+curated:transierunt_4kgs,curated:transierunt,passed,passed,True
+curated:siccum_4kgs,curated:siccum,dry land,dry land,True
+curated:vis_4kgs,curated:vis,you want (will),you want (will),True
+curated:tibi_4kgs,curated:tibi_to_you,to you,to you,True
+curated:antequam_4kgs,curated:antequam,before,before,True
+curated:spiritus_4kgs,curated:spiritus_num,spirit,spirit,True
+curated:videris_4kgs,curated:videris_b1,you will have seen,you will have seen,False
+curated:erit_4kgs,curated:erit_will_be,will be,will be,True
+curated:pergerent_4kgs,curated:pergerent,were going,were going,False
+curated:pater_4kgs,w:pater,father,father,True
+curated:mi_4kgs,curated:mi_num,my,my,True
+curated:vidit_4kgs,curated:vidit_saw,saw,saw,True
+curated:vestimenta_4kgs,curated:vestimenta,garments (clothes),garments (clothes),True
+curated:sua_his_own_4kgs,curated:sua_his_own,his (own),his (own),True
+curated:duas_4kgs,curated:duas,two,two,True
+curated:stetit_4kgs,curated:stetit,stood,stood,True
+curated:ripam_4kgs,w:rip,bank,bank,True
+curated:ubi_4kgs,curated:ubi,where,where,True
+curated:etiam_4kgs,curated:etiam,also (even),also (even),True
+curated:percussitque_4kgs,curated:percussitque,and struck,and struck,True
+curated:huc_4kgs,curated:huc,here (hither),here (hither),True
+curated:illuc_4kgs,curated:illuc,to that place,to that place,True
+curated:videntes_4kgs,curated:videntes,seeing,seeing,True
+curated:requievit_4kgs,curated:requievit,rested,rested,True
+curated:adoraverunt_4kgs,curated:adoraverunt,bowed down (worshipped),bowed down (worshipped),True
+curated:proni_4kgs,w:pron,leaning forward,leaning forward,True
+curated:dixeruntque_4kgs,curated:dixeruntque,and they said,and they said,True
+curated:ire_4kgs,curated:ire,to go,to go,True
+curated:unum_4kgs,curated:unum_one,one,one,True
+curated:montium_4kgs,curated:montium,of the mountains,of the mountains,True
+curated:aut_4kgs,curated:aut,or,or,True
+curated:nolite_4kgs,curated:nolite,do not (pl.),do not (pl.),True
+curated:miserunt_4kgs,curated:miserunt,sent,sent,True
+curated:viros_4kgs,curated:viros,men,men,True
+curated:diebus_4kgs,curated:diebus_b1,days,days,True
+curated:invenerunt_4kgs,curated:invenerunt,found,found,True
+curated:habitabat_4kgs,curated:habitabat_num,dwelt,dwelt,True
+curated:dixi_4kgs,curated:dixi,I said,I said,True
+curated:civitatis_4kgs,curated:civitatis,of the city,of the city,True
+curated:sterilis_4kgs,curated:sterilis,barren,barren,True
+curated:mihi_4kgs,curated:mihi_to_me,to me,to me,True
+curated:sal_4kgs,curated:sal,salt,salt,True
+curated:egressus_4kgs,curated:egressus_went_out,went out,went out,True
+curated:has_4kgs,curated:has,these,these,True
+curated:ultra_4kgs,curated:ultra_any_more,any more,any more,True
+curated:hanc_4kgs,curated:hanc_b1,this,this,True
+curated:verbum_4kgs,w:verb,word,word,True
+curated:ascenderet_was_going_up_4kgs,curated:ascenderet,was going up,was going up,False
+curated:civitate_4kgs,curated:civitate,city,city,True
+curated:nomine_4kgs,curated:nomine_lev,name,name,False
+curated:egressique_4kgs,curated:egressique_and_having_gone,and having gone out,and having gone out,True
+curated:duo_4kgs,curated:duo,two,two,True
+curated:ex_4kgs,curated:ex_from,from,from,True
+curated:quadraginta_4kgs,w:quadraginta,forty,forty,True
+curated:montem_4kgs,w:mont,mountain,mountain,True
+curated:reversus_4kgs,curated:reversus,returned,returned,True
+curated:filius_4kgs,w:fili,son,son,True
+curated:duodecim_4kgs,w:duodecim,twelve,twelve,True
+curated:annis_4kgs,curated:annis_num,years,years,True
+curated:malum_4kgs,curated:malum_num,evil,evil,True
+curated:mater_4kgs,curated:mater,mother,mother,True
+curated:tulit_4kgs,curated:tulit_num,took,took,True
+curated:statuas_4kgs,curated:statuas,statues (images),statues (images),False
+curated:baal_4kgs,curated:baal,Baal (proper name),Baal (proper name),True
+curated:quas_4kgs,curated:quas_b1,which,which,True
+curated:peccatis_4kgs,curated:peccatis,sins,sins,True
+curated:nec_4kgs,curated:nec,nor (and not),nor (and not),True
+curated:millia_4kgs,curated:millia,thousands,thousands,True
+curated:rege_4kgs,w:reg,king,king,True
+curated:veni_4kgs,curated:veni_come,come!,come!,True
+curated:praelium_4kgs,curated:praelium,battle,battle,True
+curated:meus_4kgs,curated:meus_num,my,my,True
+curated:mei_my_4kgs,curated:mei_my,my,my,True
+curated:tui_4kgs,curated:tui_your,your,your,True
+curated:perrexerunt_4kgs,curated:perrexerunt_num,went,went,True
+curated:edom_4kgs,curated:edom,Edom,Edom,False
+curated:septem_4kgs,w:septem,seven,seven,True
+curated:aqua_4kgs,curated:aqua,water,water,True
+curated:exercitui_4kgs,curated:exercitui,to the army,to the army,True
+curated:sequebantur_4kgs,curated:sequebantur,were following,were following,True
+curated:heu_4kgs,curated:heu,alas,alas,True
+curated:congregavit_4kgs,curated:congregavit,gathered,gathered,True
+curated:tres_4kgs,curated:tres,three,three,True
+curated:propheta_4kgs,w:prophet,prophet,prophet,True
+curated:dominum_the_lord_yhwh_4kgs,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:aquam_4kgs,curated:aquam_b1,water,water,True
+curated:apud_4kgs,curated:apud_with,with,with,True
+curated:sermo_4kgs,curated:sermo_num,word,word,True
+curated:quid_what_4kgs,curated:quid_what,what,what,True
+curated:vade_4kgs,curated:vade,go!,go!,True
+curated:patris_4kgs,curated:patris,of the father,of the father,True
+curated:matris_4kgs,curated:matris,of the mother,of the mother,True
+curated:tuae_4kgs,curated:tuae_num_b1,your,your,True
+curated:conspectu_4kgs,curated:conspectu_sight,sight,sight,True
+curated:vultum_4kgs,curated:vultum,face (countenance),face (countenance),True
+curated:manus_hand_4kgs,curated:manus,hand,hand,True
+curated:aquis_4kgs,curated:aquis_b1,waters,waters,True
+curated:familiae_4kgs,curated:familiae_families,families,families,True
+curated:hoc_4kgs,curated:hoc,this,this,True
+curated:urbem_4kgs,w:urb,city,city,True
+curated:lignum_tree_4kgs,curated:lignum,tree,tree,True
+curated:agrum_4kgs,curated:agrum,field,field,True
+curated:mane_4kgs,curated:mane_morning,morning,morning,True
+curated:sacrificium_grain_offering_hc_4kgs,curated:sacrificium_lev_hc1,grain offering,grain offering,False
+curated:veniebant_4kgs,curated:veniebant,were coming,were coming,True
+curated:universi_4kgs,curated:universi_all,all,all,True
+curated:adversum_4kgs,curated:adversum,against,against,True
+curated:accincti_4kgs,curated:accincti,girded,girded,True
+curated:desuper_4kgs,curated:desuper,above (on top),above (on top),True
+curated:terminis_4kgs,curated:terminis,borders,borders,True
+curated:surgentes_4kgs,curated:surgentes,rising,rising,True
+curated:jam_4kgs,curated:jam_now,now,now,True
+curated:sole_4kgs,curated:sole,sun,sun,True
+curated:viderunt_4kgs,curated:viderunt,saw,saw,True
+curated:sanguinem_4kgs,w:sanguin,blood,blood,True
+curated:sanguis_4kgs,w:sanguis,blood,blood,True
+curated:pugnaverunt_4kgs,curated:pugnaverunt,fought,fought,True
+curated:castra_4kgs,curated:exo_castra,camp,camp,True
+curated:consurgens_4kgs,curated:consurgens,rising,rising,True
+curated:fugerunt_4kgs,curated:fugerunt,fled,fled,True
+curated:percusserunt_4kgs,curated:percusserunt,struck (smote),struck (smote),True
+curated:optimum_4kgs,curated:optimum,best,best,True
+curated:singuli_4kgs,curated:singuli_num,each,each,True
+curated:ligna_trees_4kgs,curated:ligna,trees,trees,True
+curated:ita_4kgs,curated:ita_so,so,so,True
+curated:vidisset_4kgs,curated:vidisset_num,had seen,had seen,True
+curated:gladium_4kgs,w:gladi,sword,sword,True
+curated:potuerunt_4kgs,curated:potuerunt,could,could,True
+curated:obtulit_4kgs,curated:obtulit,offered,offered,True
+curated:holocaustum_4kgs,curated:holocaustum,burnt offering,burnt offering,True
+curated:indignatio_4kgs,w:indignatio,indignation,indignation,True
+curated:statimque_4kgs,curated:statimque,and immediately,and immediately,True
+curated:suam_his_own_4kgs,curated:suam_his_own,his (own),his (own),True
+curated:mulier_4kgs,curated:mulier,woman,woman,False
+curated:venit_4kgs,curated:venit_num,came,came,True
+curated:filios_4kgs,curated:filios,sons (children),sons (children),True
+curated:domo_4kgs,curated:domo_num,house,house,True
+curated:habeo_4kgs,curated:habeo,I have,I have,True
+curated:quidquam_4kgs,curated:quidquam_num,anything,anything,True
+curated:nisi_4kgs,curated:nisi_except,except,except,True
+curated:omnibus_4kgs,curated:omnibus_num,all,all,True
+curated:fueris_you_will_have_4kgs,curated:fueris_num_b1,you will have been,you will have been,False
+curated:plena_4kgs,curated:plena,full,full,True
+curated:ivit_4kgs,curated:ivit,went,went,True
+curated:fuissent_4kgs,curated:fuissent,had (been),had (been),False
+curated:adhuc_4kgs,curated:adhuc_num,still,still,True
+curated:oleum_4kgs,w:ole,oil,oil,True
+curated:tuo_4kgs,curated:tuo_b1,your,your,True
+curated:dies_day_4kgs,curated:dies,day,day,True
+curated:ibi_4kgs,curated:ibi,there,there,True
+curated:tenuit_4kgs,curated:tenuit,held (it),held (it),True
+curated:panem_4kgs,w:pan,bread,bread,True
+curated:virum_4kgs,w:vir,man,man,True
+curated:faciamus_4kgs,curated:faciamus,let us make,let us make,True
+curated:venerit_4kgs,curated:venerit,will have come,will have come,False
+curated:loquere_4kgs,curated:loquere,speak!,speak!,True
+curated:sive_4kgs,curated:sive_or,or,or,True
+curated:populi_4kgs,curated:populi_of_the_people,of the people,of the people,True
+curated:vult_4kgs,curated:vult,wants,wants,True
+curated:habet_4kgs,curated:habet,has,has,True
+curated:praecepit_commanded_4kgs2,curated:praecepit_num,commanded,commanded,False
+curated:tempore_4kgs,curated:tempore,time,time,True
+curated:eadem_4kgs,curated:exo_eadem,the same,the same,True
+curated:vita_4kgs,curated:vita,life,life,True
+curated:fuerit_will_have_been_4kgs,curated:fuerit_is_b1,will have been,will have been,False
+curated:utero_4kgs,curated:utero,womb,womb,True
+curated:concepit_4kgs,curated:concepit,conceived,conceived,True
+curated:qua_which_4kgs,curated:qua_which,which,which,True
+curated:dixerat_4kgs,curated:dixerat,had said,had said,True
+curated:puer_4kgs,curated:puer,boy (young man),boy (young man),True
+curated:patrem_4kgs,w:patr,father,father,True
+curated:patri_4kgs,curated:patri_num,to the father,to the father,True
+curated:suo_his_own_4kgs,curated:suo_his_own,his (own),his (own),True
+curated:caput_4kgs,w:caput,head,head,True
+curated:meum_4kgs,curated:meum_my,my,my,True
+curated:tolle_4kgs,curated:tolle_levfix,take!,take!,True
+curated:duc_4kgs,curated:duc,lead!,lead!,True
+curated:hominis_4kgs,curated:hominis,of a man (human being),of a man (human being),True
+curated:hominem_4kgs,curated:hominem,man (human being),man (human being),True
+curated:revertar_4kgs,curated:revertar,I will return,I will return,True
+curated:causam_4kgs,curated:causam_deu,cause (case),cause (case),True
+curated:recte_4kgs,curated:recte,rightly,rightly,True
+curated:circa_4kgs,curated:circa,around,around,True
+curated:pedes_4kgs,curated:pedes,feet,feet,True
+curated:domino_lord_master_4kgs,curated:domino_lord_master_hc,lord (master),lord (master),False
+curated:meo_4kgs,curated:meo_num,my,my,True
+curated:manu_4kgs,curated:manu_hand,hand,hand,True
+curated:faciem_4kgs,curated:faciem,face,face,True
+curated:vox_4kgs,curated:vox,voice,voice,True
+curated:ingressus_entered_having_gone_4kgs,curated:ingressus_num,entered (having gone in),entered (having gone in),True
+curated:domum_4kgs,curated:domum_b1,house,house,True
+curated:ingressusque_4kgs,curated:ingressusque,and having entered,and having entered,True
+curated:se_himself_4kgs,curated:se_himself,himself,himself,True
+curated:oravit_4kgs,curated:oravit,prayed (to),prayed (to),True
+curated:os_4kgs,curated:exo_os,mouth,mouth,True
+curated:oculos_4kgs,curated:oculos,eyes,eyes,True
+curated:suos_his_own_4kgs,curated:suos_his_own,his (own),his (own),True
+curated:caro_4kgs,curated:caro,flesh,flesh,True
+curated:semel_4kgs,curated:semel,once,once,True
+curated:septies_4kgs,w:septies,seven times,seven times,True
+curated:habitabant_4kgs,curated:habitabant,were dwelling,were dwelling,True
+curated:pone_4kgs,curated:pone,put!,put!,True
+curated:vitem_4kgs,curated:vitem,vine,vine,True
+curated:agri_4kgs,curated:agri,of the field,of the field,False
+curated:nesciebat_4kgs,curated:nesciebat,did not know,did not know,True
+curated:viro_4kgs,w:vir,man,man,True
+curated:viginti_4kgs,w:viginti,twenty,twenty,True
+curated:comedat_4kgs,curated:comedat_deu,may eat,may eat,True
+curated:viris_4kgs,curated:viris,men,men,True
+curated:rursum_4kgs,curated:rursum,again,again,True
+curated:comederunt_4kgs,curated:comederunt,ate,ate,True
+curated:princeps_4kgs,curated:princeps,leader (chief),leader (chief),True
+curated:syriae_4kgs,curated:syriae,of Syria,of Syria,True
+curated:dedit_4kgs,curated:dedit,gave,gave,True
+curated:leprosus_4kgs,curated:lepra_people_leprosus,leprous,leprous,False
+curated:dominus_lord_master_4kgs,curated:dominus_lord_master_hc,lord (master),lord (master),False
+curated:prophetam_4kgs,curated:prophetam,prophet,prophet,True
+curated:lepra_4kgs,curated:lepra_people_lepra,leprosy,leprosy,False
+curated:locuta_4kgs,curated:locuta_num,spoke,spoke,True
+curated:decem_4kgs,w:decem,ten,ten,True
+curated:sex_4kgs,curated:sex,six,six,True
+curated:acceperis_4kgs,curated:acceperis_deu,you will have received,you will have received,False
+curated:scito_4kgs,curated:scito,know,know,True
+curated:servum_4kgs,curated:servum_b1,servant,servant,True
+curated:occidere_4kgs,curated:occidere,to kill,to kill,True
+curated:videte_4kgs,curated:videte,see!,see!,True
+curated:audisset_4kgs,curated:audisset,had heard,had heard,False
+curated:esse_4kgs,curated:esse,to be,to be,True
+curated:iratus_4kgs,curated:iratus_angered,angered,angered,True
+curated:nomen_4kgs,curated:nomen,name,name,True
+curated:leprae_4kgs,curated:lepra_people_leprae_tsaraat,of leprosy,of leprosy,False
+curated:dixisset_4kgs,curated:dixisset,had said,had said,True
+curated:certe_4kgs,curated:certe,indeed,indeed,True
+curated:universo_4kgs,curated:universo,whole (entire),whole (entire),True
+curated:comitatu_4kgs,curated:comitatu,retinue (company),retinue (company),True
+curated:vere_4kgs,curated:vere,truly,truly,True
+curated:scio_4kgs,curated:scio,I know,I know,True
+curated:penitus_4kgs,curated:penitus,utterly (completely),utterly (completely),True
+curated:acquievit_4kgs,curated:acquievit,complied (agreed),complied (agreed),True
+curated:solum_4kgs,curated:solum,only (alone),only (alone),True
+curated:quo_which_4kgs,curated:quo_which_num,which,which,True
+curated:manum_4kgs,curated:manum_b1,hand,hand,True
+curated:loco_4kgs,curated:loco_num,place,place,True
+curated:re_4kgs,curated:re,matter (thing),matter (thing),True
+curated:pace_4kgs,curated:pace,peace,peace,True
+curated:attulit_4kgs,curated:attulit,brought,brought,True
+curated:post_4kgs,curated:post_after,after,after,True
+curated:monte_4kgs,w:mont,mountain,mountain,True
+curated:ephraim_4kgs,curated:ephraim,Ephraim,Ephraim,False
+curated:melius_4kgs,curated:melius,better,better,True
+curated:duobus_4kgs,curated:duobus,two,two,True
+curated:eorum_their_4kgs,curated:eorum_their,their,their,True
+curated:ipse_he_himself_4kgs,curated:ipse_he_himself,he himself,he himself,True
+curated:cor_4kgs,w:cor,heart,heart,True
+curated:argentum_4kgs,w:argent,silver,silver,True
+curated:oliveta_4kgs,curated:oliveta,olive groves,olive groves,True
+curated:vineas_4kgs,curated:vineas,vineyards,vineyards,True
+curated:oves_4kgs,curated:oves,sheep,sheep,True
+curated:sempiternum_4kgs,curated:sempiternum,everlasting (perpetual),everlasting (perpetual),True
+curated:locus_4kgs,curated:locus,place,place,True
+curated:eamus_4kgs,curated:eamus,let us go,let us go,True
+curated:illis_those_4kgs,curated:illis_those,those,those,True
+curated:ferrum_4kgs,curated:ferrum,iron,iron,True
+curated:extendit_4kgs,curated:extendit_stretched,stretched out,stretched out,True
+curated:pugnabat_4kgs,curated:pugnabat,was fighting,was fighting,True
+curated:cave_4kgs,curated:cave,beware!,beware!,True
+curated:bis_4kgs,curated:bis,twice,twice,True
+curated:quis_who_4kgs,curated:quis_who,who,who,True
+curated:sit_is_4kgs,curated:sit_is,is,is,False
+curated:nequaquam_4kgs,w:nequaquam,by no means,by no means,True
+curated:robur_4kgs,curated:robur,strength,strength,True
+curated:nocte_4kgs,curated:nocte,night,night,True
+curated:faciemus_4kgs,curated:faciemus,we will do,we will do,True
+curated:timere_4kgs,curated:timere,to fear,to fear,True
+curated:plures_4kgs,curated:plures_num,more,more,True
+curated:nobiscum_4kgs,curated:nobiscum,with us,with us,True
+curated:domine_o_lord_4kgs,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:aperuit_4kgs,curated:aperuit,opened,opened,True
+curated:percute_4kgs,curated:percute,strike!,strike!,True
+curated:via_4kgs,curated:via_way,way,way,True
+curated:sequimini_4kgs,curated:sequimini,follow (pl.),follow (pl.),True
+curated:ingressi_4kgs,curated:ingressi_num,entered,entered,True
+curated:percuties_4kgs,curated:percuties,you will strike,you will strike,True
+curated:ciborum_4kgs,curated:ciborum,of food(s),of food(s),True
+curated:biberunt_4kgs,curated:biberunt,drank,drank,True
+curated:abieruntque_4kgs,curated:abieruntque,and went away,and went away,True
+curated:octoginta_4kgs,w:octoginta,eighty,eighty,True
+curated:quinque_4kgs,w:quinque,five,five,True
+curated:possum_4kgs,curated:possum,I am able (can),I am able (can),True
+curated:area_4kgs,curated:area,threshing floor,threshing floor,True
+curated:vel_4kgs,w:vel,or,or,True
+curated:torculari_4kgs,curated:torculari,winepress,winepress,True
+curated:cras_4kgs,w:cras,tomorrow,tomorrow,True
+curated:abscondit_4kgs,curated:abscondit,hid,hid,True
+curated:viditque_4kgs,curated:viditque,and saw,and saw,True
+curated:omnis_4kgs,curated:omnis,all,all,True
+curated:steterit_4kgs,curated:steterit_num_b1,will have stood,will have stood,False
+curated:sedebat_4kgs,curated:sedebat,sat,sat,True
+curated:miserit_4kgs,curated:miserit_b1,has sent,has sent,False
+curated:pedum_4kgs,curated:pedum,of the feet,of the feet,True
+curated:apparuit_4kgs,curated:apparuit,appeared,appeared,True
+curated:veniebat_4kgs,curated:veniebat,was coming,was coming,True
+curated:audite_4kgs,curated:audite,hear!,hear!,True
+curated:porta_4kgs,curated:porta,gate,gate,True
+curated:fecerit_will_have_made_4kgs,curated:fecerit_makes_b1,will have made,will have made,False
+curated:oculis_4kgs,curated:oculis,eyes,eyes,True
+curated:quatuor_4kgs,w:quatuor,four,four,True
+curated:fame_4kgs,w:fam,hunger,hunger,True
+curated:moriemur_4kgs,curated:moriemur,shall we die,shall we die,True
+curated:nihilominus_4kgs,curated:nihilominus,nevertheless,nevertheless,True
+curated:surrexerunt_4kgs,curated:surrexerunt,rose,rose,True
+curated:castrorum_4kgs,curated:castrorum,of the camp,of the camp,True
+curated:ibidem_4kgs,w:ibidem,in that very place,in that very place,True
+curated:castris_4kgs,curated:castris,camp,camp,True
+curated:plurimi_4kgs,curated:plurimi,very many,very many,True
+curated:aegyptiorum_4kgs,curated:aegyptiorum,of the Egyptians,of the Egyptians,True
+curated:tenebris_4kgs,curated:tenebris_deu,darkness,darkness,True
+curated:tentoria_4kgs,curated:tentoria,tents,tents,True
+curated:tabernaculum_4kgs,w:tabernacul,tent,tent,True
+curated:narraverunt_4kgs,curated:narraverunt,told,told,True
+curated:agris_4kgs,curated:agris,fields,fields,True
+curated:urbe_4kgs,w:urb,city,city,True
+curated:ipsi_they_themselves_4kgs,curated:ipsi_they_themselves,they themselves,they themselves,True
+curated:multitudine_4kgs,curated:multitudine_multitude,multitude,multitude,True
+curated:alii_4kgs,curated:alii,others,others,True
+curated:factusque_4kgs,curated:factusque,and became,and became,True
+curated:ducem_4kgs,curated:ducem,leader (captain),leader (captain),True
+curated:constituit_4kgs,curated:constituit_num,appointed,appointed,True
+curated:introitu_4kgs,curated:introitu,entrance,entrance,True
+curated:secundum_according_to_4kgs,curated:secundum,according to,according to,True
+curated:erunt_4kgs,curated:erunt_will_be,will be,will be,True
+curated:mulierem_4kgs,curated:mulierem,woman,woman,False
+curated:repereris_4kgs,curated:repereris,you will have found,you will have found,False
+curated:vadens_4kgs,curated:vadens,going,going,True
+curated:philisthiim_4kgs,curated:philisthiim,Philisthiim (proper name: Philistines),Philisthiim (proper name: Philistines),True
+curated:essent_4kgs,curated:essent_num,were,were,False
+curated:reversa_4kgs,curated:reversa,returned,returned,True
+curated:loquebatur_4kgs,curated:loquebatur,was speaking,was speaking,True
+curated:quomodo_4kgs,curated:quomodo_how,how,how,True
+curated:deditque_4kgs,curated:deditque,and gave,and gave,True
+curated:praesens_4kgs,w:praesens,present,present,False
+curated:munera_gifts_offerings_4kgs,curated:munera_lev,gifts (offerings),gifts (offerings),True
+curated:evadere_4kgs,curated:evadere,to escape,to escape,True
+curated:potero_4kgs,curated:potero,I will be able,I will be able,True
+curated:habens_4kgs,curated:habens,having,having,True
+curated:bona_4kgs,curated:bona_good,good,good,True
+curated:mala_4kgs,curated:mala_num,bad (evil),bad (evil),True
+curated:igne_4kgs,curated:igne,fire,fire,True
+curated:juvenes_4kgs,curated:juvenes,young men,young men,True
+curated:parvulos_4kgs,curated:parvulos_num,little ones (children),little ones (children),True
+curated:triginta_4kgs,w:triginta,thirty,thirty,True
+curated:octo_4kgs,w:octo,eight,eight,True
+curated:filia_4kgs,curated:filia_num,daughter,daughter,True
+curated:uxor_4kgs,w:uxor,wife,wife,True
+curated:noluit_4kgs,curated:noluit,would not,would not,True
+curated:daret_4kgs,curated:daret_deu,he might give,he might give,True
+curated:venitque_4kgs,curated:venitque,and came,and came,True
+curated:fugit_4kgs,curated:fugit,fled,fled,True
+curated:tabernacula_4kgs,curated:tabernacula_tents_tabernacles,tents (tabernacles),tents (tabernacles),True
+curated:dormivit_4kgs,curated:dormivit,slept,slept,True
+curated:ambulavit_4kgs,curated:ambulavit,walked,walked,True
+curated:filio_4kgs,w:fili,son,son,True
+curated:galaad_4kgs,curated:galaad,Galaad (proper name: Gilead),Galaad (proper name: Gilead),True
+curated:veneris_4kgs,curated:veneris_b1,you will have come,you will have come,False
+curated:fratrum_4kgs,curated:fratrum,of the brothers (brethren),of the brothers (brethren),True
+curated:omnium_4kgs,curated:omnium,of all,of all,True
+curated:dabo_4kgs,curated:dabo,I will give,I will give,True
+curated:agro_4kgs,curated:agro,field,field,True
+curated:nostis_4kgs,curated:nostis,you know,you know,True
+curated:falsum_4kgs,curated:falsum,false,false,True
+curated:unusquisque_4kgs,curated:unusquisque,each one,each one,True
+curated:placet_4kgs,curated:placet,it pleases,it pleases,True
+curated:vadat_4kgs,curated:vadat,let him go,let him go,True
+curated:stabat_4kgs,curated:stabat,was standing,was standing,True
+curated:turrim_4kgs,curated:turrim,tower,tower,True
+curated:pax_4kgs,w:pax,peace,peace,True
+curated:praeceps_4kgs,curated:praeceps,headlong (a fall),headlong (a fall),False
+curated:fugiens_4kgs,curated:fugiens,fleeing,fleeing,True
+curated:sedentes_4kgs,curated:sedentes,sitting,sitting,True
+curated:heri_4kgs,w:heri,yesterday,yesterday,True
+curated:videns_4kgs,curated:videns,seeing,seeing,True
+curated:hunc_4kgs,curated:hunc,this,this,True
+curated:percutite_4kgs,curated:percutite,strike!,strike!,True
+curated:tulerunt_4kgs,curated:tulerunt,took,took,True
+curated:interfecit_killed_4kgs,curated:interfecit,killed,killed,True
+curated:carnes_4kgs,curated:carnes,meat (flesh),meat (flesh),True
+curated:septuaginta_4kgs,w:septuaginta,seventy,seventy,True
+curated:statim_4kgs,curated:statim,immediately,immediately,True
+curated:placuerit_4kgs,curated:placuerit_deu,will have pleased,will have pleased,False
+curated:vehementer_4kgs,curated:vehementer,vehemently,vehemently,True
+curated:regem_king_4kgs2,w:reg,king,king,False
+curated:sermonibus_4kgs,curated:sermonibus,words,words,True
+curated:fratres_4kgs,curated:fratres,brothers (brethren),brothers (brethren),True
+curated:cisterna_4kgs,w:cistern,cistern,cistern,True
+curated:abiisset_4kgs,curated:abiisset,had gone away,had gone away,True
+curated:corde_4kgs,w:cord,heart,heart,True
+curated:tuam_4kgs,curated:tuam_b1,your,your,True
+curated:nullus_4kgs,curated:nullus,no one (none),no one (none),True
+curated:sacrificium_sacrifice_4kgs,curated:sacrificium,sacrifice,sacrifice,True
+curated:faciebat_4kgs,curated:faciebat,was doing,was doing,True
+curated:his_4kgs,curated:his_these_those,these (those),these (those),True
+curated:hominibus_4kgs,curated:hominibus_men,men,men,True
+curated:percusseruntque_4kgs,curated:percusseruntque,and struck,and struck,True
+curated:delevit_destroyed_4kgs,curated:delevit,destroyed,destroyed,True
+curated:dereliquit_4kgs,curated:dereliquit,forsook,forsook,True
+curated:dan_4kgs,curated:dan,Dan,Dan,True
+curated:meis_4kgs,curated:meis_num,my,my,True
+curated:coepit_4kgs,curated:coepit,began,began,True
+curated:finibus_4kgs,curated:finibus_num,borders,borders,True
+curated:manasse_4kgs,w:manass,Manasses,Manasses,True
+curated:arnon_4kgs,curated:arnon,Arnon (place name),Arnon (place name),True
+curated:fortitudo_4kgs,curated:fortitudo,strength (might),strength (might),True
+curated:dies_days_4kgs,curated:dies_days,days,days,True
+curated:interfecit_killed_4kgs2,curated:interfecit,killed,killed,False
+curated:soror_4kgs,w:soror,sister,sister,True
+curated:facie_4kgs,curated:facie_b1,face,face,True
+curated:eratque_4kgs,curated:eratque,and was,and was,True
+curated:clam_4kgs,curated:clam,secretly,secretly,True
+curated:septimo_4kgs,curated:septimo,seventh,seventh,True
+curated:assumens_4kgs,curated:assumens,taking,taking,True
+curated:tertia_4kgs,curated:tertia,third,third,True
+curated:habentes_4kgs,curated:habentes,having (holding),having (holding),True
+curated:manibus_4kgs,curated:manibus_b1,hands,hands,True
+curated:praeceperat_had_commanded_4kgs,curated:praeceperat,had commanded,had commanded,True
+curated:sacerdos_4kgs,curated:sacerdos_levfix,priest,priest,True
+curated:ingrediebantur_4kgs,curated:ingrediebantur,were going in,were going in,True
+curated:sacerdotem_4kgs,curated:sacerdotem,priest,priest,True
+curated:dextera_4kgs,curated:dextera,right hand,right hand,True
+curated:sinistram_4kgs,curated:sinistram,left (hand),left (hand),True
+curated:testimonium_4kgs,w:testimoni,testimony,testimony,True
+curated:vocem_4kgs,curated:vocem_b1,voice,voice,True
+curated:tubas_4kgs,curated:tubas,trumpets,trumpets,True
+curated:prope_4kgs,w:prope,near,near,True
+curated:tubis_4kgs,curated:tubis_num,with trumpets,with trumpets,True
+curated:clamavitque_4kgs,curated:clamavitque,and cried out,and cried out,True
+curated:aras_altars_4kgs,curated:aras,altars,altars,True
+curated:occiderunt_killed_4kgs,curated:occiderunt,killed,killed,True
+curated:altari_4kgs,w:altari,altar,altar,True
+curated:sedit_4kgs,curated:sedit,sat,sat,True
+curated:excelsa_4kgs,curated:excelsa_high_lofty,high (lofty),high (lofty),True
+curated:pecuniam_4kgs,w:pecuni,money,money,True
+curated:praetereuntibus_4kgs,curated:praetereuntibus,passing by,passing by,True
+curated:accipere_4kgs,curated:accipere,to take,to take,True
+curated:mensuram_4kgs,w:mensur,measure,measure,True
+curated:lignorum_4kgs,curated:lignorum_lev,of wood,of wood,True
+curated:iis_them_those_4kgs,curated:iis,them (those),them (those),True
+curated:faciebant_4kgs,curated:faciebant,were doing (used),were doing (used),True
+curated:pecunia_4kgs,w:pecuni,money,money,True
+curated:opus_4kgs,curated:opus_num,work,work,True
+curated:cepitque_4kgs,curated:cepitque,and seized,and seized,True
+curated:potuit_4kgs,curated:potuit,might (could),might (could),True
+curated:sepelierunt_4kgs,curated:sepelierunt,buried,buried,True
+curated:iratusque_4kgs,curated:iratusque,and (was) angry,and (was) angry,True
+curated:furor_4kgs,curated:furor,fury (anger),fury (anger),True
+curated:tradidit_4kgs,curated:tradidit_handed_over,handed over,handed over,True
+curated:tabernaculis_4kgs,curated:tabernaculis_tents,tents,tents,True
+curated:ipsis_4kgs,curated:ipsis_them,them,them,True
+curated:ambulaverunt_4kgs,curated:ambulaverunt,walked,walked,True
+curated:peditum_4kgs,curated:peditum,of foot soldiers,of foot soldiers,True
+curated:sedecim_4kgs,w:sedecim,sixteen,sixteen,True
+curated:sepultus_4kgs,curated:sepultus,buried,buried,True
+curated:ipso_4kgs,curated:ipso,the very,the very,True
+curated:tempus_4kgs,curated:tempus,time,time,True
+curated:jure_4kgs,curated:jure_num,by right,by right,True
+curated:novem_4kgs,w:novem,nine,nine,True
+curated:regnum_4kgs,curated:regnum,kingdom,kingdom,True
+curated:occidit_killed_4kgs,curated:occidit,killed,killed,True
+curated:peccato_4kgs,curated:peccato,sin,sin,True
+curated:valle_4kgs,curated:valle,valley,valley,True
+curated:petram_4kgs,curated:petram_rock,rock,rock,True
+curated:praesentem_4kgs,w:praesent,present,present,True
+curated:filiam_4kgs,curated:filiam_num,daughter,daughter,True
+curated:uxorem_4kgs,w:uxor,wife,wife,True
+curated:judas_4kgs,w:jud,Judah,Judah,True
+curated:oppido_4kgs,curated:oppido,town,town,True
+curated:quadringentis_4kgs,w:quadringent,four hundred,four hundred,True
+curated:vixit_4kgs,curated:vixit,lived,lived,True
+curated:quindecim_4kgs,w:quindecim,fifteen,fifteen,True
+curated:interfecerunt_4kgs,curated:interfecerunt,killed,killed,True
+curated:annos_4kgs,curated:annos,years,years,True
+curated:patre_4kgs,w:patr,father,father,True
+curated:aedificavit_4kgs,curated:aedificavit,built,built,True
+curated:mare_4kgs,w:mare,sea,sea,True
+curated:solitudinis_4kgs,curated:solitudinis,of the wilderness,of the wilderness,False
+curated:nimis_4kgs,w:nimis,very much,very much,True
+curated:carcere_4kgs,curated:carcere,prison,prison,True
+curated:percussit_struck_4kgs,curated:percussit,struck,struck,False
+curated:suae_4kgs,curated:suae_his_own,his (own),his (own),True
+curated:libera_4kgs,curated:libera,free,free,False
+curated:seorsum_4kgs,curated:seorsum,apart (separately),apart (separately),True
+curated:mensibus_4kgs,curated:mensibus,months,months,True
+curated:mense_4kgs,w:mens,month,month,True
+curated:eas_4kgs,curated:eas_b1,them,them,True
+curated:adversus_4kgs,curated:adversus,against,against,True
+curated:nephthali_4kgs,curated:nephthali,Nephthali (proper name: Naphtali),Nephthali (proper name: Naphtali),True
+curated:consecravit_4kgs,curated:consecravit,consecrated,consecrated,False
+curated:ignem_4kgs,curated:ignem,fire,fire,True
+curated:idola_4kgs,curated:idola,idols,idols,False
+curated:gentium_4kgs,curated:gentium,of the nations,of the nations,True
+curated:superare_4kgs,curated:superare,to overcome,to overcome,True
+curated:fac_make_do_4kgs,curated:fac,make (do)!,make (do)!,True
+curated:munera_bribes_hc_4kgs,curated:munera_bribes_hc,bribes,bribes,False
+curated:perrexitque_4kgs,curated:perrexitque,and went on,and went on,True
+curated:praeceperat_had_commanded_4kgs2,curated:praeceperat,had commanded,had commanded,False
+curated:latere_4kgs,w:later,side,side,True
+curated:offer_4kgs,curated:offer,offer!,offer!,False
+curated:sacrificia_grain_offerings_hc_4kgs,curated:sacrificia_grain_offerings_hc,grain offerings,grain offerings,False
+curated:holocausti_4kgs,curated:holocausti_lev_hc1_f1,of the burnt offering,of the burnt offering,False
+curated:coluerunt_worshipped_served_4kgs,curated:coluerunt,worshipped (served),worshipped (served),False
+curated:deos_4kgs,curated:deos,gods,gods,True
+curated:alienos_4kgs,curated:alienos_deu,strange (foreign),strange (foreign),True
+curated:verbis_4kgs,curated:verbis,words,words,True
+curated:urbibus_4kgs,curated:urbibus,cities,cities,True
+curated:feceruntque_and_did_4kgs,curated:feceruntque,and did,and did,True
+curated:lucos_4kgs,curated:lucos,groves,groves,False
+curated:subter_4kgs,curated:subter,beneath,beneath,True
+curated:lignum_tree_4kgs2,curated:lignum,tree,tree,True
+curated:aras_altars_4kgs2,curated:aras,altars,altars,False
+curated:coluerunt_worshipped_served_4kgs2,curated:coluerunt,worshipped (served),worshipped (served),True
+curated:quibus_which_4kgs,curated:quibus_which,which,which,True
+curated:caeremonias_ceremonies_rites_4kgs,curated:caeremonias,ceremonies (rites),ceremonies (rites),False
+curated:praecepi_4kgs,curated:praecepi,I commanded,I commanded,True
+curated:noluerunt_4kgs,curated:noluerunt,were unwilling (refused),were unwilling (refused),True
+curated:legitima_statutes_ordinances_4kgs,curated:legitima,statutes (ordinances),statutes (ordinances),False
+curated:filias_4kgs,curated:filias_num,daughters,daughters,True
+curated:mandata_4kgs,curated:exo_mandata,commandments,commandments,True
+curated:separavit_4kgs,curated:separavit,separated,separated,True
+curated:peccatum_4kgs,curated:peccatum,sin,sin,True
+curated:habitare_4kgs,curated:habitare,to dwell,to dwell,True
+curated:nuntiatumque_4kgs,curated:nuntiatumque,and (it was) told,and (it was) told,True
+curated:legitima_statutes_ordinances_4kgs2,curated:legitima,statutes (ordinances),statutes (ordinances),False
+curated:habitavit_4kgs,curated:habitavit_num,dwelt,dwelt,True
+curated:posueruntque_4kgs,curated:posueruntque,and they laid (put),and they laid (put),True
+curated:percusserat_4kgs,curated:percusserat,had struck,had struck,False
+curated:mandaverat_4kgs,curated:mandaverat,had commanded,had commanded,True
+curated:eduxit_4kgs,curated:eduxit_num,brought out,brought out,True
+curated:fortitudine_4kgs,curated:fortitudine,strength,strength,True
+curated:caeremonias_ceremonies_rites_4kgs2,curated:caeremonias,ceremonies (rites),ceremonies (rites),False
+curated:percussit_struck_4kgs2,curated:percussit,struck,struck,False
+curated:pristinam_4kgs,curated:pristinam,former (original),former (original),True
+curated:fuerunt_4kgs,curated:fuerunt_num,were,were,True
+curated:servientes_4kgs,curated:servientes,serving,serving,True
+curated:nam_4kgs,curated:nam,for,for,True
+curated:nepotes_4kgs,curated:nepotes,grandchildren,grandchildren,True
+curated:contrivit_4kgs,curated:contrivit,ground down,ground down,True
+curated:similis_4kgs,curated:similis_num,like (similar),like (similar),True
+curated:gazam_4kgs,curated:gazam,Gaza (proper name),Gaza (proper name),True
+curated:quarto_4kgs,curated:quarto_fourth,fourth,fourth,True
+curated:septimus_4kgs,curated:septimus,seventh,seventh,True
+curated:id_4kgs,curated:id_num,that,that,True
+curated:auri_4kgs,curated:auri,of gold,of gold,True
+curated:confregit_4kgs,curated:confregit,broke (in pieces),broke (in pieces),True
+curated:loquimini_4kgs,curated:loquimini,speak!,speak!,True
+curated:forsitan_4kgs,w:forsitan,perhaps,perhaps,True
+curated:quo_what_4kgs,curated:quo_what,what,what,False
+curated:an_4kgs,curated:an_num,or,or,True
+curated:habere_4kgs,curated:habere,to have,to have,True
+curated:voluntate_4kgs,curated:voluntate,will,will,True
+curated:loquaris_4kgs,curated:loquaris_num,should speak,should speak,True
+curated:linguam_4kgs,w:lingu,tongue,tongue,True
+curated:audiente_4kgs,curated:audiente,listening,listening,False
+curated:sermones_4kgs,curated:sermones,words,words,True
+curated:stercora_4kgs,curated:stercora,excrement,excrement,True
+curated:voce_4kgs,curated:voce_deu,voice,voice,True
+curated:tradetur_4kgs,curated:tradetur,shall be given (handed over),shall be given (handed over),True
+curated:vinea_4kgs,curated:vinea,vineyard,vineyard,True
+curated:ac_4kgs,curated:ac,and,and,True
+curated:mellis_4kgs,curated:mellis,of honey,of honey,True
+curated:regionem_4kgs,curated:regionem,region,region,True
+curated:audiat_4kgs,curated:audiat_num,may hear (obey),may hear (obey),True
+curated:spiritum_4kgs,curated:spiritum,spirit,spirit,True
+curated:solus_4kgs,curated:solus,alone,alone,True
+curated:es_4kgs,curated:es,you are,you are,False
+curated:manuum_4kgs,curated:manuum,of hands (gen. pl.),of hands (gen. pl.),False
+curated:hominum_4kgs,curated:hominum,of men (people),of men (people),True
+curated:noster_4kgs,w:noster,our,our,True
+curated:ruinam_4kgs,curated:ruinam,downfall (stumbling),downfall (stumbling),True
+curated:foenum_4kgs,w:foen,hay,hay,True
+curated:venisti_4kgs,curated:venisti,you came,you came,True
+curated:signum_4kgs,curated:signum,sign,sign,True
+curated:quodcumque_4kgs,curated:quodcumque,whatever,whatever,True
+curated:fuerit_will_have_been_4kgs2,curated:fuerit_is_b1,will have been,will have been,False
+curated:salvetur_4kgs,curated:salvetur,be preserved,be preserved,False
+curated:mansit_4kgs,curated:mansit,remained (stayed),remained (stayed),True
+curated:mortem_4kgs,w:mort,death,death,True
+curated:memento_4kgs,curated:memento,remember!,remember!,True
+curated:flevit_4kgs,curated:flevit,wept,wept,True
+curated:addam_4kgs,curated:addam,I will add,I will add,True
+curated:revertatur_4kgs,curated:revertatur,let him return,let him return,True
+curated:totidem_4kgs,curated:totidem,as many (the same number),as many (the same number),True
+curated:nihil_4kgs,w:nihil,nothing,nothing,True
+curated:manasses_4kgs,w:manass,Manasses,Manasses,True
+curated:faceret_he_might_make_4kgs,curated:faceret_deu,he might make (do),he might make (do),True
+curated:idolum_4kgs,curated:idolum,idol,idol,True
+curated:faciam_i_will_make_4kgs,curated:faciam,I will make (do),I will make (do),True
+curated:pedem_4kgs,w:ped,foot,foot,True
+curated:tamen_4kgs,curated:tamen,yet (nevertheless),yet (nevertheless),True
+curated:mandavit_4kgs,curated:mandavit_num,commanded,commanded,True
+curated:locutusque_4kgs,curated:locutusque,and spoke,and spoke,True
+curated:amorrhaei_4kgs,curated:amorrhaei_deu,Amorrhaei (proper name: Amorite),Amorrhaei (proper name: Amorite),True
+curated:audierit_4kgs,curated:audierit_num_b1,will have heard,will have heard,False
+curated:pondus_4kgs,curated:pondus,weight,weight,True
+curated:solent_4kgs,curated:solent,are accustomed,are accustomed,True
+curated:tradam_4kgs,curated:tradam,I will hand over,I will hand over,True
+curated:absque_4kgs,curated:absque_without,without,without,True
+curated:dederunt_4kgs,curated:dederunt,gave,gave,True
+curated:nostri_4kgs,curated:nostri_our_num,our,our,True
+curated:legis_of_the_law_4kgs,curated:legis,of the law,of the law,False
+curated:congregati_4kgs,curated:congregati,gathered together,gathered together,True
+curated:audientibus_4kgs,curated:audientibus,hearing,hearing,True
+curated:gradum_4kgs,w:grad,step,step,True
+curated:delevit_destroyed_4kgs2,curated:delevit,destroyed,destroyed,False
+curated:lucum_4kgs,curated:lucum,grove,grove,False
+curated:foras_4kgs,curated:foras,outside (out),outside (out),True
+curated:mulieres_4kgs,curated:mulieres,women,women,True
+curated:cucurrit_4kgs,curated:cucurrit,ran,ran,True
+curated:idolo_4kgs,curated:idolo_deu,the idol,the idol,False
+curated:chamos_4kgs,curated:chamos,Chamos (proper name: Chemosh),Chamos (proper name: Chemosh),True
+curated:ammon_4kgs,curated:ammon,Ammon,Ammon,True
+curated:loca_4kgs,curated:loca_num,places,places,True
+curated:tale_4kgs,curated:tale,such (a thing),such (a thing),True
+curated:undecim_4kgs,w:undecim,eleven,eleven,True
+curated:ascenderunt_4kgs,curated:ascenderunt,came up,came up,True
+curated:egressusque_4kgs,curated:egressusque,and went out,and went out,True
+curated:suscepit_4kgs,curated:suscepit,received,received,True
+curated:nihilque_4kgs,curated:nihilque,and nothing,and nothing,True
+curated:uxores_4kgs,curated:uxores,wives,wives,True
+curated:judices_4kgs,curated:judices,judges,judges,True
+curated:mensis_4kgs,w:mensis,month,month,True
+curated:exstruxerunt_4kgs,curated:exstruxerunt,built,built,True
+curated:panis_bread_4kgs,w:panis,bread,bread,True
+curated:judicium_4kgs,curated:judicium_num,judgment,judgment,True
+curated:reliquam_4kgs,curated:reliquam,remaining (the rest),remaining (the rest),True
+curated:columnas_4kgs,curated:columnas,pillars,pillars,True
+curated:una_4kgs,curated:una,one,one,True
+curated:sexaginta_4kgs,w:sexaginta,sixty,sixty,True
+curated:inventi_4kgs,curated:inventi,found,found,True
+curated:audissent_4kgs,curated:audissent,had heard,had heard,False
+curated:bene_4kgs,curated:bene,well,well,True
+curated:semine_4kgs,w:semin,seed,seed,True
+curated:semper_4kgs,w:semper,always,always,True

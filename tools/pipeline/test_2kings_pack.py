@@ -217,7 +217,7 @@ class SecondKingsPackTest(unittest.TestCase):
         self.assertEqual([], user_notes.agent_text_in(g))
         for ref in ("8.17", "20.25"):
             self.assertEqual(g, tok(ref, "scriba"))
-        self.assertEqual(["scriba; noun m. nom. sg."], user_notes.agent_text_in({**g, "id": "curated:scriba_2sam"}))
+        self.assertEqual(["curated scriba 2sam", "scriba; noun m. nom. sg."], user_notes.agent_text_in({**g, "id": "curated:scriba_2sam"}))
         self.assertTrue(user_notes.agent_text_in({**g, "note": "Checked by Scriba."}))
 
     def test_line_read_senses(self):
@@ -239,8 +239,8 @@ class SecondKingsPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.30-poc", SECOND_KINGS["meta"]["version"])
-        self.assertEqual("0.1.30-poc", B.PACK_VERSION)
-        self.assertEqual(("0.1.30-poc", 10, 8713, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual("0.1.32-poc", B.PACK_VERSION)
+        self.assertEqual(("0.1.32-poc", 12, 10249, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         report = json.loads((ROOT / "reports" / "pack_2kings.json").read_text(encoding="utf-8"))
         self.assertEqual((24, 695, 14723, 3704, 0), (report["chapters"], report["verses"], report["tokens"], report["scribaRows"], report["glossStubTokens"]))
 

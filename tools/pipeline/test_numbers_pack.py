@@ -455,7 +455,7 @@ class NumbersPackTest(unittest.TestCase):
         num = CATALOG["books"][3]
         self.assertEqual(("Num", "Numbers", 3, 36, 1288), (num["osis"], num["title"], num["order"], num["chapters"], num["verses"]))
         self.assertEqual("data/books/Num.json.gz", num["assetGz"])
-        self.assertEqual(("0.1.30-poc", 10, 8713, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.32-poc", 12, 10249, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
 
 
 if __name__ == "__main__":

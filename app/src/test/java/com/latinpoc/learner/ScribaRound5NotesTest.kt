@@ -86,8 +86,16 @@ class ScribaRound5NotesTest {
     }
 
     private fun agentTextIn(g: Gloss): List<String> {
-        val exempt = g.id == "curated:scribe_2sam" && g.definition == "scriba; noun m. nom. sg."
-        val named = listOfNotNull(g.primary, if (exempt) null else g.definition, g.note, g.source) + g.senses
+        val exemptDefs = mapOf(
+            "curated:scribe_2sam" to "scriba; noun m. nom. sg.",
+            "curated:scribae_3kgs" to "scriba; noun m. nom. pl.",
+            "curated:scriba_4kgs" to "scriba; noun m. nom. sg.",
+            "curated:scribam_4kgs" to "scriba; noun m. acc. sg.",
+            "curated:scribae_4kgs" to "scriba; noun m. dat. sg.",
+        )
+        val exemptDef = exemptDefs[g.id] == g.definition
+        val normalizedId = if (g.id == "curated:scriba_4kgs") null else g.id.replace(':', ' ').replace('_', ' ')
+        val named = listOfNotNull(normalizedId, g.primary, if (exemptDef) null else g.definition, g.note, g.source) + g.senses
         return named.filter { agentNames.containsMatchIn(it) || processWording.containsMatchIn(it) }
     }
 
@@ -166,7 +174,9 @@ class ScribaRound5NotesTest {
         assertEquals(43, hebrew.count { it.source == "curated Biblical Latin (Ruth); Hebrew check" })
         assertEquals(6, hebrew.count { it.source == "curated Biblical Latin (1 Kings); Hebrew check" })
         assertEquals(5, hebrew.count { it.source == "curated Biblical Latin (2 Kings); Hebrew check" })
-        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5, hebrew.size)
+        assertEquals(4, hebrew.count { it.source == "curated Biblical Latin (3 Kings); Hebrew check" })
+        assertEquals(10, hebrew.count { it.source == "curated Biblical Latin (4 Kings); Hebrew check" })
+        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

@@ -28,6 +28,8 @@ GENERATED = [
     "app/src/main/assets/data/books/Ruth.json.gz",
     "app/src/main/assets/data/books/1Sam.json.gz",
     "app/src/main/assets/data/books/2Sam.json.gz",
+    "app/src/main/assets/data/books/1Kgs.json.gz",
+    "app/src/main/assets/data/books/2Kgs.json.gz",
     "reports/pack_ruth.json",
 ]
 

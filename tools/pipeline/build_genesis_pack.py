@@ -57,12 +57,16 @@ VULGATE_SECOND_KINGS = VENDOR / "open-bibles" / "lat-clementine-2kings.usfx.xml"
 DOUAY_SECOND_KINGS = VENDOR / "open-bibles" / "eng-dra-2kings.zefania.xml"
 VULGATE_FIRST_KINGS = VENDOR / "open-bibles" / "lat-clementine-1kings.usfx.xml"
 DOUAY_FIRST_KINGS = VENDOR / "open-bibles" / "eng-dra-1kings.zefania.xml"
+VULGATE_THIRD_KINGS = VENDOR / "open-bibles" / "lat-clementine-3kings.usfx.xml"
+DOUAY_THIRD_KINGS = VENDOR / "open-bibles" / "eng-dra-3kings.zefania.xml"
+VULGATE_FOURTH_KINGS = VENDOR / "open-bibles" / "lat-clementine-4kings.usfx.xml"
+DOUAY_FOURTH_KINGS = VENDOR / "open-bibles" / "eng-dra-4kings.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "68c23426015be6a6f3999f3997ee6278b7e9282af198013208cef6b3ddd96883"
+DRBO_DOUAY_SHA256 = "0c3559293ecbdfb5609ecb6f09df85a442f433d9f1c796976e5a3f87b89c8e86"
 
-PACK_VERSION = "0.1.30-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc"}
+PACK_VERSION = "0.1.32-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -129,7 +133,23 @@ SECOND_KINGS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (5, 25): (5, 26),
 }
 DOUAY_JOINED: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"2Sam": {(13, 39): (13, 38)}}
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE}
+THIRD_KINGS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (6, 25): (6, 26),
+    (6, 26): (6, 28),
+    (6, 27): (6, 29),
+    (6, 28): (6, 30),
+    (6, 29): (6, 31),
+    (6, 30): (6, 32),
+    (6, 31): (6, 33),
+    (6, 32): (6, 34),
+    (6, 33): (6, 35),
+    (6, 34): (6, 36),
+    (6, 35): (6, 37),
+    (6, 36): (6, 38),
+    (6, 37): (6, 39),
+    (6, 38): (6, 40),
+}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -161,6 +181,8 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
     "Judg": {
         (6, 10): "And I said: I am the Lord your God, fear not the gods of the Amorrhites, in whose land you dwell. And you would not hear my voice.",
     },
+    "1Kgs": {},
+    "2Kgs": {},
 }
 
 # Biblical Latin curated glosses — force correct primary for high-freq / false Whitaker.
@@ -4321,6 +4343,170 @@ SECOND_KINGS_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int]
     (11, 12): (("to day,", "today,", 1), ("to morrow", "tomorrow", 1),),
     (15, 20): (("to day", "today", 1),),
 }
+THIRD_KINGS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 48): (('seeing', 'seeing it.', 1), ),
+    (2, 3): (('thyself :', 'thyself:', 1), ),
+    (2, 7): (('t for', 'for', 1), ),
+    (2, 11): (('gears:', 'years:', 1), ),
+    (2, 15): (('nine,', 'mine,', 1), ),
+    (2, 38): (('good :', 'good:', 1), ),
+    (3, 2): (('far', 'for', 1), ),
+    (3, 5): (('saying :', 'saying:', 1), ),
+    (3, 6): (('at,', 'as,', 1), ),
+    (3, 14): (('Beep', 'keep', 1), ),
+    (4, 11): ((',11Benabinadab,', 'Benabinadab,', 1), ),
+    (4, 21): (('Philistines,.', 'Philistines,', 1), ),
+    (4, 26): (('thou- sand', 'thousand', 1), ),
+    (5, 5): (('saying: my', 'saying: Thy', 1), ('piece,', 'place,', 1), ),
+    (5, 13): (('cut', 'out', 1), ),
+    (6, 8): (('house :', 'house:', 1), ),
+    (6, 9): (('end', 'and', 1), ),
+    (6, 34): (('side :', 'side:', 1), ),
+    (7, 5): (('in-', 'in', 1), ),
+    (7, 17): (('cast :', 'cast:', 1), ),
+    (7, 45): (('Hi- ram', 'Hiram', 1), ),
+    (7, 48): (('leaves', 'loaves', 1), ),
+    (8, 7): (('art,', 'ark,', 1), ),
+    (8, 20): (('spoke :', 'spoke:', 1), ),
+    (8, 26): (('father', 'father.', 1), ),
+    (8, 34): (('for- give', 'forgive', 1), ),
+    (8, 41): (('every where', 'everywhere', 1), ),
+    (8, 55): (('a,', 'a', 1), ),
+    (8, 59): (('Lord, he', 'Lord, be', 1), ),
+    (8, 62): (('Israel', 'Israel with', 1), ),
+    (9, 11): (('11(Hiram', '(Hiram', 1), ),
+    (10, 16): (('sides', 'sicles', 1), ),
+    (10, 29): (('sides', 'sicles', 1), ),
+    (11, 6): (('net', 'not', 1), ),
+    (11, 21): (('add', 'said', 1), ),
+    (11, 23): (("'who", 'who', 1), ),
+    (11, 29): (('paste', 'pass', 1), ('held.', 'field.', 1), ),
+    (11, 31): ((',31And', 'And', 1), ),
+    (12, 11): (('a,', 'a', 1), ),
+    (12, 16): (('saying :', 'saying:', 1), ),
+    (12, 21): (('four- score', 'four-score', 1), ),
+    (12, 32): (('made :', 'made:', 1), ),
+    (13, 16): (('place :', 'place:', 1), ),
+    (13, 21): (('saying :', 'saying:', 1), ),
+    (13, 30): (('alas !', 'alas!', 1), ),
+    (14, 3): (('leaves,', 'loaves,', 1), ),
+    (14, 10): (('cut of', 'cut off', 1), ),
+    (14, 13): (('be- cause', 'because', 1), ),
+    (14, 21): (('wee', 'was', 1), ),
+    (14, 27): (('the.', 'the', 1), ),
+    (14, 29): (('end', 'and', 1), ),
+    (15, 3): (('end', 'and', 1), ),
+    (15, 10): (('end', 'and', 1), ),
+    (15, 18): (('servants :', 'servants:', 1), ),
+    (16, 1): (('saying :', 'saying:', 1), ),
+    (16, 28): (('d Amri', 'Amri', 1), ),
+    (17, 6): (('tile', 'the', 1), ),
+    (17, 20): (('a so', 'a sort', 1), ),
+    (17, 21): (('0', 'O', 1), ),
+    (18, 10): (('thee :', 'thee:', 1), ),
+    (18, 30): (('se', 'ye', 1), ),
+    (19, 5): (('end', 'and', 1), ),
+    (20, 4): (('0', 'O', 1), ),
+    (20, 6): (('To morrow', 'Tomorrow', 1), ),
+    (20, 26): (('p Benadad', 'Benadad', 1), ('ancient', 'and went', 1), ),
+    (20, 27): (('hocks', 'flocks', 1), ),
+    (20, 42): (('mall', 'man', 1), ),
+    (21, 5): (('bread ?', 'bread?', 1), ),
+    (21, 22): (('t house', 'house', 1), ),
+    (22, 4): (('Galaad ?', 'Galaad?', 1), ),
+    (22, 13): (('month', 'mouth', 1), ),
+    (22, 18): (('evil ?)', 'evil?)', 1), ),
+    (22, 33): (('king of', 'king of Israel,', 1), ),
+    (22, 37): (('b and', 'and', 1), ),
+    (22, 44): (('Set', 'yet', 1), ),
+    (22, 46): (('bat- ties,', 'battles,', 1), ),
+    (22, 50): (('ton', 'son', 1), ),
+    (22, 52): (('gear', 'year', 1), ),
+}
+THIRD_KINGS_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 25): (('to day,', 'today,', 1), ),
+    (6, 12): (('fulfil', 'fulfill', 1), ),
+    (12, 7): (('to day,', 'today,', 1), ),
+    (19, 2): (('to morrow', 'tomorrow', 1), ),
+}
+FOURTH_KINGS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 6): (('then', 'thou', 1), ),
+    (3, 1): (('m Josaphat', 'Josaphat', 1), ),
+    (4, 13): (('de', 'do', 1), ),
+    (4, 14): (('said :', 'said:', 1), ),
+    (4, 25): (('mall', 'man', 1), ('servant :', 'servant:', 1), ),
+    (4, 42): (('leaves', 'loaves', 1), ),
+    (4, 44): (('fief', 'set', 1), ),
+    (5, 4): (('tile', 'the', 1), ),
+    (5, 5): (('sad', 'said', 1), ('tell', 'ten', 1), ),
+    (5, 9): (('Iris', 'his', 1), ),
+    (5, 10): (('thee', 'thou', 1), ),
+    (5, 11): (('he would hare', 'he would have', 1), ('standing would hare', 'standing would have', 1), ),
+    (5, 13): (('shalt he', 'shalt be', 1), ),
+    (5, 15): (('be', 'he', 1), ),
+    (5, 21): ((',21And', 'And', 1), ),
+    (6, 24): (('tit', 'it', 1), ),
+    (7, 1): (('To morrow', 'Tomorrow', 1), ('hour', 'flour', 1), ),
+    (7, 2): (('hood-gates', 'flood-gates', 1), ),
+    (7, 15): (('end', 'and', 1), ),
+    (7, 19): (("mall of'", 'man of', 1), ),
+    (8, 10): (('bat', 'but', 1), ),
+    (8, 12): (('then', 'thou', 1), ),
+    (8, 15): (('pouted', 'poured', 1), ),
+    (8, 24): (('Iris', 'his', 1), ),
+    (9, 1): (('slid', 'and', 1), ),
+    (9, 4): (('awry', 'away', 1), ),
+    (9, 6): (('Israel :', 'Israel:', 1), ),
+    (9, 8): (('well,', 'wall,', 1), ),
+    (9, 15): (('mall', 'man', 1), ),
+    (9, 18): (('said :', 'said:', 1), ),
+    (9, 22): (('peace ?', 'peace?', 1), ),
+    (9, 24): (('Iris', 'his', 1), ),
+    (9, 25): (('saying :', 'saying:', 1), ),
+    (9, 27): (('house :', 'house:', 1), ),
+    (9, 32): (('said :', 'said:', 1), ),
+    (10, 32): (('he', 'be', 1), ),
+    (10, 33): (('Amen,', 'Arnon,', 1), ),
+    (11, 4): (('seat,', 'sent,', 1), ),
+    (12, 12): (('uphold the house', 'uphold the house.', 1), ),
+    (12, 16): (('sine,', 'sins,', 1), ),
+    (13, 8): (('Rut', 'But', 1), ),
+    (13, 11): (('sine', 'sins', 1), ),
+    (13, 18): (('him :', 'him:', 1), ),
+    (13, 25): (('d the', 'the', 1), ),
+    (14, 2): (('gears', 'years', 1), ),
+    (14, 7): (('h in', 'in', 1), ),
+    (14, 23): (('k son', 'son', 1), ('years :', 'years:', 1), ),
+    (14, 28): (('velour, where- with', 'valour, wherewith', 1), ),
+    (15, 20): (('sides', 'sicles', 1), ),
+    (15, 36): (('end', 'and', 1), ),
+    (15, 37): (('Basin', 'Rasin', 1), ),
+    (16, 2): (('Cod,', 'God,', 1), ),
+    (16, 5): (('Basin', 'Rasin', 1), ),
+    (16, 9): (('Basin', 'Rasin', 1), ),
+    (16, 10): (('end', 'and', 1), ),
+    (18, 1): (('m Ezechias', 'Ezechias', 1), ),
+    (18, 4): (('n high', 'high', 1), ),
+    (18, 34): (('end', 'and', 1), ),
+    (19, 18): (('Rods,', 'gods,', 1), ),
+    (19, 36): (('re- turned', 'returned', 1), ),
+    (20, 13): (('showed', 'shewed', 1), ),
+    (21, 17): (('end', 'and', 1), ),
+    (22, 3): (('b king', 'king', 1), ),
+    (23, 8): (('tile', 'the', 1), ),
+    (23, 13): (('O which', 'which', 1), ),
+    (23, 30): (('Iris', 'his', 1), ),
+    (24, 12): (('end', 'and', 1), ),
+    (24, 20): (('face :', 'face:', 1), ),
+    (25, 1): (('end', 'and', 1), ),
+    (25, 24): (('saying :', 'saying:', 1), ),
+}
+FOURTH_KINGS_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (4, 23): (('to day', 'today', 1), ),
+    (6, 28): (('to day,', 'today,', 1), ('to morrow.', 'tomorrow.', 1), ),
+    (7, 18): (('to morrow', 'tomorrow', 1), ),
+    (10, 6): (('to morrow', 'tomorrow', 1), ),
+}
 DOUAY_FIXES = {
     "Gen": (GENESIS_DOUAY_FIXES, GENESIS_DOUAY_STYLE_FIXES),
     "Exo": (EXODUS_DOUAY_FIXES, EXODUS_DOUAY_STYLE_FIXES),
@@ -4331,6 +4517,8 @@ DOUAY_FIXES = {
     "Ruth": (RUTH_DOUAY_FIXES,),
     "1Sam": (FIRST_KINGS_DOUAY_FIXES, FIRST_KINGS_DOUAY_STYLE_FIXES),
     "2Sam": (SECOND_KINGS_DOUAY_FIXES, SECOND_KINGS_DOUAY_STYLE_FIXES),
+    "1Kgs": (THIRD_KINGS_DOUAY_FIXES, THIRD_KINGS_DOUAY_STYLE_FIXES),
+    "2Kgs": (FOURTH_KINGS_DOUAY_FIXES, FOURTH_KINGS_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
@@ -7153,13 +7341,16 @@ def scriba_row_text(row: dict) -> tuple[str, str | None]:
 
 
 def lepra_nfkc(text: str) -> str:
-    return "".join(c if c.isspace() else re.sub(r"\s", "", unicodedata.normalize("NFKC", c)) for c in text).casefold()
+    nfkc = "".join(c if c.isspace() else re.sub(r"\s", "", unicodedata.normalize("NFKC", c)) for c in text).casefold()
+    return "".join(ch for ch in unicodedata.normalize("NFKD", nfkc) if unicodedata.category(ch) != "Mn")
 
 
 def lepra_ruled_out(text: str) -> bool:
     nfkc = lepra_nfkc(text)
-    folded = LEPRA_SEPARATORS.sub(" ", LEPRA_DROPPED.sub("", nfkc.replace("w/", "with ")))
-    if LEPRA_BANNED.search(folded):
+    expanded = nfkc.replace("w/", "with ")
+    folded = LEPRA_SEPARATORS.sub(" ", LEPRA_DROPPED.sub("", expanded))
+    spaced = re.sub(r"[^a-z0-9]+", " ", expanded)
+    if LEPRA_BANNED.search(folded) or LEPRA_BANNED.search(spaced):
         return True
     return any(LEPRA_TSARAAT.fullmatch(re.sub(r"[^a-z]", "", inner)) for inner in LEPRA_PARENTHESES.findall(nfkc))
 
@@ -8297,6 +8488,230 @@ def build_deuteronomy(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str
     return pack, stats, notes
 
 
+THIRD_KINGS_SCRIBA_FINAL = scriba_v0119.DATA / "3kings_scriba_final.json"
+THIRD_KINGS_SCRIBA_SHA256 = "e57daf9bea2f505280a2d38ab4c830d23c2e6876c6e1b7a98647c1249c9a1bcb"
+THIRD_KINGS_SCRIBA_ROWS = 4074
+THIRD_KINGS_KEY_REUSE = scriba_v0119.DATA / "3kings_key_reuse_map.csv"
+THIRD_KINGS_SOURCE = "curated Biblical Latin (3 Kings); reviewed"
+THIRD_KINGS_HEBREW_SOURCE = "curated Biblical Latin (3 Kings); Hebrew check"
+
+
+def third_kings_rows() -> list[dict]:
+    raw = THIRD_KINGS_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == THIRD_KINGS_SCRIBA_SHA256, THIRD_KINGS_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == THIRD_KINGS_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown 3 Kings row status: {sorted(unknown)}")
+    return rows
+
+
+def third_kings_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = third_kings_rows()
+    with THIRD_KINGS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_3kgs")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = THIRD_KINGS_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else THIRD_KINGS_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_third_kings(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_THIRD_KINGS, "1KI")
+    eng = parse_douay(DOUAY_THIRD_KINGS)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = third_kings_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("1Kgs", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"1Kgs.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "1Kgs",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"},
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["1Kgs"],
+            "scope": "3 Kings (Clementine Vulgate)",
+            "book": "1Kgs",
+            "title": "3 Kings",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "1Kgs", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": THIRD_KINGS_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
+FOURTH_KINGS_SCRIBA_FINAL = scriba_v0119.DATA / "4kings_scriba_final.json"
+FOURTH_KINGS_SCRIBA_SHA256 = "88850344040d6d2e3d8bd70e9e8bc5456c6d4f84d5a7173af91562dfa433bc8a"
+FOURTH_KINGS_SCRIBA_ROWS = 3706
+FOURTH_KINGS_KEY_REUSE = scriba_v0119.DATA / "4kings_key_reuse_map.csv"
+FOURTH_KINGS_SOURCE = "curated Biblical Latin (4 Kings); reviewed"
+FOURTH_KINGS_HEBREW_SOURCE = "curated Biblical Latin (4 Kings); Hebrew check"
+
+
+def fourth_kings_rows() -> list[dict]:
+    raw = FOURTH_KINGS_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == FOURTH_KINGS_SCRIBA_SHA256, FOURTH_KINGS_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == FOURTH_KINGS_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown 4 Kings row status: {sorted(unknown)}")
+    return rows
+
+
+def fourth_kings_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = fourth_kings_rows()
+    with FOURTH_KINGS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_4kgs")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = FOURTH_KINGS_HEBREW_SOURCE if row["hebrewCheck"] == "applied" else FOURTH_KINGS_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_fourth_kings(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_FOURTH_KINGS, "2KI")
+    eng = parse_douay(DOUAY_FOURTH_KINGS)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = fourth_kings_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("2Kgs", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"2Kgs.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "2Kgs",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"},
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["2Kgs"],
+            "scope": "4 Kings (Clementine Vulgate)",
+            "book": "2Kgs",
+            "title": "4 Kings",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "2Kgs", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": FOURTH_KINGS_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def pack_version_key(version: str) -> tuple[int, ...]:
     return tuple(int(part) for part in version.removesuffix("-poc").split("."))
 
@@ -8459,16 +8874,20 @@ def build(out_root: Path = ROOT):
     reviewed_notes = {**reviewed_notes, **ruth_notes}
     second_kings_pack, second_kings_stats, second_kings_notes = build_second_kings(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **second_kings_notes}
+    third_kings_pack, third_kings_stats, third_kings_notes = build_third_kings(gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **third_kings_notes}
+    fourth_kings_pack, fourth_kings_stats, fourth_kings_notes = build_fourth_kings(gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **fourth_kings_notes}
     first_kings_pack, first_kings_stats, first_kings_notes = build_first_kings(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **first_kings_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats)
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings and 2 Kings (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings)",
+        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings and 4 Kings (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -8571,6 +8990,26 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/2Sam.json",
                 "assetGz": "data/books/2Sam.json.gz",
             },
+            {
+                "osis": "1Kgs",
+                "title": "3 Kings",
+                "division": "Historical books",
+                "order": 10,
+                "chapters": third_kings_stats["chapters"],
+                "verses": third_kings_stats["verses"],
+                "asset": "data/books/1Kgs.json",
+                "assetGz": "data/books/1Kgs.json.gz",
+            },
+            {
+                "osis": "2Kgs",
+                "title": "4 Kings",
+                "division": "Historical books",
+                "order": 11,
+                "chapters": fourth_kings_stats["chapters"],
+                "verses": fourth_kings_stats["verses"],
+                "asset": "data/books/2Kgs.json",
+                "assetGz": "data/books/2Kgs.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -8588,7 +9027,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -8613,6 +9052,8 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Ruth.json", ruth_pack)
     write_json_gz(ASSETS / "books" / "1Sam.json", first_kings_pack)
     write_json_gz(ASSETS / "books" / "2Sam.json", second_kings_pack)
+    write_json_gz(ASSETS / "books" / "1Kgs.json", third_kings_pack)
+    write_json_gz(ASSETS / "books" / "2Kgs.json", fourth_kings_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -8773,6 +9214,8 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_ruth.json").write_text(json.dumps(ruth_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_1kings.json").write_text(json.dumps(first_kings_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_2kings.json").write_text(json.dumps(second_kings_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_3kings.json").write_text(json.dumps(third_kings_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_4kings.json").write_text(json.dumps(fourth_kings_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))

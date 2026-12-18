@@ -210,24 +210,41 @@ class LeftoverGuardTest(unittest.TestCase):
                     for verse in data["verses"]:
                         verse.pop("latin", None)
                         for word in verse["words"]:
+                            if path.name == "2Kgs.json.gz" and (verse["chapter"], verse["verse"]) == (25, 19) and word.get("la") == "Sopher" and word.get("phonetic") == "sofer":
+                                word.pop("phonetic", None)
                             word.pop("la", None)
                             word.pop("lemmaId", None)
                 text = json.dumps(data, ensure_ascii=False).encode()
             if path.name == "glosses.json.gz":
                 glosses = json.loads(text)
                 for (gid, field), value in user_notes.AGENT_EXEMPT_FIELDS.items():
-                    if glosses.get(gid, {}).get(field) == value:
+                    if field != "id" and glosses.get(gid, {}).get(field) == value:
                         del glosses[gid][field]
+                for (gid, field), value in user_notes.AGENT_EXEMPT_FIELDS.items():
+                    if field == "id" and glosses.get(gid, {}).get("id") == value:
+                        entry = glosses.pop(gid)
+                        del entry["id"]
+                        glosses["curated:exempt_latin_lemma"] = entry
                 text = json.dumps(glosses, ensure_ascii=False).encode()
             self.assertIsNone(re.search(user_notes.AGENT_NAMES.pattern.encode(), text, re.I), str(path))
 
     def test_the_agent_exemption_is_the_scribe_definition_only(self):
-        self.assertEqual({("curated:scribe_2sam", "definition"): "scriba; noun m. nom. sg."}, user_notes.AGENT_EXEMPT_FIELDS)
+        self.assertEqual({
+            ("curated:scribe_2sam", "definition"): "scriba; noun m. nom. sg.",
+            ("curated:scribae_3kgs", "definition"): "scriba; noun m. nom. pl.",
+            ("curated:scriba_4kgs", "id"): "curated:scriba_4kgs",
+            ("curated:scriba_4kgs", "definition"): "scriba; noun m. nom. sg.",
+            ("curated:scribam_4kgs", "definition"): "scriba; noun m. acc. sg.",
+            ("curated:scribae_4kgs", "definition"): "scriba; noun m. dat. sg.",
+        }, user_notes.AGENT_EXEMPT_FIELDS)
         scribe = shipped_glosses()["curated:scribe_2sam"]
         self.assertEqual([], user_notes.agent_text_in(scribe))
         self.assertEqual(["scriba; noun"], user_notes.agent_text_in({**scribe, "definition": "scriba; noun"}))
         self.assertEqual(["scriba; noun m. nom. sg."], user_notes.agent_text_in({**scribe, "id": "curated:scribe_2sam_x"}))
         self.assertEqual(["scriba"], user_notes.agent_text_in({**scribe, "note": "scriba"}))
+        scribe4 = shipped_glosses()["curated:scriba_4kgs"]
+        self.assertEqual([], user_notes.agent_text_in(scribe4))
+        self.assertEqual(["scriba"], user_notes.agent_text_in({**scribe4, "note": "scriba"}))
 
     def test_no_shipped_gloss_names_an_agent_or_carries_process_wording_in_any_field(self):
         self.assertEqual({}, {gid: user_notes.agent_text_in(g) for gid, g in shipped_glosses().items() if user_notes.agent_text_in(g)})
@@ -340,10 +357,11 @@ class ScribaRound5NoteTest(unittest.TestCase):
 
 
 class AgentNameScopeTest(unittest.TestCase):
-    def test_the_guard_reads_definition_note_source_primary_and_senses_but_not_ids(self):
+    def test_the_guard_reads_normalized_ids_definition_note_source_primary_and_senses(self):
         gloss = {"id": "curated:scribe_2sam", "primary": "scribe", "senses": ["scribe"], "definition": "scriba; noun m. nom. sg.", "note": "Gloss ≠ verse translation.", "source": "curated Biblical Latin (2 Kings); reviewed"}
         self.assertEqual([], user_notes.agent_text_in(gloss))
-        self.assertEqual(["scriba; noun m. nom. sg."], user_notes.agent_text_in({**gloss, "id": "curated:scriba_2sam"}))
+        self.assertEqual(["curated scriba 2sam", "scriba; noun m. nom. sg."], user_notes.agent_text_in({**gloss, "id": "curated:scriba_2sam"}))
+        self.assertEqual(["curated andy x"], user_notes.agent_text_in({"id": "curated:andy_x", "primary": "p", "senses": []}))
         for field, value in (("definition", "scriba; noun"), ("note", "Scriba's reading."), ("source", "Sofer check"), ("primary", "scriba"), ("senses", ["Andy's sense"])):
             with self.subTest(field=field):
                 self.assertTrue(user_notes.agent_text_in({**gloss, field: value}))

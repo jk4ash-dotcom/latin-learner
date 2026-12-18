@@ -1331,7 +1331,7 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 - **2 Kings:** extracted from the same pinned Vulgate and Douay files (`2SA 10 2Kings`); 24 chapters, 695 verses, 14,723 tokens, 3,566 distinct forms. The book code is `2Sam` (OSIS). The Douay text comes from the source table, the 5:10 restore, the 13:39 join and the 29 counted fixes above (25 in `SECOND_KINGS_DOUAY_FIXES`, 4 in `SECOND_KINGS_DOUAY_STYLE_FIXES`); every 2 Kings verse but the joined 13:39 equals the drbo.org pin. The scribe row's key `curated:scriba_2sam` ships as `curated:scribe_2sam` (`SECOND_KINGS_IDS`), so no id names an agent; its Latin lemma stays in the definition. Every 2 Kings token carries a reviewed gloss; no `stub:*` gloss ships. Scriba's final file (`2kings_scriba_final.json`, sha256 dbe1e290e1a50ad918ec86a3796c51130dac57ff64bfc91dd84bb23f191cca05, 3,704 rows on 14,723 tokens, all `final`, copied unchanged and pinned in the build as `SECOND_KINGS_SCRIBA_SHA256` and `SECOND_KINGS_SCRIBA_ROWS`) applies per token by `c.v#n`; the build accepts only `final`. Where `2kings_key_reuse_map.csv` marks a row's wording as the same as an older id, the older id ships under the Numbers rules. A row whose key is already an earlier id with other text ships under `<key>_2sam`. 1,665 Scriba rows ship on earlier ids; 2,039 new gloss entries. 2 Kings ships at 0.1.30-poc, and the catalog at 0.1.30-poc.
 
 ### drbo.org pin
-`vendor/drbo/drbo_douay.json` (sha256 68c23426015be6a6f3999f3997ee6278b7e9282af198013208cef6b3ddd96883, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
+`vendor/drbo/drbo_douay.json` (sha256 0c3559293ecbdfb5609ecb6f09df85a442f433d9f1c796976e5a3f87b89c8e86, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
 
 | page | sha256 |
 |------|--------|
@@ -1641,3 +1641,264 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 ```bash
 python3 tools/pipeline/build_genesis_pack.py
 ```
+
+## 3 Kings (`1Kgs`, 0.1.31-poc) and 4 Kings (`2Kgs`, 0.1.32-poc)
+
+- **3 Kings (`1Kgs`, 0.1.31-poc):**
+  - `tools/pipeline/data/3kings_scriba_final.json` sha256 `e57daf9bea2f505280a2d38ab4c830d23c2e6876c6e1b7a98647c1249c9a1bcb` (4,074 rows, 817 verses, 17,319 tokens, 0 stubs).
+  - `vendor/open-bibles/lat-clementine-3kings.usfx.xml` sha256 `ad9b38d0ecfc965eda81512612a59e7f773e7733e82c2ba519b63c6c004711ca`; `vendor/open-bibles/eng-dra-3kings.zefania.xml` sha256 `086c4addc88c5b7543e761378077b831f5dc2b5826526869bd2febed3ef700e3`.
+  - Douay English: ch. 6 remapped (`6:25 -> 6:26`, `6:26..38 -> 6:28..40`, dropping the Zefania 6:25 dummy), 81 counted error fixes and 4 counted style fixes so all 817 verses match drbo.org word for word.
+- **4 Kings (`2Kgs`, 0.1.32-poc):**
+  - `tools/pipeline/data/4kings_scriba_final.json` sha256 `88850344040d6d2e3d8bd70e9e8bc5456c6d4f84d5a7173af91562dfa433bc8a` (3,706 rows, 719 verses, 16,061 tokens, 0 stubs).
+  - `vendor/open-bibles/lat-clementine-4kings.usfx.xml` sha256 `640f161f7009b0a765227c7204544caa5c203d0bee33e96b56913c72185e217d`; `vendor/open-bibles/eng-dra-4kings.zefania.xml` sha256 `cb09fbd00878b213a0035207ad280053e28765671f76089f56567c9dd86d5149`.
+  - Douay English: no verse shifts, 75 counted error fixes and 5 counted style fixes so all 719 verses match drbo.org word for word.
+  - 4 Kings 15:13 (`trigesimo novo anno`) stays glossed as printed (`novo` -> "new", note `As printed: novo ("new"), between trigesimo and anno.`).
+
+### drbo.org chapter pages (3 Kings and 4 Kings)
+
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/11001.htm | 265bc4a265ae90edb280d31d69dfbac439cdca2bbd3ca0c274001270ca91a523 |
+| https://www.drbo.org/chapter/11002.htm | 707c4647ba977672e848150662e9bc900eb8af05072e94e27a751fa40d3472f3 |
+| https://www.drbo.org/chapter/11003.htm | 56db5ff8280a35f1b244b90a41a7623467ef0f0b4ece5cb7fa6a8cdb9406e888 |
+| https://www.drbo.org/chapter/11004.htm | bc813c03fe922e84336c76f2cb4e797df0f7b056e4a223997d9b62e115f01a82 |
+| https://www.drbo.org/chapter/11005.htm | f7a4cea87569caeb9bbdcf1f6cdbab8f0760d3a6241f76e4b1874d8abe6b4d74 |
+| https://www.drbo.org/chapter/11006.htm | 8e061ac49e253f4b2e84778de505d296fdc02dd00b83b91ddcd016413c5b9422 |
+| https://www.drbo.org/chapter/11007.htm | 8658e9dc201d8c040c080a003be96c557a786c559e29a7d895df5eaa9f5f80b7 |
+| https://www.drbo.org/chapter/11008.htm | fa224eefe8968f17508b00704a0c85fc42e65395bc05a890d15cbfefa62272fb |
+| https://www.drbo.org/chapter/11009.htm | 947a26c1d852ab79b11b46d564f5b79569f21a34191a6a001b7b2f135e2af4f8 |
+| https://www.drbo.org/chapter/11010.htm | 477371219ab4012b1a6231aeb25d8d89e2e6662b0e70d344031a41bf653f1d75 |
+| https://www.drbo.org/chapter/11011.htm | 28ed826b589c22f2207a57a77b8e0a8943014e1e201a17d713b61e978ad2127f |
+| https://www.drbo.org/chapter/11012.htm | ebe01ff3e69c2bfe5855a5ed142127d19341a2d5631694e09413594d50953a59 |
+| https://www.drbo.org/chapter/11013.htm | 3928329e8b0909f5e4e969db7aa305ebf2651fc81b387ac755186d382a557082 |
+| https://www.drbo.org/chapter/11014.htm | f9f511cbbb6a293b2aba4ef39848f66c809c69e1b940280f0b0556efff5106c7 |
+| https://www.drbo.org/chapter/11015.htm | 60a74e8a8aa2c11f8ae750e81943767a181ed62364579ebdc085c517d19c252c |
+| https://www.drbo.org/chapter/11016.htm | d8222adf50dfad0d8253523c4536561d46bcd55efadc5e603162498797679135 |
+| https://www.drbo.org/chapter/11017.htm | 393e8a10db19b68d1136c289101c3f3f0b8266560109e246412a826b7529b3dd |
+| https://www.drbo.org/chapter/11018.htm | 85408384e3cfb02a449bdef6c5a00c5a9af187301a4748af46cc54d8f7877eb8 |
+| https://www.drbo.org/chapter/11019.htm | 7727a645589fd9da3a5378493d2eb0a77e8950dfea157e04591f5d3cfcc88055 |
+| https://www.drbo.org/chapter/11020.htm | fa89d1ee2c128eb2e392e993459fa227d45dde8b281a25492407ff4b55f81c51 |
+| https://www.drbo.org/chapter/11021.htm | 84b7f7ef5380a0fecc66c78222cbab378e700425a72c7576d366608c0265df28 |
+| https://www.drbo.org/chapter/11022.htm | 512bd5b5cda1100fc9a3adfa280252951d7da9204d9e1d292466401fd15b53a8 |
+| https://www.drbo.org/chapter/12001.htm | 6e13215a22fa9d75ecf0362cd30b70d3c8e29315f6553755280f51b9c5b23b71 |
+| https://www.drbo.org/chapter/12002.htm | b13ff6d4f4a436b574fd6d4140dcfaa85ca0f5b0e04a90f94083231d0f4197b9 |
+| https://www.drbo.org/chapter/12003.htm | 726e7090b2378d0d6caf438c0b86c688eba5a2bd5acbb0735ac40220b245bd87 |
+| https://www.drbo.org/chapter/12004.htm | 04c28c93bb2644723789f83310a70c7a7941b955846c2d8fe7e4992127d30192 |
+| https://www.drbo.org/chapter/12005.htm | 19f9692763397140255632fbc69317b48b715ae1ededbb0515312d8cfbf09db0 |
+| https://www.drbo.org/chapter/12006.htm | 1582eaf2fa24c2aff1e79e8d068ed401f2b6d8fcae2ab3e0618f7c8b23867856 |
+| https://www.drbo.org/chapter/12007.htm | 8a813e2a3412d27825122bc687b7e99caed830bb603b2a6258e97166ca84ac2b |
+| https://www.drbo.org/chapter/12008.htm | e16db225789c86b936eb96b602c274ffd2f6b863061d6af6a4206738c593f25d |
+| https://www.drbo.org/chapter/12009.htm | 3092f87d402114dd43ac56703c9ef31536712fa3d00fbc9922a414b623bf0b67 |
+| https://www.drbo.org/chapter/12010.htm | c01b72b2e11ef2fb2199c3fe1468e18c41e36bc1fbb33048232f748684f5e0e9 |
+| https://www.drbo.org/chapter/12011.htm | acb2b31641e835de8e70b08a72732469f7f46ab1aae62e1503f21866b0736f60 |
+| https://www.drbo.org/chapter/12012.htm | 77cd13bd6e2553c3e873a60e8d05436aafad7cee9801e05fd6a7cb5e1cc5fb2a |
+| https://www.drbo.org/chapter/12013.htm | c91c801d25f045201fb3cc5b571567dae1375a62b0c019fa235794624d0d019c |
+| https://www.drbo.org/chapter/12014.htm | f48ab2b0843dbb940532b721d36e48f112e55d0717640e9ef1b253391e61a3cf |
+| https://www.drbo.org/chapter/12015.htm | cf89750fe144ac163baf449d2e41fa3dd460a2c99dee2120cdb2cd6d9a278ec1 |
+| https://www.drbo.org/chapter/12016.htm | 66122d6a6ffaad541a54e64687155b35fd9af4da0707b295a18abf06cb6945c6 |
+| https://www.drbo.org/chapter/12017.htm | a43d51d743848fd4a234ca48d818306ef7ea3a58d1c63bdee701a2ac557e0ddc |
+| https://www.drbo.org/chapter/12018.htm | 43ea859216b6a629cf423b71edaa56bd603956d2214ee244181b26588ad32752 |
+| https://www.drbo.org/chapter/12019.htm | e3167c87ee20ead7504ed3c2a54a7f9dfca2e3e69f1b19203e81adf5d427a811 |
+| https://www.drbo.org/chapter/12020.htm | 0e114899e03163a54bebcff29d9fdfdcc5434e8fdc64e880c1fb14624428ca2f |
+| https://www.drbo.org/chapter/12021.htm | 1734a328afd4c26661825ea1db2445b7d69e8eeac6d9f17799d585ef17e8809f |
+| https://www.drbo.org/chapter/12022.htm | 45bc49e766849fa9bd5f74b8775ff3a2170125946c520459be501c443fd3f222 |
+| https://www.drbo.org/chapter/12023.htm | cb9deae6cfed2f9325fb07cc528ddc1f04e1b997022624b062972964be3d5cce |
+| https://www.drbo.org/chapter/12024.htm | 68f25608de04166c8140f379a5e245033a3e86467ebc0fea2a2cec03799bdf37 |
+| https://www.drbo.org/chapter/12025.htm | 9b7b0e7dd83c5b3dd8558ce40ccb0e43d813bb0ae0d6043822a4cb074acc3751 |
+
+### Douay numbering, 3 Kings
+3 Kings (Vulgate 3 Regum = 1 Kings) has 22 chapters and 817 verses in the Clementine Vulgate and on drbo.org; every Latin verse has its own Douay verse, so nothing is restored and nothing is merged. eng-dra chapter 6 is shifted: its 6:25 is a dummy verse, its 6:26 holds drbo 6:25, it has no 6:27, and its 6:28-6:40 hold drbo 6:26-6:38. `THIRD_KINGS_DOUAY_SOURCE` maps (6, 25) to eng-dra (6, 26) and (6, 26)-(6, 38) to eng-dra (6, 28)-(6, 40). The dummy verse is never used. Hebrew numbering: Latin 4:21-34 = Hebrew 5:1-14 and Latin 5:1-18 = Hebrew 5:15-32; the Douay follows the Vulgate numbers.
+
+### Douay corrections, 3 Kings (`THIRD_KINGS_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one fix, applied to one verse as a whole-word match that must occur exactly the given number of times: OCR words (for example gears, Beep, hocks, mall, sides for sicles), stray verse numbers and letters, and missing words and full stops that drbo.org prints.
+
+| 1Kgs | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 1.48 | seeing | seeing it. | 1 |
+| 2.3 | thyself : | thyself: | 1 |
+| 2.7 | t for | for | 1 |
+| 2.11 | gears: | years: | 1 |
+| 2.15 | nine, | mine, | 1 |
+| 2.38 | good : | good: | 1 |
+| 3.2 | far | for | 1 |
+| 3.5 | saying : | saying: | 1 |
+| 3.6 | at, | as, | 1 |
+| 3.14 | Beep | keep | 1 |
+| 4.11 | ,11Benabinadab, | Benabinadab, | 1 |
+| 4.21 | Philistines,. | Philistines, | 1 |
+| 4.26 | thou- sand | thousand | 1 |
+| 5.5 | saying: my | saying: Thy | 1 |
+| 5.5 | piece, | place, | 1 |
+| 5.13 | cut | out | 1 |
+| 6.8 | house : | house: | 1 |
+| 6.9 | end | and | 1 |
+| 6.34 | side : | side: | 1 |
+| 7.5 | in- | in | 1 |
+| 7.17 | cast : | cast: | 1 |
+| 7.45 | Hi- ram | Hiram | 1 |
+| 7.48 | leaves | loaves | 1 |
+| 8.7 | art, | ark, | 1 |
+| 8.20 | spoke : | spoke: | 1 |
+| 8.26 | father | father. | 1 |
+| 8.34 | for- give | forgive | 1 |
+| 8.41 | every where | everywhere | 1 |
+| 8.55 | a, | a | 1 |
+| 8.59 | Lord, he | Lord, be | 1 |
+| 8.62 | Israel | Israel with | 1 |
+| 9.11 | 11(Hiram | (Hiram | 1 |
+| 10.16 | sides | sicles | 1 |
+| 10.29 | sides | sicles | 1 |
+| 11.6 | net | not | 1 |
+| 11.21 | add | said | 1 |
+| 11.23 | 'who | who | 1 |
+| 11.29 | paste | pass | 1 |
+| 11.29 | held. | field. | 1 |
+| 11.31 | ,31And | And | 1 |
+| 12.11 | a, | a | 1 |
+| 12.16 | saying : | saying: | 1 |
+| 12.21 | four- score | four-score | 1 |
+| 12.32 | made : | made: | 1 |
+| 13.16 | place : | place: | 1 |
+| 13.21 | saying : | saying: | 1 |
+| 13.30 | alas ! | alas! | 1 |
+| 14.3 | leaves, | loaves, | 1 |
+| 14.10 | cut of | cut off | 1 |
+| 14.13 | be- cause | because | 1 |
+| 14.21 | wee | was | 1 |
+| 14.27 | the. | the | 1 |
+| 14.29 | end | and | 1 |
+| 15.3 | end | and | 1 |
+| 15.10 | end | and | 1 |
+| 15.18 | servants : | servants: | 1 |
+| 16.1 | saying : | saying: | 1 |
+| 16.28 | d Amri | Amri | 1 |
+| 17.6 | tile | the | 1 |
+| 17.20 | a so | a sort | 1 |
+| 17.21 | 0 | O | 1 |
+| 18.10 | thee : | thee: | 1 |
+| 18.30 | se | ye | 1 |
+| 19.5 | end | and | 1 |
+| 20.4 | 0 | O | 1 |
+| 20.6 | To morrow | Tomorrow | 1 |
+| 20.26 | p Benadad | Benadad | 1 |
+| 20.26 | ancient | and went | 1 |
+| 20.27 | hocks | flocks | 1 |
+| 20.42 | mall | man | 1 |
+| 21.5 | bread ? | bread? | 1 |
+| 21.22 | t house | house | 1 |
+| 22.4 | Galaad ? | Galaad? | 1 |
+| 22.13 | month | mouth | 1 |
+| 22.18 | evil ?) | evil?) | 1 |
+| 22.33 | king of | king of Israel, | 1 |
+| 22.37 | b and | and | 1 |
+| 22.44 | Set | yet | 1 |
+| 22.46 | bat- ties, | battles, | 1 |
+| 22.50 | ton | son | 1 |
+| 22.52 | gear | year | 1 |
+
+### Douay style fixes, 3 Kings (`THIRD_KINGS_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+3 Kings follows drbo.org word for word, style included: "to morrow" to "tomorrow", "to day" to "today". With the source map and both tables every drbo.org verse equals the built 3 Kings English.
+
+| 1Kgs | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 1.25 | to day, | today, | 1 |
+| 6.12 | fulfil | fulfill | 1 |
+| 12.7 | to day, | today, | 1 |
+| 19.2 | to morrow | tomorrow | 1 |
+
+
+### Douay numbering, 4 Kings
+4 Kings (Vulgate 4 Regum = Hebrew 2 Kings) has 25 chapters and 719 verses in the Clementine Vulgate and on drbo.org; every Latin verse has its own Douay verse, eng-dra agrees verse for verse, and there are no dummy verses, so nothing is mapped, restored or merged (`FOURTH_KINGS_DOUAY_SOURCE` is empty). Hebrew numbering: Latin 11:21 = Hebrew 12:1, and Latin 12:1-22 = Hebrew 12:2-23; the Douay follows the Vulgate numbers.
+
+### Douay corrections, 4 Kings (`FOURTH_KINGS_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one fix, applied to one verse as a whole-word match that must occur exactly the given number of times: OCR words (for example mall, gears, sides for sicles), stray letters and verse numbers, spacing before colons, and missing full stops that drbo.org prints.
+
+| 2Kgs | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 1.6 | then | thou | 1 |
+| 3.1 | m Josaphat | Josaphat | 1 |
+| 4.13 | de | do | 1 |
+| 4.14 | said : | said: | 1 |
+| 4.25 | mall | man | 1 |
+| 4.25 | servant : | servant: | 1 |
+| 4.42 | leaves | loaves | 1 |
+| 4.44 | fief | set | 1 |
+| 5.4 | tile | the | 1 |
+| 5.5 | sad | said | 1 |
+| 5.5 | tell | ten | 1 |
+| 5.9 | Iris | his | 1 |
+| 5.10 | thee | thou | 1 |
+| 5.11 | he would hare | he would have | 1 |
+| 5.11 | standing would hare | standing would have | 1 |
+| 5.13 | shalt he | shalt be | 1 |
+| 5.15 | be | he | 1 |
+| 5.21 | ,21And | And | 1 |
+| 6.24 | tit | it | 1 |
+| 7.1 | To morrow | Tomorrow | 1 |
+| 7.1 | hour | flour | 1 |
+| 7.2 | hood-gates | flood-gates | 1 |
+| 7.15 | end | and | 1 |
+| 7.19 | mall of' | man of | 1 |
+| 8.10 | bat | but | 1 |
+| 8.12 | then | thou | 1 |
+| 8.15 | pouted | poured | 1 |
+| 8.24 | Iris | his | 1 |
+| 9.1 | slid | and | 1 |
+| 9.4 | awry | away | 1 |
+| 9.6 | Israel : | Israel: | 1 |
+| 9.8 | well, | wall, | 1 |
+| 9.15 | mall | man | 1 |
+| 9.18 | said : | said: | 1 |
+| 9.22 | peace ? | peace? | 1 |
+| 9.24 | Iris | his | 1 |
+| 9.25 | saying : | saying: | 1 |
+| 9.27 | house : | house: | 1 |
+| 9.32 | said : | said: | 1 |
+| 10.32 | he | be | 1 |
+| 10.33 | Amen, | Arnon, | 1 |
+| 11.4 | seat, | sent, | 1 |
+| 12.12 | uphold the house | uphold the house. | 1 |
+| 12.16 | sine, | sins, | 1 |
+| 13.8 | Rut | But | 1 |
+| 13.11 | sine | sins | 1 |
+| 13.18 | him : | him: | 1 |
+| 13.25 | d the | the | 1 |
+| 14.2 | gears | years | 1 |
+| 14.7 | h in | in | 1 |
+| 14.23 | k son | son | 1 |
+| 14.23 | years : | years: | 1 |
+| 14.28 | velour, where- with | valour, wherewith | 1 |
+| 15.20 | sides | sicles | 1 |
+| 15.36 | end | and | 1 |
+| 15.37 | Basin | Rasin | 1 |
+| 16.2 | Cod, | God, | 1 |
+| 16.5 | Basin | Rasin | 1 |
+| 16.9 | Basin | Rasin | 1 |
+| 16.10 | end | and | 1 |
+| 18.1 | m Ezechias | Ezechias | 1 |
+| 18.4 | n high | high | 1 |
+| 18.34 | end | and | 1 |
+| 19.18 | Rods, | gods, | 1 |
+| 19.36 | re- turned | returned | 1 |
+| 20.13 | showed | shewed | 1 |
+| 21.17 | end | and | 1 |
+| 22.3 | b king | king | 1 |
+| 23.8 | tile | the | 1 |
+| 23.13 | O which | which | 1 |
+| 23.30 | Iris | his | 1 |
+| 24.12 | end | and | 1 |
+| 24.20 | face : | face: | 1 |
+| 25.1 | end | and | 1 |
+| 25.24 | saying : | saying: | 1 |
+
+### Douay style fixes, 4 Kings (`FOURTH_KINGS_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+4 Kings follows drbo.org word for word, style included: "to day" to "today", "to morrow" to "tomorrow". With both tables every drbo.org verse equals the built 4 Kings English.
+
+| 2Kgs | shipped (eng-dra) | drbo.org | count |
+|------|-------------------|----------|-------|
+| 4.23 | to day | today | 1 |
+| 6.28 | to day, | today, | 1 |
+| 6.28 | to morrow. | tomorrow. | 1 |
+| 7.18 | to morrow | tomorrow | 1 |
+| 10.6 | to morrow | tomorrow | 1 |
+

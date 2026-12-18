@@ -12,8 +12,8 @@ import build_genesis_pack as B
 import scriba_v0119
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
-BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"))
-STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)")
+BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"))
+STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)")
 OWN_BOOK_NOTES = {"curated:calcaverit_josh", "curated:confugerit_josh", "curated:reliqueris_rut"}
 
 
@@ -77,11 +77,11 @@ class FuturePerfectGuardTest(unittest.TestCase):
                 note = row["note"] or ""
                 refs = row["tokenRefs"].split()
                 marked_row = (
-                    bool(re.match(r"fut\. ?perf", row["parse"] or ""))
+                    bool(re.search(r"fut\. ?perf", row["parse"] or ""))
                     or "future perfect" in note.lower()
                     or any(tok[r]["glossId"] in OWN_BOOK_NOTES for r in refs)
                 )
-                if not marked_row or "not a future perfect" in note or note.endswith("past.") or "part." in (row["parse"] or ""):
+                if not marked_row or "not a future perfect" in note or note.endswith("past.") or "part." in (row["parse"] or "") or "conj." in (row["parse"] or ""):
                     continue
                 for ref in refs:
                     marked += 1
@@ -118,6 +118,8 @@ LOADERS = (
     ("ruth", "ruth_rows", "ruth_scriba_glosses"),
     ("1kings", "first_kings_rows", "first_kings_scriba_glosses"),
     ("2kings", "second_kings_rows", "second_kings_scriba_glosses"),
+    ("3kings", "third_kings_rows", "third_kings_scriba_glosses"),
+    ("4kings", "fourth_kings_rows", "fourth_kings_scriba_glosses"),
 )
 
 
@@ -158,6 +160,11 @@ class LepraCheckTest(unittest.TestCase):
                 self.run_with(rows_fn, loader, ok)
         self.assertEqual("leprosy", B.scriba_row_text({"swapGroup": "lepra_people", "proposedPrimary": "leprosy", "note": ""})[0])
         self.assertEqual(("x", None), B.scriba_row_text({"swapGroup": None, "proposedPrimary": "x", "note": ""}))
+        for variant in ("skin dísease", "skin.disease", "person.with.leprosy", "persón with leprósy"):
+            with self.subTest(variant=variant):
+                self.assertTrue(B.lepra_ruled_out(variant))
+                with self.assertRaises(ValueError):
+                    B.scriba_row_text({"swapGroup": "lepra_people", "proposedPrimary": variant, "note": ""})
 
 
 if __name__ == "__main__":

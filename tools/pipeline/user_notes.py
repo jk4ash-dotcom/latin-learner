@@ -99,14 +99,25 @@ def learner_note(note: str) -> str:
     return note
 
 
-AGENT_EXEMPT_FIELDS = {("curated:scribe_2sam", "definition"): "scriba; noun m. nom. sg."}
+AGENT_EXEMPT_FIELDS = {
+    ("curated:scribe_2sam", "definition"): "scriba; noun m. nom. sg.",
+    ("curated:scribae_3kgs", "definition"): "scriba; noun m. nom. pl.",
+    ("curated:scriba_4kgs", "id"): "curated:scriba_4kgs",
+    ("curated:scriba_4kgs", "definition"): "scriba; noun m. nom. sg.",
+    ("curated:scribam_4kgs", "definition"): "scriba; noun m. acc. sg.",
+    ("curated:scribae_4kgs", "definition"): "scriba; noun m. dat. sg.",
+}
 
 
 def agent_text_in(gloss: dict) -> list[str]:
-    learner_text = [
+    gid = gloss.get("id") or ""
+    learner_text = []
+    if gid and ((gid, "id") not in AGENT_EXEMPT_FIELDS or gid != AGENT_EXEMPT_FIELDS[(gid, "id")]):
+        learner_text.append(re.sub(r"[:_]", " ", gid))
+    learner_text += [
         gloss.get(field)
         for field in ("primary", "definition", "note", "source")
-        if (gloss.get("id"), field) not in AGENT_EXEMPT_FIELDS or gloss.get(field) != AGENT_EXEMPT_FIELDS[(gloss.get("id"), field)]
+        if (gid, field) not in AGENT_EXEMPT_FIELDS or gloss.get(field) != AGENT_EXEMPT_FIELDS[(gid, field)]
     ] + list(gloss.get("senses", []))
     named = [t for t in learner_text if t and AGENT_NAMES.search(t)]
     process = [t for t in learner_text if t and PROCESS_WORDING.search(t)]
