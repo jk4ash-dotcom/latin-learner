@@ -1,4 +1,5 @@
 import gzip
+import re
 import hashlib
 import json
 import sys
@@ -135,6 +136,13 @@ class FirstParPackTest(unittest.TestCase):
                 text = " ".join(filter(None, [g["primary"], g.get("note"), *g.get("senses", [])]))
             self.assertNotRegex(text, r"(?i)\b(scriba|sofer|grammateus|sleuth|draft|todo|fixme|redraft)\b", gid)
             self.assertNotIn("MY CALL", text, gid)
+
+    def test_the_agent_name_scan_matches_a_known_banned_word(self):
+        source = Path(__file__).read_text(encoding="utf-8")
+        scan = re.search(r'self\.assertNotRegex\(text, r"([^"]+)"', source).group(1)
+        for sample in ("redraft pending", "see Scriba note", "(TODO)"):
+            self.assertRegex(sample, scan)
+        self.assertNotRegex("draftsman", scan)
 
     def test_scriba_exemptions_are_exact_id_and_field(self):
         self.assertEqual("curated:scriba_1chr", user_notes.AGENT_EXEMPT_FIELDS[("curated:scriba_1chr", "id")])

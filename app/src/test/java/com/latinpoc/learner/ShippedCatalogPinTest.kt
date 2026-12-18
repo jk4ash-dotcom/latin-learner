@@ -1,5 +1,6 @@
 package com.latinpoc.learner
 
+import com.latinpoc.learner.data.BookTitles
 import com.latinpoc.learner.data.PackRepository
 import com.latinpoc.learner.ui.AboutCopy
 import kotlinx.coroutines.runBlocking
@@ -103,6 +104,13 @@ class ShippedCatalogPinTest {
             it.id.startsWith("stub:") || it.source == "stub" || it.primary == "[pending review]" ||
                 it.note == "Leviticus form awaiting a reviewed gloss."
         }.map { it.id })
+    }
+
+    @Test
+    fun everyShippedBookHasItsCatalogTitleInBookTitles() {
+        val books = repo.catalog.books
+        assertEquals(14, books.size)
+        assertEquals(books.map { it.title }, books.map { BookTitles.title(it.osis) })
     }
 
     @Test
