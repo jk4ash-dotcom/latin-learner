@@ -1,0 +1,13 @@
+{
+  "chapters": 150,
+  "verses": 2527,
+  "tokens": 30335,
+  "distinctForms": 5703,
+  "scribaRows": 5813,
+  "scribaRowsOnEarlierIds": 3435,
+  "glossStubTokens": 0,
+  "curatedTokens": 30335,
+  "newGlossEntries": 2378,
+  "phoneticPending": 0,
+  "metaGaps": 12
+}

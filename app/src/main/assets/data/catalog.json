@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.40-poc",
+  "version": "0.1.41-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
   "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther and Job (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -205,18 +205,28 @@
       "verses": 1070,
       "asset": "data/books/Job.json",
       "assetGz": "data/books/Job.json.gz"
+    },
+    {
+      "osis": "Ps",
+      "title": "Psalms",
+      "division": "Wisdom books",
+      "order": 20,
+      "chapters": 150,
+      "verses": 2527,
+      "asset": "data/books/Ps.json",
+      "assetGz": "data/books/Ps.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 20,
-    "verses": 14684,
-    "glosses": 38931,
-    "glossHits": 265848,
-    "glossCurated": 248720,
+    "books": 21,
+    "verses": 17211,
+    "glosses": 41309,
+    "glossHits": 296183,
+    "glossCurated": 279055,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 103
+    "englishGaps": 115
   }
 }

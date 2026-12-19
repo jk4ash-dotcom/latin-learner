@@ -32,7 +32,6 @@ ENG = B.parse_douay(B.DOUAY_JOB)
 SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
 PINS = (ROOT / "vendor" / "SOURCE_PINS.md").read_text(encoding="utf-8")
 
-# Perfect subjunctives that are not future perfects: they keep their own gloss and note.
 FP_EXEMPT_PSUBJ = {
     "1.5#23": "curated:peccaverint_psubj_job",
     "1.5#27": "curated:benedixerint_job",
@@ -58,7 +57,6 @@ FP_EXEMPT_PSUBJ = {
     "39.25#1": "curated:audierit",
 }
 
-# Glosses found wrong in the Job gloss audit and fixed; (ref, gloss id, primary).
 AUDIT_FIXES = (
     ("26.12#4", "curated:maria_job", "seas"),
     ("4.11#0", "curated:tigris_job", "tiger"),
@@ -162,7 +160,7 @@ class JobPackTest(unittest.TestCase):
     def test_drbo_job_pages_are_in_the_single_drbo_pin(self):
         raw = B.DRBO_DOUAY.read_bytes()
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(raw).hexdigest())
-        self.assertEqual("e545164a449f90efcde6bb2f77521165f0fe7877d0f5041fd29fdc4672ed8b4e", B.DRBO_DOUAY_SHA256)
+        self.assertEqual("c57d044301d8cb08de8cb219505fd0cb33d7a2a6307760302f63c451b6554d2a", B.DRBO_DOUAY_SHA256)
         pages = [u for u in json.loads(raw)["pages"] if "/chapter/20" in u]
         self.assertEqual([f"https://www.drbo.org/chapter/20{c:03d}.htm" for c in range(1, 43)], pages)
         for url in pages:
@@ -195,11 +193,11 @@ class JobPackTest(unittest.TestCase):
 
     def test_catalog_lists_job_after_esth(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Job"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Job", "Ps"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Job")
         self.assertEqual(("Job", 19, 42, 1070, "data/books/Job.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.40-poc", "0.1.40-poc", 20, 14684, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job)"))
+        self.assertEqual(("0.1.41-poc", "0.1.41-poc", 21, 17211, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms)"))
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []
@@ -247,8 +245,8 @@ class JobPackTest(unittest.TestCase):
         self.assertEqual(("benedixerit", "will have blessed", "Future perfect."), (TOKENS["1.11#13"]["la"], g["primary"], g["note"]))
         hebrew_source = [gid for gid in {w["glossId"] for w in words(JOB)} if GLOSSES[gid]["source"] == B.JOB_HEBREW_SOURCE]
         self.assertEqual(18, len(hebrew_source))
-        self.assertEqual(1403, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
-        self.assertEqual(1375, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(1440, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1516, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(817, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(25, sum("Greek check" in g["source"] for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if "Greek check" in json.dumps(gloss_at(ref), ensure_ascii=False)])
@@ -291,7 +289,6 @@ class JobPackTest(unittest.TestCase):
         self.assertEqual([], [gid for gid in ids if re.search(r"\([^()]*\(", GLOSSES[gid]["primary"] + " " + (GLOSSES[gid].get("note") or ""))])
         self.assertEqual([], [gid for gid in ids if "\u2014 proper name" in GLOSSES[gid]["primary"]])
         bad = [ref for ref, w in TOKENS.items() if w["la"][0].islower() and "proper name" in GLOSSES[w["glossId"]]["primary"]]
-        # The Clementine text prints behemoth in lowercase at 40:10; it is the creature's name.
         self.assertEqual(["40.10#1"], bad)
         self.assertEqual("Behemoth (proper name)", gloss_at("40.10#1")["primary"])
         cap = sorted({w["glossId"] for ref, w in TOKENS.items() if w["la"][0].islower() and GLOSSES[w["glossId"]]["primary"][:1].isupper() and GLOSSES[w["glossId"]]["primary"] not in ("I",) and not GLOSSES[w["glossId"]]["primary"].startswith(("I ", "I'"))})

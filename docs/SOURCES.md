@@ -2446,7 +2446,7 @@ Esther follows drbo.org word for word, style included. With both tables every dr
   - The Clementine Vulgate Job (`JOB`) has 42 chapters and 1,070 verses and is Hebrew throughout. Hebrew-check notes follow the Hebrew sweep (23 applied "Latin is broader" primaries, 3 chesed tokens kept as "mercy"/"of mercy" with a note, 14 UNCERTAIN, 4 translated names, and other noted rows); the base Vulgate Latin text is never changed. 1:11 `benedixerit` is a future perfect and keeps the note "Future perfect.".
   - drbo.org prints Job as book 20, chapters 1–42 (`20001.htm`–`20042.htm`, titles "Douay-Rheims Bible, Job Chapter 1".."42"); `20043.htm` is "Webpage Not Found". drbo.org has 1,070 verses, one for one with the Vulgate.
   - Douay English: eng-dra has 1,069 verses. In chapter 32 eng-dra 32:18 holds the text of Vulgate 32:19 and eng-dra 32:19 is the dummy "dummy verses inserted by amos"; in chapter 39 eng-dra 39:34 holds the text of Vulgate 39:35 and eng-dra has no 39:35. `JOB_DOUAY_SOURCE` remaps Vulgate (32,19) to eng-dra (32,18) and Vulgate (39,35) to eng-dra (39,34). Vulgate 32:18 and 39:34 have no eng-dra text and are restored from drbo.org (`DRBO_RESTORES`).
-  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `e545164a449f90efcde6bb2f77521165f0fe7877d0f5041fd29fdc4672ed8b4e`, 514 pages, 14,682 verses).
+  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `c57d044301d8cb08de8cb219505fd0cb33d7a2a6307760302f63c451b6554d2a`, 664 pages, 17,210 verses).
 ### drbo.org chapter pages (Job)
 | Page | sha256 |
 |------|--------|
@@ -2492,6 +2492,156 @@ Esther follows drbo.org word for word, style included. With both tables every dr
 | https://www.drbo.org/chapter/20040.htm | 76bfbe8ea8b016781251d0f57ba97d554e6da12ea39322755de03e6e8681e5f5 |
 | https://www.drbo.org/chapter/20041.htm | c3e60c7e0135e5515a4fd72641ce2ca61a93eb8e1723affeb058c810f0649e25 |
 | https://www.drbo.org/chapter/20042.htm | 6cf0e17a4b4e1f62ce2875a010c6a5dd27eec25c8807bf09e7a5371a7bb2a547 |
+| https://www.drbo.org/chapter/21001.htm | 95be3d5b7cb8d14047bd5b3759939643728a2d798d3fb9ed648a50d12d0d0e34 |
+| https://www.drbo.org/chapter/21002.htm | c1d20b26eefac1041e69a2504a1f57e336b77f64107d5986518748e8495e4268 |
+| https://www.drbo.org/chapter/21003.htm | 892b45e7ad4ea2ebcb2532500bdaf4a054587a855bdb28f2192b230ac5e3fe8b |
+| https://www.drbo.org/chapter/21004.htm | cf99f1940cb5ba23724124b1f629c234ee1d8743afdb7cfb2e4ac88d7cadd8b9 |
+| https://www.drbo.org/chapter/21005.htm | bbf2f32cc602c7192b799eee6185f2a2e668ad9a4c79b4ca681c3605a19c48f2 |
+| https://www.drbo.org/chapter/21006.htm | 0c60f1d8dbe0fbec26e80133545fd8ed27b4e8ec6209b8b3b3dc3c417f4e1561 |
+| https://www.drbo.org/chapter/21007.htm | 7d9e6715926a63b5cc925f7b386fc0039014328761b83cf3fbb44435f76fe38a |
+| https://www.drbo.org/chapter/21008.htm | 91589dc1bf41d91af7be5de7b340e4c9f501e8d946c1cde07033633b02ff8ef0 |
+| https://www.drbo.org/chapter/21009.htm | 495fc2f2036c82190899c911c373f17b7504e100fba865dd17852738fdfbe85b |
+| https://www.drbo.org/chapter/21010.htm | 15befe539d39635acdbea7616f01e14ffee6f0c41d9a9755b3b638a4c1137ca7 |
+| https://www.drbo.org/chapter/21011.htm | 57af4359feb94ece0184b8f824ecd3877a0ae48ce5c3ddead462d4e2d4540fe2 |
+| https://www.drbo.org/chapter/21012.htm | 52d610a90b9160cfc8978812f6ed2eb1d57c3fbfb3b59f7176836e2bee3814c4 |
+| https://www.drbo.org/chapter/21013.htm | 6b38f4d6cabb52e2a7fc2aeb4950e8f70d90814211d4cb8d81889e4ada527b6b |
+| https://www.drbo.org/chapter/21014.htm | ecf0b7affcba52199233bd2f41ecd38f2990e2a1a93b22c153ffcd8463ed5cf1 |
+| https://www.drbo.org/chapter/21015.htm | 2834aaeeb6279438b8c4c7873b659ebafb345f52ff04de60feda85323b9830eb |
+| https://www.drbo.org/chapter/21016.htm | 996435883f2eda1418fc8c2f578d5d48c8bc502279430af6598fab6463cab473 |
+| https://www.drbo.org/chapter/21017.htm | 536f53cf497f0befca6bfc799ca6723098bc7b05e2d7783de55418a2beae538f |
+| https://www.drbo.org/chapter/21018.htm | f1a25b791ac4802ad9cb1bcfe0322ec0f4c9c876966502234755c60be419417e |
+| https://www.drbo.org/chapter/21019.htm | e294d28b9abb9e46162724aa6bb6657321ed087eab385414e013e1d9d5cb213f |
+| https://www.drbo.org/chapter/21020.htm | 3290a82ad4b1876d1c668b28840b28df30b812437b6f583e93fe4863fc2e0200 |
+| https://www.drbo.org/chapter/21021.htm | 7e9f340dd10dc99a4ebcd7bec64d3db37336935df87ebbe57bb7975fd4107454 |
+| https://www.drbo.org/chapter/21022.htm | 4a638a131e4d2d19b287438104e59caf4297be536808178bfb24915656f4fcaa |
+| https://www.drbo.org/chapter/21023.htm | 8cd7c71996b8f1a5e58be80dbcaffe71225cfe7920dfe90c1066caa637653070 |
+| https://www.drbo.org/chapter/21024.htm | 43ef5965e97d674646e47b6009651a874fccec25f4e903f23a33092c9a704437 |
+| https://www.drbo.org/chapter/21025.htm | 68a95eda364b14df91d64d2b25bbbaa5eed933116a273e236d704c3264c4e463 |
+| https://www.drbo.org/chapter/21026.htm | b231e52a5c21eedd2939c8e04c8fde9d91e42c122cdc4afaff8edb20e31f98c1 |
+| https://www.drbo.org/chapter/21027.htm | 8bbe7498f0c596625eccbd5e41fb12491a3f191a798d626d9f2ac3dedfbfc945 |
+| https://www.drbo.org/chapter/21028.htm | 2a08f5fed186e1041574ae9585349d31e149a99d748fda8acf2117f331b2d6e1 |
+| https://www.drbo.org/chapter/21029.htm | 6a78204585e60319ccd38fd4c77fc1e5041cc6f0f2ba2d86255ca9ed2b1a112b |
+| https://www.drbo.org/chapter/21030.htm | e3a4d1f6f89039f0d05e743c73966c012a7ce03784fde0565c8e8163c0321bda |
+| https://www.drbo.org/chapter/21031.htm | 9183b571ace6914a81c6b241ec039adf0cb16240ff669fcff2f631d7828a7802 |
+| https://www.drbo.org/chapter/21032.htm | 1f18a61aa228e5cdf65f4559fced9feba5db8d73e56a74ca40a8214092be98a0 |
+| https://www.drbo.org/chapter/21033.htm | 6ca02760a39f13dd5ab28c7bb183203f4e937cdf3634e18e47ee6f96ad097497 |
+| https://www.drbo.org/chapter/21034.htm | 91c1110082f3bb59da75d4e0d580ca125f393149879934264ebe7159d4a14710 |
+| https://www.drbo.org/chapter/21035.htm | 136998a7d4bdaf5352808cd3eba4077d6cd05547663cfb32e830850f6238ac0c |
+| https://www.drbo.org/chapter/21036.htm | 849e455a233ce5c9b21cc3855d5b91ac155cd5a672b0d68c4ab91979b75568dd |
+| https://www.drbo.org/chapter/21037.htm | 812010bc7e705c4ff3bc7f2912f966117c84a2d6cdcbbb37f79e7648de986eb6 |
+| https://www.drbo.org/chapter/21038.htm | b5de2f8b1a2c8e446ae6e58d85b2c533d366523a23285aa35e95caabfe1fe09b |
+| https://www.drbo.org/chapter/21039.htm | 58ff578caec956ee3d1ee8dead80a747d319fd724c55ab9763f83f79c151405c |
+| https://www.drbo.org/chapter/21040.htm | 0be0a79ddabbfe35eb9302516861aa758b45282ff173c603490efa9b49e9634c |
+| https://www.drbo.org/chapter/21041.htm | ae19643bff8d919dbeb8465893659bf9ea5ed1ed8f09ef83cea282f8c5fc097e |
+| https://www.drbo.org/chapter/21042.htm | d6e0b8103e2628a24fc7b6b83e50fa59ac764e44bacfe128449f51827329a524 |
+| https://www.drbo.org/chapter/21043.htm | 5eecbf9c606417c5e26a84aed7d532d0736a5a629ad9167920154c90a6e3964e |
+| https://www.drbo.org/chapter/21044.htm | 217b634f7595a74c75137edbb73b83101f1a93c348b5d935d09721ecfd6ca927 |
+| https://www.drbo.org/chapter/21045.htm | f8d09e0f4747701c5491777e9bea1c2326cf1079acd3395b3cab0f96782c5fb0 |
+| https://www.drbo.org/chapter/21046.htm | a9fbd513d93725b3bbe7efd3adf26c91a76055be49aba39bdbdd72813406d3b3 |
+| https://www.drbo.org/chapter/21047.htm | 26c1c43f1216273d03c6dcde0cc90b35c0b4314045dbc6b7591dbab6fae42618 |
+| https://www.drbo.org/chapter/21048.htm | 40245b427566a7c805d6bbabea6541f0a89d90c7ac0e0edb526cef2099505c67 |
+| https://www.drbo.org/chapter/21049.htm | 0b654e3213e466a2fa515f66dae4f305a3eb742311ad3e9725a47ec8c88e9329 |
+| https://www.drbo.org/chapter/21050.htm | fc1aec4f5a18ae56734c411c35feab356c3bee04647fc958780f9441aea7d87d |
+| https://www.drbo.org/chapter/21051.htm | 6ec98964f124ec9a63cf59e177ea9ea067b9d5ae78c499468d3ab7dc1c31aa91 |
+| https://www.drbo.org/chapter/21052.htm | ecb820fa0141492c1ae558d7514bf6798e2f2aedf4a2ad8cd00e4bd412974c16 |
+| https://www.drbo.org/chapter/21053.htm | e6dd22b22a02710857d48b8a9e92d33695151ecedb4ba299145cdfea7489f188 |
+| https://www.drbo.org/chapter/21054.htm | 6fa7091bbcebc01c26493a26841a703d8ebb029e5552d66bedc3fbee8bf5d3e9 |
+| https://www.drbo.org/chapter/21055.htm | b52f3434b8252ddfcda1c1bf1288070579276889aa98f7b3e7c37417d85c17c9 |
+| https://www.drbo.org/chapter/21056.htm | b65442c765a1560deca93dcea0246fedcea3b203f3c1eb6050c970f4cf367148 |
+| https://www.drbo.org/chapter/21057.htm | 4e8088203d4e7e55ec57505a36d8eb666cd143a83b7013b4a4ffed129a7883ae |
+| https://www.drbo.org/chapter/21058.htm | c0573b9539db09449c50e643c3c1a4606efdd1245f7f8020646510fb2ec88e2b |
+| https://www.drbo.org/chapter/21059.htm | c0f6c5c7ffa4597d945f178a7ff18f64bd13808a45275a23bddeb5158bbc8062 |
+| https://www.drbo.org/chapter/21060.htm | 6ad9fd4addc6a7e78bb8c38597c42cfe50a8fc3e138e25c01d17b2a50534722a |
+| https://www.drbo.org/chapter/21061.htm | 1ec3ee99944920005de8613cb60e2b7f2b2bb74f52b3416d2617f10545aec480 |
+| https://www.drbo.org/chapter/21062.htm | 611a20dde4763b1fc464fe45b05f9964be1e6c5767e7acb22c5228930a9ff0da |
+| https://www.drbo.org/chapter/21063.htm | 5582d875a80f6fc4faaa5948dd00740be2250bef8be18254156b593ad50d6dc9 |
+| https://www.drbo.org/chapter/21064.htm | f7b3fe61f53ac2f77d10ff4241183217f8f5f058177ac33454fc93b777e4a8f7 |
+| https://www.drbo.org/chapter/21065.htm | fa695ff7dd715dc4174644f93d0eff501028bde9431712d85e4b1a9562cf7015 |
+| https://www.drbo.org/chapter/21066.htm | f1cb32b2b3121f6ae941c89328ed0d2c77798be90895a34b52aa49d2e6f14506 |
+| https://www.drbo.org/chapter/21067.htm | abb7263ca2c2112463b487f790014878f281046d9abad8d08df5499e598986c3 |
+| https://www.drbo.org/chapter/21068.htm | a7d67642bdc43fdeeea7801798d0c136bafa7a4f6c416e5410e9bcf66b13622d |
+| https://www.drbo.org/chapter/21069.htm | 2b35adad36de0432c8fca9a6972ad25794885dc0c7ce0618f33a2c468e99d229 |
+| https://www.drbo.org/chapter/21070.htm | d0915cea9a2798c1df7d90b05ce24caf9f7a2a7efad65d59a0031091d5f2dd34 |
+| https://www.drbo.org/chapter/21071.htm | 43f016a87d7e48eddc0c4f39299c24a7ed46747310aedb04f3e8cbb4d0131294 |
+| https://www.drbo.org/chapter/21072.htm | b0cdc7dbee3a73acf35863477eaac12269433889edb0176204390e51e883f1c2 |
+| https://www.drbo.org/chapter/21073.htm | f1cf173422a190ec52a209c17ef94026a4edd3412bafeecbfa9c5a2990c524ff |
+| https://www.drbo.org/chapter/21074.htm | 502e19946d97be75d342123bc4531e825ecf9620c8e3af9204d7182df2772cec |
+| https://www.drbo.org/chapter/21075.htm | 79341b1e40602051aced1318014b86bd7b1c42ecfc57f149a7d88b9f76977156 |
+| https://www.drbo.org/chapter/21076.htm | 67f3601385a3e761e174dcec0815ae44f8d0dc9b757c01eb43c293eeeb1902fb |
+| https://www.drbo.org/chapter/21077.htm | 2a56b7630ec3ce04a6478f77d52a7e1ecf1baf565a8bef620a570da1c92b6f57 |
+| https://www.drbo.org/chapter/21078.htm | 8296a315b1a66fd53ac205cf41a5ff823fece5fe041b4da59ad78ddedd21cac8 |
+| https://www.drbo.org/chapter/21079.htm | e3c40238165e8a64f87ef14f827bdb514c56ee565321bd886aad87c30322582b |
+| https://www.drbo.org/chapter/21080.htm | 76a908701c50229797614ed5df1218784e4832fe54626e5d4a5d16c54e9b6bed |
+| https://www.drbo.org/chapter/21081.htm | 87230ed553508d9eecd3d813b2eab4c9903e00615163c7338bb0d15279fd70fe |
+| https://www.drbo.org/chapter/21082.htm | 09753745209b332924b0176276036aed5bf8d8a72fa7c3991cefad3cbe58def9 |
+| https://www.drbo.org/chapter/21083.htm | 8ac07faa420929d73c51ea352702d4d5b7a0216f601ade7e9d27f2294cf6c4c2 |
+| https://www.drbo.org/chapter/21084.htm | cb618b8e4147068e53a5d5540f98b9720d81e47e4c3a24fa7e78a0c661fcec9f |
+| https://www.drbo.org/chapter/21085.htm | 94f046c05e51e74e63812e11f83d97ba4aca75204ddf3a5a1717fe7f5c161617 |
+| https://www.drbo.org/chapter/21086.htm | 17f5cb48c59650c9d22c5466287432f37c17580b880fbd2210a2572e01c12da1 |
+| https://www.drbo.org/chapter/21087.htm | 196cb86b4141a38ef20a03ee97ff4c22e7ee4439a4116635af479c06e6281698 |
+| https://www.drbo.org/chapter/21088.htm | 03628a18636fbb3e0a8dabfe9ba399e95b72aa751f9c165362568dd2ccc006c3 |
+| https://www.drbo.org/chapter/21089.htm | 87321a4ce7deea644692f2d2e0b87ffbd00a1fbb8aea8c7ff72c353c05b18904 |
+| https://www.drbo.org/chapter/21090.htm | 6b03f96080bac86ba6308ce60c8178a537ca0298160f8145a86fcba70a52fc84 |
+| https://www.drbo.org/chapter/21091.htm | 96dfbcef9cefd575f7176f6bd2bb2fd8453bb405f7efb6dde016183cd26610dc |
+| https://www.drbo.org/chapter/21092.htm | cde5e9b87d47de05eac1d7efea1c41da7880f1060f7b28ba279d02a5d0bfa6fa |
+| https://www.drbo.org/chapter/21093.htm | 8aee20a5380a76e86683d51221e417f62646c7af013bcf5e15b54497e50fec05 |
+| https://www.drbo.org/chapter/21094.htm | 263483378c1f94a29f3526f9170f09b996c144fa3c6e723ed6861d9b6c798cb4 |
+| https://www.drbo.org/chapter/21095.htm | 59a141854f9312b6ffb4465e97b1a9d2a8cec3dd83ecbbd3e93354381bfe8601 |
+| https://www.drbo.org/chapter/21096.htm | 7781a2f016f22ea58ce45b2da9a9db7277ab66fc261ef5a9ba8bf988e411781b |
+| https://www.drbo.org/chapter/21097.htm | 7891a97e00ac5bbdac4462ef57d65e8aa3646079b72653a386a3a9c4746d0899 |
+| https://www.drbo.org/chapter/21098.htm | 1d2df35d2db2afee04bbc90b70be265c131cbc00f336f88c019f70cd5bd8b047 |
+| https://www.drbo.org/chapter/21099.htm | 8bd09dcd177a2560ed60ee55f1e19ae53a1e0c235b5d4407bcb7d3896db49fd8 |
+| https://www.drbo.org/chapter/21100.htm | 921d5616a12b9719c60ac78cbcb205243a306539cbf7c916a0737c77bc2b3c1f |
+| https://www.drbo.org/chapter/21101.htm | d9405b62ea2fdaeef3ff8bd4e6753bc49d8199e355fc9fef003285e9a9f18a5e |
+| https://www.drbo.org/chapter/21102.htm | 0dc6c630692ded2470122d53bd326bbc3a4948da766adf11257b3105bbdf65d6 |
+| https://www.drbo.org/chapter/21103.htm | 0eb184ebf52448b1f3cb660a7972bd6c76c1699cf759420ab733474d357df336 |
+| https://www.drbo.org/chapter/21104.htm | e05a0e4011747419ede591adb3e06d209b3c360bea0c797da07af32b9c4e9a32 |
+| https://www.drbo.org/chapter/21105.htm | f692b55c28e485fc2e858f3f420620ef30a9b4b713717acf5b30c9161c766f62 |
+| https://www.drbo.org/chapter/21106.htm | 4188d979fa64a1aa6720452e413685031b2a03e2ad9580b318edb785067c4108 |
+| https://www.drbo.org/chapter/21107.htm | 4e95aab372be4b9ca0c15f8849e783a31293e8abfe2b9f985b5141fdd3e53c60 |
+| https://www.drbo.org/chapter/21108.htm | 07ba8b04600af160daa6a7b0e1845b6dbc9a19e2398de32f0a733bca7e090826 |
+| https://www.drbo.org/chapter/21109.htm | 8bd10bcc900fd0e393bf22ce6ab014664df5ae1efe272772ffdf6f53c074fe56 |
+| https://www.drbo.org/chapter/21110.htm | 95e114ccc02178c5031c3a9d8fe4024e736e7ec0ec6fc2faf009d3f2f5cef3e4 |
+| https://www.drbo.org/chapter/21111.htm | a535019e9f1260e8cfa367beda5d6a276bcb6d74a9bd6a7fcc40aacc41842b4d |
+| https://www.drbo.org/chapter/21112.htm | 346154ac3f995727077ba1d6eb310523c1b80603520ebbd60dce220c50c83304 |
+| https://www.drbo.org/chapter/21113.htm | 4223e6f7d0585e96aef23baf78f07ed1c150b83841e48f3e1b9fa4ca75ec179f |
+| https://www.drbo.org/chapter/21114.htm | fd4d7fcec8fb1cea2df70bb7f99e33de5b3bd51fbdaa5e858da64ff05117a0f4 |
+| https://www.drbo.org/chapter/21115.htm | 85cb13253f7e3b25d2d8fa0593652ff4b5cd4cd93bb4298610423714aa931980 |
+| https://www.drbo.org/chapter/21116.htm | 0f3479f921134055eaa865b7eadceb54f33c6614f97c0c508cfee008259de5dd |
+| https://www.drbo.org/chapter/21117.htm | d902fa705ae420bf48bf017986f0ade01b5a9eda51d84cb085495cada397d05c |
+| https://www.drbo.org/chapter/21118.htm | d3f1688bfa2a23cb6fc7c498b48de4fee13e8609c3fa0723226384eb58c2189d |
+| https://www.drbo.org/chapter/21119.htm | 1e71be6e295507b8d85a76beb8b3d1399874bb3a0b0a71b064f42202a0a292b4 |
+| https://www.drbo.org/chapter/21120.htm | d562bb120fdeae48288cf814fbaf6252f72e189cf34370d25a86ee17d886d1b6 |
+| https://www.drbo.org/chapter/21121.htm | 98437daaa7610ba416f59db380e769ffa561d3a67ce9edc2eaad83b39d5a157b |
+| https://www.drbo.org/chapter/21122.htm | a7a4c90d75102a5ef1e3b7e91a63be8fc5b14b4c776051577928ad34783579ab |
+| https://www.drbo.org/chapter/21123.htm | 8cd83e4a1e7a9da9dbf18c8bbc54e191fc276e8fc1ee0513a551c0398044f1a5 |
+| https://www.drbo.org/chapter/21124.htm | fe543aa68ff831472fb4ff211cecc6d2e87e4c2cde4a4e7ed370a0fc9ea06408 |
+| https://www.drbo.org/chapter/21125.htm | c19637e664a584c861d0c0a327d430b24d1f075314cac31019c20432d4c05bb7 |
+| https://www.drbo.org/chapter/21126.htm | 3ce9e1ee2e83464ac997a097213ff209d1ee2453d8eb11fbc1a9ed64a0580565 |
+| https://www.drbo.org/chapter/21127.htm | bc11407a22b3df1c02845e1f84676035ba4388a3a4952c28846ee77cbc403646 |
+| https://www.drbo.org/chapter/21128.htm | 55b4f0a6b641827c0d9a5b7b8400cc02b226d67a5f5255973e924e31075324ca |
+| https://www.drbo.org/chapter/21129.htm | a0cf37d754eea3562ae2553f975e929c385843a717b6bc73d717b4b1df9766d0 |
+| https://www.drbo.org/chapter/21130.htm | bf0e72b975f5d2b9ac224467587957215094da6c90903dca8477d8fa6c4a1bf6 |
+| https://www.drbo.org/chapter/21131.htm | f2636799ad725835d8a262103f541d5a0a06e8dba2534940a4f03e2187204169 |
+| https://www.drbo.org/chapter/21132.htm | 352a969aca5e4d5a9c7d2dc0f24a004553e1b8905c9ddebbb07fcb35afd85974 |
+| https://www.drbo.org/chapter/21133.htm | b4489e116c1965cc8fde12c9645b75890d4e76e42748cdefe1fe5a87e3d1c21d |
+| https://www.drbo.org/chapter/21134.htm | 8587c96db55452d15f136b853c0a8d6d64f0396c830f3019809ff4f45460b8d9 |
+| https://www.drbo.org/chapter/21135.htm | 57c15fce5cc7b174224be42c4befdbe6f193856d3be253238ab179fea04279ab |
+| https://www.drbo.org/chapter/21136.htm | f839b72714c80d90dd936462a82ae555d82634e19f0524a3b349291b147feae2 |
+| https://www.drbo.org/chapter/21137.htm | c8c39db9fbfbc4924e4a48b110bde7d711c8be7c3c11e9969f8e2da2df793a3d |
+| https://www.drbo.org/chapter/21138.htm | e0a94bc6c284b8a4aae97e1aa264055f5022b558cd8d9ad1c39754ad73d8518b |
+| https://www.drbo.org/chapter/21139.htm | 9a2e52d20b7fb4dae415bbaf8f6995dd535a9c827e5008493f73137e1027140c |
+| https://www.drbo.org/chapter/21140.htm | e0310879fe573e9d29fb4971d62cbf1976f581b76cc812f1523a8e5fd0c7122c |
+| https://www.drbo.org/chapter/21141.htm | 93e05af52cca6c67d40383f2b55584476decf7702e178aaa0f9ca02236399f35 |
+| https://www.drbo.org/chapter/21142.htm | 1b75280ea1f1c63beda6dd61d25ffec51b37c8a65e95bf7efd644ffe90c462e4 |
+| https://www.drbo.org/chapter/21143.htm | 0b7355ab6ef8d7613e0abb5ed6249ad93299963a643b55ca64ecb6a3ff1a25de |
+| https://www.drbo.org/chapter/21144.htm | 8b65a0cb2f09a15fd09502d13485a6c2efa14ca1be6ec901820cd339cde28093 |
+| https://www.drbo.org/chapter/21145.htm | d47c67ef68508b03752d4d7eded8d38cad5eea64bde811f16b2d832676d13db0 |
+| https://www.drbo.org/chapter/21146.htm | f807936ecc7eaa9ec0e29d6095f8a3ddf63937b28a50b9e16512bcdbab696f84 |
+| https://www.drbo.org/chapter/21147.htm | d10dddb2ccc0e39e36d4ec72f745d7c8d59641653ab8eba632c7b3dc0db8bbd9 |
+| https://www.drbo.org/chapter/21148.htm | 3014b0c610cfa335aee5488a2d7e6befcbc8c9efa22c22d66c0b9c7d2dbd420e |
+| https://www.drbo.org/chapter/21149.htm | 89253ff1d0b985eba5d143830d758adb9b66d782f0c33373e7008ba7536c2c9d |
+| https://www.drbo.org/chapter/21150.htm | e5254aa33bb79611cff32c91fdb5ae3d5f30e3f882f7ac8f8f8f0ca2e51c2444 |
 ### Douay numbering, Job
 | Vulgate | eng-dra |
 |---------|---------|
@@ -2674,3 +2824,459 @@ Job follows drbo.org word for word, style included. With both tables every drbo.
 | Job | shipped (eng-dra) | drbo.org | count |
 |-----|-------------------|----------|-------|
 | 14.13 | mayest | mayst | 1 |
+
+### Douay numbering, Psalms
+The Clementine Vulgate Psalms (Gallican Psalter) and drbo.org use Vulgate numbering. eng-dra Zefania book 19 uses Hebrew numbering for Ps 10-147, so `PSALMS_DOUAY_SOURCE` maps each Vulgate verse to its eng-dra verse. drbo.org splits some verses differently: `PSALMS_DRBO_SOURCE` maps Vulgate 9:22-39 to drbo.org 9:101-118, 115:1-10 to 115:10-19 and 147:1-9 to 147:12-20.
+
+| Vulgate | joined with |
+|---------|---------|
+| 19.10 | 19.9 |
+| 28.11 | 28.10 |
+| 150.6 | 150.5 |
+
+| Vulgate verse restored from drbo.org | drbo.org page | drbo.org text |
+|--------------------------------------|---------------|---------------|
+| Ps 15.10 | https://www.drbo.org/chapter/21015.htm | Because thou wilt not leave my soul in hell; nor wilt thou give thy holy one to see corruption. Thou hast made known to me the ways of life, thou shalt fill me with joy with thy countenance: at thy right hand are delights even to the end. |
+| Ps 42.5 | https://www.drbo.org/chapter/21042.htm | To thee, O God my God, I will give praise upon the harp: why art thou sad, O my soul? and why dost thou disquiet me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God. |
+| Ps 72.5 | https://www.drbo.org/chapter/21072.htm | They are not in the labour of men: neither shall they be scourged like other men. |
+| Ps 72.6 | https://www.drbo.org/chapter/21072.htm | Therefore pride hath held them fast: they are covered with their iniquity and their wickedness. |
+| Ps 125.6 | https://www.drbo.org/chapter/21125.htm | Going they went and wept, casting their seeds. But coming they shall come with joyfulness, carrying their sheaves. |
+| Ps 127.3 | https://www.drbo.org/chapter/21127.htm | Thy wife as a fruitful vine, on the sides of thy house. Thy children as olive plants, round about thy table. |
+| Ps 135.26 | https://www.drbo.org/chapter/21135.htm | Give glory to the God of heaven: for his mercy endureth for ever. Give glory to the Lord of lords: for his mercy endureth for ever. |
+| Ps 141.4 | https://www.drbo.org/chapter/21141.htm | When my spirit failed me, then thou knewest my paths. In this way wherein I walked, they have hidden a snare for me. |
+| Ps 144.13 | https://www.drbo.org/chapter/21144.htm | Thy kingdom is a kingdom of all ages: and thy dominion endureth throughout all generations. The Lord is faithful in all his words: and holy in all his works. |
+
+### Douay corrections, Psalms (`PSALMS_DOUAY_FIXES`, eng-dra → drbo.org)
+| Ps | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.3 | whosoever | whatsoever | 1 |
+| 4.1 | of | for | 1 |
+| 7.17 | comedown | come down | 1 |
+| 8.5 | hi | him | 1 |
+| 9.13 | remembered the | remembered them | 1 |
+| 11.6 | win | will | 1 |
+| 11.9 | best | hast | 1 |
+| 15.1 | put trust | put my trust | 1 |
+| 19.7 | fulfil | fulfill | 1 |
+| 20.3 | end | and | 1 |
+| 28.10 | hood | flood | 1 |
+| 29.3 | then | thou | 1 |
+| 30.2 | Iet | let | 1 |
+| 30.8 | best | hast | 1 |
+| 34.8 | upon him  | upon him | 1 |
+| 34.8 | him : and let the net which he hath hidden catch him  | him | 1 |
+| 34.17 | thou soul | thou my soul | 1 |
+| 34.17 | malice  | malice | 1 |
+| 34.28 | Any | And | 1 |
+| 36.33 | leave | leave him | 1 |
+| 37.19 | inequity | iniquity | 1 |
+| 37.19 | iniquity  | iniquity | 1 |
+| 37.20 | that I  | than I | 1 |
+| 37.20 | they | they that | 1 |
+| 39.16 | me : 'T is | me: Tis | 1 |
+| 39.16 | 't is | tis | 1 |
+| 40.14 | by | be | 1 |
+| 41.4 | any | my | 1 |
+| 41.4 | daily  | daily | 1 |
+| 41.11 | be | by | 1 |
+| 41.11 | day  | day | 1 |
+| 43.18 | thee  | thee | 1 |
+| 43.18 | they | thy | 1 |
+| 43.24 | thou | thou thy | 1 |
+| 51.2 | when | When | 1 |
+| 51.2 | Achimelech | Achimelech. [1 Kings 22] | 1 |
+| 52.1 | hear t | heart | 1 |
+| 54.22 | they | They | 1 |
+| 54.22 | oil, and | oil, and the same are darts. | 1 |
+| 56.1 | cave | cave. [1 Kings 24] | 1 |
+| 65.7 | he | be | 1 |
+| 65.12 | thou hast set | Thou hast set | 1 |
+| 65.12 | tire | fire | 1 |
+| 69.4 | 'T is | Tis | 1 |
+| 69.4 | 't is | tis | 1 |
+| 70.7 | run | am | 1 |
+| 70.15 | knows | known | 1 |
+| 71.7 | sway | away | 1 |
+| 75.4 | battie | battle | 1 |
+| 77.8 | end | and | 1 |
+| 77.14 | of | of fire. | 1 |
+| 77.53 | band | and | 1 |
+| 77.70 | hocks | flocks | 1 |
+| 77.72 | skilfulness | skillfulness | 1 |
+| 79.1 | he | be | 1 |
+| 79.9 | cut | out | 1 |
+| 83.2 | host | hosts | 1 |
+| 83.7 | in the vale | In the vale | 1 |
+| 83.7 | be | he | 1 |
+| 84.4 | best | hast | 1 |
+| 89.9 | considered spider | considered as a spider | 1 |
+| 94.8 | To day | Today | 1 |
+| 97.1 | anew | a new | 1 |
+| 97.3 | mercy | mercy and | 1 |
+| 97.6 | with | With | 1 |
+| 97.6 | comet | cornet | 1 |
+| 97.7 | let | Let | 1 |
+| 97.7 | end | and | 1 |
+| 101.26 | end | and | 1 |
+| 102.8 | ford | Lord | 1 |
+| 106.12 | and their | and there | 1 |
+| 108.2 | thy | my | 1 |
+| 108.3 | spoken against | spoken against me | 1 |
+| 108.11 | userer | usurer | 1 |
+| 108.16 | show | shew | 1 |
+| 108.21 | with for | with me for | 1 |
+| 108.21 | names | name's | 1 |
+| 108.21 | me. | me, | 1 |
+| 108.29 | the their | their | 1 |
+| 111.5 | showeth | sheweth | 1 |
+| 111.7 | hear | fear | 1 |
+| 113.2 | Judea | Judea was | 1 |
+| 117.1 | to | to the | 1 |
+| 117.27 | alter | altar | 1 |
+| 118.8 |  BETH |  | 1 |
+| 118.16 |  GIMEL |  | 1 |
+| 118.22 | from | from me | 1 |
+| 118.24 |  DALETH |  | 1 |
+| 118.26 | tech | teach | 1 |
+| 118.32 |  HE |  | 1 |
+| 118.40 |  VAU |  | 1 |
+| 118.48 |  ZAIN |  | 1 |
+| 118.56 |  HETH |  | 1 |
+| 118.57 | the | thy | 1 |
+| 118.64 |  TETH |  | 1 |
+| 118.72 |  JOD |  | 1 |
+| 118.80 |  CAPH |  | 1 |
+| 118.88 |  LAMED |  | 1 |
+| 118.96 |  MEM |  | 1 |
+| 118.104 |  NUN |  | 1 |
+| 118.112 |  SAMECH |  | 1 |
+| 118.120 |  AIN |  | 1 |
+| 118.128 |  PHE |  | 1 |
+| 118.136 |  SADE |  | 1 |
+| 118.144 |  COPH |  | 1 |
+| 118.150 | the | thy | 1 |
+| 118.152 |  RES |  | 1 |
+| 118.153 | the | thy | 1 |
+| 118.160 |  SIN |  | 1 |
+| 118.168 |  TAU |  | 1 |
+| 119.7 | hate | hated | 1 |
+| 120.8 | keep thy going | keep thy coming | 1 |
+| 122.2 | as the eyes of the | as the eyes of | 1 |
+| 123.7 | followers | fowlers | 1 |
+| 135.11 | brought | brought out | 1 |
+| 137.1 | lord | Lord | 1 |
+| 137.1 | his | the | 1 |
+| 138.2 | thou | Thou | 1 |
+| 138.2 | know | known | 1 |
+| 139.4 | saps | asps | 1 |
+| 140.1 | the | thee | 1 |
+| 141.1 | Kings | Kings 24] | 1 |
+| 148.8 | fulfil | fulfill | 1 |
+
+### Douay style fixes, Psalms (`PSALMS_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+| Ps | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 3.2 | many | Many | 1 |
+| 4.10 | for | For | 1 |
+| 5.10 | for | For | 1 |
+| 7.1 | 16. | 16 | 1 |
+| 7.8 | and | And | 1 |
+| 8.7 | and | And | 1 |
+| 9.8 | but | But | 1 |
+| 9.9 | and | And | 1 |
+| 11.8 | us. | us | 1 |
+| 12.5 | lest | Lest | 1 |
+| 12.6 | but | But | 1 |
+| 13.4 | bread  | bread | 1 |
+| 14.5 | he | He | 1 |
+| 16.10 | they | They | 1 |
+| 16.14 | from the enemies | From the enemies | 1 |
+| 17.1 | 22. | 22 | 1 |
+| 17.47 | exalted  | exalted | 1 |
+| 17.51 | anointed  | anointed | 1 |
+| 18.14 | and from | And from | 1 |
+| 21.12 | depart | Depart | 1 |
+| 22.3 | he | He | 1 |
+| 33.1 | 21. | 21 | 1 |
+| 34.1 | me  | me | 1 |
+| 34.2 | shield  | shield | 1 |
+| 34.3 | me  | me | 1 |
+| 34.3 | soul  | soul | 1 |
+| 34.5 | wind  | wind | 1 |
+| 34.7 | destruction  | destruction | 1 |
+| 34.10 | say  | say | 1 |
+| 34.12 | good  | good | 1 |
+| 34.14 | please  | please | 1 |
+| 34.15 | together  | together | 1 |
+| 34.16 | not  | not | 1 |
+| 34.16 | scorn  | scorn | 1 |
+| 34.19 | me  | me | 1 |
+| 34.21 | said  | said | 1 |
+| 34.22 | silent  | silent | 1 |
+| 34.23 | judgment  | judgment | 1 |
+| 34.25 | hearts  | hearts | 1 |
+| 34.25 | mind  | mind | 1 |
+| 34.25 | say  | say | 1 |
+| 34.26 | blush  | blush | 1 |
+| 34.27 | always  | always | 1 |
+| 35.2 | sin  | sin | 1 |
+| 35.4 | guile  | guile | 1 |
+| 35.5 | good  | good | 1 |
+| 35.7 | Lord  | Lord | 1 |
+| 36.9 | off  | off | 1 |
+| 36.10 | be  | be | 1 |
+| 36.12 | man  | man | 1 |
+| 36.13 | him  | him | 1 |
+| 36.14 | sword  | sword | 1 |
+| 36.19 | filled  | filled | 1 |
+| 36.20 | because | Because | 1 |
+| 36.22 | land  | land | 1 |
+| 36.28 | saints  | saints | 1 |
+| 36.30 | wisdom  | wisdom | 1 |
+| 36.34 | way  | way | 1 |
+| 36.34 | land  | land | 1 |
+| 36.36 | not  | not | 1 |
+| 36.37 | justice  | justice | 1 |
+| 36.38 | together  | together | 1 |
+| 36.40 | them  | them | 1 |
+| 37.3 | me  | me | 1 |
+| 37.4 | wrath  | wrath | 1 |
+| 37.5 | head  | head | 1 |
+| 37.7 | end  | end | 1 |
+| 37.9 | exceedingly  | exceedingly | 1 |
+| 37.12 | off  | off | 1 |
+| 37.14 | not  | not | 1 |
+| 37.15 | not  | not | 1 |
+| 37.16 | hoped  | hoped | 1 |
+| 37.17 | me  | me | 1 |
+| 37.18 | scourges  | scourges | 1 |
+| 37.22 | God  | God | 1 |
+| 38.2 | ways  | ways | 1 |
+| 38.3 | things  | things | 1 |
+| 38.4 | me  | me | 1 |
+| 38.5 | tongue  | tongue | 1 |
+| 38.5 | days  | days | 1 |
+| 38.6 | measurable  | measurable | 1 |
+| 38.6 | vanity  | vanity | 1 |
+| 38.7 | image  | image | 1 |
+| 38.7 | up  | up | 1 |
+| 38.9 | iniquities  | iniquities | 1 |
+| 38.12 | thou hast corrected | Thou hast corrected | 1 |
+| 38.12 | spider  | spider | 1 |
+| 38.13 | supplication  | supplication | 1 |
+| 38.13 | silent  | silent | 1 |
+| 39.4 | fear  | fear | 1 |
+| 39.6 | God  | God | 1 |
+| 39.7 | require  | require | 1 |
+| 39.8 | then | Then | 1 |
+| 39.9 | that | That | 1 |
+| 39.9 | will  | will | 1 |
+| 39.10 | lips  | lips | 1 |
+| 39.11 | heart  | heart | 1 |
+| 39.12 | me  | me | 1 |
+| 39.13 | head  | head | 1 |
+| 39.17 | thee  | thee | 1 |
+| 39.17 | always  | always | 1 |
+| 39.18 | poor  | poor | 1 |
+| 39.18 | protector  | protector | 1 |
+| 40.2 | poor  | poor | 1 |
+| 40.3 | earth  | earth | 1 |
+| 40.4 | sorrow  | sorrow | 1 |
+| 40.5 | me  | me | 1 |
+| 40.7 | things  | things | 1 |
+| 40.8 | me  | me | 1 |
+| 40.9 | word  | word | 1 |
+| 40.11 | again  | again | 1 |
+| 40.12 | me  | me | 1 |
+| 40.13 | innocence  | innocence | 1 |
+| 41.5 | me  | me | 1 |
+| 41.5 | God  | God | 1 |
+| 41.6 | him  | him | 1 |
+| 41.7 | and my | And my | 1 |
+| 41.7 | myself  | myself | 1 |
+| 41.10 | God  | God | 1 |
+| 41.12 | him  | him | 1 |
+| 42.1 | holy  | holy | 1 |
+| 42.2 | strength  | strength | 1 |
+| 42.3 | truth  | truth | 1 |
+| 42.4 | God  | God | 1 |
+| 43.2 | ears  | ears | 1 |
+| 43.3 | them  | them | 1 |
+| 43.4 | sword  | sword | 1 |
+| 43.4 | countenance  | countenance | 1 |
+| 43.6 | horn  | horn | 1 |
+| 43.7 | bow  | bow | 1 |
+| 43.8 | us  | us | 1 |
+| 43.9 | long  | long | 1 |
+| 43.10 | shame  | shame | 1 |
+| 43.11 | enemies  | enemies | 1 |
+| 43.12 | eaten  | eaten | 1 |
+| 43.13 | price  | price | 1 |
+| 43.15 | Gentiles  | Gentiles | 1 |
+| 43.16 | me  | me | 1 |
+| 43.17 | me  | me | 1 |
+| 43.19 | back  | back | 1 |
+| 43.20 | affliction  | affliction | 1 |
+| 43.21 | god  | god | 1 |
+| 43.22 | things  | things | 1 |
+| 43.22 | long  | long | 1 |
+| 43.25 | dust  | dust | 1 |
+| 44.2 | word | word: | 1 |
+| 44.3 | ever | ever. | 1 |
+| 44.10 | the | The | 1 |
+| 44.15 | clothed | Clothed | 1 |
+| 45.10 | making | Making | 1 |
+| 47.7 | trembling | Trembling | 1 |
+| 48.10 | and | And | 1 |
+| 48.12 | and | And | 1 |
+| 49.2 | out | Out | 1 |
+| 49.16 | mouth  | mouth | 1 |
+| 49.21 | these | These | 1 |
+| 50.2 | when | When | 1 |
+| 54.1 | In | in | 1 |
+| 54.3 | be | Be | 1 |
+| 54.4 | at the voice | At the voice | 1 |
+| 54.12 | and injustice | And injustice | 1 |
+| 54.21 | he | He | 1 |
+| 55.1 | pillar  | pillar | 1 |
+| 55.8 | for | For | 1 |
+| 56.5 | and he | And he | 1 |
+| 56.12 | heavens, | heavens: | 1 |
+| 58.8 | us  | us | 1 |
+| 58.11 | my | My | 1 |
+| 58.14 | when they are consumed: when | When they are consumed: when | 1 |
+| 58.15 | evening, | evening | 1 |
+| 59.2 | when | When | 1 |
+| 60.4 | for | For | 1 |
+| 60.8 | search  | search | 1 |
+| 61.13 | and | And | 1 |
+| 62.8 | because | Because | 1 |
+| 62.9 | my | My | 1 |
+| 63.2 | thee  | thee | 1 |
+| 63.5 | to | To | 1 |
+| 63.8 | and | And | 1 |
+| 63.9 | and | And | 1 |
+| 63.10 | and every | And every | 1 |
+| 64.6 | wonderful | Wonderful | 1 |
+| 64.8 | who | Who | 1 |
+| 64.9 | and they | And they | 1 |
+| 65.2 | sing | Sing | 1 |
+| 65.14 | which | Which | 1 |
+| 66.7 | the | The | 1 |
+| 66.8 | may | May | 1 |
+| 67.6 | who | Who | 1 |
+| 67.32 | ambassadors | Ambassadors | 1 |
+| 67.34 | who | Who | 1 |
+| 67.35 | give | Give | 1 |
+| 70.2 | deliver | Deliver | 1 |
+| 70.19 | and | And | 1 |
+| 70.20 | earth  | earth | 1 |
+| 71.16 | exalted  | exalted | 1 |
+| 71.17 | evermore  | evermore | 1 |
+| 72.22 | and I am | And I am | 1 |
+| 73.5 | and they | And they | 1 |
+| 73.6 | they have cut | They have cut | 1 |
+| 73.11 | ever  | ever | 1 |
+| 74.3 | when | When | 1 |
+| 74.8 | for | For | 1 |
+| 74.9 | for | For | 1 |
+| 75.13 | even | Even | 1 |
+| 76.16 | with | With | 1 |
+| 76.19 | the voice | The voice | 1 |
+| 76.21 | Aaron | Aaron. | 1 |
+| 77.6 | that another | That another | 1 |
+| 77.30 | they were | They were | 1 |
+| 77.31 | and the | And the | 1 |
+| 77.44 | might, | might | 1 |
+| 78.11 | let | Let | 1 |
+| 79.3 | before | Before | 1 |
+| 80.10 | there | There | 1 |
+| 82.7 | the tabernacles | The tabernacles | 1 |
+| 82.13 | who | Who | 1 |
+| 83.3 | my soul | My soul | 1 |
+| 83.13 | innocence  | innocence | 1 |
+| 87.6 | free | Free | 1 |
+| 87.10 | my eyes | My eyes | 1 |
+| 88.13 | the north | The north | 1 |
+| 88.14 | thy arm | Thy arm | 1 |
+| 88.15 | justice | Justice | 1 |
+| 88.16 | blessed | Blessed | 1 |
+| 88.17 | and in thy name | And in thy name | 1 |
+| 88.37 | his | His | 1 |
+| 89.5 | things | Things | 1 |
+| 89.10 | the days | The days | 1 |
+| 89.12 | can | Can | 1 |
+| 91.9 | but | But | 1 |
+| 91.16 | that | That | 1 |
+| 92.4 | with | With | 1 |
+| 95.8 | bring | Bring | 1 |
+| 95.9 | adore | Adore | 1 |
+| 95.12 | the fields | The fields | 1 |
+| 95.13 | before | Before | 1 |
+| 97.9 | at | At | 1 |
+| 98.4 | and the | And the | 1 |
+| 98.7 | he spoke | He spoke | 1 |
+| 99.5 | for the | For the | 1 |
+| 100.2 | and | And | 1 |
+| 102.14 | for | For | 1 |
+| 102.15 | man | Man | 1 |
+| 102.18 | to such | To such | 1 |
+| 103.2 | and | And | 1 |
+| 103.3 | who coverest | Who coverest | 1 |
+| 103.15 | and that wine | And that wine | 1 |
+| 103.17 | there | There | 1 |
+| 104.19 | until | Until | 1 |
+| 105.22 | wondrous | Wondrous | 1 |
+| 105.25 | and | And | 1 |
+| 105.33 | because | Because | 1 |
+| 105.36 | and served | And served | 1 |
+| 105.39 | and was | And was | 1 |
+| 105.43 | many | Many | 1 |
+| 106.15 | him: | him, | 1 |
+| 106.31 | him: | him, | 1 |
+| 107.7 | that | That | 1 |
+| 108.15 | lord | Lord | 1 |
+| 108.31 | persecutors | persecutors. | 1 |
+| 110.2 | wills | wills. | 1 |
+| 110.5 | he | He | 1 |
+| 110.6 | he | He | 1 |
+| 110.10 | the fear | The fear | 1 |
+| 111.6 | because | Because | 1 |
+| 111.8 | his heart | His heart | 1 |
+| 112.6 | and looketh | And looketh | 1 |
+| 112.7 | : |  | 1 |
+| 114.4 | and | And | 1 |
+| 115.6 | precious | Precious | 1 |
+| 115.10 | in the courts | In the courts | 1 |
+| 117.12 | them | them. | 1 |
+| 118.34 | law  | law | 1 |
+| 118.79 | me" | me | 1 |
+| 118.165 | block | block. | 1 |
+| 119.3 | tongue. | tongue? | 1 |
+| 119.5 | cedar | Cedar | 1 |
+| 119.6 | my | My | 1 |
+| 123.2 | against us | against us, | 1 |
+| 123.3 | perhaps | Perhaps | 1 |
+| 123.4 | perhaps | Perhaps | 1 |
+| 124.2 | in | In | 1 |
+| 125.1 | lord | Lord | 1 |
+| 126.3 | behold | Behold | 1 |
+| 128.5 | let | Let | 1 |
+| 129.5 | my | My | 1 |
+| 132.3 | as | As | 1 |
+| 139.6 | the proud | The proud | 1 |
+| 140.6 | their | Their | 1 |
+| 140.7 | as | As | 1 |
+| 142.4 | and | And | 1 |
+| 142.10 | teach | Teach | 1 |
+| 142.11 | for | For | 1 |
+| 142.12 | and | And | 1 |
+| 143.14 | their oxen | Their oxen | 1 |
+| 145.3 | in the | In the | 1 |
+| 145.6 | who | Who | 1 |
+| 145.8 | the Lord enlighteneth | The Lord enlighteneth | 1 |
+| 148.2 | him  | him | 1 |
+| 148.5 | praise | Praise | 1 |
+| 148.13 | for | For | 1 |
+
+Scriba Psalms gloss file `tools/pipeline/data/psalms_scriba_final.json` sha256 `27c0ec81959ccd33e3e3b1e0a5ecfc33bc7e521295c45d6cf8348b8257673d2b`, 5813 rows.

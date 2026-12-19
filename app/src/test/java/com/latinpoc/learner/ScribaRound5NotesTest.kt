@@ -98,6 +98,7 @@ class ScribaRound5NotesTest {
             "curated:scribae_ezra" to "scriba; noun m. dat. sg.",
             "curated:scribaeque_neh" to "scriba; noun m. gen. sg. + -que",
             "curated:scribis_esth" to "scriba; noun m. abl. pl.",
+            "curated:scribae_ps" to "scriba; noun m. gen. sg.",
         )
         val exemptDef = exemptDefs[g.id] == g.definition
         val normalizedId = if (g.id == "curated:scriba_4kgs" || g.id == "curated:scriba_1chr") null else g.id.replace(':', ' ').replace('_', ' ')
@@ -188,7 +189,8 @@ class ScribaRound5NotesTest {
         assertEquals(12, hebrew.count { it.source == "curated Biblical Latin (2 Esdras); Hebrew check" })
         assertEquals(6, hebrew.count { it.source == "curated Biblical Latin (Esther); Hebrew check" })
         assertEquals(18, hebrew.count { it.source == "curated Biblical Latin (Job); Hebrew check" })
-        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34 + 22 + 12 + 6 + 18, hebrew.size)
+        assertEquals(37, hebrew.count { it.source == "curated Biblical Latin (Psalms); Hebrew check" })
+        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34 + 22 + 12 + 6 + 18 + 37, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

@@ -11,7 +11,7 @@ import re
 import sys
 from pathlib import Path
 
-BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36), ("Deut", 5, 34), ("Josh", 6, 24), ("Judg", 7, 21), ("Ruth", 8, 4), ("1Sam", 9, 31), ("2Sam", 10, 24), ("1Kgs", 11, 22), ("2Kgs", 12, 25), ("1Chr", 13, 29), ("2Chr", 14, 36), ("Ezra", 15, 10), ("Neh", 16, 13), ("Tob", 17, 14), ("Jdt", 18, 16), ("Esth", 19, 16), ("Job", 20, 42))
+BOOKS = (("Gen", 1, 50), ("Exo", 2, 40), ("Lev", 3, 27), ("Num", 4, 36), ("Deut", 5, 34), ("Josh", 6, 24), ("Judg", 7, 21), ("Ruth", 8, 4), ("1Sam", 9, 31), ("2Sam", 10, 24), ("1Kgs", 11, 22), ("2Kgs", 12, 25), ("1Chr", 13, 29), ("2Chr", 14, 36), ("Ezra", 15, 10), ("Neh", 16, 13), ("Tob", 17, 14), ("Jdt", 18, 16), ("Esth", 19, 16), ("Job", 20, 42), ("Ps", 21, 150))
 VERSE = re.compile(r'<a class=vn [^>]*l=(\d+)-#x">.*?</a>', re.S)
 
 
@@ -20,7 +20,7 @@ def url(number: int, chapter: int) -> str:
 
 
 def chapter_verses(page: str) -> dict[int, str]:
-    page = re.sub(r"<p class=note>.*?</p>", " ", page, flags=re.S)
+    page = re.sub(r"<p class=(?:note|k888|k999)>.*?</p>", " ", page, flags=re.S)
     start = page.find("<td class=textarea")
     body = page[start:page.find("</table>", start)]
     parts = VERSE.split(body)
@@ -54,7 +54,13 @@ def extract(pages_dir: Path) -> dict:
             pinned = PINNED_PAGES.get(url(number, chapter))
             pages[url(number, chapter)] = page_sha256(raw, pinned)
             found = chapter_verses(raw.decode("utf-8"))
-            assert list(found) == list(range(1, len(found) + 1)), (book, chapter)
+            expected_nums = (
+                list(range(1, 22)) + list(range(101, 119)) if (book, chapter) == ("Ps", 9) else
+                list(range(10, 20)) if (book, chapter) == ("Ps", 115) else
+                list(range(12, 21)) if (book, chapter) == ("Ps", 147) else
+                list(range(1, len(found) + 1))
+            )
+            assert list(found) == expected_nums, (book, chapter)
             for verse, text in found.items():
                 assert text, (book, chapter, verse)
                 verses[f"{book}.{chapter}.{verse}"] = text

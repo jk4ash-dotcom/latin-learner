@@ -20,6 +20,7 @@ class JoinedVerseTest {
         }.also {
             it.ensureBook("2Sam")
             it.ensureBook("Jdt")
+            it.ensureBook("Ps")
         }
     }
 
@@ -52,9 +53,37 @@ class JoinedVerseTest {
     }
 
     @Test
+    fun psalmsJoinedVersesShowTheJoinLineAndHostsCarryTheSharedEnglishOnce() {
+        val pairs = listOf(
+            Triple(19, 9, "hear us in the day that we shall call upon thee."),
+            Triple(28, 10, "bless his people with peace."),
+            Triple(150, 5, "let every spirit praise the Lord. Alleluia.")
+        )
+        for ((chapterNum, hostVerse, suffix) in pairs) {
+            val hostId = "Ps.$chapterNum.$hostVerse"
+            val joinedId = "Ps.$chapterNum.${hostVerse + 1}"
+            val host = repo.verse(hostId)!!.english
+            val joined = repo.verse(joinedId)!!.english
+            assertTrue(hostId, host.text.endsWith(suffix))
+            assertNull(hostId, host.joinedWith)
+            assertNull(hostId, DouayCopy.joinedLine(host))
+            assertEquals(joinedId, "", joined.text)
+            assertEquals(joinedId, hostId, joined.joinedWith)
+            assertEquals(
+                joinedId,
+                "Joined with verse $hostVerse: the Douay–Rheims prints this verse's English there.",
+                DouayCopy.joinedLine(joined)
+            )
+            val chapter = repo.chaptersFor("Ps").first { it.chapter == chapterNum }.verseIds
+            assertEquals(listOf(hostId, joinedId), chapter.takeLast(2))
+        }
+    }
+
+    @Test
     fun aVerseWithoutTheFieldStillParses() {
         assertNull(EnglishLine(text = "x").joinedWith)
         assertEquals(1, repo.chaptersFor("2Sam").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
         assertEquals(1, repo.chaptersFor("Jdt").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
+        assertEquals(3, repo.chaptersFor("Ps").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
     }
 }

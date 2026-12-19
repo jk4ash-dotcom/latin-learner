@@ -75,14 +75,16 @@ VULGATE_JUDITH = VENDOR / "open-bibles" / "lat-clementine-judith.usfx.xml"
 DOUAY_JUDITH = VENDOR / "open-bibles" / "eng-dra-judith.zefania.xml"
 VULGATE_ESTHER = VENDOR / "open-bibles" / "lat-clementine-esther.usfx.xml"
 VULGATE_JOB = VENDOR / "open-bibles" / "lat-clementine-job.usfx.xml"
+VULGATE_PSALMS = VENDOR / "open-bibles" / "lat-clementine-psalms.usfx.xml"
 DOUAY_ESTHER = VENDOR / "open-bibles" / "eng-dra-esther.zefania.xml"
 DOUAY_JOB = VENDOR / "open-bibles" / "eng-dra-job.zefania.xml"
+DOUAY_PSALMS = VENDOR / "open-bibles" / "eng-dra-psalms.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "e545164a449f90efcde6bb2f77521165f0fe7877d0f5041fd29fdc4672ed8b4e"
+DRBO_DOUAY_SHA256 = "c57d044301d8cb08de8cb219505fd0cb33d7a2a6307760302f63c451b6554d2a"
 
-PACK_VERSION = "0.1.40-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc"}
+PACK_VERSION = "0.1.41-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -148,7 +150,7 @@ SECOND_KINGS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (5, 24): (5, 25),
     (5, 25): (5, 26),
 }
-DOUAY_JOINED: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"2Sam": {(13, 39): (13, 38)}, "Jdt": {(4, 6): (4, 5)}}
+DOUAY_JOINED: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"2Sam": {(13, 39): (13, 38)}, "Jdt": {(4, 6): (4, 5)}, "Ps": {(19, 10): (19, 9), (28, 11): (28, 10), (150, 6): (150, 5)}}
 THIRD_KINGS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (6, 25): (6, 26),
     (6, 26): (6, 28),
@@ -251,13 +253,717 @@ JUDITH_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (4, 16): (4, 15),
     (4, 17): (4, 16),
 }
-DOUAY_DRBO_SOURCES: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"Jdt": JUDITH_DOUAY_SOURCE}
+PSALMS_DRBO_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    **{(9, 22 + i): (9, 101 + i) for i in range(18)},
+    **{(115, 1 + i): (115, 10 + i) for i in range(10)},
+    **{(147, 1 + i): (147, 12 + i) for i in range(9)},
+}
+DOUAY_DRBO_MERGED: dict[str, dict[tuple[int, int], tuple[tuple[int, int], ...]]] = {
+    "Ps": {
+        (15, 10): ((15, 10), (15, 11)),
+        (42, 5): ((42, 5), (42, 6)),
+        (125, 6): ((125, 6), (125, 7)),
+        (135, 26): ((135, 26), (135, 27)),
+    },
+}
+DOUAY_DRBO_SOURCES: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"Jdt": JUDITH_DOUAY_SOURCE, "Ps": PSALMS_DRBO_SOURCE}
+
+PSALMS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (9, 22): (10, 1),
+    (9, 23): (11, 2),
+    (9, 24): (11, 5),
+    (9, 25): (11, 8),
+    (9, 26): (11, 11),
+    (9, 27): (11, 14),
+    (9, 28): (11, 17),
+    (9, 29): (11, 20),
+    **{(9, v): (11, v + -7) for v in range(30, 40)},
+    (10, 1): (11, 1),
+    (10, 2): (11, 4),
+    (10, 3): (11, 7),
+    (10, 4): (11, 10),
+    (10, 5): (11, 13),
+    (10, 6): (11, 16),
+    (10, 7): (11, 19),
+    (10, 8): (11, 22),
+    **{(11, v): (12, v + 0) for v in range(1, 10)},
+    **{(12, v): (13, v + 0) for v in range(1, 7)},
+    **{(13, v): (14, v + 0) for v in range(1, 8)},
+    **{(14, v): (15, v + 0) for v in range(1, 6)},
+    **{(15, v): (16, v + 0) for v in range(1, 10)},
+    **{(16, v): (17, v + 0) for v in range(1, 16)},
+    **{(17, v): (18, v + 0) for v in range(1, 52)},
+    **{(18, v): (19, v + 0) for v in range(1, 16)},
+    **{(19, v): (20, v + 0) for v in range(2, 10)},
+    (20, 1): (19, 1),
+    **{(20, v): (21, v + 0) for v in range(2, 15)},
+    **{(21, v): (22, v + 0) for v in range(1, 33)},
+    **{(22, v): (23, v + 0) for v in range(1, 7)},
+    (23, 9): (24, 7),
+    (23, 1): (24, 1),
+    (23, 2): (24, 2),
+    (23, 3): (24, 3),
+    (23, 4): (24, 4),
+    (23, 5): (24, 5),
+    (23, 6): (24, 6),
+    (23, 7): (24, 7),
+    (23, 8): (24, 8),
+    (23, 10): (24, 10),
+    **{(24, v): (25, v + 0) for v in range(1, 23)},
+    **{(25, v): (26, v + 0) for v in range(1, 13)},
+    **{(26, v): (27, v + 0) for v in range(1, 15)},
+    **{(27, v): (28, v + 0) for v in range(1, 10)},
+    **{(28, v): (29, v + 0) for v in range(1, 11)},
+    **{(29, v): (30, v + 0) for v in range(1, 14)},
+    **{(30, v): (31, v + 0) for v in range(1, 26)},
+    **{(31, v): (32, v + 0) for v in range(1, 12)},
+    **{(32, v): (33, v + 0) for v in range(1, 23)},
+    **{(33, v): (34, v + 0) for v in range(1, 24)},
+    **{(34, v): (35, v + 0) for v in range(1, 29)},
+    **{(35, v): (36, v + 0) for v in range(1, 14)},
+    **{(36, v): (37, v + 0) for v in range(1, 41)},
+    **{(37, v): (38, v + 0) for v in range(1, 24)},
+    **{(38, v): (39, v + 0) for v in range(1, 15)},
+    **{(39, v): (40, v + 0) for v in range(1, 19)},
+    **{(40, v): (41, v + 0) for v in range(2, 15)},
+    **{(41, v): (42, v + 0) for v in range(1, 13)},
+    **{(42, v): (43, v + 0) for v in range(1, 5)},
+    **{(43, v): (44, v + 0) for v in range(1, 27)},
+    **{(44, v): (45, v + 0) for v in range(1, 19)},
+    (45, 12): (46, 8),
+    **{(45, v): (46, v + 0) for v in range(1, 12)},
+    **{(46, v): (47, v + 0) for v in range(1, 11)},
+    **{(47, v): (48, v + 0) for v in range(1, 16)},
+    **{(48, v): (49, v + 0) for v in range(1, 22)},
+    **{(49, v): (50, v + 0) for v in range(1, 24)},
+    **{(50, v): (51, v + 0) for v in range(1, 22)},
+    **{(51, v): (52, v + 0) for v in range(1, 12)},
+    **{(52, v): (53, v + 0) for v in range(1, 8)},
+    **{(53, v): (54, v + 0) for v in range(1, 10)},
+    (54, 2): (55, 2),
+    **{(54, v): (55, v + 2) for v in range(3, 25)},
+    **{(55, v): (56, v + 0) for v in range(1, 14)},
+    (56, 12): (57, 6),
+    **{(56, v): (57, v + 0) for v in range(1, 12)},
+    **{(57, v): (58, v + 0) for v in range(1, 13)},
+    (58, 15): (59, 7),
+    (58, 1): (59, 1),
+    (58, 2): (59, 2),
+    (58, 3): (59, 3),
+    (58, 4): (59, 4),
+    (58, 5): (59, 5),
+    (58, 6): (59, 6),
+    (58, 7): (59, 7),
+    (58, 8): (59, 8),
+    (58, 9): (59, 9),
+    (58, 10): (59, 10),
+    (58, 11): (59, 11),
+    (58, 12): (59, 12),
+    (58, 13): (59, 13),
+    (58, 14): (59, 14),
+    (58, 16): (59, 16),
+    (58, 17): (59, 17),
+    (58, 18): (59, 18),
+    **{(59, v): (60, v + 0) for v in range(1, 15)},
+    **{(60, v): (61, v + 0) for v in range(1, 10)},
+    **{(61, v): (62, v + 0) for v in range(1, 14)},
+    **{(62, v): (63, v + 0) for v in range(1, 13)},
+    **{(63, v): (64, v + 0) for v in range(1, 12)},
+    **{(64, v): (65, v + 0) for v in range(1, 15)},
+    **{(65, v): (66, v + 0) for v in range(1, 21)},
+    **{(66, v): (67, v + 0) for v in range(1, 9)},
+    **{(67, v): (68, v + 0) for v in range(1, 37)},
+    **{(68, v): (69, v + 0) for v in range(1, 38)},
+    **{(69, v): (70, v + 0) for v in range(1, 7)},
+    **{(70, v): (71, v + 0) for v in range(1, 25)},
+    **{(71, v): (72, v + 0) for v in range(1, 21)},
+    (72, 1): (73, 1),
+    (72, 2): (73, 2),
+    (72, 3): (73, 3),
+    (72, 4): (73, 4),
+    (72, 7): (73, 7),
+    (72, 8): (73, 8),
+    (72, 9): (73, 9),
+    (72, 10): (73, 10),
+    (72, 11): (73, 11),
+    (72, 12): (73, 12),
+    (72, 13): (73, 13),
+    (72, 14): (73, 14),
+    (72, 15): (73, 15),
+    (72, 16): (73, 16),
+    (72, 17): (73, 17),
+    (72, 18): (73, 18),
+    (72, 19): (73, 19),
+    (72, 20): (73, 20),
+    (72, 21): (73, 21),
+    (72, 22): (73, 22),
+    (72, 23): (73, 23),
+    (72, 24): (73, 24),
+    (72, 25): (73, 25),
+    (72, 26): (73, 26),
+    (72, 27): (73, 27),
+    (72, 28): (73, 28),
+    **{(73, v): (74, v + 0) for v in range(1, 24)},
+    **{(74, v): (75, v + 0) for v in range(1, 12)},
+    **{(75, v): (76, v + 0) for v in range(1, 14)},
+    **{(76, v): (77, v + 0) for v in range(1, 22)},
+    **{(77, v): (78, v + 0) for v in range(1, 73)},
+    **{(78, v): (79, v + 0) for v in range(1, 14)},
+    **{(79, v): (80, v + 0) for v in range(1, 21)},
+    **{(80, v): (81, v + 0) for v in range(1, 18)},
+    **{(81, v): (82, v + 0) for v in range(1, 9)},
+    **{(82, v): (83, v + 0) for v in range(1, 20)},
+    **{(83, v): (84, v + 0) for v in range(1, 14)},
+    **{(84, v): (85, v + 0) for v in range(1, 15)},
+    **{(85, v): (86, v + 0) for v in range(1, 18)},
+    **{(86, v): (87, v + 0) for v in range(1, 8)},
+    **{(87, v): (88, v + 0) for v in range(1, 20)},
+    **{(88, v): (89, v + 0) for v in range(1, 54)},
+    **{(89, v): (90, v + 0) for v in range(1, 18)},
+    **{(90, v): (91, v + 0) for v in range(1, 17)},
+    **{(91, v): (92, v + 0) for v in range(1, 17)},
+    **{(92, v): (93, v + 0) for v in range(1, 6)},
+    **{(93, v): (94, v + 0) for v in range(1, 24)},
+    **{(94, v): (95, v + 0) for v in range(1, 12)},
+    **{(95, v): (96, v + 0) for v in range(1, 14)},
+    **{(96, v): (97, v + 0) for v in range(1, 13)},
+    **{(97, v): (98, v + 0) for v in range(1, 10)},
+    **{(98, v): (99, v + 0) for v in range(1, 10)},
+    **{(99, v): (100, v + 0) for v in range(1, 6)},
+    **{(100, v): (101, v + 0) for v in range(1, 9)},
+    **{(101, v): (102, v + 0) for v in range(1, 30)},
+    **{(102, v): (103, v + 0) for v in range(1, 23)},
+    **{(103, v): (104, v + 0) for v in range(1, 36)},
+    **{(104, v): (105, v + 0) for v in range(1, 46)},
+    **{(105, v): (106, v + 0) for v in range(1, 49)},
+    (106, 31): (107, 8),
+    (106, 21): (107, 8),
+    (106, 15): (107, 8),
+    (106, 1): (107, 1),
+    (106, 2): (107, 2),
+    (106, 3): (107, 3),
+    (106, 4): (107, 4),
+    (106, 5): (107, 5),
+    (106, 6): (107, 6),
+    (106, 7): (107, 7),
+    (106, 8): (107, 8),
+    (106, 9): (107, 9),
+    (106, 10): (107, 10),
+    (106, 11): (107, 11),
+    (106, 12): (107, 12),
+    (106, 13): (107, 13),
+    (106, 14): (107, 14),
+    (106, 16): (107, 16),
+    (106, 17): (107, 17),
+    (106, 18): (107, 18),
+    (106, 19): (107, 19),
+    (106, 20): (107, 20),
+    (106, 22): (107, 22),
+    (106, 23): (107, 23),
+    (106, 24): (107, 24),
+    (106, 25): (107, 25),
+    (106, 26): (107, 26),
+    (106, 27): (107, 27),
+    (106, 28): (107, 28),
+    (106, 29): (107, 29),
+    (106, 30): (107, 30),
+    (106, 32): (107, 32),
+    (106, 33): (107, 33),
+    (106, 34): (107, 34),
+    (106, 35): (107, 35),
+    (106, 36): (107, 36),
+    (106, 37): (107, 37),
+    (106, 38): (107, 38),
+    (106, 39): (107, 39),
+    (106, 40): (107, 40),
+    (106, 41): (107, 41),
+    (106, 42): (107, 42),
+    (106, 43): (107, 43),
+    **{(107, v): (108, v + 0) for v in range(1, 15)},
+    **{(108, v): (109, v + 0) for v in range(1, 32)},
+    **{(109, v): (110, v + 0) for v in range(1, 8)},
+    **{(110, v): (111, v + 0) for v in range(1, 11)},
+    **{(111, v): (112, v + 0) for v in range(1, 11)},
+    **{(112, v): (113, v + 0) for v in range(1, 10)},
+    **{(113, v): (114, v + 0) for v in range(1, 27)},
+    **{(114, v): (115, v + 0) for v in range(1, 10)},
+    (115, 1): (116, 1),
+    **{(115, v): (116, v + 9) for v in range(2, 11)},
+    (116, 1): (117, 1),
+    (116, 2): (117, 2),
+    **{(117, v): (118, v + 0) for v in range(1, 30)},
+    **{(118, v): (120, v + 0) for v in range(1, 177)},
+    **{(119, v): (121, v + 0) for v in range(1, 8)},
+    **{(120, v): (122, v + 0) for v in range(1, 9)},
+    **{(121, v): (123, v + 0) for v in range(1, 10)},
+    **{(122, v): (124, v + 0) for v in range(1, 5)},
+    **{(123, v): (125, v + 0) for v in range(1, 9)},
+    **{(124, v): (126, v + 0) for v in range(1, 6)},
+    **{(125, v): (127, v + 0) for v in range(1, 6)},
+    **{(126, v): (128, v + 0) for v in range(1, 6)},
+    (127, 1): (129, 1),
+    (127, 2): (129, 2),
+    (127, 4): (129, 4),
+    (127, 5): (129, 5),
+    (127, 6): (129, 6),
+    **{(128, v): (130, v + 0) for v in range(1, 9)},
+    **{(129, v): (131, v + 0) for v in range(1, 9)},
+    (130, 1): (132, 1),
+    (130, 2): (132, 2),
+    (130, 3): (132, 3),
+    **{(131, v): (133, v + 0) for v in range(1, 19)},
+    (132, 1): (134, 1),
+    (132, 2): (134, 2),
+    (132, 3): (134, 3),
+    (133, 1): (135, 1),
+    (133, 2): (135, 2),
+    (133, 3): (135, 3),
+    **{(134, v): (136, v + 0) for v in range(1, 22)},
+    **{(135, v): (137, v + 0) for v in range(1, 26)},
+    **{(136, v): (138, v + 0) for v in range(1, 10)},
+    **{(137, v): (139, v + 0) for v in range(1, 9)},
+    **{(138, v): (140, v + 0) for v in range(1, 25)},
+    **{(139, v): (141, v + 0) for v in range(1, 15)},
+    **{(140, v): (142, v + 0) for v in range(1, 11)},
+    (141, 1): (143, 1),
+    (141, 2): (143, 2),
+    (141, 3): (143, 3),
+    (141, 5): (143, 5),
+    (141, 6): (143, 6),
+    (141, 7): (143, 7),
+    (141, 8): (143, 8),
+    **{(142, v): (144, v + 0) for v in range(1, 13)},
+    **{(143, v): (145, v + 0) for v in range(1, 16)},
+    (144, 1): (146, 1),
+    (144, 2): (146, 2),
+    (144, 3): (146, 3),
+    (144, 4): (146, 4),
+    (144, 5): (146, 5),
+    (144, 6): (146, 6),
+    (144, 7): (146, 7),
+    (144, 8): (146, 8),
+    (144, 9): (146, 9),
+    (144, 10): (146, 10),
+    (144, 11): (146, 11),
+    (144, 12): (146, 12),
+    (144, 14): (146, 14),
+    (144, 15): (146, 15),
+    (144, 16): (146, 16),
+    (144, 17): (146, 17),
+    (144, 18): (146, 18),
+    (144, 19): (146, 19),
+    (144, 20): (146, 20),
+    (144, 21): (146, 21),
+    **{(145, v): (147, v + 0) for v in range(1, 11)},
+    **{(146, v): (148, v + 0) for v in range(1, 12)},
+    (147, 1): (149, 1),
+    **{(147, v): (149, v + 11) for v in range(2, 10)},
+    **{(148, v): (150, v + 0) for v in range(1, 15)},
+    **{(149, v): (151, v + 0) for v in range(1, 10)},
+    **{(150, v): (152, v + 0) for v in range(1, 6)},
+}
+
+PSALMS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 3): (('whosoever', 'whatsoever', 1),),
+    (4, 1): (('of', 'for', 1),),
+    (7, 17): (('comedown', 'come down', 1),),
+    (8, 5): (('hi', 'him', 1),),
+    (9, 13): (('remembered the', 'remembered them', 1),),
+    (11, 6): (('win', 'will', 1),),
+    (11, 9): (('best', 'hast', 1),),
+    (15, 1): (('put trust', 'put my trust', 1),),
+    (19, 7): (('fulfil', 'fulfill', 1),),
+    (20, 3): (('end', 'and', 1),),
+    (28, 10): (('hood', 'flood', 1),),
+    (29, 3): (('then', 'thou', 1),),
+    (30, 2): (('Iet', 'let', 1),),
+    (30, 8): (('best', 'hast', 1),),
+    (34, 8): (('upon him ', 'upon him', 1), ('him : and let the net which he hath hidden catch him ', 'him', 1)),
+    (34, 17): (('thou soul', 'thou my soul', 1), ('malice ', 'malice', 1)),
+    (34, 28): (('Any', 'And', 1),),
+    (36, 33): (('leave', 'leave him', 1),),
+    (37, 19): (('inequity', 'iniquity', 1), ('iniquity ', 'iniquity', 1)),
+    (37, 20): (('that I ', 'than I', 1), ('they', 'they that', 1)),
+    (39, 16): (("me : 'T is", 'me: Tis', 1), ("'t is", 'tis', 1)),
+    (40, 14): (('by', 'be', 1),),
+    (41, 4): (('any', 'my', 1), ('daily ', 'daily', 1)),
+    (41, 11): (('be', 'by', 1), ('day ', 'day', 1)),
+    (43, 18): (('thee ', 'thee', 1), ('they', 'thy', 1)),
+    (43, 24): (('thou', 'thou thy', 1),),
+    (51, 2): (('when', 'When', 1), ('Achimelech', 'Achimelech. [1 Kings 22]', 1)),
+    (52, 1): (('hear t', 'heart', 1),),
+    (54, 22): (('they', 'They', 1), ('oil, and', 'oil, and the same are darts.', 1)),
+    (56, 1): (('cave', 'cave. [1 Kings 24]', 1),),
+    (65, 7): (('he', 'be', 1),),
+    (65, 12): (('thou hast set', 'Thou hast set', 1), ('tire', 'fire', 1)),
+    (69, 4): (("'T is", 'Tis', 1), ("'t is", 'tis', 1)),
+    (70, 7): (('run', 'am', 1),),
+    (70, 15): (('knows', 'known', 1),),
+    (71, 7): (('sway', 'away', 1),),
+    (75, 4): (('battie', 'battle', 1),),
+    (77, 8): (('end', 'and', 1),),
+    (77, 14): (('of', 'of fire.', 1),),
+    (77, 53): (('band', 'and', 1),),
+    (77, 70): (('hocks', 'flocks', 1),),
+    (77, 72): (('skilfulness', 'skillfulness', 1),),
+    (79, 1): (('he', 'be', 1),),
+    (79, 9): (('cut', 'out', 1),),
+    (83, 2): (('host', 'hosts', 1),),
+    (83, 7): (('in the vale', 'In the vale', 1), ('be', 'he', 1)),
+    (84, 4): (('best', 'hast', 1),),
+    (89, 9): (('considered spider', 'considered as a spider', 1),),
+    (94, 8): (('To day', 'Today', 1),),
+    (97, 1): (('anew', 'a new', 1),),
+    (97, 3): (('mercy', 'mercy and', 1),),
+    (97, 6): (('with', 'With', 1), ('comet', 'cornet', 1)),
+    (97, 7): (('let', 'Let', 1), ('end', 'and', 1)),
+    (101, 26): (('end', 'and', 1),),
+    (102, 8): (('ford', 'Lord', 1),),
+    (106, 12): (('and their', 'and there', 1),),
+    (108, 2): (('thy', 'my', 1),),
+    (108, 3): (('spoken against', 'spoken against me', 1),),
+    (108, 11): (('userer', 'usurer', 1),),
+    (108, 16): (('show', 'shew', 1),),
+    (108, 21): (('with for', 'with me for', 1), ('names', "name's", 1), ('me.', 'me,', 1)),
+    (108, 29): (('the their', 'their', 1),),
+    (111, 5): (('showeth', 'sheweth', 1),),
+    (111, 7): (('hear', 'fear', 1),),
+    (113, 2): (('Judea', 'Judea was', 1),),
+    (117, 1): (('to', 'to the', 1),),
+    (117, 27): (('alter', 'altar', 1),),
+    (118, 8): ((' BETH', '', 1),),
+    (118, 16): ((' GIMEL', '', 1),),
+    (118, 22): (('from', 'from me', 1),),
+    (118, 24): ((' DALETH', '', 1),),
+    (118, 26): (('tech', 'teach', 1),),
+    (118, 32): ((' HE', '', 1),),
+    (118, 40): ((' VAU', '', 1),),
+    (118, 48): ((' ZAIN', '', 1),),
+    (118, 56): ((' HETH', '', 1),),
+    (118, 57): (('the', 'thy', 1),),
+    (118, 64): ((' TETH', '', 1),),
+    (118, 72): ((' JOD', '', 1),),
+    (118, 80): ((' CAPH', '', 1),),
+    (118, 88): ((' LAMED', '', 1),),
+    (118, 96): ((' MEM', '', 1),),
+    (118, 104): ((' NUN', '', 1),),
+    (118, 112): ((' SAMECH', '', 1),),
+    (118, 120): ((' AIN', '', 1),),
+    (118, 128): ((' PHE', '', 1),),
+    (118, 136): ((' SADE', '', 1),),
+    (118, 144): ((' COPH', '', 1),),
+    (118, 150): (('the', 'thy', 1),),
+    (118, 152): ((' RES', '', 1),),
+    (118, 153): (('the', 'thy', 1),),
+    (118, 160): ((' SIN', '', 1),),
+    (118, 168): ((' TAU', '', 1),),
+    (119, 7): (('hate', 'hated', 1),),
+    (120, 8): (('keep thy going', 'keep thy coming', 1),),
+    (122, 2): (('as the eyes of the', 'as the eyes of', 1),),
+    (123, 7): (('followers', 'fowlers', 1),),
+    (135, 11): (('brought', 'brought out', 1),),
+    (137, 1): (('lord', 'Lord', 1), ('his', 'the', 1)),
+    (138, 2): (('thou', 'Thou', 1), ('know', 'known', 1)),
+    (139, 4): (('saps', 'asps', 1),),
+    (140, 1): (('the', 'thee', 1),),
+    (141, 1): (('Kings', 'Kings 24]', 1),),
+    (148, 8): (('fulfil', 'fulfill', 1),),
+}
+
+PSALMS_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (3, 2): (('many', 'Many', 1),),
+    (4, 10): (('for', 'For', 1),),
+    (5, 10): (('for', 'For', 1),),
+    (7, 1): (('16.', '16', 1),),
+    (7, 8): (('and', 'And', 1),),
+    (8, 7): (('and', 'And', 1),),
+    (9, 8): (('but', 'But', 1),),
+    (9, 9): (('and', 'And', 1),),
+    (11, 8): (('us.', 'us', 1),),
+    (12, 5): (('lest', 'Lest', 1),),
+    (12, 6): (('but', 'But', 1),),
+    (13, 4): (('bread ', 'bread', 1),),
+    (14, 5): (('he', 'He', 1),),
+    (16, 10): (('they', 'They', 1),),
+    (16, 14): (('from the enemies', 'From the enemies', 1),),
+    (17, 1): (('22.', '22', 1),),
+    (17, 47): (('exalted ', 'exalted', 1),),
+    (17, 51): (('anointed ', 'anointed', 1),),
+    (18, 14): (('and from', 'And from', 1),),
+    (21, 12): (('depart', 'Depart', 1),),
+    (22, 3): (('he', 'He', 1),),
+    (33, 1): (('21.', '21', 1),),
+    (34, 1): (('me ', 'me', 1),),
+    (34, 2): (('shield ', 'shield', 1),),
+    (34, 3): (('me ', 'me', 1), ('soul ', 'soul', 1)),
+    (34, 5): (('wind ', 'wind', 1),),
+    (34, 7): (('destruction ', 'destruction', 1),),
+    (34, 10): (('say ', 'say', 1),),
+    (34, 12): (('good ', 'good', 1),),
+    (34, 14): (('please ', 'please', 1),),
+    (34, 15): (('together ', 'together', 1),),
+    (34, 16): (('not ', 'not', 1), ('scorn ', 'scorn', 1)),
+    (34, 19): (('me ', 'me', 1),),
+    (34, 21): (('said ', 'said', 1),),
+    (34, 22): (('silent ', 'silent', 1),),
+    (34, 23): (('judgment ', 'judgment', 1),),
+    (34, 25): (('hearts ', 'hearts', 1), ('mind ', 'mind', 1), ('say ', 'say', 1)),
+    (34, 26): (('blush ', 'blush', 1),),
+    (34, 27): (('always ', 'always', 1),),
+    (35, 2): (('sin ', 'sin', 1),),
+    (35, 4): (('guile ', 'guile', 1),),
+    (35, 5): (('good ', 'good', 1),),
+    (35, 7): (('Lord ', 'Lord', 1),),
+    (36, 9): (('off ', 'off', 1),),
+    (36, 10): (('be ', 'be', 1),),
+    (36, 12): (('man ', 'man', 1),),
+    (36, 13): (('him ', 'him', 1),),
+    (36, 14): (('sword ', 'sword', 1),),
+    (36, 19): (('filled ', 'filled', 1),),
+    (36, 20): (('because', 'Because', 1),),
+    (36, 22): (('land ', 'land', 1),),
+    (36, 28): (('saints ', 'saints', 1),),
+    (36, 30): (('wisdom ', 'wisdom', 1),),
+    (36, 34): (('way ', 'way', 1), ('land ', 'land', 1)),
+    (36, 36): (('not ', 'not', 1),),
+    (36, 37): (('justice ', 'justice', 1),),
+    (36, 38): (('together ', 'together', 1),),
+    (36, 40): (('them ', 'them', 1),),
+    (37, 3): (('me ', 'me', 1),),
+    (37, 4): (('wrath ', 'wrath', 1),),
+    (37, 5): (('head ', 'head', 1),),
+    (37, 7): (('end ', 'end', 1),),
+    (37, 9): (('exceedingly ', 'exceedingly', 1),),
+    (37, 12): (('off ', 'off', 1),),
+    (37, 14): (('not ', 'not', 1),),
+    (37, 15): (('not ', 'not', 1),),
+    (37, 16): (('hoped ', 'hoped', 1),),
+    (37, 17): (('me ', 'me', 1),),
+    (37, 18): (('scourges ', 'scourges', 1),),
+    (37, 22): (('God ', 'God', 1),),
+    (38, 2): (('ways ', 'ways', 1),),
+    (38, 3): (('things ', 'things', 1),),
+    (38, 4): (('me ', 'me', 1),),
+    (38, 5): (('tongue ', 'tongue', 1), ('days ', 'days', 1)),
+    (38, 6): (('measurable ', 'measurable', 1), ('vanity ', 'vanity', 1)),
+    (38, 7): (('image ', 'image', 1), ('up ', 'up', 1)),
+    (38, 9): (('iniquities ', 'iniquities', 1),),
+    (38, 12): (('thou hast corrected', 'Thou hast corrected', 1), ('spider ', 'spider', 1)),
+    (38, 13): (('supplication ', 'supplication', 1), ('silent ', 'silent', 1)),
+    (39, 4): (('fear ', 'fear', 1),),
+    (39, 6): (('God ', 'God', 1),),
+    (39, 7): (('require ', 'require', 1),),
+    (39, 8): (('then', 'Then', 1),),
+    (39, 9): (('that', 'That', 1), ('will ', 'will', 1)),
+    (39, 10): (('lips ', 'lips', 1),),
+    (39, 11): (('heart ', 'heart', 1),),
+    (39, 12): (('me ', 'me', 1),),
+    (39, 13): (('head ', 'head', 1),),
+    (39, 17): (('thee ', 'thee', 1), ('always ', 'always', 1)),
+    (39, 18): (('poor ', 'poor', 1), ('protector ', 'protector', 1)),
+    (40, 2): (('poor ', 'poor', 1),),
+    (40, 3): (('earth ', 'earth', 1),),
+    (40, 4): (('sorrow ', 'sorrow', 1),),
+    (40, 5): (('me ', 'me', 1),),
+    (40, 7): (('things ', 'things', 1),),
+    (40, 8): (('me ', 'me', 1),),
+    (40, 9): (('word ', 'word', 1),),
+    (40, 11): (('again ', 'again', 1),),
+    (40, 12): (('me ', 'me', 1),),
+    (40, 13): (('innocence ', 'innocence', 1),),
+    (41, 5): (('me ', 'me', 1), ('God ', 'God', 1)),
+    (41, 6): (('him ', 'him', 1),),
+    (41, 7): (('and my', 'And my', 1), ('myself ', 'myself', 1)),
+    (41, 10): (('God ', 'God', 1),),
+    (41, 12): (('him ', 'him', 1),),
+    (42, 1): (('holy ', 'holy', 1),),
+    (42, 2): (('strength ', 'strength', 1),),
+    (42, 3): (('truth ', 'truth', 1),),
+    (42, 4): (('God ', 'God', 1),),
+    (43, 2): (('ears ', 'ears', 1),),
+    (43, 3): (('them ', 'them', 1),),
+    (43, 4): (('sword ', 'sword', 1), ('countenance ', 'countenance', 1)),
+    (43, 6): (('horn ', 'horn', 1),),
+    (43, 7): (('bow ', 'bow', 1),),
+    (43, 8): (('us ', 'us', 1),),
+    (43, 9): (('long ', 'long', 1),),
+    (43, 10): (('shame ', 'shame', 1),),
+    (43, 11): (('enemies ', 'enemies', 1),),
+    (43, 12): (('eaten ', 'eaten', 1),),
+    (43, 13): (('price ', 'price', 1),),
+    (43, 15): (('Gentiles ', 'Gentiles', 1),),
+    (43, 16): (('me ', 'me', 1),),
+    (43, 17): (('me ', 'me', 1),),
+    (43, 19): (('back ', 'back', 1),),
+    (43, 20): (('affliction ', 'affliction', 1),),
+    (43, 21): (('god ', 'god', 1),),
+    (43, 22): (('things ', 'things', 1), ('long ', 'long', 1)),
+    (43, 25): (('dust ', 'dust', 1),),
+    (44, 2): (('word', 'word:', 1),),
+    (44, 3): (('ever', 'ever.', 1),),
+    (44, 10): (('the', 'The', 1),),
+    (44, 15): (('clothed', 'Clothed', 1),),
+    (45, 10): (('making', 'Making', 1),),
+    (47, 7): (('trembling', 'Trembling', 1),),
+    (48, 10): (('and', 'And', 1),),
+    (48, 12): (('and', 'And', 1),),
+    (49, 2): (('out', 'Out', 1),),
+    (49, 16): (('mouth ', 'mouth', 1),),
+    (49, 21): (('these', 'These', 1),),
+    (50, 2): (('when', 'When', 1),),
+    (54, 1): (('In', 'in', 1),),
+    (54, 3): (('be', 'Be', 1),),
+    (54, 4): (('at the voice', 'At the voice', 1),),
+    (54, 12): (('and injustice', 'And injustice', 1),),
+    (54, 21): (('he', 'He', 1),),
+    (55, 1): (('pillar ', 'pillar', 1),),
+    (55, 8): (('for', 'For', 1),),
+    (56, 5): (('and he', 'And he', 1),),
+    (56, 12): (('heavens,', 'heavens:', 1),),
+    (58, 8): (('us ', 'us', 1),),
+    (58, 11): (('my', 'My', 1),),
+    (58, 14): (('when they are consumed: when', 'When they are consumed: when', 1),),
+    (58, 15): (('evening,', 'evening', 1),),
+    (59, 2): (('when', 'When', 1),),
+    (60, 4): (('for', 'For', 1),),
+    (60, 8): (('search ', 'search', 1),),
+    (61, 13): (('and', 'And', 1),),
+    (62, 8): (('because', 'Because', 1),),
+    (62, 9): (('my', 'My', 1),),
+    (63, 2): (('thee ', 'thee', 1),),
+    (63, 5): (('to', 'To', 1),),
+    (63, 8): (('and', 'And', 1),),
+    (63, 9): (('and', 'And', 1),),
+    (63, 10): (('and every', 'And every', 1),),
+    (64, 6): (('wonderful', 'Wonderful', 1),),
+    (64, 8): (('who', 'Who', 1),),
+    (64, 9): (('and they', 'And they', 1),),
+    (65, 2): (('sing', 'Sing', 1),),
+    (65, 14): (('which', 'Which', 1),),
+    (66, 7): (('the', 'The', 1),),
+    (66, 8): (('may', 'May', 1),),
+    (67, 6): (('who', 'Who', 1),),
+    (67, 32): (('ambassadors', 'Ambassadors', 1),),
+    (67, 34): (('who', 'Who', 1),),
+    (67, 35): (('give', 'Give', 1),),
+    (70, 2): (('deliver', 'Deliver', 1),),
+    (70, 19): (('and', 'And', 1),),
+    (70, 20): (('earth ', 'earth', 1),),
+    (71, 16): (('exalted ', 'exalted', 1),),
+    (71, 17): (('evermore ', 'evermore', 1),),
+    (72, 22): (('and I am', 'And I am', 1),),
+    (73, 5): (('and they', 'And they', 1),),
+    (73, 6): (('they have cut', 'They have cut', 1),),
+    (73, 11): (('ever ', 'ever', 1),),
+    (74, 3): (('when', 'When', 1),),
+    (74, 8): (('for', 'For', 1),),
+    (74, 9): (('for', 'For', 1),),
+    (75, 13): (('even', 'Even', 1),),
+    (76, 16): (('with', 'With', 1),),
+    (76, 19): (('the voice', 'The voice', 1),),
+    (76, 21): (('Aaron', 'Aaron.', 1),),
+    (77, 6): (('that another', 'That another', 1),),
+    (77, 30): (('they were', 'They were', 1),),
+    (77, 31): (('and the', 'And the', 1),),
+    (77, 44): (('might,', 'might', 1),),
+    (78, 11): (('let', 'Let', 1),),
+    (79, 3): (('before', 'Before', 1),),
+    (80, 10): (('there', 'There', 1),),
+    (82, 7): (('the tabernacles', 'The tabernacles', 1),),
+    (82, 13): (('who', 'Who', 1),),
+    (83, 3): (('my soul', 'My soul', 1),),
+    (83, 13): (('innocence ', 'innocence', 1),),
+    (87, 6): (('free', 'Free', 1),),
+    (87, 10): (('my eyes', 'My eyes', 1),),
+    (88, 13): (('the north', 'The north', 1),),
+    (88, 14): (('thy arm', 'Thy arm', 1),),
+    (88, 15): (('justice', 'Justice', 1),),
+    (88, 16): (('blessed', 'Blessed', 1),),
+    (88, 17): (('and in thy name', 'And in thy name', 1),),
+    (88, 37): (('his', 'His', 1),),
+    (89, 5): (('things', 'Things', 1),),
+    (89, 10): (('the days', 'The days', 1),),
+    (89, 12): (('can', 'Can', 1),),
+    (91, 9): (('but', 'But', 1),),
+    (91, 16): (('that', 'That', 1),),
+    (92, 4): (('with', 'With', 1),),
+    (95, 8): (('bring', 'Bring', 1),),
+    (95, 9): (('adore', 'Adore', 1),),
+    (95, 12): (('the fields', 'The fields', 1),),
+    (95, 13): (('before', 'Before', 1),),
+    (97, 9): (('at', 'At', 1),),
+    (98, 4): (('and the', 'And the', 1),),
+    (98, 7): (('he spoke', 'He spoke', 1),),
+    (99, 5): (('for the', 'For the', 1),),
+    (100, 2): (('and', 'And', 1),),
+    (102, 14): (('for', 'For', 1),),
+    (102, 15): (('man', 'Man', 1),),
+    (102, 18): (('to such', 'To such', 1),),
+    (103, 2): (('and', 'And', 1),),
+    (103, 3): (('who coverest', 'Who coverest', 1),),
+    (103, 15): (('and that wine', 'And that wine', 1),),
+    (103, 17): (('there', 'There', 1),),
+    (104, 19): (('until', 'Until', 1),),
+    (105, 22): (('wondrous', 'Wondrous', 1),),
+    (105, 25): (('and', 'And', 1),),
+    (105, 33): (('because', 'Because', 1),),
+    (105, 36): (('and served', 'And served', 1),),
+    (105, 39): (('and was', 'And was', 1),),
+    (105, 43): (('many', 'Many', 1),),
+    (106, 15): (('him:', 'him,', 1),),
+    (106, 31): (('him:', 'him,', 1),),
+    (107, 7): (('that', 'That', 1),),
+    (108, 15): (('lord', 'Lord', 1),),
+    (108, 31): (('persecutors', 'persecutors.', 1),),
+    (110, 2): (('wills', 'wills.', 1),),
+    (110, 5): (('he', 'He', 1),),
+    (110, 6): (('he', 'He', 1),),
+    (110, 10): (('the fear', 'The fear', 1),),
+    (111, 6): (('because', 'Because', 1),),
+    (111, 8): (('his heart', 'His heart', 1),),
+    (112, 6): (('and looketh', 'And looketh', 1),),
+    (112, 7): ((':', '', 1),),
+    (114, 4): (('and', 'And', 1),),
+    (115, 6): (('precious', 'Precious', 1),),
+    (115, 10): (('in the courts', 'In the courts', 1),),
+    (117, 12): (('them', 'them.', 1),),
+    (118, 34): (('law ', 'law', 1),),
+    (118, 79): (('me"', 'me', 1),),
+    (118, 165): (('block', 'block.', 1),),
+    (119, 3): (('tongue.', 'tongue?', 1),),
+    (119, 5): (('cedar', 'Cedar', 1),),
+    (119, 6): (('my', 'My', 1),),
+    (123, 2): (('against us', 'against us,', 1),),
+    (123, 3): (('perhaps', 'Perhaps', 1),),
+    (123, 4): (('perhaps', 'Perhaps', 1),),
+    (124, 2): (('in', 'In', 1),),
+    (125, 1): (('lord', 'Lord', 1),),
+    (126, 3): (('behold', 'Behold', 1),),
+    (128, 5): (('let', 'Let', 1),),
+    (129, 5): (('my', 'My', 1),),
+    (132, 3): (('as', 'As', 1),),
+    (139, 6): (('the proud', 'The proud', 1),),
+    (140, 6): (('their', 'Their', 1),),
+    (140, 7): (('as', 'As', 1),),
+    (142, 4): (('and', 'And', 1),),
+    (142, 10): (('teach', 'Teach', 1),),
+    (142, 11): (('for', 'For', 1),),
+    (142, 12): (('and', 'And', 1),),
+    (143, 14): (('their oxen', 'Their oxen', 1),),
+    (145, 3): (('in the', 'In the', 1),),
+    (145, 6): (('who', 'Who', 1),),
+    (145, 8): (('the Lord enlighteneth', 'The Lord enlighteneth', 1),),
+    (148, 2): (('him ', 'him', 1),),
+    (148, 5): (('praise', 'Praise', 1),),
+    (148, 13): (('for', 'For', 1),),
+}
+
 JOB_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (32, 19): (32, 18),
     (39, 35): (39, 34),
 }
 
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -301,6 +1007,17 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
     "Job": {
         (32, 18): 'For I am full of matter to speak of, and the spirit of my bowels straiteneth me.',
         (39, 34): 'What can I answer, who hath spoken inconsiderately? I will lay my hand upon my mouth.',
+    },
+    "Ps": {
+        (15, 10): 'Because thou wilt not leave my soul in hell; nor wilt thou give thy holy one to see corruption. Thou hast made known to me the ways of life, thou shalt fill me with joy with thy countenance: at thy right hand are delights even to the end.',
+        (42, 5): 'To thee, O God my God, I will give praise upon the harp: why art thou sad, O my soul? and why dost thou disquiet me? Hope in God, for I will still give praise to him: the salvation of my countenance, and my God.',
+        (72, 5): 'They are not in the labour of men: neither shall they be scourged like other men.',
+        (72, 6): 'Therefore pride hath held them fast: they are covered with their iniquity and their wickedness.',
+        (125, 6): 'Going they went and wept, casting their seeds. But coming they shall come with joyfulness, carrying their sheaves.',
+        (127, 3): 'Thy wife as a fruitful vine, on the sides of thy house. Thy children as olive plants, round about thy table.',
+        (135, 26): 'Give glory to the God of heaven: for his mercy endureth for ever. Give glory to the Lord of lords: for his mercy endureth for ever.',
+        (141, 4): 'When my spirit failed me, then thou knewest my paths. In this way wherein I walked, they have hidden a snare for me.',
+        (144, 13): 'Thy kingdom is a kingdom of all ages: and thy dominion endureth throughout all generations. The Lord is faithful in all his words: and holy in all his works.',
     },
 }
 
@@ -5092,6 +5809,7 @@ DOUAY_FIXES = {
     "Jdt": (JUDITH_DOUAY_FIXES, JUDITH_DOUAY_STYLE_FIXES),
     "Esth": (ESTHER_DOUAY_FIXES, ESTHER_DOUAY_STYLE_FIXES),
     "Job": (JOB_DOUAY_FIXES, JOB_DOUAY_STYLE_FIXES),
+    "Ps": (PSALMS_DOUAY_FIXES, PSALMS_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
@@ -5142,11 +5860,24 @@ def douay_guard(packs: dict[str, dict]) -> None:
         verses = pack["verses"]
         joined = DOUAY_JOINED.get(osis, {})
         drbo_src = DOUAY_DRBO_SOURCES.get(osis, {})
+        drbo_merged = DOUAY_DRBO_MERGED.get(osis, {})
         def drbo_id(c: int, v: int) -> str:
             sc, sv = drbo_src.get((c, v), (c, v))
             return f"{osis}.{sc}.{sv}"
+        def drbo_text_for(c: int, v: int) -> str:
+            if (c, v) in drbo_merged:
+                return " ".join(drbo[f"{osis}.{mc}.{mv}"] for mc, mv in drbo_merged[(c, v)])
+            return drbo[drbo_id(c, v)]
         want_drbo = [k for k in drbo if k.startswith(f"{osis}.")]
-        actual_drbo = [drbo_id(v["chapter"], v["verse"]) for v in verses if (v["chapter"], v["verse"]) not in joined]
+        actual_drbo = []
+        for v in verses:
+            key = (v["chapter"], v["verse"])
+            if key in joined:
+                continue
+            if key in drbo_merged:
+                actual_drbo.extend(f"{osis}.{mc}.{mv}" for mc, mv in drbo_merged[key])
+            else:
+                actual_drbo.append(drbo_id(*key))
         assert actual_drbo == want_drbo, osis
         assert not [g for g in pack["meta"].get("gaps", []) if g.get("resolution") == "missing"], osis
         keys = {(v["chapter"], v["verse"]) for v in verses}
@@ -5156,7 +5887,7 @@ def douay_guard(packs: dict[str, dict]) -> None:
         for verse in verses:
             chapters[verse["chapter"]].append(verse)
         for chapter in chapters.values():
-            pinned = {drbo_id(v["chapter"], v["verse"]): douay_tokens(drbo[drbo_id(v["chapter"], v["verse"])]) for v in chapter if (v["chapter"], v["verse"]) not in joined}
+            pinned = {drbo_id(v["chapter"], v["verse"]): douay_tokens(drbo_text_for(v["chapter"], v["verse"])) for v in chapter if (v["chapter"], v["verse"]) not in joined}
             for verse in chapter:
                 if (verse["chapter"], verse["verse"]) in joined:
                     host = "%s.%d.%d" % (osis, *joined[(verse["chapter"], verse["verse"])])
@@ -10213,6 +10944,119 @@ def build_job(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
     return pack, stats, notes
 
 
+PSALMS_SCRIBA_FINAL = scriba_v0119.DATA / "psalms_scriba_final.json"
+PSALMS_SCRIBA_SHA256 = "27c0ec81959ccd33e3e3b1e0a5ecfc33bc7e521295c45d6cf8348b8257673d2b"
+PSALMS_SCRIBA_ROWS = 5813
+PSALMS_KEY_REUSE = scriba_v0119.DATA / "psalms_key_reuse_map.csv"
+PSALMS_SOURCE = "curated Biblical Latin (Psalms); reviewed"
+PSALMS_HEBREW_SOURCE = "curated Biblical Latin (Psalms); Hebrew check"
+
+
+def psalms_rows() -> list[dict]:
+    raw = PSALMS_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == PSALMS_SCRIBA_SHA256, PSALMS_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == PSALMS_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Psalms row status: {sorted(unknown)}")
+    return rows
+
+
+def psalms_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = psalms_rows()
+    with PSALMS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_ps")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = PSALMS_HEBREW_SOURCE if row.get("hebrewCheck") == "applied" else PSALMS_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+        notes[gid] = note
+        for tok_ref in row["tokenRefs"].split():
+            vref, idx = tok_ref.split("#")
+            key = (vref, int(idx))
+            assert key not in by_token, f"duplicate Psalms token {key}"
+            by_token[key] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_psalms(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_PSALMS, "PSA")
+    eng = parse_douay(DOUAY_PSALMS)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = psalms_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Ps", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Ps.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Ps",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Ps", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Ps"],
+            "scope": "Psalms (Clementine Vulgate)",
+            "book": "Ps",
+            "title": "Psalms",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Ps", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": PSALMS_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def build(out_root: Path = ROOT):
     if not __debug__:
         raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
@@ -10392,15 +11236,17 @@ def build(out_root: Path = ROOT):
     esther_pack, esther_stats, esther_notes = build_esther(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **esther_notes}
     job_pack, job_stats, job_notes = build_job(gloss_ids, pack["meta"])
+    ps_pack, ps_stats, ps_notes = build_psalms(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **job_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats)
+    reviewed_notes = {**reviewed_notes, **ps_notes}
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
         "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther and Job (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -10603,6 +11449,16 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Job.json",
                 "assetGz": "data/books/Job.json.gz",
             },
+            {
+                "osis": "Ps",
+                "title": "Psalms",
+                "division": "Wisdom books",
+                "order": 20,
+                "chapters": ps_stats["chapters"],
+                "verses": ps_stats["verses"],
+                "asset": "data/books/Ps.json",
+                "assetGz": "data/books/Ps.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -10620,7 +11476,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -10655,6 +11511,7 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Jdt.json", judith_pack)
     write_json_gz(ASSETS / "books" / "Esth.json", esther_pack)
     write_json_gz(ASSETS / "books" / "Job.json", job_pack)
+    write_json_gz(ASSETS / "books" / "Ps.json", ps_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -10825,6 +11682,7 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_judith.json").write_text(json.dumps(judith_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_esther.json").write_text(json.dumps(esther_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_job.json").write_text(json.dumps(job_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_ps.json").write_text(json.dumps(ps_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))

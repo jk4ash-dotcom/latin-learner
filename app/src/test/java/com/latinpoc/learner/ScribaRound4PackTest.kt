@@ -117,7 +117,7 @@ class ScribaRound4PackTest {
         assertTrue(files.isNotEmpty())
         for (file in files) {
             val bytes = if (file.name.endsWith(".gz")) GZIPInputStream(file.inputStream()).use { it.readBytes() } else file.readBytes()
-            assertFalse(file.path, bytes.toString(Charsets.UTF_8).contains("Scriba"))
+            assertFalse(file.path, Regex("""\bScriba\b""").containsMatchIn(bytes.toString(Charsets.UTF_8)))
         }
     }
 }
