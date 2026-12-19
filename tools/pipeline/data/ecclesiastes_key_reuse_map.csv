@@ -1,0 +1,58 @@
+new glossKey,older id,same wording,surface,ecclPrimary,earlierPrimary
+curated:occidit_eccl,curated:occidit,False,occidit,goes down (sets),killed
+curated:unde_eccl,curated:unde,False,unde,whence (from where),whence / from where / whereby; whereupon / therefore
+curated:proposui_eccl,curated:proposui,False,proposui,I proposed (purposed),I have set before (you)
+curated:afflictio_eccl,curated:afflictio_prov,False,afflictio,pain,pain
+curated:stultorum_eccl,curated:stultorum_job,False,stultorum,of fools,foolish
+curated:labor_2_eccl,curated:labor,False,labor,labor (toil),labor (toil)
+curated:laborem_eccl,curated:laborem,False,laborem,hardship (toil),hardship (toil)
+curated:transferrem_eccl,curated:transferrem_esth,False,transferrem,I might turn (transfer),I should transfer
+curated:substantias_eccl,curated:substantias_esth,False,substantias,substance (goods),possessions (substance)
+curated:scyphos_eccl,curated:scyphos,False,scyphos,cups,cups / bowls
+curated:afflictionem_eccl,curated:afflictionem_1sam,False,afflictionem,affliction,affliction
+curated:differt_eccl,curated:differt_prov,False,differt,differs,full
+curated:videntem_eccl,curated:videntem,False,videntem,seeing,seeing
+curated:haeredem_eccl,curated:haeredem,False,hæredem,heir,heir
+curated:afflictione_eccl,curated:afflictione,False,afflictione,affliction,affliction / distress
+curated:spiritus_eccl,curated:spiritus,False,spiritus,spirit,spirit / breath
+curated:deus_eccl,curated:deus,False,Deus,God,God / deity
+curated:afflictionem_2_eccl,curated:afflictionem_1sam,False,afflictionem,affliction,affliction
+curated:mundum_eccl,curated:mundum,False,mundum,world,clean
+curated:verti_eccl,curated:verti_2chr,False,Verti,I turned,turn
+curated:cura_eccl,curated:cura,False,cura,care,care
+curated:afflictio_2_eccl,curated:afflictio_prov,False,afflictio,pain,pain
+curated:stultorum_2_eccl,curated:stultorum_job,False,stultorum,of fools,foolish
+curated:voveris_eccl,curated:voveris,False,voveris,you will have vowed,you will have vowed
+curated:dederis_eccl,curated:dederis,False,dederis,give,you (shall) give
+curated:domini_eccl,curated:domini,False,domini,of its owner (master),of the Lord / master's
+curated:afflictione_2_eccl,curated:afflictione,False,afflictione,affliction,affliction / distress
+curated:genuerit_eccl,curated:genuerit,False,genuerit,will have begotten,bore
+curated:tempore_2_eccl,curated:tempore,False,tempore,time,time
+curated:vultus_eccl,curated:vultus_2sam,False,vultus,countenance (face),faces
+curated:orationis_eccl,curated:orationis_ps,False,orationis,of a speech,prayer
+curated:irascendum_eccl,curated:irascendum_prov,False,irascendum,being angry,get
+curated:stulta_2_eccl,curated:stulta,False,stulta,foolish,foolish
+curated:divitiis_2_eccl,curated:divitiis,False,divitiis,riches,riches
+curated:tempore_3_eccl,curated:tempore,False,tempore,time,time
+curated:justum_2_eccl,curated:justum,False,justum,just (right),just (right)
+curated:praecepta_eccl,curated:praecepta,False,præcepta,precepts (commandments),precepts / commands
+curated:impium_2_eccl,curated:impium,False,impium,wicked (man),wicked (man)
+curated:justorum_eccl,curated:justorum,False,justorum,of the just,of the righteous / just
+curated:domini_2_eccl,curated:domini,False,Domini,of the LORD (YHWH),of the Lord / master's
+curated:egerint_eccl,curated:egerint,False,egerint,they had done,(because) they acted
+curated:judico_eccl,curated:judico_1sam,False,judico,I judge,I judge
+curated:capit_eccl,curated:capit_prov,False,capit,takes,fodder for cattle
+curated:minus_eccl,curated:minus_3kgs,False,minus,less,too small
+curated:inferos_eccl,curated:inferos,False,inferos,the dead,the dead / netherworld
+curated:operare_eccl,curated:operare_2sam,False,operare,work! (do!),till!
+curated:inferos_2_eccl,curated:inferos,False,inferos,Sheol (realm of the dead),the dead / netherworld
+curated:peccaverit_eccl,curated:peccaverit,False,peccaverit,will have offended (sinned),sins
+curated:tempus_2_eccl,curated:tempus,False,tempus,time,time
+curated:insipiens_eccl,curated:insipiens,False,insipiens,foolish,foolish
+curated:fodit_eccl,curated:fodit_job,False,fodit,digs,dug
+curated:incidet_eccl,curated:incidet_prov,False,incidet,will fall,will happen
+curated:labore_2_eccl,curated:labore,False,labore,labor / toil,labor / toil
+curated:detrahit_eccl,curated:detrahit_prov,False,detrahit,slanders (backbites),drags
+curated:fuerit_eccl,curated:fuerit,False,fuerit,has been (was),will have been / may have been
+curated:impinguabitur_eccl,curated:impinguabitur_prov,False,impinguabitur,will grow fat,will be fatten
+curated:libros_eccl,curated:libros_2chr,False,libros,books,balance

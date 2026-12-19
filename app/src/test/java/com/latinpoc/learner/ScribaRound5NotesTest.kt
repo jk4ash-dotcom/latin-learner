@@ -190,7 +190,10 @@ class ScribaRound5NotesTest {
         assertEquals(6, hebrew.count { it.source == "curated Biblical Latin (Esther); Hebrew check" })
         assertEquals(18, hebrew.count { it.source == "curated Biblical Latin (Job); Hebrew check" })
         assertEquals(37, hebrew.count { it.source == "curated Biblical Latin (Psalms); Hebrew check" })
-        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34 + 22 + 12 + 6 + 18 + 37, hebrew.size)
+        assertEquals(27, hebrew.count { it.source == "curated Biblical Latin (Proverbs); Hebrew check" })
+        assertEquals(1, hebrew.count { it.source == "curated Biblical Latin (Ecclesiastes); Hebrew check" })
+        assertEquals(2, hebrew.count { it.source == "curated Biblical Latin (Canticle of Canticles); Hebrew check" })
+        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34 + 22 + 12 + 6 + 18 + 37 + 27 + 1 + 2, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }

@@ -15,7 +15,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "27c0ec81959ccd33e3e3b1e0a5ecfc33bc7e521295c45d6cf8348b8257673d2b"
-DRBO_SHA = "c57d044301d8cb08de8cb219505fd0cb33d7a2a6307760302f63c451b6554d2a"
+DRBO_SHA = "572fe6093d86eb2db0f0a6f46c355022b30d6008ca2b2ccf74aa572533f28aa6"
 
 
 def load(rel: str):
@@ -148,7 +148,7 @@ class PsalmsPackTest(unittest.TestCase):
             self.assertIn("senses", GLOSSES[gid], gid)
         self.assertEqual(3435, len(ids & earlier))
         self.assertEqual(5813, len(ids))
-        self.assertEqual(41309, len(GLOSSES))
+        self.assertEqual(43262, len(GLOSSES))
 
     def test_every_token_has_a_reviewed_gloss_and_a_phonetic(self):
         for w in words(PS):
@@ -197,7 +197,7 @@ class PsalmsPackTest(unittest.TestCase):
         pin = json.loads(raw)
         pages = [u for u in pin["pages"] if "/chapter/21" in u]
         self.assertEqual([f"https://www.drbo.org/chapter/21{c:03d}.htm" for c in range(1, 151)], pages)
-        self.assertEqual(664, len(pin["pages"]))
+        self.assertEqual(715, len(pin["pages"]))
         self.assertIn(DRBO_SHA, SOURCES)
         self.assertIn(DRBO_SHA, PINS)
 
@@ -217,11 +217,11 @@ class PsalmsPackTest(unittest.TestCase):
 
     def test_catalog_lists_psalms_after_job(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Ps"], [b["osis"] for b in books])
-        book = books[-1]
+        self.assertEqual([*EARLIER_BOOKS, "Ps", "Prov", "Eccl", "Song"], [b["osis"] for b in books])
+        book = next(b for b in books if b["osis"] == "Ps")
         self.assertEqual(("Psalms", 20, 150, 2527, "data/books/Ps.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.41-poc", "0.1.41-poc", 21, 17211, 0, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"], CATALOG["totals"]["phoneticPending"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Esther, Job, Psalms)"))
+        self.assertEqual(("0.1.44-poc", "0.1.44-poc", 24, 18464, 0, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"], CATALOG["totals"]["phoneticPending"]))
+        self.assertTrue(CATALOG["navOrder"].endswith("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)"))
         self.assertEqual("0.1.41-poc", PS["meta"]["version"])
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
@@ -263,8 +263,8 @@ class PsalmsPackTest(unittest.TestCase):
                 self.assertNotIn("Hebrew check", g["note"], ref)
         ids = {w["glossId"] for w in words(PS)}
         self.assertEqual(37, sum(1 for gid in ids if GLOSSES[gid]["source"] == B.PSALMS_HEBREW_SOURCE))
-        self.assertEqual(1440, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
-        self.assertEqual(1516, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(1470, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1679, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(817, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(25, sum("Greek check" in g["source"] for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if "Greek check" in json.dumps(gloss_at(ref), ensure_ascii=False)])

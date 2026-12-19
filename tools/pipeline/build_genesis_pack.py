@@ -76,15 +76,21 @@ DOUAY_JUDITH = VENDOR / "open-bibles" / "eng-dra-judith.zefania.xml"
 VULGATE_ESTHER = VENDOR / "open-bibles" / "lat-clementine-esther.usfx.xml"
 VULGATE_JOB = VENDOR / "open-bibles" / "lat-clementine-job.usfx.xml"
 VULGATE_PSALMS = VENDOR / "open-bibles" / "lat-clementine-psalms.usfx.xml"
+VULGATE_PROVERBS = VENDOR / "open-bibles" / "lat-clementine-proverbs.usfx.xml"
+VULGATE_ECCLESIASTES = VENDOR / "open-bibles" / "lat-clementine-ecclesiastes.usfx.xml"
+VULGATE_CANTICLE = VENDOR / "open-bibles" / "lat-clementine-canticle.usfx.xml"
 DOUAY_ESTHER = VENDOR / "open-bibles" / "eng-dra-esther.zefania.xml"
 DOUAY_JOB = VENDOR / "open-bibles" / "eng-dra-job.zefania.xml"
 DOUAY_PSALMS = VENDOR / "open-bibles" / "eng-dra-psalms.zefania.xml"
+DOUAY_PROVERBS = VENDOR / "open-bibles" / "eng-dra-proverbs.zefania.xml"
+DOUAY_ECCLESIASTES = VENDOR / "open-bibles" / "eng-dra-ecclesiastes.zefania.xml"
+DOUAY_CANTICLE = VENDOR / "open-bibles" / "eng-dra-canticle.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "c57d044301d8cb08de8cb219505fd0cb33d7a2a6307760302f63c451b6554d2a"
+DRBO_DOUAY_SHA256 = "572fe6093d86eb2db0f0a6f46c355022b30d6008ca2b2ccf74aa572533f28aa6"
 
-PACK_VERSION = "0.1.41-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc"}
+PACK_VERSION = "0.1.44-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc", "Prov": "0.1.42-poc", "Eccl": "0.1.43-poc", "Song": "0.1.44-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -267,6 +273,91 @@ DOUAY_DRBO_MERGED: dict[str, dict[tuple[int, int], tuple[tuple[int, int], ...]]]
     },
 }
 DOUAY_DRBO_SOURCES: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"Jdt": JUDITH_DOUAY_SOURCE, "Ps": PSALMS_DRBO_SOURCE}
+
+
+PROVERBS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (3, 4): (('shalt And grace', 'shalt find grace', 1),),
+    (3, 7): (('I Be', 'Be', 1),),
+    (5, 13): (('in- dined', 'inclined', 1),),
+    (5, 19): (('he', 'be', 1),),
+    (6, 20): (('beep', 'keep', 1),),
+    (7, 20): (('mill', 'will', 1),),
+    (8, 11): ((',11For', 'For', 1), ('to', 'to it.', 1)),
+    (8, 29): (('be', 'he', 1),),
+    (9, 17): (('hid den', 'hidden', 1),),
+    (9, 18): ((' The Parables of Solomon', '', 1),),
+    (12, 13): (('mall', 'man', 1),),
+    (13, 16): (('mall', 'man', 1),),
+    (13, 21): ((',21Evil', 'Evil', 1),),
+    (14, 2): (('Cis', 'is', 1),),
+    (18, 3): (('sine', 'sins', 1),),
+    (18, 4): (('men', 'man', 1),),
+    (18, 16): (('may', 'way', 1),),
+    (19, 3): (('seeps', 'steps', 1),),
+    (20, 1): (('shell', 'shall', 1),),
+    (20, 30): (('in- ward', 'inward', 1),),
+    (21, 5): (('al- ways', 'always', 1),),
+    (21, 9): (('women', 'woman', 1),),
+    (22, 16): (('in- crease', 'increase', 1),),
+    (24, 12): (('end', 'and', 1),),
+    (24, 13): (('Fat', 'Eat', 1),),
+    (24, 16): (('mall', 'man', 1),),
+    (25, 8): (('after- ward', 'afterward', 1),),
+    (25, 24): (('m', 'in', 1),),
+    (28, 2): (('sine', 'sins', 1),),
+    (29, 3): (('bar lots', 'harlots', 1),),
+    (30, 33): (('papa', 'paps', 1),),
+    (31, 21): (('dl', 'all', 1),),
+    (31, 24): (('end', 'and', 1),),
+}
+
+PROVERBS_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 8): (('mother ', 'mother', 1),),
+    (3, 9): (('fruits ', 'fruits', 1),),
+    (3, 15): (('riches ', 'riches', 1),),
+    (3, 20): (('dew', 'dew.', 1),),
+    (3, 28): (('to morrow', 'tomorrow', 1),),
+    (5, 20): (('another ', 'another', 1),),
+    (8, 1): (('voice ', 'voice', 1),),
+    (12, 2): (('Lord ', 'Lord', 1),),
+    (14, 8): (('a.', 'a', 1),),
+    (16, 14): (('death ', 'death', 1),),
+    (16, 29): (('good', 'good.', 1),),
+    (17, 27): (('words.', 'words,', 1),),
+    (19, 25): (('being;', 'being', 1),),
+    (21, 26): (('day ', 'day', 1),),
+    (22, 17): (('doctrine ', 'doctrine', 1),),
+    (22, 20): (('knowledge ', 'knowledge', 1),),
+    (25, 14): (('fulfil', 'fulfill', 1),),
+    (26, 18): (('death ', 'death', 1),),
+    (27, 1): (('to morrow', 'tomorrow', 1),),
+    (27, 7): (('honeycomb ', 'honeycomb', 1),),
+    (27, 23): (('flocks ', 'flocks', 1),),
+}
+
+
+ECCLESIASTES_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (2, 22): (('bath', 'hath', 1),),
+    (2, 23): (('axe', 'are', 1),),
+    (3, 11): (('flnd', 'find', 1),),
+    (5, 11): (('lttle', 'little', 1),),
+    (9, 11): (('skilful', 'skillful', 1),),
+    (10, 3): (('be', 'he', 1),),
+    (10, 15): (('bow', 'how', 1),),
+}
+
+ECCLESIASTES_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+}
+
+
+CANTICLE_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (5, 13): (('myrrb', 'myrrh', 1),),
+    (7, 1): (('skilful', 'skillful', 1),),
+    (8, 9): (('or', 'of', 1),),
+}
+
+CANTICLE_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+}
 
 PSALMS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (9, 22): (10, 1),
@@ -963,7 +1054,7 @@ JOB_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (39, 35): (39, 34),
 }
 
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -1019,6 +1110,9 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
         (141, 4): 'When my spirit failed me, then thou knewest my paths. In this way wherein I walked, they have hidden a snare for me.',
         (144, 13): 'Thy kingdom is a kingdom of all ages: and thy dominion endureth throughout all generations. The Lord is faithful in all his words: and holy in all his works.',
     },
+    "Prov": {},
+    "Eccl": {},
+    "Song": {},
 }
 
 # Biblical Latin curated glosses — force correct primary for high-freq / false Whitaker.
@@ -5810,6 +5904,9 @@ DOUAY_FIXES = {
     "Esth": (ESTHER_DOUAY_FIXES, ESTHER_DOUAY_STYLE_FIXES),
     "Job": (JOB_DOUAY_FIXES, JOB_DOUAY_STYLE_FIXES),
     "Ps": (PSALMS_DOUAY_FIXES, PSALMS_DOUAY_STYLE_FIXES),
+    "Prov": (PROVERBS_DOUAY_FIXES, PROVERBS_DOUAY_STYLE_FIXES),
+    "Eccl": (ECCLESIASTES_DOUAY_FIXES, ECCLESIASTES_DOUAY_STYLE_FIXES),
+    "Song": (CANTICLE_DOUAY_FIXES, CANTICLE_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
@@ -11057,6 +11154,345 @@ def build_psalms(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str
     return pack, stats, notes
 
 
+PROVERBS_SCRIBA_FINAL = scriba_v0119.DATA / "proverbs_scriba_final.json"
+PROVERBS_SCRIBA_SHA256 = "09c53eec28d3581170fdb5a10ab1fac7d887330b81740cbb5409a15cc9d72dba"
+PROVERBS_SCRIBA_ROWS = 3471
+PROVERBS_KEY_REUSE = scriba_v0119.DATA / "proverbs_key_reuse_map.csv"
+PROVERBS_SOURCE = "curated Biblical Latin (Proverbs); reviewed"
+PROVERBS_HEBREW_SOURCE = "curated Biblical Latin (Proverbs); Hebrew check"
+
+
+def proverbs_rows() -> list[dict]:
+    raw = PROVERBS_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == PROVERBS_SCRIBA_SHA256, PROVERBS_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == PROVERBS_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Proverbs row status: {sorted(unknown)}")
+    return rows
+
+
+def proverbs_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = proverbs_rows()
+    with PROVERBS_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_prov")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = PROVERBS_HEBREW_SOURCE if row.get("hebrewCheck") == "applied" else PROVERBS_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+        notes[gid] = note
+        for tok_ref in row["tokenRefs"].split():
+            vref, idx = tok_ref.split("#")
+            key = (vref, int(idx))
+            assert key not in by_token, f"duplicate Proverbs token {key}"
+            by_token[key] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_proverbs(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_PROVERBS, "PRO")
+    eng = parse_douay(DOUAY_PROVERBS)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = proverbs_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Prov", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Prov.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Prov",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Prov", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Prov"],
+            "scope": "Proverbs (Clementine Vulgate)",
+            "book": "Prov",
+            "title": "Proverbs",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Prov", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": PROVERBS_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
+ECCLESIASTES_SCRIBA_FINAL = scriba_v0119.DATA / "ecclesiastes_scriba_final.json"
+ECCLESIASTES_SCRIBA_SHA256 = "7b822be48403624ea96a40f718db228d480c1cb3ea0a26e73459ebf34497b8cc"
+ECCLESIASTES_SCRIBA_ROWS = 1519
+ECCLESIASTES_KEY_REUSE = scriba_v0119.DATA / "ecclesiastes_key_reuse_map.csv"
+ECCLESIASTES_SOURCE = "curated Biblical Latin (Ecclesiastes); reviewed"
+ECCLESIASTES_HEBREW_SOURCE = "curated Biblical Latin (Ecclesiastes); Hebrew check"
+
+
+def ecclesiastes_rows() -> list[dict]:
+    raw = ECCLESIASTES_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == ECCLESIASTES_SCRIBA_SHA256, ECCLESIASTES_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == ECCLESIASTES_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Ecclesiastes row status: {sorted(unknown)}")
+    return rows
+
+
+def ecclesiastes_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = ecclesiastes_rows()
+    with ECCLESIASTES_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_eccl")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = ECCLESIASTES_HEBREW_SOURCE if row.get("hebrewCheck") == "applied" else ECCLESIASTES_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+        notes[gid] = note
+        for tok_ref in row["tokenRefs"].split():
+            vref, idx = tok_ref.split("#")
+            key = (vref, int(idx))
+            assert key not in by_token, f"duplicate Ecclesiastes token {key}"
+            by_token[key] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_ecclesiastes(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_ECCLESIASTES, "ECC")
+    eng = parse_douay(DOUAY_ECCLESIASTES)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = ecclesiastes_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Eccl", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Eccl.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Eccl",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Eccl", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Eccl"],
+            "scope": "Ecclesiastes (Clementine Vulgate)",
+            "book": "Eccl",
+            "title": "Ecclesiastes",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Eccl", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": ECCLESIASTES_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
+CANTICLE_SCRIBA_FINAL = scriba_v0119.DATA / "canticle_scriba_final.json"
+CANTICLE_SCRIBA_SHA256 = "f8f82ce1aec3b05b683e636e356e9cfeaf451f15009b00aa59e0bc91594f41ef"
+CANTICLE_SCRIBA_ROWS = 845
+CANTICLE_KEY_REUSE = scriba_v0119.DATA / "canticle_key_reuse_map.csv"
+CANTICLE_SOURCE = "curated Biblical Latin (Canticle of Canticles); reviewed"
+CANTICLE_HEBREW_SOURCE = "curated Biblical Latin (Canticle of Canticles); Hebrew check"
+
+
+def canticle_rows() -> list[dict]:
+    raw = CANTICLE_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == CANTICLE_SCRIBA_SHA256, CANTICLE_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == CANTICLE_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Canticle of Canticles row status: {sorted(unknown)}")
+    return rows
+
+
+def canticle_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = canticle_rows()
+    with CANTICLE_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_song")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = CANTICLE_HEBREW_SOURCE if row.get("hebrewCheck") == "applied" else CANTICLE_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+        notes[gid] = note
+        for tok_ref in row["tokenRefs"].split():
+            vref, idx = tok_ref.split("#")
+            key = (vref, int(idx))
+            assert key not in by_token, f"duplicate Canticle of Canticles token {key}"
+            by_token[key] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_canticle(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_CANTICLE, "SNG")
+    eng = parse_douay(DOUAY_CANTICLE)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = canticle_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Song", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Song.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Song",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Song", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Song"],
+            "scope": "Canticle of Canticles (Clementine Vulgate)",
+            "book": "Song",
+            "title": "Canticle of Canticles",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Song", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": CANTICLE_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def build(out_root: Path = ROOT):
     if not __debug__:
         raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
@@ -11237,16 +11673,22 @@ def build(out_root: Path = ROOT):
     reviewed_notes = {**reviewed_notes, **esther_notes}
     job_pack, job_stats, job_notes = build_job(gloss_ids, pack["meta"])
     ps_pack, ps_stats, ps_notes = build_psalms(gloss_ids, pack["meta"])
+    prov_pack, prov_stats, prov_notes = build_proverbs(gloss_ids, pack["meta"])
+    eccl_pack, eccl_stats, eccl_notes = build_ecclesiastes(gloss_ids, pack["meta"])
+    song_pack, song_stats, song_notes = build_canticle(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **job_notes}
     reviewed_notes = {**reviewed_notes, **ps_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats)
+    reviewed_notes = {**reviewed_notes, **prov_notes}
+    reviewed_notes = {**reviewed_notes, **eccl_notes}
+    reviewed_notes = {**reviewed_notes, **song_notes}
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats, prov_stats, eccl_stats, song_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther and Job (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms)",
+        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes and Canticle of Canticles (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -11459,6 +11901,36 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Ps.json",
                 "assetGz": "data/books/Ps.json.gz",
             },
+            {
+                "osis": "Prov",
+                "title": "Proverbs",
+                "division": "Wisdom books",
+                "order": 21,
+                "chapters": prov_stats["chapters"],
+                "verses": prov_stats["verses"],
+                "asset": "data/books/Prov.json",
+                "assetGz": "data/books/Prov.json.gz",
+            },
+            {
+                "osis": "Eccl",
+                "title": "Ecclesiastes",
+                "division": "Wisdom books",
+                "order": 22,
+                "chapters": eccl_stats["chapters"],
+                "verses": eccl_stats["verses"],
+                "asset": "data/books/Eccl.json",
+                "assetGz": "data/books/Eccl.json.gz",
+            },
+            {
+                "osis": "Song",
+                "title": "Canticle of Canticles",
+                "division": "Wisdom books",
+                "order": 23,
+                "chapters": song_stats["chapters"],
+                "verses": song_stats["verses"],
+                "asset": "data/books/Song.json",
+                "assetGz": "data/books/Song.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -11476,7 +11948,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack, "Prov": prov_pack, "Eccl": eccl_pack, "Song": song_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -11512,6 +11984,9 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Esth.json", esther_pack)
     write_json_gz(ASSETS / "books" / "Job.json", job_pack)
     write_json_gz(ASSETS / "books" / "Ps.json", ps_pack)
+    write_json_gz(ASSETS / "books" / "Prov.json", prov_pack)
+    write_json_gz(ASSETS / "books" / "Eccl.json", eccl_pack)
+    write_json_gz(ASSETS / "books" / "Song.json", song_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -11683,6 +12158,9 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_esther.json").write_text(json.dumps(esther_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_job.json").write_text(json.dumps(job_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_ps.json").write_text(json.dumps(ps_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_prov.json").write_text(json.dumps(prov_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_eccl.json").write_text(json.dumps(eccl_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_song.json").write_text(json.dumps(song_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))

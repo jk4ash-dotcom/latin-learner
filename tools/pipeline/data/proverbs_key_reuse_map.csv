@@ -1,0 +1,98 @@
+new glossKey,older id,same wording,surface,provPrimary,earlierPrimary
+curated:sapientior_prov,curated:sapientior,False,sapientior,wiser,wiser
+curated:infernus_prov,curated:infernus_job,False,infernus,Sheol (realm of the dead),Sheol (realm of the dead)
+curated:advenerit_prov,curated:advenerit,False,advenerit,will have come (arrived),(when) it comes
+curated:ingruerit_prov,curated:ingruerit,False,ingruerit,will have rushed upon (fallen),(if) breaks out / assails
+curated:audierit_prov,curated:audierit,False,audierit,will have heard (hearkened to),has heard
+curated:susceperis_prov,curated:susceperis,False,susceperis,you will have received,you have taken in (received)
+curated:absconderis_prov,curated:absconderis_job,False,absconderis,you will have hidden (laid up),you will be hidden
+curated:justitiae_2_prov,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:inferos_prov,curated:inferos,False,inferos,Rephaim (shades of the dead),the dead / netherworld
+curated:deum_prov,curated:deum,False,Deum,God,God (acc.)
+curated:sinistra_prov,curated:sinistra_with_the_left_hc,False,sinistra,left hand,with the left (hand)
+curated:legem_2_prov,curated:legem,False,legem,law,law
+curated:injustum_prov,curated:injustum_ps,False,injustum,violent (man of violence),unjust
+curated:fueris_prov,curated:fueris,False,fueris,you will have been,(when) you have (tilled)
+curated:iniquitatis_prov,curated:iniquitatis,False,iniquitatis,of violence,of iniquity
+curated:dominus_prov,curated:dominus,False,Dominus,the LORD (YHWH),Lord / master
+curated:rectos_prov,curated:rectos_ps,False,rectos,the upright,the upright
+curated:inferos_2_prov,curated:inferos,False,inferos,Sheol (realm of the dead),the dead / netherworld
+curated:synagogae_prov,curated:synagogae,False,synagogæ,of the congregation,of the assembly (congregation)
+curated:dederis_prov,curated:dederis,False,dederis,give (prohibitive),you (shall) give
+curated:inferi_prov,curated:inferi_ps,False,inferi,of Sheol (realm of the dead),of hell (the underworld)
+curated:componens_prov,curated:componens_2sam,False,componens,making (like),making (like)
+curated:oderit_prov,curated:oderit,False,oderit,may hate,will hate
+curated:gigantes_prov,curated:gigantes_giant_hc,False,gigantes,Rephaim (shades of the dead),giant
+curated:domini_prov,curated:domini,False,Domini,of the LORD (YHWH),of the Lord / master's
+curated:delicta_prov,curated:delicta,False,delicta,transgressions (rebellions),offenses (wrongs)
+curated:peccatum_2_prov,curated:peccatum,False,peccatum,transgression (rebellion),sin
+curated:misericors_prov,curated:misericors,False,misericors,merciful,merciful
+curated:peccata_prov,curated:peccata,False,peccata,transgressions (rebellions),sins
+curated:acciderit_prov,curated:acciderit,False,acciderit,will have happened (befallen),(if anything) befalls
+curated:iniqua_prov,curated:iniqua_2_ps,False,iniqua,violence,unjust
+curated:peccatis_prov,curated:peccatis,False,peccatis,sins,sins
+curated:justi_prov,curated:justi_2sam,False,justi,just,just
+curated:custoditur_prov,curated:custoditur_esth,False,custoditur,is kept (laid up),is guarded
+curated:domino_prov,curated:domino,False,Domino,the LORD (YHWH),to / for / by / from the Lord (dat./abl.)
+curated:egentem_prov,curated:egentem_tob,False,egentem,needy,needy (in want)
+curated:justitia_prov,curated:justitia,False,justitia,righteousness,righteousness / justice
+curated:impiorum_2_prov,curated:impiorum,False,impiorum,of the wicked (ungodly),of the wicked (ungodly)
+curated:perditio_prov,curated:perditio_job,False,perditio,Abaddon (destruction),Abaddon (place of destruction)
+curated:inferno_prov,curated:inferno_2_ps,False,inferno,Sheol (realm of the dead),hell (underworld)
+curated:misericordiam_prov,curated:misericordiam,False,misericordiam,mercy,mercy / kindness
+curated:peccata_2_prov,curated:peccata,False,peccata,sins,sins
+curated:domini_2_prov,curated:domini,False,Domini,of the LORD (YHWH),of the Lord / master's
+curated:justitiam_2_prov,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:deum_2_prov,curated:deum,False,Deum,God,God (acc.)
+curated:hostias_prov,curated:hostias,False,hostias,victims (sacrifices),victims / sacrifices
+curated:iniquitate_prov,curated:iniquitate,False,iniquitate,iniquity / wickedness,iniquity / wickedness
+curated:iniquus_prov,curated:iniquus_1sam,False,iniquus,violent (man of violence),wicked
+curated:delictum_prov,curated:delictum,False,delictum,transgression (rebellion),offense (guilt)
+curated:foederatos_prov,curated:foederatos_1sam,False,fœderatos,allied (in covenant),allied (in covenant)
+curated:spoponderit_prov,curated:spoponderit,False,spoponderit,will have pledged (become surety),has pledged (promised)
+curated:judicat_prov,curated:judicat_job,False,judicat,judges,judges
+curated:tacuerit_prov,curated:tacuerit_b1,False,tacuerit,will have held his peace (been silent),will have kept silent
+curated:peccatorum_2_prov,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:judicia_2_prov,curated:judicia,False,judicia,judgments,judgments
+curated:impius_prov,curated:impius_job,False,impius,wicked,wicked
+curated:iniqua_2_prov,curated:iniqua_2_ps,False,iniqua,transgressions (rebellions),unjust
+curated:misericors_2_prov,curated:misericors,False,misericors,merciful,merciful
+curated:recesserit_prov,curated:recesserit_1sam,False,recesserit,will have departed,has departed
+curated:clementia_2_prov,curated:clementia,False,clementia,clemency (mercy),mercy (clemency)
+curated:munus_prov,curated:munus,False,Munus,service,grain offering
+curated:erraverit_prov,curated:erraverit_b1,False,erraverit,will have wandered (erred),will have gone astray
+curated:coetu_prov,curated:coetu,False,cœtu,assembly,assembly
+curated:gigantum_prov,curated:gigantum_2sam,False,gigantum,of the Rephaim (shades of the dead),of the giants
+curated:justi_2_prov,curated:justi_2sam,False,justi,just,just
+curated:misericordiam_2_prov,curated:misericordiam,False,misericordiam,mercy,mercy / kindness
+curated:sederis_prov,curated:sederis,False,sederis,you are sit,you will have sat
+curated:propinquus_prov,curated:propinquus,False,propinquus,kinsman-redeemer (go'el),relative (near kinsman)
+curated:interficiet_2_prov,curated:interficiet,False,interficiet,will kill,will kill
+curated:steteris_prov,curated:steteris_1sam,False,steteris,stand (prohibitive),you should stand still
+curated:fulgens_prov,curated:fulgens_esth,False,fulgens,shining,shining
+curated:ambitu_prov,curated:ambitu_esth,False,ambitu,circuit,compass (circuit)
+curated:judicium_prov,curated:judicium,False,Judicium,judgment,judgment / justice
+curated:consilio_prov,curated:consilio,False,consilio,assembly,counsel / plan
+curated:misericordiam_3_prov,curated:misericordiam,False,misericordiam,mercy,mercy / kindness
+curated:dimiseris_prov,curated:dimiseris,False,dimiseris,forsake (prohibitive),(if) you (do not) let go
+curated:perditio_2_prov,curated:perditio_job,False,perditio,Abaddon (destruction),Abaddon (place of destruction)
+curated:iniqui_prov,curated:iniqui_job,False,iniqui,unjust,unjust
+curated:rectum_prov,curated:rectum,False,rectum,right,right / upright
+curated:contuderis_prov,curated:contuderis,False,contuderis,you will have pounded (brayed),you pound
+curated:scelera_prov,curated:scelera,False,scelera,transgressions (rebellions),crimes / wickedness
+curated:perversis_prov,curated:perversis_esth,False,perversis,perverse (crooked),perverse
+curated:judicio_2_prov,curated:judicio,False,judicio,judgment / legal case,judgment / legal case
+curated:homicidae_prov,curated:homicidae_4kgs,False,homicidæ,of a murderer,of a murderer
+curated:justus_2_prov,curated:justus,False,justus,just,just
+curated:scelera_2_prov,curated:scelera,False,scelera,transgressions (rebellions),crimes / wickedness
+curated:peccandum_prov,curated:peccandum_job,False,peccandum,transgression (rebellion),to sin
+curated:perditionem_prov,curated:perditionem,False,perditionem,destruction (perdition),destruction (perdition)
+curated:visio_prov,curated:visio_1sam,False,Visio,vision,vision
+curated:deus_prov,curated:deus,False,Deus,God,God / deity
+curated:deo_prov,curated:deo,False,Deo,God,to/for God
+curated:confortatus_prov,curated:confortatus,False,confortatus,strengthened,strengthened
+curated:regnaverit_prov,curated:regnaverit_has_become_king_3kgs,False,regnaverit,will have reigned (become king),has become king
+curated:intellexisset_prov,curated:intellexisset_esth,False,intellexisset,had understand,he had understood
+curated:visio_2_prov,curated:visio_1sam,False,Visio,vision,vision
+curated:sederit_prov,curated:sederit,False,sederit,will have sat,has sat
+curated:clementiae_prov,curated:clementiae_esth,False,clementiæ,of clemency (mercy),of clemency

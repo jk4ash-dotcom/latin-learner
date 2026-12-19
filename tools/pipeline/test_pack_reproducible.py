@@ -40,6 +40,9 @@ GENERATED = [
     "app/src/main/assets/data/books/Esth.json.gz",
     "app/src/main/assets/data/books/Job.json.gz",
     "app/src/main/assets/data/books/Ps.json.gz",
+    "app/src/main/assets/data/books/Prov.json.gz",
+    "app/src/main/assets/data/books/Eccl.json.gz",
+    "app/src/main/assets/data/books/Song.json.gz",
     "reports/pack_2paralipomenon.json",
     "reports/pack_1esdras.json",
     "reports/pack_2esdras.json",
@@ -48,6 +51,9 @@ GENERATED = [
     "reports/pack_esther.json",
     "reports/pack_job.json",
     "reports/pack_ps.json",
+    "reports/pack_prov.json",
+    "reports/pack_eccl.json",
+    "reports/pack_song.json",
     "reports/pack_ruth.json",
 ]
 

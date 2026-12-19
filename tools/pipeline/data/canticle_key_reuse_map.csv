@@ -1,0 +1,78 @@
+new glossKey,older id,same wording,surface,songPrimary,earlierPrimary
+curated:ubera_song,curated:ubera_prov,False,ubera,breasts (paps),breasts (paps)
+curated:vino_song,curated:vino_2sam,False,vino,wine,with wine
+curated:effusum_song,curated:effusum,False,effusum,poured out,shed
+curated:chorus_song,curated:chorus_neh,False,Chorus,chorus (speaker label),choir
+curated:recti_song,curated:recti_job,False,Recti,upright (righteous),upright (righteous)
+curated:pelles_song,curated:pelles,False,pelles,skins (curtains),skins / hides
+curated:considerare_song,curated:considerare,False,considerare,to consider (look at),to view (spy out)
+curated:pugnaverunt_song,curated:pugnaverunt,False,pugnaverunt,fought,fought
+curated:meridie_song,curated:meridie_2sam,False,meridie,midday,noon
+curated:inter_song,curated:inter_among,False,inter,among (between),among
+curated:abi_song,curated:abi_4kgs,False,abi,go,Abi (proper name: Abi)
+curated:tabernacula_song,curated:tabernacula_job,False,tabernacula,dwelling (tabernacle),dwellings
+curated:faciemus_song,curated:faciemus,False,faciemus,we will make,we will do
+curated:accubitu_song,curated:accubitu_tob,False,accubitu,repose (couch),couch
+curated:flos_song,curated:flos_job,False,flos,flower,flower
+curated:campi_song,curated:campi,False,campi,of the field,of the plain
+curated:malus_song,curated:malus_1chr,False,malus,apple tree,evil
+curated:gutturi_song,curated:gutturi_job,False,gutturi,palate (throat),throat
+curated:malis_song,curated:malis_apples_pomegranates,False,malis,apples,apples (pomegranates)
+curated:dilectam_song,curated:dilectam,False,dilectam,beloved,beloved
+curated:velit_song,curated:velit,False,velit,may wish (please),(lest) he wish
+curated:ficus_song,curated:ficus_neh,False,ficus,fig tree,figs
+curated:capite_song,curated:capite_head_job,False,Capite,catch! (take),head
+curated:pascitur_song,curated:pascitur_prov,False,pascitur,feeds,is feed
+curated:dies_song,curated:dies,False,dies,day,day
+curated:umbrae_song,curated:umbrae_job,False,umbræ,shadows,shades
+curated:quaeram_song,curated:quaeram,False,quæram,I will seek,I will seek
+curated:ascendit_song,curated:ascendit,False,ascendit,comes up (goes up),went up
+curated:quam_song,curated:quam,False,Quam,how,than / which (rel./conj.)
+curated:latet_song,curated:latet,False,latet,lies hidden,lies hidden
+curated:caprarum_song,curated:caprarum,False,caprarum,of goats,of goats
+curated:mali_song,curated:mali,False,mali,of a pomegranate (apple),evil (anything evil)
+curated:latet_2_song,curated:latet,False,latet,lies hidden,lies hidden
+curated:cubilibus_song,curated:cubilibus_ps,False,cubilibus,dens (lairs),beds
+curated:lingua_song,curated:lingua,False,lingua,tongue,with the tongue
+curated:thuris_2_song,curated:thuris,False,thuris,of frankincense,of frankincense
+curated:malorum_song,curated:malorum,False,malorum,of apples (pomegranates),of evils
+curated:libani_2_song,curated:libani,False,Libani,Libanus (proper name: Lebanon),Libanus (proper name: Lebanon)
+curated:unguentis_song,curated:unguentis_esth,False,unguentis,ointments,ointments
+curated:amici_song,curated:amici,False,amici,friends,of a friend
+curated:venter_song,curated:venter_job,False,venter,belly,stomach
+curated:dilecto_song,curated:dilecto_ps,False,dilecto,beloved,loved
+curated:custodes_song,curated:custodes_1chr,False,custodes,keepers,guards
+curated:pallium_song,curated:pallium,False,pallium,veil (mantle),cloak / mantle
+curated:qualis_song,curated:qualis,False,Qualis,what manner of,such as
+curated:species_song,curated:species,False,Species,form (appearance),kind / species
+curated:desiderabilis_song,curated:desiderabilis_job,False,desiderabilis,lovely (desirable),wanted
+curated:suavis_song,curated:suavis_ps,False,suavis,agreeable,agreeable
+curated:ordinata_song,curated:ordinata_prov,False,ordinata,set in array,set up (ordained)
+curated:occultis_song,curated:occultis_2_job,False,occultis,hidden,hidden
+curated:perfecta_song,curated:perfecta,False,perfecta,perfect one,completed
+curated:beatissimam_song,curated:beatissimam_prov,False,beatissimam,most blessed,happy
+curated:mala_song,curated:mala,False,mala,pomegranates (apples),bad
+curated:punica_song,curated:punica,False,punica,pomegranates (Punic apples),Punic (mala punica = pomegranates)
+curated:aminadab_song,curated:aminadab,False,Aminadab,Aminadab (proper name),"Aminadab — proper name (Amminadab, father of Elisabeth)"
+curated:castrorum_2_song,curated:castrorum,False,castrorum,of the camp,of the camp
+curated:juncturae_song,curated:juncturae,False,Juncturæ,joints,of the joint / seam
+curated:indigens_song,curated:indigens,False,indigens,wanting (lacking),needy
+curated:acervus_song,curated:acervus_job,False,acervus,heap,mass
+curated:piscinae_song,curated:piscinae_2sam,False,piscinæ,fishpools,of the pool
+curated:multitudinis_song,curated:multitudinis,False,multitudinis,of the multitude,of the multitude / assembly
+curated:carissima_song,curated:carissima_prov,False,carissima,dearest,dear
+curated:palmae_song,curated:palmae,False,palmæ,a palm tree,palm trees
+curated:palmam_song,curated:palmam,False,palmam,the palm tree,palm (prize)
+curated:potandum_song,curated:potandum_jdt,False,potandum,drinking,drinking
+curated:deliciis_song,curated:deliciis_2sam,False,deliciis,delights,delights
+curated:malo_song,curated:malo,False,malo,apple,evil plight / trouble
+curated:infernus_song,curated:infernus_job,False,infernus,Sheol (realm of the dead),Sheol (realm of the dead)
+curated:lampades_song,curated:lampades,False,lampades,lamps,torches / flashes
+curated:flumina_song,curated:flumina_tob,False,flumina,floods (rivers),rivers
+curated:obruent_song,curated:obruent,False,obruent,will overwhelm (drown),will overwhelm (stone)
+curated:dederit_song,curated:dederit,False,dederit,should give,(if) he gives
+curated:pacifico_song,curated:pacifico_ps,False,pacifico,to the peaceable,to the peaceable
+curated:populos_song,curated:populos,False,populos,peoples (clans),peoples (clans)
+curated:custodibus_song,curated:custodibus,False,custodibus,keepers,guards
+curated:pacifici_song,curated:pacifici,False,pacifici,peaceable,peaceable
+curated:fuge_song,curated:fuge_prov,False,Fuge,flee!,flight

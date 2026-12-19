@@ -2446,7 +2446,7 @@ Esther follows drbo.org word for word, style included. With both tables every dr
   - The Clementine Vulgate Job (`JOB`) has 42 chapters and 1,070 verses and is Hebrew throughout. Hebrew-check notes follow the Hebrew sweep (23 applied "Latin is broader" primaries, 3 chesed tokens kept as "mercy"/"of mercy" with a note, 14 UNCERTAIN, 4 translated names, and other noted rows); the base Vulgate Latin text is never changed. 1:11 `benedixerit` is a future perfect and keeps the note "Future perfect.".
   - drbo.org prints Job as book 20, chapters 1–42 (`20001.htm`–`20042.htm`, titles "Douay-Rheims Bible, Job Chapter 1".."42"); `20043.htm` is "Webpage Not Found". drbo.org has 1,070 verses, one for one with the Vulgate.
   - Douay English: eng-dra has 1,069 verses. In chapter 32 eng-dra 32:18 holds the text of Vulgate 32:19 and eng-dra 32:19 is the dummy "dummy verses inserted by amos"; in chapter 39 eng-dra 39:34 holds the text of Vulgate 39:35 and eng-dra has no 39:35. `JOB_DOUAY_SOURCE` remaps Vulgate (32,19) to eng-dra (32,18) and Vulgate (39,35) to eng-dra (39,34). Vulgate 32:18 and 39:34 have no eng-dra text and are restored from drbo.org (`DRBO_RESTORES`).
-  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `c57d044301d8cb08de8cb219505fd0cb33d7a2a6307760302f63c451b6554d2a`, 664 pages, 17,210 verses).
+  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `572fe6093d86eb2db0f0a6f46c355022b30d6008ca2b2ccf74aa572533f28aa6`, 715 pages, 18,463 verses).
 ### drbo.org chapter pages (Job)
 | Page | sha256 |
 |------|--------|
@@ -2642,6 +2642,57 @@ Esther follows drbo.org word for word, style included. With both tables every dr
 | https://www.drbo.org/chapter/21148.htm | 3014b0c610cfa335aee5488a2d7e6befcbc8c9efa22c22d66c0b9c7d2dbd420e |
 | https://www.drbo.org/chapter/21149.htm | 89253ff1d0b985eba5d143830d758adb9b66d782f0c33373e7008ba7536c2c9d |
 | https://www.drbo.org/chapter/21150.htm | e5254aa33bb79611cff32c91fdb5ae3d5f30e3f882f7ac8f8f8f0ca2e51c2444 |
+| https://www.drbo.org/chapter/22001.htm | d6bd94cf572f68e1c9dfa2000590bfd554256a8ea9625b0f109048505bbd0d74 |
+| https://www.drbo.org/chapter/22002.htm | 2d6831b64f363d7c18e1a15fef3b949855e980580d74867254c38ecabb1a1517 |
+| https://www.drbo.org/chapter/22003.htm | 65ad05fa4cab1860ab862db95da8e3876bd31b50be2d93bd516a88091105d662 |
+| https://www.drbo.org/chapter/22004.htm | 78e9efaa17c9abf9e96777077a96a028f0cc9d54964ba1f831ed870323fb4d31 |
+| https://www.drbo.org/chapter/22005.htm | 7a41002c763f7ab75a38d7d60938866f07fed50d9851eb8c5edce02f86ea7fdd |
+| https://www.drbo.org/chapter/22006.htm | 5b309dad492b0bd92f8626a7ecd643187e257b619e3cbbc0b992cd39ffc383d9 |
+| https://www.drbo.org/chapter/22007.htm | f5952e64f8ec5879d756c4634e92d93798c697569a93ab9b6a52d7ec661396d3 |
+| https://www.drbo.org/chapter/22008.htm | 854c71643a9de884cd92656a0047bc48b923ff2e337be2c23cd288e2a23e57d7 |
+| https://www.drbo.org/chapter/22009.htm | 90e8a102239bb97eff431dd7453c1b940a721e31515c4893854551e9c5dee524 |
+| https://www.drbo.org/chapter/22010.htm | dc740dcf8904b353104ba02d531fad2aae820bd3bbc07def7b50d6bca7612652 |
+| https://www.drbo.org/chapter/22011.htm | 43c6303a86af396aabfd8820d36700a575f082d616397e1cf7c4876efbfe8d62 |
+| https://www.drbo.org/chapter/22012.htm | 54ce1f8e0220a58f54a4219cc5d65d674617e34198c52821f5ecebf754760bf4 |
+| https://www.drbo.org/chapter/22013.htm | 5ee269510aee32cac93c33350fd73c76b665ff76ae43f8e80ff9113f047efc9d |
+| https://www.drbo.org/chapter/22014.htm | cf1f08fb7abbfc44700e133773110b51ed62d036cd90a7e07bef4b2545435fff |
+| https://www.drbo.org/chapter/22015.htm | 2caf98634a6835ae0e2ce0a7d945dc9f9f847ab9e6bbd0305503c3c257976fc7 |
+| https://www.drbo.org/chapter/22016.htm | dc509a2cfcfc4fb6329b910473935ae2003bb83442d0b5f88dc85def17651f02 |
+| https://www.drbo.org/chapter/22017.htm | 380e9ae03ac8df742a2940d7180e31a7ded82783361881a57846c1e9cdbb81b0 |
+| https://www.drbo.org/chapter/22018.htm | ee5967a35ff6d1d01d5346b16e6bee1ca452d24dfc40f66ff1f2bffc6c640214 |
+| https://www.drbo.org/chapter/22019.htm | 6ec9a12f68adfdf84d44e26f5ed73e0fa2daa6bcc90a8cc32044a17b25aa4bff |
+| https://www.drbo.org/chapter/22020.htm | b2f12dbde0b7156b1189722fae3a54b4b98bd6350539f73fba8fe190e2c50b4f |
+| https://www.drbo.org/chapter/22021.htm | cb477ac0342e902193141d8fc5e0e7676a69487242629a72ad886ae34e4dc467 |
+| https://www.drbo.org/chapter/22022.htm | a3755f8decffc3591c3fd0d10f8a7804bfe992320b03d6175b9424bdb35972e3 |
+| https://www.drbo.org/chapter/22023.htm | 44b391f8465dc388666438855be1a1bf96b1806e21dab0d400129b8459ebd2d0 |
+| https://www.drbo.org/chapter/22024.htm | a8ea9a958e47e87e706aa2e5a5f52ae084d6c001eab8d70ce60b6ff9d629d3d8 |
+| https://www.drbo.org/chapter/22025.htm | d060c09f605375f2ccfab7b7f1ca22687f220c2d9b1e1ddff0a41f795e7eef8b |
+| https://www.drbo.org/chapter/22026.htm | 80acfe0c399038fe0cd175a25c9d1fb6c535dc9220c8f9dd8371662546b9f878 |
+| https://www.drbo.org/chapter/22027.htm | 4d95d2d58d63ad41d2cb4225151421134217e600f782f530392c9cf7c229f798 |
+| https://www.drbo.org/chapter/22028.htm | c92cbb6f627e5289332555e000fb1e20b7cf67c8fa01d9c90dffc2adde630a91 |
+| https://www.drbo.org/chapter/22029.htm | 1fd148fb480dce5f62a23dd33ed793fd17706787b77c822e572cc3c42bde3423 |
+| https://www.drbo.org/chapter/22030.htm | b019da6454c2928f994d5b116dfa2f3e2f12dde256af39e11ebf3fa0169c8aa3 |
+| https://www.drbo.org/chapter/22031.htm | a04e8f649f138411c0a6595ebeda175f981a910b839e0006079e25ace716a6e9 |
+| https://www.drbo.org/chapter/23001.htm | e00a5363110f19ef7eb4063371342b4460c37011fb88f6e84b58ab873b28b4f6 |
+| https://www.drbo.org/chapter/23002.htm | 6741c0258a0322aa77569381c46f27686aefc79af0ee6277e817b05e8d59ae7e |
+| https://www.drbo.org/chapter/23003.htm | 65a8c4c5459099edb70f6c8445e0e37536292157633f8c0423babed21302147a |
+| https://www.drbo.org/chapter/23004.htm | a2a671fbcc68e2a4fcb765e5ee81ec3ad6fe973f2e075f53c8e5e5ce328c21ed |
+| https://www.drbo.org/chapter/23005.htm | bc9f473fe570cb1c22e51f0dfcdb4483b19582dee9e14c9c2f926298f333a05b |
+| https://www.drbo.org/chapter/23006.htm | c29d3f3cae4b2604d26c6a8d78dde6e2fbd10d8721652ccd2901aff417507bd5 |
+| https://www.drbo.org/chapter/23007.htm | 8a195e791c9b3ad968b149ad0898b53ac595b341c6cddaa97fd8a9f23ef0696f |
+| https://www.drbo.org/chapter/23008.htm | ca9bf8643a6dbb19955ba148d46b9171aa5d722148e7a5b041c97d123d3ccec3 |
+| https://www.drbo.org/chapter/23009.htm | b91fe776d5eba513116107042b36093d2b7879dd99225132e09f771c8f2714ca |
+| https://www.drbo.org/chapter/23010.htm | 47f8ec1de0b08869ba47d3f75bf757d2340fb3bf2ca70fbbaf26ac769fc0f25c |
+| https://www.drbo.org/chapter/23011.htm | 8afa8c718aebb96e478d5d7eddb98899ddd48af1336b4c434035e3a02c77272a |
+| https://www.drbo.org/chapter/23012.htm | c2d9cb26928eebd870567aff8365fa90145c794ecea6a1db9e3ca7e91f97213f |
+| https://www.drbo.org/chapter/24001.htm | 72e54f9abced3b4e91c916ae6b45958d11cc8b113b50a9c1f699bb66e27ceea9 |
+| https://www.drbo.org/chapter/24002.htm | ac3b0e6f099f1c3ff885bb828935775eb5405de79a5f78243e74fb3b40fe0082 |
+| https://www.drbo.org/chapter/24003.htm | 81d4c0e1d162dcaddc965a6c072ecee3945665bcec5671555099672b138e5c94 |
+| https://www.drbo.org/chapter/24004.htm | b9060586b4e44b966fd0df48e7e6f2482ebf40e5206d6cb55620b371d21d5725 |
+| https://www.drbo.org/chapter/24005.htm | dee7c11aedecd836ff0d76a57b870af73783e42ec42261f82e2f0339783ffb1e |
+| https://www.drbo.org/chapter/24006.htm | 4e3bb45115b1b08305a8c81e0f78948bb631905eb061e5a65e3ece89cad494b4 |
+| https://www.drbo.org/chapter/24007.htm | 2d51e4740132a48253eb25de12a1f1f6c010d381e34fb1b5ac56edf19216806e |
+| https://www.drbo.org/chapter/24008.htm | 3420cb2362d14805a6a5faa5b82f36fb10ad5fff07ebd22a61100f138db3cc76 |
 ### Douay numbering, Job
 | Vulgate | eng-dra |
 |---------|---------|
@@ -3280,3 +3331,83 @@ The Clementine Vulgate Psalms (Gallican Psalter) and drbo.org use Vulgate number
 | 148.13 | for | For | 1 |
 
 Scriba Psalms gloss file `tools/pipeline/data/psalms_scriba_final.json` sha256 `27c0ec81959ccd33e3e3b1e0a5ecfc33bc7e521295c45d6cf8348b8257673d2b`, 5813 rows.
+
+### Douay OCR fixes, Proverbs
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 3.4 | shalt And grace | shalt find grace | 1 |
+| 3.7 | I Be | Be | 1 |
+| 5.13 | in- dined | inclined | 1 |
+| 5.19 | he | be | 1 |
+| 6.20 | beep | keep | 1 |
+| 7.20 | mill | will | 1 |
+| 8.11 | ,11For | For | 1 |
+| 8.11 | to | to it. | 1 |
+| 8.29 | be | he | 1 |
+| 9.17 | hid den | hidden | 1 |
+| 9.18 |  The Parables of Solomon |  | 1 |
+| 12.13 | mall | man | 1 |
+| 13.16 | mall | man | 1 |
+| 13.21 | ,21Evil | Evil | 1 |
+| 14.2 | Cis | is | 1 |
+| 18.3 | sine | sins | 1 |
+| 18.4 | men | man | 1 |
+| 18.16 | may | way | 1 |
+| 19.3 | seeps | steps | 1 |
+| 20.1 | shell | shall | 1 |
+| 20.30 | in- ward | inward | 1 |
+| 21.5 | al- ways | always | 1 |
+| 21.9 | women | woman | 1 |
+| 22.16 | in- crease | increase | 1 |
+| 24.12 | end | and | 1 |
+| 24.13 | Fat | Eat | 1 |
+| 24.16 | mall | man | 1 |
+| 25.8 | after- ward | afterward | 1 |
+| 25.24 | m | in | 1 |
+| 28.2 | sine | sins | 1 |
+| 29.3 | bar lots | harlots | 1 |
+| 30.33 | papa | paps | 1 |
+| 31.21 | dl | all | 1 |
+| 31.24 | end | and | 1 |
+| 1.8 | mother  | mother | 1 |
+| 3.9 | fruits  | fruits | 1 |
+| 3.15 | riches  | riches | 1 |
+| 3.20 | dew | dew. | 1 |
+| 3.28 | to morrow | tomorrow | 1 |
+| 5.20 | another  | another | 1 |
+| 8.1 | voice  | voice | 1 |
+| 12.2 | Lord  | Lord | 1 |
+| 14.8 | a. | a | 1 |
+| 16.14 | death  | death | 1 |
+| 16.29 | good | good. | 1 |
+| 17.27 | words. | words, | 1 |
+| 19.25 | being; | being | 1 |
+| 21.26 | day  | day | 1 |
+| 22.17 | doctrine  | doctrine | 1 |
+| 22.20 | knowledge  | knowledge | 1 |
+| 25.14 | fulfil | fulfill | 1 |
+| 26.18 | death  | death | 1 |
+| 27.1 | to morrow | tomorrow | 1 |
+| 27.7 | honeycomb  | honeycomb | 1 |
+| 27.23 | flocks  | flocks | 1 |
+
+### Douay OCR fixes, Ecclesiastes
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.22 | bath | hath | 1 |
+| 2.23 | axe | are | 1 |
+| 3.11 | flnd | find | 1 |
+| 5.11 | lttle | little | 1 |
+| 9.11 | skilful | skillful | 1 |
+| 10.3 | be | he | 1 |
+| 10.15 | bow | how | 1 |
+
+### Douay OCR fixes, Canticle of Canticles
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 5.13 | myrrb | myrrh | 1 |
+| 7.1 | skilful | skillful | 1 |
+| 8.9 | or | of | 1 |

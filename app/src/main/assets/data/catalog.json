@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.41-poc",
+  "version": "0.1.44-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther and Job (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes and Canticle of Canticles (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -215,16 +215,46 @@
       "verses": 2527,
       "asset": "data/books/Ps.json",
       "assetGz": "data/books/Ps.json.gz"
+    },
+    {
+      "osis": "Prov",
+      "title": "Proverbs",
+      "division": "Wisdom books",
+      "order": 21,
+      "chapters": 31,
+      "verses": 915,
+      "asset": "data/books/Prov.json",
+      "assetGz": "data/books/Prov.json.gz"
+    },
+    {
+      "osis": "Eccl",
+      "title": "Ecclesiastes",
+      "division": "Wisdom books",
+      "order": 22,
+      "chapters": 12,
+      "verses": 222,
+      "asset": "data/books/Eccl.json",
+      "assetGz": "data/books/Eccl.json.gz"
+    },
+    {
+      "osis": "Song",
+      "title": "Canticle of Canticles",
+      "division": "Wisdom books",
+      "order": 23,
+      "chapters": 8,
+      "verses": 116,
+      "asset": "data/books/Song.json",
+      "assetGz": "data/books/Song.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 21,
-    "verses": 17211,
-    "glosses": 41309,
-    "glossHits": 296183,
-    "glossCurated": 279055,
+    "books": 24,
+    "verses": 18464,
+    "glosses": 43262,
+    "glossHits": 312047,
+    "glossCurated": 294919,
     "glossStubs": 0,
     "phoneticPending": 0,
     "englishGaps": 115
