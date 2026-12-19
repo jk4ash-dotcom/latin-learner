@@ -1,0 +1,201 @@
+new glossKey,older id,older gloss,new gloss,same wording
+curated:palatio_esth,curated:palatio_4kgs,palace,palace,False
+curated:edictum_esth,curated:edictum_ezra,decree (edict),decree (edict),False
+curated:provinciarum_esth,curated:provinciarum_1sam,of the provinces,of the provinces,False
+curated:imperium_esth,curated:imperium_1sam,dominion,dominion,False
+curated:vel_esth,w:vel,or,or,False
+curated:eunucho_esth,w:eunuch,eunuch,eunuch,False
+curated:gratiam_esth,curated:gratiam_num,favor,favor,False
+curated:eunuchus_esth,w:eunuch,eunuch,eunuch,False
+curated:misericordiam_esth,curated:misericordiam_josh,mercy,mercy,False
+curated:mulieres_esth,curated:mulieres,women,women,False
+curated:palatii_esth,curated:palatii_2chr,Palatine Hill,Palatine Hill,False
+curated:athach_esth,curated:athach_1sam,Athach (proper name),Athach (proper name),False
+curated:edicti_esth,curated:edicti_ezra,of the edict,of the edict,False
+curated:orate_esth,curated:orate_2chr,pray!,pray!,False
+curated:basilicam_esth,curated:basilicam_2chr,basil,basil,False
+curated:palatii_2_esth,curated:palatii_2chr,Palatine Hill,Palatine Hill,False
+curated:audeat_esth,curated:audeat_2sam,dares,dares,False
+curated:hortum_esth,curated:hortum_3kgs,garden,garden,False
+curated:horto_esth,curated:horto_4kgs,garden,garden,False
+curated:ultionis_esth,curated:exo_ultionis_r53,of vengeance,of vengeance,False
+curated:caeremoniis_esth,curated:caeremoniis_num,rites,rites,False
+curated:interfectio_esth,curated:interfectio_2sam,slaughter,slaughter,False
+curated:palatii_3_esth,curated:palatii_2chr,Palatine Hill,Palatine Hill,False
+curated:cunctorum_esth,curated:cunctorum,of all,of all,False
+curated:fuerit_psubj_esth,curated:fuerit_was_b1,was,was,False
+curated:libri_esth,curated:libri_4kgs,of the book,of the book,False
+curated:fuerit_esth,curated:fuerit_was_b1,was,was,False
+curated:acceptabilis_esth,curated:acceptabilis,acceptable,acceptable,False
+curated:irritum_esth,curated:irritum,void (of no effect),void (of no effect),False
+curated:conversus_esth,curated:conversus,turned (toward),turned (toward),False
+curated:est_esth,curated:est_was,was,was,False
+curated:voluit_esth,curated:voluit,wished (wanted),wished (wanted),False
+curated:dominum_esth,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:gentes_esth,curated:gentes,nations,nations,False
+curated:praecepit_esth,curated:praecepit_num,commanded,commanded,False
+curated:dominus_esth,curated:exo_dominus_a106,the LORD (YHWH),the LORD (YHWH),False
+curated:misertus_esth,curated:misertus,having pitied,having pitied,False
+curated:studio_esth,curated:studio,zeal (effort),zeal (effort),False
+curated:generis_esth,curated:generis_num,of (the) kind (sex),of (the) kind (sex),False
+curated:ferebat_esth,curated:ferebat_3kgs,carried,carried,False
+curated:primos_esth,curated:primos_2sam,first,first,False
+curated:numero_esth,curated:numero_josh,number,number,False
+curated:apparuerunt_esth,curated:apparuerunt,appeared,appeared,False
+curated:praelium_esth,curated:praelium,battle,battle,False
+curated:ingens_esth,curated:ingens_1chr,huge,huge,False
+curated:mortem_esth,w:mort,death,death,False
+curated:creavit_esth,curated:creavit_jdt,created,created,False
+curated:strato_esth,curated:strato_2sam,bed,bed,False
+curated:cogitabat_esth,curated:cogitabat_1sam,intended,intended,False
+curated:morabatur_esth,curated:morabatur,was staying (dwelt),was staying (dwelt),False
+curated:diligentius_esth,curated:diligentius_1sam,more carefully,more carefully,False
+curated:jussit_esth,curated:jussit,commanded,commanded,False
+curated:mortem_2_esth,w:mort,death,death,False
+curated:gestum_esth,curated:gestum_1chr,waged,waged,False
+curated:palatii_4_esth,curated:palatii_2chr,Palatine Hill,Palatine Hill,False
+curated:interfecti_esth,curated:interfecti,slain (killed),slain (killed),False
+curated:diripuerunt_esth,curated:diripuerunt_2chr,pull,pull,False
+curated:bona_esth,curated:bona_good,good,good,False
+curated:fuit_esth,curated:fuit_num,was,was,False
+curated:imperio_esth,curated:imperio_3kgs,rule,rule,False
+curated:salutem_esth,curated:salutem_1sam,deliverance,deliverance,False
+curated:ditioni_esth,w:dition,power,power,False
+curated:magnitudine_esth,curated:magnitudine,greatness,greatness,False
+curated:terrore_esth,curated:terrore,terror,terror,False
+curated:silentio_esth,curated:silentio,silence,silence,False
+curated:impleri_esth,curated:impleri_ezra,to be fulfilled,to be fulfilled,False
+curated:sapientia_esth,curated:sapientia,wisdom,wisdom,False
+curated:regem_esth,w:reg,king,king,False
+curated:nomine_esth,curated:nomine_lev,name,name,False
+curated:terrarum_esth,curated:terrarum_josh,of the lands,of the lands,False
+curated:consuetudinem_esth,curated:consuetudinem,custom (practice),custom (practice),False
+curated:concordiam_esth,curated:concordiam_2chr,agreeing,agreeing,False
+curated:nationum_esth,curated:nationum,of nations,of nations,False
+curated:videntes_esth,curated:videntes,seeing,seeing,False
+curated:rebellem_esth,curated:rebellem_ezra,rebellious,rebellious,False
+curated:genus_esth,curated:genus_tob,family (lineage),family (lineage),False
+curated:provinciarum_2_esth,curated:provinciarum_1sam,of the provinces,of the provinces,False
+curated:concordiam_2_esth,curated:concordiam_2chr,agreeing,agreeing,False
+curated:provinciis_esth,curated:provinciis_ezra,to provinces,to provinces,False
+curated:homines_esth,curated:homines,men (people),men (people),False
+curated:reddant_esth,curated:reddant,(that) they give back,(that) they give back,False
+curated:imperio_2_esth,curated:imperio_3kgs,rule,rule,False
+curated:pacem_esth,curated:pacem,peace,peace,False
+curated:mardochaeus_esth,curated:mardochaeus_neh,Mardochæus (proper name),Mardochæus (proper name),False
+curated:libenter_esth,w:libenter,willingly,willingly,False
+curated:paratus_esth,curated:paratus,ready,ready,False
+curated:timui_esth,curated:timui_neh,I feared,I feared,False
+curated:deo_esth,curated:exo_deo_m07,God,God,False
+curated:volunt_esth,curated:volunt,they wish (want),they wish (want),False
+curated:inimici_esth,curated:inimici_levfix,enemies,enemies,False
+curated:funiculo_esth,curated:funiculo,portion,portion,False
+curated:pari_esth,curated:pari,equal (like),equal (like),False
+curated:dominum_2_esth,curated:exo_dominum_a131,the LORD (YHWH),the LORD (YHWH),False
+curated:pavens_esth,curated:pavens_1sam,fearful,fearful,False
+curated:periculum_esth,curated:periculum,danger,danger,False
+curated:fletibus_esth,curated:fletibus_jdt,weeping,weeping,False
+curated:variis_esth,curated:variis_3kgs,various,various,False
+curated:jejuniis_esth,curated:jejuniis_jdt,fastings,fastings,False
+curated:patre_esth,w:patr,father,father,False
+curated:possideres_esth,curated:possideres,(that) you might possess,(that) you might possess,False
+curated:durissima_esth,curated:durissima,very hard,very hard,False
+curated:robur_esth,curated:robur,strength,strength,False
+curated:potentiae_esth,curated:potentiae,of power,of power,False
+curated:volunt_2_esth,curated:volunt,they wish (want),they wish (want),False
+curated:promissa_esth,curated:promissa,promises,promises,False
+curated:idolorum_esth,curated:idolorum,of idols,of idols,False
+curated:fortitudinem_esth,curated:fortitudinem_jdg,strength,strength,False
+curated:praedicent_esth,curated:praedicent_neh,they should proclaim,they should proclaim,False
+curated:ostende_esth,curated:ostende,show!,show!,False
+curated:domine_esth,curated:domine_o_lord_hc,O Lord,O Lord,False
+curated:auxilium_esth,curated:auxilium,help,help,False
+curated:superbiae_esth,curated:superbiae_jdt,of pride,of pride,False
+curated:gloriae_esth,curated:gloriae,of glory,of glory,False
+curated:diem_2_esth,curated:diem_b1,day,day,False
+curated:habent_esth,curated:habent_num,have,have,False
+curated:haud_esth,curated:haud,not,not,False
+curated:dubium_esth,curated:dubium,doubtful,doubtful,False
+curated:quin_esth,curated:quin_but_rather,but (rather),but (rather),False
+curated:esset_esth,curated:esset_num,was,was,False
+curated:mardochaeus_2_esth,curated:mardochaeus_neh,Mardochæus (proper name),Mardochæus (proper name),False
+curated:regio_esth,curated:regio_royal_3kgs,royal,royal,False
+curated:habitu_esth,curated:habitu_2chr,dress,dress,False
+curated:corpus_esth,curated:corpus,body,body,False
+curated:ferre_esth,curated:ferre,to bear (withstand),to bear (withstand),False
+curated:sustinens_esth,curated:sustinens,suffering (bearing),suffering (bearing),False
+curated:dominam_esth,curated:dominam,mistress,mistress,False
+curated:humum_esth,curated:humum,ground,ground,False
+curated:colore_esth,curated:colore,color,color,False
+curated:perfusa_esth,curated:perfusa_2chr,pour over,pour over,False
+curated:oculis_esth,curated:oculis,eyes,eyes,False
+curated:ordinem_esth,curated:ordinem,order (rank),order (rank),False
+curated:aspectu_esth,curated:aspectu_1sam,appearance,appearance,False
+curated:oculis_2_esth,curated:oculis,eyes,eyes,False
+curated:pectoris_esth,curated:pectoris_jdt,of the breast (heart),of the breast (heart),False
+curated:festinus_esth,curated:festinus,in haste,in haste,False
+curated:omnibus_esth,curated:omnibus_num,all,all,False
+curated:constituta_esth,curated:constituta,established (decreed),established (decreed),False
+curated:ministri_esth,curated:ministri,ministers (attendants),ministers (attendants),False
+curated:principibus_esth,curated:principibus_princes_leaders,princes (leaders),princes (leaders),False
+curated:dicit_esth,curated:dicit,says,says,False
+curated:principum_esth,curated:principum,of the leaders (chiefs),of the leaders (chiefs),False
+curated:abusi_esth,curated:abusi,abused,abused,False
+curated:superbiam_esth,curated:superbiam,pride,pride,False
+curated:regibus_esth,curated:regibus_kings,kings,kings,False
+curated:opprimere_esth,curated:opprimere,to crush (overwhelm),to crush (overwhelm),False
+curated:gloriam_esth,curated:gloriam,glory,glory,False
+curated:insidias_esth,curated:insidias_josh,ambush,ambush,False
+curated:contenti_esth,curated:contenti,content (satisfied),content (satisfied),False
+curated:beneficiis_esth,curated:beneficiis,benefits (kindnesses),benefits (kindnesses),False
+curated:jura_esth,curated:jura,swear!,swear!,False
+curated:violare_esth,curated:violare_jdt,to violate,to violate,False
+curated:proruperunt_esth,curated:proruperunt,burst out,burst out,False
+curated:officia_esth,curated:officia,duties (offices),duties (offices),False
+curated:cuncta_esth,curated:cuncta,all,all,False
+curated:laude_esth,curated:laude_neh,praise,praise,False
+curated:sint_esth,curated:sint_may_be,may be,may be,False
+curated:subvertere_esth,curated:subvertere,to overthrow,to overthrow,False
+curated:aures_esth,curated:aures,ears,ears,False
+curated:sua_esth,curated:sua_his_own,his (own),his (own),False
+curated:alios_esth,curated:alios,others,others,False
+curated:probatur_esth,curated:probatur,is proved,is proved,False
+curated:geruntur_esth,curated:geruntur_tob,are done,are done,False
+curated:malis_esth,curated:malis_evils_troubles,evils (troubles),evils (troubles),False
+curated:regum_esth,curated:regum,of the kings,of the kings,False
+curated:provinciarum_3_esth,curated:provinciarum_1sam,of the provinces,of the provinces,False
+curated:diversa_esth,curated:diversa_jdg,various,various,False
+curated:animi_esth,curated:animi,of mind,of mind,False
+curated:levitate_esth,curated:levitate_tob,levity,levity,False
+curated:necessitate_esth,curated:necessitate,need (distress),need (distress),False
+curated:temporum_esth,curated:temporum_1chr,of the times,of the times,False
+curated:intelligatis_esth,curated:intelligatis,you (pl.) may understand,you (pl.) may understand,False
+curated:animo_esth,curated:animo_josh,mind,mind,False
+curated:gente_esth,curated:gente,nation (people),nation (people),False
+curated:tumorem_esth,curated:tumorem,swelling (pride),swelling (pride),False
+curated:fide_esth,curated:fide_4kgs,faith (good faith),faith (good faith),False
+curated:vivimus_esth,curated:vivimus,we live (are alive),we live (are alive),False
+curated:novis_esth,curated:novis_jdg,new,new,False
+curated:mortem_3_esth,w:mort,death,death,False
+curated:interfectis_esth,curated:interfectis,killed,killed,False
+curated:nostro_esth,curated:nostro,our,our,False
+curated:irritas_esth,curated:irritas,void,void,False
+curated:scelere_esth,w:sceler,crime,crime,False
+curated:patibulis_esth,curated:patibulis,gibbets (gallows),gibbets (gallows),False
+curated:necem_esth,curated:necem_2chr,slaughter (death),slaughter (death),False
+curated:interficere_esth,curated:interficere,to kill,to kill,False
+curated:moeroris_esth,curated:moeroris_1sam,of sorrow,of sorrow,False
+curated:dies_esth,curated:dies_days,days,days,False
+curated:fideliter_esth,curated:fideliter_2chr,faithfully,faithfully,False
+curated:dignam_esth,curated:dignam_2chr,appropriate,appropriate,False
+curated:fide_2_esth,curated:fide_4kgs,faith (good faith),faith (good faith),False
+curated:mercedem_esth,curated:mercedem,reward (pay),reward (pay),False
+curated:regno_esth,curated:regno_1sam,kingdom,kingdom,False
+curated:scelere_2_esth,w:sceler,crime,crime,False
+curated:noluerit_esth,curated:noluerit_deu,will have been unwilling,will have been unwilling,False
+curated:solemnitatis_esth,curated:solemnitatis,of the festival,of the festival,False
+curated:particeps_esth,curated:particeps_2chr,sharer,sharer,False
+curated:gladio_esth,curated:gladio_with_the_sword,with the sword,with the sword,False
+curated:deleatur_esth,curated:deleatur,may be blotted out,may be blotted out,False
+curated:sempiternum_esth,curated:sempiternum,everlasting (perpetual),everlasting (perpetual),False
+curated:contemptus_esth,curated:contemptus_2chr,think little of,think little of,False

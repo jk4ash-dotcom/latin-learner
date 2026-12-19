@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.38-poc",
+  "version": "0.1.40-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias and Judith (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther and Job (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -185,18 +185,38 @@
       "verses": 346,
       "asset": "data/books/Jdt.json",
       "assetGz": "data/books/Jdt.json.gz"
+    },
+    {
+      "osis": "Esth",
+      "title": "Esther",
+      "division": "Historical books",
+      "order": 18,
+      "chapters": 16,
+      "verses": 275,
+      "asset": "data/books/Esth.json",
+      "assetGz": "data/books/Esth.json.gz"
+    },
+    {
+      "osis": "Job",
+      "title": "Job",
+      "division": "Wisdom books",
+      "order": 19,
+      "chapters": 42,
+      "verses": 1070,
+      "asset": "data/books/Job.json",
+      "assetGz": "data/books/Job.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 18,
-    "verses": 13339,
-    "glosses": 36333,
-    "glossHits": 247303,
-    "glossCurated": 230175,
+    "books": 20,
+    "verses": 14684,
+    "glosses": 38931,
+    "glossHits": 265848,
+    "glossCurated": 248720,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 101
+    "englishGaps": 103
   }
 }

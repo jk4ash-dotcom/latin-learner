@@ -37,11 +37,15 @@ GENERATED = [
     "app/src/main/assets/data/books/Neh.json.gz",
     "app/src/main/assets/data/books/Tob.json.gz",
     "app/src/main/assets/data/books/Jdt.json.gz",
+    "app/src/main/assets/data/books/Esth.json.gz",
+    "app/src/main/assets/data/books/Job.json.gz",
     "reports/pack_2paralipomenon.json",
     "reports/pack_1esdras.json",
     "reports/pack_2esdras.json",
     "reports/pack_tobit.json",
     "reports/pack_judith.json",
+    "reports/pack_esther.json",
+    "reports/pack_job.json",
     "reports/pack_ruth.json",
 ]
 

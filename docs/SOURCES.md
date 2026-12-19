@@ -2377,3 +2377,300 @@ Judith follows drbo.org word for word, style included. With both tables every dr
 |-----|-------------------|----------|-------|
 | 14.9 | endeavoring | endeavouring | 1 |
 | 15.2 | neighbor, | neighbour, | 1 |
+
+## Esther (`Esth`, 0.1.39-poc)
+  - `tools/pipeline/data/esther_scriba_final.json` sha256 `f28de1a9907c6b1881dcb9d42c90b0d603a4f46829161b60a7c98fcb0d158fbe` (2,396 rows, 275 verses, 5,978 tokens, 0 stubs). Every new Esther gloss id ends in `_esth`. Esther is built last, after Judith.
+  - `vendor/open-bibles/lat-clementine-esther.usfx.xml` sha256 `ec12fdec648720ba9cd80593ac25812c78b5c4caae4c561635bc0036cc2cc16c`; `vendor/open-bibles/eng-dra-esther.zefania.xml` sha256 `9d1121aa0a2bf855c6e8e4f0f1428f371c4c1096e2f4d3141533cfe5b8352202`.
+  - The Clementine Vulgate Esther (`EST`) has 16 chapters: 1:1–10:3 follow the Hebrew, and 10:4–16:24 are the Greek additions placed by Jerome after the Hebrew text. Hebrew-check notes cover 1:1–10:3 and Greek-check notes cover 10:4–16:24; the base Vulgate Latin text is never swapped.
+  - eng-dra Zefania splits Esther. Book number 17 ("Esther") holds only 1:1–10:3 (chapters 1–9 and 10:1–10:3, 167 verses). The additions 10:4–16:24 (108 verses) sit in book number 83, which is labelled "Psalms of Solomon": its chapter 1 is the prayer of Azarias and hymn (Daniel 3), its chapter 2 verse 1 is the dummy "chapter start inserted by amos", its chapter 2 verses 2–11 are Esther 10:4–10:13, and its chapters 3–8 are Esther 11–16. The committed extract joins book 17 (1:1–10:3) with book 83 chapter 2 verses 2–11 (renumbered 10:4–10:13) and book 83 chapters 3–8 (renumbered 11–16); the dummy verse is dropped.
+  - drbo.org prints Esther as book 19, chapters 1–16 (`19001.htm`–`19016.htm`, titles "Douay-Rheims Bible, Esther Chapter 1".."16"); `19017.htm` is "Webpage Not Found". drbo.org has 275 verses, one for one with the Vulgate.
+  - Douay English: no chapter or verse shift, 19 counted error fixes in 19 verses and 6 counted style fixes in 4 verses, so all 275 verses match drbo.org word for word. The drbo.org text of Esther is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `d3f2c3a4fd39f9efdb8a7094d37f3acb55ea907506b7fc75aaaddef05b76d067`, 472 pages, 13,612 verses).
+### drbo.org chapter pages (Esther)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/19001.htm | 4b0a39839863ca1ad782222ad8567b8d76b02ecdc14081d7e181c30df5335325 |
+| https://www.drbo.org/chapter/19002.htm | f0bef50978ebe81c4b9670966dec88327c62b009af2a2b66ceabac56dab9a8d8 |
+| https://www.drbo.org/chapter/19003.htm | 6842f7a07ec145066de8870bdae201b51c93b4f318a6bef18549e99198f78128 |
+| https://www.drbo.org/chapter/19004.htm | daed116c9377dc83a2c8ca7991098eba0e711423597efcdc4738dba656acad1e |
+| https://www.drbo.org/chapter/19005.htm | 65bb75a6ed21d5a84825932464cda16816df35bee092f0b4af82e90ce6248eea |
+| https://www.drbo.org/chapter/19006.htm | 2adfd3d00d141b21ae1b391f6766900a791847e979cb9956a0c5f3c1d2912437 |
+| https://www.drbo.org/chapter/19007.htm | 6f3dcabbef8f8b38d9eab0b634e46a069b15b528781b562f758b5a92b9321b1a |
+| https://www.drbo.org/chapter/19008.htm | e9ffb489ca7566a7ced7bb5e0ccd3339bb85d0a525beb470a1b1c82a72036ea6 |
+| https://www.drbo.org/chapter/19009.htm | 1f5dfb88d02a7a284c10012e04c520228e947d091d3a531380b10bfc8f99ea5d |
+| https://www.drbo.org/chapter/19010.htm | dc25bdb865560ba2717c2b33433a87d3bea8d083845d5f2431931ddf67ac1e3b |
+| https://www.drbo.org/chapter/19011.htm | 1eee8defdc4773863e2e2f49399b53126f95e154cbe6f3b2a493465461c4050e |
+| https://www.drbo.org/chapter/19012.htm | e53717a8bf01542aa0b77919de9c63806ca9a17d8afc99cb291b228b4396ea79 |
+| https://www.drbo.org/chapter/19013.htm | 53acc402eb0f6d3a8a3e050e384ba5f5e068bee9641b513e12ed5b6ecb10dab0 |
+| https://www.drbo.org/chapter/19014.htm | ca372b9ec93248d93650dc58d717ff252eef1b7575ccafe582b61f59ebccf70e |
+| https://www.drbo.org/chapter/19015.htm | 83622e74176a2675f260cc30963adc5f164571c122dd0bc1b84966e9345770a8 |
+| https://www.drbo.org/chapter/19016.htm | 873a1072d49bd03c92619567c5ba66f4153b74900473b41807322d738c594166 |
+### Douay numbering, Esther
+Esther has 16 chapters and 275 verses in the Clementine Vulgate, on drbo.org and in the joined eng-dra extract. Numbering agrees verse for verse in every chapter. Nothing is missing and there are no dummy verses in the joined extract, so nothing is restored from drbo.org.
+### Douay corrections, Esther (`ESTHER_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 19 edits in 19 verses.
+| Esth | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.13 | Baked | Asked | 1 |
+| 1.14 | him :) | him:) | 1 |
+| 2.1 | done end | done and | 1 |
+| 2.11 | werre | were | 1 |
+| 2.14 | re- turn | return | 1 |
+| 4.8 | en- treat | entreat | 1 |
+| 4.11 | ,11All | All | 1 |
+| 4.13 | king a house, | king's house, | 1 |
+| 8.6 | how call I | how can I | 1 |
+| 9.15 | ,15And | And | 1 |
+| 9.16 | were Billed | were killed | 1 |
+| 9.21 | ,21That | That | 1 |
+| 11.3 | had it dream. | had a dream. | 1 |
+| 13.15 | be- cause | because | 1 |
+| 13.17 | 0 Lord, | O Lord, | 1 |
+| 16.1 | twenty- seven | twenty-seven | 1 |
+| 16.4 | re- turn | return | 1 |
+| 16.23 | fidelity : | fidelity: | 1 |
+| 16.24 | and disobedience | and disobedience. | 1 |
+### Douay style fixes, Esther (`ESTHER_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+Esther follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built Esther English.
+| Esth | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 3.15 | fulfil | fulfill | 1 |
+| 5.8 | fulfil | fulfill | 1 |
+| 5.8 | to morrow | tomorrow | 1 |
+| 5.12 | to morrow | tomorrow | 1 |
+| 9.13 | to morrow | tomorrow | 1 |
+| 9.13 | to day, | today, | 1 |
+
+## Job (`Job`, 0.1.40-poc)
+  - `tools/pipeline/data/job_scriba_final.json` sha256 `3786e37aea966c5fb7e75136bbef035bda5ab942aeeff8168b47df880864721f` (4,215 rows, 1,070 verses, 12,567 tokens, 0 stubs). Every new Job gloss id ends in `_job` (or `_job` plus a number). Job is built last, after Esther.
+  - `vendor/open-bibles/lat-clementine-job.usfx.xml` sha256 `762e22b7339ec3a6cc29c228de0a0aee09d168c06fcac64d5903e63977c90002`; `vendor/open-bibles/eng-dra-job.zefania.xml` sha256 `83761be0dc828a0b4fb1e07a41f2e5c51b519127e511dbc6ada5260cefaba999` (eng-dra book 18, "Job").
+  - The Clementine Vulgate Job (`JOB`) has 42 chapters and 1,070 verses and is Hebrew throughout. Hebrew-check notes follow the Hebrew sweep (23 applied "Latin is broader" primaries, 3 chesed tokens kept as "mercy"/"of mercy" with a note, 14 UNCERTAIN, 4 translated names, and other noted rows); the base Vulgate Latin text is never changed. 1:11 `benedixerit` is a future perfect and keeps the note "Future perfect.".
+  - drbo.org prints Job as book 20, chapters 1–42 (`20001.htm`–`20042.htm`, titles "Douay-Rheims Bible, Job Chapter 1".."42"); `20043.htm` is "Webpage Not Found". drbo.org has 1,070 verses, one for one with the Vulgate.
+  - Douay English: eng-dra has 1,069 verses. In chapter 32 eng-dra 32:18 holds the text of Vulgate 32:19 and eng-dra 32:19 is the dummy "dummy verses inserted by amos"; in chapter 39 eng-dra 39:34 holds the text of Vulgate 39:35 and eng-dra has no 39:35. `JOB_DOUAY_SOURCE` remaps Vulgate (32,19) to eng-dra (32,18) and Vulgate (39,35) to eng-dra (39,34). Vulgate 32:18 and 39:34 have no eng-dra text and are restored from drbo.org (`DRBO_RESTORES`).
+  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `e545164a449f90efcde6bb2f77521165f0fe7877d0f5041fd29fdc4672ed8b4e`, 514 pages, 14,682 verses).
+### drbo.org chapter pages (Job)
+| Page | sha256 |
+|------|--------|
+| https://www.drbo.org/chapter/20001.htm | 4a94cb9b9327e88ef035f8cd05fc0479f309d18a63138ca027bc89ab622b4c3f |
+| https://www.drbo.org/chapter/20002.htm | be3d25f9407f27ff173f82164ee9abebb96bac78122268ad0005c734ae7f5daa |
+| https://www.drbo.org/chapter/20003.htm | 4ccf60de84b7c9beebc8f7eb214286edb0d26ad814c5ef80fd97f882f9441665 |
+| https://www.drbo.org/chapter/20004.htm | e6faa14954b7446d860f2a72321cd8088939cdae405ad090146857d189f1a67b |
+| https://www.drbo.org/chapter/20005.htm | 32ba100c40cd431d52e66f1e5a32a3a8566ca9c5c978f11254af093c035e009b |
+| https://www.drbo.org/chapter/20006.htm | 57fee019f8bdca45b334207b5fff5693198ed880b9f442d167ba296303bb0ed4 |
+| https://www.drbo.org/chapter/20007.htm | 5f2a538afd0686e8ab7e5ddb7ce0da08b797ffcb4ae36d101c516eda9afbdd70 |
+| https://www.drbo.org/chapter/20008.htm | f1c0b410a3ecdb579d830360efbaf2d2c01fbcca809b8af59e0feb08620b9186 |
+| https://www.drbo.org/chapter/20009.htm | a7107cfec4deca18512a3fea7bf13bbffcdf7d3721d1a478e687df9d4412559b |
+| https://www.drbo.org/chapter/20010.htm | 727b123458e73c84bb261fd7dd62794528cda717cc93448114a84f26442db3c4 |
+| https://www.drbo.org/chapter/20011.htm | c9600363c79d7c7f13831624edbfb6645cb824ce89b738015c9cbf415f388802 |
+| https://www.drbo.org/chapter/20012.htm | 2d92ad207b89595617bb5425cd80409a1fb502b5b9bab483f27eb8f186784812 |
+| https://www.drbo.org/chapter/20013.htm | 155674b15a8fa00383acbd0826028ecee2b412863cebbb154eca7e83fa4bda34 |
+| https://www.drbo.org/chapter/20014.htm | c0c4b27c14d7dd2c076216b2ec95e59ed6e5c24b70ec6bd130b9e2a697001b69 |
+| https://www.drbo.org/chapter/20015.htm | 3d00e9d5d2c3e157de02815a6088eb4dc41cf76c054f977f5932175d8f332af0 |
+| https://www.drbo.org/chapter/20016.htm | 86082098d4402e4c62472629f41ac149dae1a3dd633404086ea235a6e50c751e |
+| https://www.drbo.org/chapter/20017.htm | 4d061e8ed28666121f3d23b784afaa6b56d4d199fb44ece86f582209edbfc84e |
+| https://www.drbo.org/chapter/20018.htm | e15b9b09f64a9c901dbf5b10f34e18ea740f2609c1f6d52de392ef3e19886cc1 |
+| https://www.drbo.org/chapter/20019.htm | 1458f866d26986aa1d555e0d666d6c369e2c633d3f433445f2d556268816d89f |
+| https://www.drbo.org/chapter/20020.htm | 720baaa728eca299cd25373da04c679feba9e0941307ea4381e603aaf2db28cb |
+| https://www.drbo.org/chapter/20021.htm | 1745b98b4841aac19f40e9ce1d50bdb88db8fb8e1fdfeef05dfca4b73666ae61 |
+| https://www.drbo.org/chapter/20022.htm | 61c2dbdbe22e36b6bf1e5c788d68e24c4350821be017ee2d5036d12e07e2b3f5 |
+| https://www.drbo.org/chapter/20023.htm | 576b4e290f55e425e87d900569d0f328c5b29ba97dcf8d8e45411002d496abfb |
+| https://www.drbo.org/chapter/20024.htm | 0df255fd227e49985348e8cb41194ea57ca99b6fc65e222cf746abc6f46b6f7e |
+| https://www.drbo.org/chapter/20025.htm | 552d02c898e9318b1d8751c2c6a55508b5dc73566bf153f723da09e1a5572bfd |
+| https://www.drbo.org/chapter/20026.htm | ce806afd19f8dc0342098493bb7b0beee07326ad02cfc8b555ab0f2613b22ec2 |
+| https://www.drbo.org/chapter/20027.htm | 59c3a2e2bc5291f4f85894fea0b927fd07a56f7be23d37295baaa69dab8778d1 |
+| https://www.drbo.org/chapter/20028.htm | 48c6016c6820ac476a627c616e911e0a88a06d7c3ea09b8c3b0119498503fbe6 |
+| https://www.drbo.org/chapter/20029.htm | 2f979ab2aa557634a5b7cec2f8189d7197f720d388e6922f2a28a64585fae8a6 |
+| https://www.drbo.org/chapter/20030.htm | 3a0aef698d869271fb5bcc05110dcfc8962dec80bf5ba84cb08dc16a3c2d1b93 |
+| https://www.drbo.org/chapter/20031.htm | 32957e2dfbd214f95d8572a26fb353191fcb963e007512c0793cd046ee9e7637 |
+| https://www.drbo.org/chapter/20032.htm | de1aec456f47fc320f420596b99853eba14a22dcb73f74477427e81c334e502c |
+| https://www.drbo.org/chapter/20033.htm | 0a252c9d1f7e580d3d0f7d6aafd59e88dffbf5b9612dec2ac0ffab05849da300 |
+| https://www.drbo.org/chapter/20034.htm | aa295a30519d6bbdd85e8830c8c056dad0a87a925d7623947d81ddfbf688a1fa |
+| https://www.drbo.org/chapter/20035.htm | aa9001cb42f7bb7da2dce115c1c2bf55bbf5dcec2c864e5350993f3a1000a3bb |
+| https://www.drbo.org/chapter/20036.htm | 4cf7f37ffec4a7f43012de3bd128a9084634b587826262dd35006e050d373d9c |
+| https://www.drbo.org/chapter/20037.htm | 5151fb6d5cd97e55bb690ca7245c53be802a358a17a18fce13f1051c993e06c4 |
+| https://www.drbo.org/chapter/20038.htm | 7c64bf35e0bd4470557c1fef60a7984065123eb8bf2a342d112577b89239e384 |
+| https://www.drbo.org/chapter/20039.htm | 89665a52151500774374f4c85f4dd743d4778821f318273b9c12d49082fd50cc |
+| https://www.drbo.org/chapter/20040.htm | 76bfbe8ea8b016781251d0f57ba97d554e6da12ea39322755de03e6e8681e5f5 |
+| https://www.drbo.org/chapter/20041.htm | c3e60c7e0135e5515a4fd72641ce2ca61a93eb8e1723affeb058c810f0649e25 |
+| https://www.drbo.org/chapter/20042.htm | 6cf0e17a4b4e1f62ce2875a010c6a5dd27eec25c8807bf09e7a5371a7bb2a547 |
+### Douay numbering, Job
+| Vulgate | eng-dra |
+|---------|---------|
+| 32.19 | 32.18 |
+| 39.35 | 39.34 |
+
+| Vulgate verse restored from drbo.org | drbo.org text |
+|--------------------------------------|---------------|
+| 32.18 | For I am full of matter to speak of, and the spirit of my bowels straiteneth me. |
+| 39.34 | What can I answer, who hath spoken inconsiderately? I will lay my hand upon my mouth. |
+### Douay corrections, Job (`JOB_DOUAY_FIXES`, eng-dra → drbo.org)
+Each row is one word-level difference between the eng-dra verse and the drbo.org verse; 163 edits in 145 verses.
+| Job | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 1.7 | thou ? | thou? | 1 |
+| 1.9 | vain ? | vain? | 1 |
+| 1.10 | earth ? | earth? | 1 |
+| 1.19 | to fell | to tell | 1 |
+| 2.2 | thou ? | thou? | 1 |
+| 2.3 | Cod, | God, | 1 |
+| 2.3 | innocence ? | innocence? | 1 |
+| 2.3 | sho uld | should | 1 |
+| 2.5 | gut | But | 1 |
+| 2.5 | gee | see | 1 |
+| 2.6 | be | he | 1 |
+| 2.10 | hast; | hast | 1 |
+| 2.11 | a nd | and | 1 |
+| 3.2 | and | And | 1 |
+| 3.12 | breasts ? | breasts? | 1 |
+| 3.26 | dissembled ? | dissembled? | 1 |
+| 3.26 | silence ? | silence? | 1 |
+| 5.16 | he | be | 1 |
+| 5.17 | mall | man | 1 |
+| 5.21 | he | be | 1 |
+| 5.23 | pence | peace | 1 |
+| 5.27 | oat: | out: | 1 |
+| 6.3 | sorrow : | sorrow: | 1 |
+| 6.30 | not And | not find | 1 |
+| 7.4 | When shall | When shall I | 1 |
+| 7.10 | my | any | 1 |
+| 7.11 | month, | mouth, | 1 |
+| 9.2 | with | with God. | 1 |
+| 9.4 | peace ? | peace? | 1 |
+| 9.7 | tile | the | 1 |
+| 9.13 | mall | man | 1 |
+| 9.30 | clean : | clean: | 1 |
+| 11.8 | do ? | do? | 1 |
+| 11.13 | Rut | But | 1 |
+| 11.14 | lot | let | 1 |
+| 12.14 | a. | a | 1 |
+| 13.5 | men.. | men. | 1 |
+| 13.9 | concealed ? | concealed? | 1 |
+| 13.9 | dealings ? | dealings? | 1 |
+| 13.15 | bill | kill | 1 |
+| 13.17 | Sour | your | 1 |
+| 14.4 | seed ? | seed? | 1 |
+| 14.13 | a. | a | 1 |
+| 15.7 | hills ? | hills? | 1 |
+| 15.12 | things ? | things? | 1 |
+| 15.13 | mouth ? | mouth? | 1 |
+| 15.17 | me : | me: | 1 |
+| 15.17 | mill | will | 1 |
+| 15.30 | month. | mouth. | 1 |
+| 16.23 | l | I | 1 |
+| 19.1 | answered , | answered, | 1 |
+| 19.18 | I | I was | 1 |
+| 20.5 | that | That | 1 |
+| 21.28 | prince ? | prince? | 1 |
+| 21.34 | truth ? | truth? | 1 |
+| 22.28 | it I | it | 1 |
+| 23.13 | whatsoever is | whatsoever his | 1 |
+| 28.15 | for it | for it. | 1 |
+| 31.18 | womb :) | womb:) | 1 |
+| 32.2 | indignation : | indignation: | 1 |
+| 32.6 | said : | said: | 1 |
+| 32.10 | speak : | speak: | 1 |
+| 32.12 | considered : | considered: | 1 |
+| 32.13 | say : | say: | 1 |
+| 32.16 | spoken : | spoken: | 1 |
+| 32.16 | more : | more: | 1 |
+| 32.20 | little : | little: | 1 |
+| 33.8 | words : | words: | 1 |
+| 33.9 | sin : | sin: | 1 |
+| 33.12 | justified : | justified: | 1 |
+| 33.15 | beds : | beds: | 1 |
+| 33.18 | corruption : | corruption: | 1 |
+| 33.24 | say : | say: | 1 |
+| 33.24 | corruption : | corruption: | 1 |
+| 33.26 | him : | him: | 1 |
+| 33.27 | say : | say: | 1 |
+| 33.31 | me : | me: | 1 |
+| 33.32 | speak : | speak: | 1 |
+| 33.33 | me : | me: | 1 |
+| 34.1 | said : | said: | 1 |
+| 34.2 | me : | me: | 1 |
+| 34.5 | said : | said: | 1 |
+| 34.6 | lie : | lie: | 1 |
+| 34.9 | said : | said: | 1 |
+| 34.10 | me : | me: | 1 |
+| 34.18 | king : | king: | 1 |
+| 34.18 | apostate : | apostate: | 1 |
+| 34.19 | princes : | princes: | 1 |
+| 34.19 | man : | man: | 1 |
+| 34.25 | works : | works: | 1 |
+| 34.27 | ways : | ways: | 1 |
+| 34.32 | me : | me: | 1 |
+| 34.33 | I. : | I: | 1 |
+| 34.36 | end : | end: | 1 |
+| 34.37 | us : | us: | 1 |
+| 35.1 | words : | words: | 1 |
+| 35.2 | say : | say: | 1 |
+| 35.3 | saidst : | saidst: | 1 |
+| 35.3 | thee : | thee: | 1 |
+| 35.8 | thee : | thee: | 1 |
+| 35.9 | out : | out: | 1 |
+| 35.10 | said : | said: | 1 |
+| 35.14 | say : | say: | 1 |
+| 35.14 | not : | not: | 1 |
+| 36.1 | said : | said: | 1 |
+| 36.2 | thee : | thee: | 1 |
+| 36.8 | poverty : | poverty: | 1 |
+| 36.10 | them : | them: | 1 |
+| 36.16 | it : | it: | 1 |
+| 36.18 | man : | man: | 1 |
+| 36.21 | iniquity : | iniquity: | 1 |
+| 36.23 | him : | him: | 1 |
+| 36.26 | knowledge : | knowledge: | 1 |
+| 36.27 | floods : | floods: | 1 |
+| 37.11 | light : | light: | 1 |
+| 37.12 | earth : | earth: | 1 |
+| 37.14 | Job : | Job: | 1 |
+| 37.19 | Shew | shew | 1 |
+| 37.19 | him : | him: | 1 |
+| 37.21 | light : | light: | 1 |
+| 37.23 | worthily : | worthily: | 1 |
+| 38.1 | said : | said: | 1 |
+| 38.3 | man : | man: | 1 |
+| 38.4 | earth ? | earth? | 1 |
+| 38.8 | womb : | womb: | 1 |
+| 38.9 | when | When | 1 |
+| 38.10 | doors : | doors: | 1 |
+| 38.11 | said : | said: | 1 |
+| 38.14 | garment : | garment: | 1 |
+| 38.19 | darkness : | darkness: | 1 |
+| 38.21 | born ? | born? | 1 |
+| 38.22 | hail : | hail: | 1 |
+| 38.25 | thunder : | thunder: | 1 |
+| 38.26 | dwelleth : | dwelleth: | 1 |
+| 38.28 | rain ? | rain? | 1 |
+| 38.35 | thee : | thee: | 1 |
+| 39.4 | feed : | feed: | 1 |
+| 39.18 | high : | high: | 1 |
+| 39.25 | saith : | saith: | 1 |
+| 39.25 | ha : | ha: | 1 |
+| 39.30 | blood : | blood: | 1 |
+| 39.31 | Job : | Job: | 1 |
+| 39.33 | said : | said: | 1 |
+| 39.35 | said : | said: | 1 |
+| 40.1 | said : | said: | 1 |
+| 40.2 | man : | man: | 1 |
+| 40.3 | judgment : | judgment: | 1 |
+| 40.15 | grass : | grass: | 1 |
+| 40.18 | wonder : | wonder: | 1 |
+| 40.27 | him : | him: | 1 |
+| 41.1 | cruel : | cruel: | 1 |
+| 41.7 | them : | them: | 1 |
+| 41.14 | another : | another: | 1 |
+| 42.1 | said : | said: | 1 |
+| 42.4 | speak : | speak: | 1 |
+| 42.7 | Themanite : | Themanite: | 1 |
+| 42.7 | my, | me, | 1 |
+| 42.8 | holocaust : | holocaust: | 1 |
+| 42.8 | for you : | for you: | 1 |
+| 42.8 | you : | you: | 1 |
+| 42.11 | house : | house: | 1 |
+| 42.11 | fold. | gold. | 1 |
+| 42.15 | Job : | Job: | 1 |
+### Douay style fixes, Job (`JOB_DOUAY_STYLE_FIXES`, eng-dra → drbo.org)
+Job follows drbo.org word for word, style included. With both tables every drbo.org verse equals the built Job English.
+| Job | shipped (eng-dra) | drbo.org | count |
+|-----|-------------------|----------|-------|
+| 14.13 | mayest | mayst | 1 |

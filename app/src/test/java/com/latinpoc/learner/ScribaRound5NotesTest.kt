@@ -97,6 +97,7 @@ class ScribaRound5NotesTest {
             "curated:scribae_gen_2chr" to "scriba; noun m. gen. sg.",
             "curated:scribae_ezra" to "scriba; noun m. dat. sg.",
             "curated:scribaeque_neh" to "scriba; noun m. gen. sg. + -que",
+            "curated:scribis_esth" to "scriba; noun m. abl. pl.",
         )
         val exemptDef = exemptDefs[g.id] == g.definition
         val normalizedId = if (g.id == "curated:scriba_4kgs" || g.id == "curated:scriba_1chr") null else g.id.replace(':', ' ').replace('_', ' ')
@@ -185,7 +186,9 @@ class ScribaRound5NotesTest {
         assertEquals(34, hebrew.count { it.source == "curated Biblical Latin (2 Paralipomenon); Hebrew check" })
         assertEquals(22, hebrew.count { it.source == "curated Biblical Latin (1 Esdras); Hebrew check" })
         assertEquals(12, hebrew.count { it.source == "curated Biblical Latin (2 Esdras); Hebrew check" })
-        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34 + 22 + 12, hebrew.size)
+        assertEquals(6, hebrew.count { it.source == "curated Biblical Latin (Esther); Hebrew check" })
+        assertEquals(18, hebrew.count { it.source == "curated Biblical Latin (Job); Hebrew check" })
+        assertEquals(571 + 393 + 94 + 87 + 17 + 72 + 43 + 6 + 5 + 4 + 10 + 9 + 34 + 22 + 12 + 6 + 18, hebrew.size)
         val emptied = glosses.filter { it.note != null && it.note!!.isBlank() } + hebrew.filter { it.note.isNullOrBlank() }
         assertTrue(emptied.take(5).joinToString { it.id }, emptied.isEmpty())
     }
@@ -196,9 +199,10 @@ class ScribaRound5NotesTest {
         val greekSource = glosses.filter { it.source.endsWith("Greek check") }
         assertEquals(17, greekSource.count { it.source == "curated Biblical Latin (Tobias); Greek check" })
         assertEquals(4, greekSource.count { it.source == "curated Biblical Latin (Judith); Greek check" })
-        assertEquals(17 + 4, greekSource.size)
+        assertEquals(4, greekSource.count { it.source == "curated Biblical Latin (Esther); Greek check" })
+        assertEquals(17 + 4 + 4, greekSource.size)
         val greekNotes = glosses.filter { it.note?.contains("Greek check:") == true }
-        assertEquals(559, greekNotes.size)
+        assertEquals(817, greekNotes.size)
         assertTrue(greekSource.all { !it.note.isNullOrBlank() && it.note!!.contains("Greek check:") })
     }
 

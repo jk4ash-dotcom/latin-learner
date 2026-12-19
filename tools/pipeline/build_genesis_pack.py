@@ -73,12 +73,16 @@ VULGATE_TOBIT = VENDOR / "open-bibles" / "lat-clementine-tobit.usfx.xml"
 DOUAY_TOBIT = VENDOR / "open-bibles" / "eng-dra-tobit.zefania.xml"
 VULGATE_JUDITH = VENDOR / "open-bibles" / "lat-clementine-judith.usfx.xml"
 DOUAY_JUDITH = VENDOR / "open-bibles" / "eng-dra-judith.zefania.xml"
+VULGATE_ESTHER = VENDOR / "open-bibles" / "lat-clementine-esther.usfx.xml"
+VULGATE_JOB = VENDOR / "open-bibles" / "lat-clementine-job.usfx.xml"
+DOUAY_ESTHER = VENDOR / "open-bibles" / "eng-dra-esther.zefania.xml"
+DOUAY_JOB = VENDOR / "open-bibles" / "eng-dra-job.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "de5e3b323572a875de3961b5b1fca0088a290eb12548d831ead958ce0a3c099d"
+DRBO_DOUAY_SHA256 = "e545164a449f90efcde6bb2f77521165f0fe7877d0f5041fd29fdc4672ed8b4e"
 
-PACK_VERSION = "0.1.38-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc"}
+PACK_VERSION = "0.1.40-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -248,7 +252,12 @@ JUDITH_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (4, 17): (4, 16),
 }
 DOUAY_DRBO_SOURCES: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"Jdt": JUDITH_DOUAY_SOURCE}
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE}
+JOB_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
+    (32, 19): (32, 18),
+    (39, 35): (39, 34),
+}
+
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -288,6 +297,11 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
     "Neh": {},
     "Tob": {},
     "Jdt": {},
+    "Esth": {},
+    "Job": {
+        (32, 18): 'For I am full of matter to speak of, and the spirit of my bowels straiteneth me.',
+        (39, 34): 'What can I answer, who hath spoken inconsiderately? I will lay my hand upon my mouth.',
+    },
 }
 
 # Biblical Latin curated glosses — force correct primary for high-freq / false Whitaker.
@@ -4878,6 +4892,186 @@ JUDITH_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]
     (14, 9): (("endeavoring", "endeavouring", 1), ),
     (15, 2): (("neighbor,", "neighbour,", 1), ),
 }
+ESTHER_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 13): (("Baked", "Asked", 1), ),
+    (1, 14): (("him :)", "him:)", 1), ),
+    (2, 1): (("done end", "done and", 1), ),
+    (2, 11): (("werre", "were", 1), ),
+    (2, 14): (("re- turn", "return", 1), ),
+    (4, 8): (("en- treat", "entreat", 1), ),
+    (4, 11): ((",11All", "All", 1), ),
+    (4, 13): (("king a house,", "king's house,", 1), ),
+    (8, 6): (("how call I", "how can I", 1), ),
+    (9, 15): ((",15And", "And", 1), ),
+    (9, 16): (("were Billed", "were killed", 1), ),
+    (9, 21): ((",21That", "That", 1), ),
+    (11, 3): (("had it dream.", "had a dream.", 1), ),
+    (13, 15): (("be- cause", "because", 1), ),
+    (13, 17): (("0 Lord,", "O Lord,", 1), ),
+    (16, 1): (("twenty- seven", "twenty-seven", 1), ),
+    (16, 4): (("re- turn", "return", 1), ),
+    (16, 23): (("fidelity :", "fidelity:", 1), ),
+    (16, 24): (("and disobedience", "and disobedience.", 1), ),
+}
+
+JOB_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 7): (('thou ?', 'thou?', 1),),
+    (1, 9): (('vain ?', 'vain?', 1),),
+    (1, 10): (('earth ?', 'earth?', 1),),
+    (1, 19): (('to fell', 'to tell', 1),),
+    (2, 2): (('thou ?', 'thou?', 1),),
+    (2, 3): (('Cod,', 'God,', 1), ('innocence ?', 'innocence?', 1), ('sho uld', 'should', 1)),
+    (2, 5): (('gut', 'But', 1), ('gee', 'see', 1)),
+    (2, 6): (('be', 'he', 1),),
+    (2, 10): (('hast;', 'hast', 1),),
+    (2, 11): (('a nd', 'and', 1),),
+    (3, 2): (('and', 'And', 1),),
+    (3, 12): (('breasts ?', 'breasts?', 1),),
+    (3, 26): (('dissembled ?', 'dissembled?', 1), ('silence ?', 'silence?', 1)),
+    (5, 16): (('he', 'be', 1),),
+    (5, 17): (('mall', 'man', 1),),
+    (5, 21): (('he', 'be', 1),),
+    (5, 23): (('pence', 'peace', 1),),
+    (5, 27): (('oat:', 'out:', 1),),
+    (6, 3): (('sorrow :', 'sorrow:', 1),),
+    (6, 30): (('not And', 'not find', 1),),
+    (7, 4): (('When shall', 'When shall I', 1),),
+    (7, 10): (('my', 'any', 1),),
+    (7, 11): (('month,', 'mouth,', 1),),
+    (9, 2): (('with', 'with God.', 1),),
+    (9, 4): (('peace ?', 'peace?', 1),),
+    (9, 7): (('tile', 'the', 1),),
+    (9, 13): (('mall', 'man', 1),),
+    (9, 30): (('clean :', 'clean:', 1),),
+    (11, 8): (('do ?', 'do?', 1),),
+    (11, 13): (('Rut', 'But', 1),),
+    (11, 14): (('lot', 'let', 1),),
+    (12, 14): (('a.', 'a', 1),),
+    (13, 5): (('men..', 'men.', 1),),
+    (13, 9): (('concealed ?', 'concealed?', 1), ('dealings ?', 'dealings?', 1)),
+    (13, 15): (('bill', 'kill', 1),),
+    (13, 17): (('Sour', 'your', 1),),
+    (14, 4): (('seed ?', 'seed?', 1),),
+    (14, 13): (('a.', 'a', 1),),
+    (15, 7): (('hills ?', 'hills?', 1),),
+    (15, 12): (('things ?', 'things?', 1),),
+    (15, 13): (('mouth ?', 'mouth?', 1),),
+    (15, 17): (('me :', 'me:', 1), ('mill', 'will', 1)),
+    (15, 30): (('month.', 'mouth.', 1),),
+    (16, 23): (('l', 'I', 1),),
+    (19, 1): (('answered ,', 'answered,', 1),),
+    (19, 18): (('I', 'I was', 1),),
+    (20, 5): (('that', 'That', 1),),
+    (21, 28): (('prince ?', 'prince?', 1),),
+    (21, 34): (('truth ?', 'truth?', 1),),
+    (22, 28): (('it I', 'it', 1),),
+    (23, 13): (('whatsoever is', 'whatsoever his', 1),),
+    (28, 15): (('for it', 'for it.', 1),),
+    (31, 18): (('womb :)', 'womb:)', 1),),
+    (32, 2): (('indignation :', 'indignation:', 1),),
+    (32, 6): (('said :', 'said:', 1),),
+    (32, 10): (('speak :', 'speak:', 1),),
+    (32, 12): (('considered :', 'considered:', 1),),
+    (32, 13): (('say :', 'say:', 1),),
+    (32, 16): (('spoken :', 'spoken:', 1), ('more :', 'more:', 1)),
+    (32, 20): (('little :', 'little:', 1),),
+    (33, 8): (('words :', 'words:', 1),),
+    (33, 9): (('sin :', 'sin:', 1),),
+    (33, 12): (('justified :', 'justified:', 1),),
+    (33, 15): (('beds :', 'beds:', 1),),
+    (33, 18): (('corruption :', 'corruption:', 1),),
+    (33, 24): (('say :', 'say:', 1), ('corruption :', 'corruption:', 1)),
+    (33, 26): (('him :', 'him:', 1),),
+    (33, 27): (('say :', 'say:', 1),),
+    (33, 31): (('me :', 'me:', 1),),
+    (33, 32): (('speak :', 'speak:', 1),),
+    (33, 33): (('me :', 'me:', 1),),
+    (34, 1): (('said :', 'said:', 1),),
+    (34, 2): (('me :', 'me:', 1),),
+    (34, 5): (('said :', 'said:', 1),),
+    (34, 6): (('lie :', 'lie:', 1),),
+    (34, 9): (('said :', 'said:', 1),),
+    (34, 10): (('me :', 'me:', 1),),
+    (34, 18): (('king :', 'king:', 1), ('apostate :', 'apostate:', 1)),
+    (34, 19): (('princes :', 'princes:', 1), ('man :', 'man:', 1)),
+    (34, 25): (('works :', 'works:', 1),),
+    (34, 27): (('ways :', 'ways:', 1),),
+    (34, 32): (('me :', 'me:', 1),),
+    (34, 33): (('I. :', 'I:', 1),),
+    (34, 36): (('end :', 'end:', 1),),
+    (34, 37): (('us :', 'us:', 1),),
+    (35, 1): (('words :', 'words:', 1),),
+    (35, 2): (('say :', 'say:', 1),),
+    (35, 3): (('saidst :', 'saidst:', 1), ('thee :', 'thee:', 1)),
+    (35, 8): (('thee :', 'thee:', 1),),
+    (35, 9): (('out :', 'out:', 1),),
+    (35, 10): (('said :', 'said:', 1),),
+    (35, 14): (('say :', 'say:', 1), ('not :', 'not:', 1)),
+    (36, 1): (('said :', 'said:', 1),),
+    (36, 2): (('thee :', 'thee:', 1),),
+    (36, 8): (('poverty :', 'poverty:', 1),),
+    (36, 10): (('them :', 'them:', 1),),
+    (36, 16): (('it :', 'it:', 1),),
+    (36, 18): (('man :', 'man:', 1),),
+    (36, 21): (('iniquity :', 'iniquity:', 1),),
+    (36, 23): (('him :', 'him:', 1),),
+    (36, 26): (('knowledge :', 'knowledge:', 1),),
+    (36, 27): (('floods :', 'floods:', 1),),
+    (37, 11): (('light :', 'light:', 1),),
+    (37, 12): (('earth :', 'earth:', 1),),
+    (37, 14): (('Job :', 'Job:', 1),),
+    (37, 19): (('Shew', 'shew', 1), ('him :', 'him:', 1)),
+    (37, 21): (('light :', 'light:', 1),),
+    (37, 23): (('worthily :', 'worthily:', 1),),
+    (38, 1): (('said :', 'said:', 1),),
+    (38, 3): (('man :', 'man:', 1),),
+    (38, 4): (('earth ?', 'earth?', 1),),
+    (38, 8): (('womb :', 'womb:', 1),),
+    (38, 9): (('when', 'When', 1),),
+    (38, 10): (('doors :', 'doors:', 1),),
+    (38, 11): (('said :', 'said:', 1),),
+    (38, 14): (('garment :', 'garment:', 1),),
+    (38, 19): (('darkness :', 'darkness:', 1),),
+    (38, 21): (('born ?', 'born?', 1),),
+    (38, 22): (('hail :', 'hail:', 1),),
+    (38, 25): (('thunder :', 'thunder:', 1),),
+    (38, 26): (('dwelleth :', 'dwelleth:', 1),),
+    (38, 28): (('rain ?', 'rain?', 1),),
+    (38, 35): (('thee :', 'thee:', 1),),
+    (39, 4): (('feed :', 'feed:', 1),),
+    (39, 18): (('high :', 'high:', 1),),
+    (39, 25): (('saith :', 'saith:', 1), ('ha :', 'ha:', 1)),
+    (39, 30): (('blood :', 'blood:', 1),),
+    (39, 31): (('Job :', 'Job:', 1),),
+    (39, 33): (('said :', 'said:', 1),),
+    (39, 35): (('said :', 'said:', 1),),
+    (40, 1): (('said :', 'said:', 1),),
+    (40, 2): (('man :', 'man:', 1),),
+    (40, 3): (('judgment :', 'judgment:', 1),),
+    (40, 15): (('grass :', 'grass:', 1),),
+    (40, 18): (('wonder :', 'wonder:', 1),),
+    (40, 27): (('him :', 'him:', 1),),
+    (41, 1): (('cruel :', 'cruel:', 1),),
+    (41, 7): (('them :', 'them:', 1),),
+    (41, 14): (('another :', 'another:', 1),),
+    (42, 1): (('said :', 'said:', 1),),
+    (42, 4): (('speak :', 'speak:', 1),),
+    (42, 7): (('Themanite :', 'Themanite:', 1), ('my,', 'me,', 1)),
+    (42, 8): (('holocaust :', 'holocaust:', 1), ('for you :', 'for you:', 1), ('you :', 'you:', 1)),
+    (42, 11): (('house :', 'house:', 1), ('fold.', 'gold.', 1)),
+    (42, 15): (('Job :', 'Job:', 1),),
+}
+
+JOB_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (14, 13): (('mayest', 'mayst', 1),),
+}
+
+ESTHER_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (3, 15): (("fulfil", "fulfill", 1), ),
+    (5, 8): (("fulfil", "fulfill", 1), ("to morrow", "tomorrow", 1), ),
+    (5, 12): (("to morrow", "tomorrow", 1), ),
+    (9, 13): (("to morrow", "tomorrow", 1), ("to day,", "today,", 1), ),
+}
 DOUAY_FIXES = {
     "Gen": (GENESIS_DOUAY_FIXES, GENESIS_DOUAY_STYLE_FIXES),
     "Exo": (EXODUS_DOUAY_FIXES, EXODUS_DOUAY_STYLE_FIXES),
@@ -4896,6 +5090,8 @@ DOUAY_FIXES = {
     "Neh": (SECOND_ESDRAS_DOUAY_FIXES, SECOND_ESDRAS_DOUAY_STYLE_FIXES),
     "Tob": (TOBIT_DOUAY_FIXES, TOBIT_DOUAY_STYLE_FIXES),
     "Jdt": (JUDITH_DOUAY_FIXES, JUDITH_DOUAY_STYLE_FIXES),
+    "Esth": (ESTHER_DOUAY_FIXES, ESTHER_DOUAY_STYLE_FIXES),
+    "Job": (JOB_DOUAY_FIXES, JOB_DOUAY_STYLE_FIXES),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
@@ -9785,6 +9981,238 @@ def pack_version_key(version: str) -> tuple[int, ...]:
     return tuple(int(part) for part in version.removesuffix("-poc").split("."))
 
 
+
+ESTHER_SCRIBA_FINAL = scriba_v0119.DATA / "esther_scriba_final.json"
+ESTHER_SCRIBA_SHA256 = "f28de1a9907c6b1881dcb9d42c90b0d603a4f46829161b60a7c98fcb0d158fbe"
+ESTHER_SCRIBA_ROWS = 2396
+ESTHER_KEY_REUSE = scriba_v0119.DATA / "esther_key_reuse_map.csv"
+ESTHER_SOURCE = "curated Biblical Latin (Esther); reviewed"
+ESTHER_HEBREW_SOURCE = "curated Biblical Latin (Esther); Hebrew check"
+ESTHER_GREEK_SOURCE = "curated Biblical Latin (Esther); Greek check"
+
+
+def esther_rows() -> list[dict]:
+    raw = ESTHER_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == ESTHER_SCRIBA_SHA256, ESTHER_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == ESTHER_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Esther row status: {sorted(unknown)}")
+    return rows
+
+
+def esther_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = esther_rows()
+    with ESTHER_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_esth")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            if row.get("hebrewCheck") == "applied":
+                source = ESTHER_HEBREW_SOURCE
+            elif row.get("greekCheck") == "applied":
+                source = ESTHER_GREEK_SOURCE
+            else:
+                source = ESTHER_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_esther(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_ESTHER, "EST")
+    eng = parse_douay(DOUAY_ESTHER)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = esther_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Esth", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Esth.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Esth",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Esth", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Esth"],
+            "scope": "Esther (Clementine Vulgate)",
+            "book": "Esth",
+            "title": "Esther",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Esth", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": ESTHER_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
+
+JOB_SCRIBA_FINAL = scriba_v0119.DATA / "job_scriba_final.json"
+JOB_SCRIBA_SHA256 = "3786e37aea966c5fb7e75136bbef035bda5ab942aeeff8168b47df880864721f"
+JOB_SCRIBA_ROWS = 4215
+JOB_KEY_REUSE = scriba_v0119.DATA / "job_key_reuse_map.csv"
+JOB_SOURCE = "curated Biblical Latin (Job); reviewed"
+JOB_HEBREW_SOURCE = "curated Biblical Latin (Job); Hebrew check"
+
+
+def job_rows() -> list[dict]:
+    raw = JOB_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == JOB_SCRIBA_SHA256, JOB_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == JOB_SCRIBA_ROWS, len(rows)
+    unknown = {row["status"] for row in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Job row status: {sorted(unknown)}")
+    return rows
+
+
+def job_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = job_rows()
+    with JOB_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_job")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = JOB_HEBREW_SOURCE if row.get("hebrewCheck") == "applied" else JOB_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for ref in row["tokenRefs"].split():
+            verse, index = ref.split("#")
+            assert (verse, int(index)) not in by_token, ref
+            by_token[(verse, int(index))] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_job(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_JOB, "JOB")
+    eng = parse_douay(DOUAY_JOB)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = job_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Job", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Job.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Job",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Job", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Job"],
+            "scope": "Job (Clementine Vulgate)",
+            "book": "Job",
+            "title": "Job",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Job", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": JOB_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def build(out_root: Path = ROOT):
     if not __debug__:
         raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
@@ -9961,14 +10389,18 @@ def build(out_root: Path = ROOT):
     reviewed_notes = {**reviewed_notes, **tobit_notes}
     judith_pack, judith_stats, judith_notes = build_judith(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **judith_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats)
+    esther_pack, esther_stats, esther_notes = build_esther(gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **esther_notes}
+    job_pack, job_stats, job_notes = build_job(gloss_ids, pack["meta"])
+    reviewed_notes = {**reviewed_notes, **job_notes}
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias and Judith (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith)",
+        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther and Job (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -10151,6 +10583,26 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Jdt.json",
                 "assetGz": "data/books/Jdt.json.gz",
             },
+            {
+                "osis": "Esth",
+                "title": "Esther",
+                "division": "Historical books",
+                "order": 18,
+                "chapters": esther_stats["chapters"],
+                "verses": esther_stats["verses"],
+                "asset": "data/books/Esth.json",
+                "assetGz": "data/books/Esth.json.gz",
+            },
+            {
+                "osis": "Job",
+                "title": "Job",
+                "division": "Wisdom books",
+                "order": 19,
+                "chapters": job_stats["chapters"],
+                "verses": job_stats["verses"],
+                "asset": "data/books/Job.json",
+                "assetGz": "data/books/Job.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -10168,7 +10620,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -10201,6 +10653,8 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Neh.json", second_esdras_pack)
     write_json_gz(ASSETS / "books" / "Tob.json", tobit_pack)
     write_json_gz(ASSETS / "books" / "Jdt.json", judith_pack)
+    write_json_gz(ASSETS / "books" / "Esth.json", esther_pack)
+    write_json_gz(ASSETS / "books" / "Job.json", job_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -10369,6 +10823,8 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_2esdras.json").write_text(json.dumps(second_esdras_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_tobit.json").write_text(json.dumps(tobit_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_judith.json").write_text(json.dumps(judith_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_esther.json").write_text(json.dumps(esther_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_job.json").write_text(json.dumps(job_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))

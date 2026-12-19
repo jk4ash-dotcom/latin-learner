@@ -1,0 +1,363 @@
+new glossKey,older id,same wording,surface,jobPrimary,earlierPrimary
+curated:hus_job,curated:hus,False,Hus,Hus (proper name: Uz),Hus (proper name: Uz)
+curated:vocabant_job,curated:vocabantur,False,vocabant,they were calling,were called
+curated:mittebat_job,curated:mittebat_1sam,False,mittebat,was sending (sent),thrust
+curated:sanctificabat_job,curated:sanctificabatur_2chr,False,sanctificabat,was sanctifying,sanctify
+curated:peccaverint_psubj_job,curated:peccaverint_3kgs,False,peccaverint,may have sinned,(they) will have sinned
+curated:satan_job,curated:satan_1chr,False,Satan,an adversary (satan),Satan
+curated:circuivi_job,curated:circuivimus,False,Circuivi,I went around,we went around (through)
+curated:considerasti_job,curated:considerastis,False,considerasti,you have considered,you viewed (surveyed)
+curated:tange_job,curated:tange_esth,False,tange,touch!,touch
+curated:benedixerit_job,curated:benedixerit,False,benedixerit,will have blessed,(whoever) blesses
+curated:evasi_job,curated:evasione_jdt,False,evasi,I evaded,escape
+curated:nuntiarem_job,curated:nuntiaremus_ezra,False,nuntiarem,I might announce,we might report
+curated:effugi_job,curated:effugiat_2sam,False,effugi,I fled,escape
+curated:tonso_job,curated:tonsorem,False,tonso,shaved (shorn),barber
+curated:capite_head_job,curated:capite_take_3kgs,False,capite,head,take!
+curated:dominus_job,curated:dominus,False,Dominus,the LORD (YHWH),Lord / master
+curated:affligerem_job,curated:affligeremur_ezra,False,affligerem,I might afflict,we might be afflicted
+curated:os_bone_job,curated:os,False,os,bone,mouth
+curated:benedicat_job,curated:benedicat,False,benedicat,may bless,may bless
+curated:pessimo_job,curated:pessimo,False,pessimo,most grievous (worst),very wicked / worst
+curated:testa_job,curated:testaceo_of_potsherds_earthen_hc,False,testa,potsherd,of potsherds (earthen)
+curated:benedic_job,curated:benedic,False,Benedic,bless!,bless
+curated:conceptus_ptc_job,curated:conceptus,False,Conceptus,conceived,conception(s)
+curated:solitaria_job,curated:solitariam,False,solitaria,solitary,solitary (uninhabited)
+curated:ortum_noun_job,curated:ortum,False,ortum,rising (dawning),birth
+curated:perii_job,curated:periissemus,False,perii,I perished,we had perished
+curated:tumultu_job,curated:tumultuantis_3kgs,False,tumultu,commotion,in uproar
+curated:misero_job,curated:misero_1sam,False,misero,to the wretched one,I will have sent
+curated:expectant_job,curated:expectantem_jdt,False,expectant,they await,waiting
+curated:viro_man_job,curated:viro,False,viro,to a man,husband
+curated:dissimulavi_job,curated:dissimulavit_1sam,False,dissimulavi,I concealed,gave up (the plan)
+curated:silui_job,curated:siluissent_jdt,False,silui,I was silent,they had grown silent
+curated:quievi_job,curated:quievissent_neh,False,quievi,I rested,had come to rest
+curated:patientia_job,curated:patientiae_tob,False,patientia,patience,of patience
+curated:viarum_job,curated:viarumque_2chr,False,viarum,of ways,and of ways
+curated:recti_job,curated:rectis_1sam,False,recti,upright (righteous),right
+curated:deleti_job,curated:deleti_2chr,False,deleti,destroyed (blotted out),erase
+curated:contriti_job,curated:contriti_2chr,False,contriti,broken (crushed),grind
+curated:tigris_job,curated:tigris,False,Tigris,tiger,Tigris (river)
+curated:catuli_job,curated:catulis_2sam,False,catuli,whelps (young lions),cubs
+curated:auris_nom_job,curated:auris_2sam,False,auris,ear,of the ear
+curated:sopor_job,curated:soporem,False,sopor,deep sleep,sleep (deep sleep)
+curated:aurae_job,curated:aurae_3kgs,False,auræ,breeze,of a breeze
+curated:factore_job,curated:factorem,False,factore,maker,maker
+curated:interficit_job,curated:interficite,False,interficit,kills,kill!
+curated:invidia_job,curated:invidiae,False,invidia,hate,of envy
+curated:radice_job,curated:radicem,False,radice,root,root (foot)
+curated:dolor_job,curated:dolore,False,dolor,pain,pain
+curated:avis_job,curated:avis,False,avis,of a bird,of a bird
+curated:dominum_job,curated:dominum,False,Dominum,the LORD (YHWH),the Lord / master (acc.)
+curated:ponit_job,curated:ponite,False,ponit,puts,set (out)!
+curated:erigit_job,curated:erigite,False,erigit,raises,set up (pl.)
+curated:dissipat_job,curated:dissipata,False,dissipat,scatters,broken apart (scattered)
+curated:meridie_noon_job,curated:meridie_2sam,False,meridie,midday (noon),noon
+curated:violenti_job,curated:violentia,False,violenti,of the violent,by violence
+curated:domini_job,curated:domini,False,Domini,of the LORD (YHWH),of the Lord / master's
+curated:vulnerat_job,curated:vulnerati_1chr,False,vulnerat,wounds,wounded
+curated:sanabunt_job,curated:sanabuntur_tob,False,sanabunt,they will cure,will be healed
+curated:absconderis_job,curated:absconderis_you_will_have_1sam,False,absconderis,you will be hidden,you will have hidden
+curated:tabernaculum_job,curated:tabernaculum_1sam,False,tabernaculum,tent (tabernacle),tent
+curated:peccata_2_job,curated:peccata,False,peccata,sins,sins
+curated:merui_job,curated:meruit_esth,False,merui,I earned,he deserved
+curated:domini_2_job,curated:domini,False,Domini,of the LORD (YHWH),of the Lord / master's
+curated:affert_job,curated:afferte,False,affert,brings,bring!
+curated:consolatio_job,curated:consolationem_jdt,False,consolatio,consolation,consolation
+curated:tollit_job,curated:tollite,False,tollit,lifts,take!
+curated:misericordiam_job,curated:misericordiam,False,misericordiam,mercy,mercy / kindness
+curated:derelinquit_job,curated:derelinquite_2sam,False,derelinquit,leaves behind,leave (pl.)
+curated:speravi_job,curated:speravit_4kgs,False,speravi,I hoped for,trusted
+curated:plagam_blow_job,curated:plagam,False,plagam,affliction (stroke),region / quarter
+curated:contentione_job,curated:contentionem,False,contentione,contention,contentiousness (strife)
+curated:judicate_job,curated:judicate,False,judicate,judge (pl.),judge (pl.)
+curated:militia_job,curated:militiae_1chr,False,Militia,warfare (military service),of the army
+curated:habui_job,curated:habuimus,False,habui,I had,we had
+curated:sordibus_job,curated:sordibus_f1,False,sordibus,filth,uncleanness (ritual impurity)
+curated:tela_web_job,curated:tela_2sam,False,tela,web,missiles
+curated:spe_job,curated:specie_jdt,False,spe,hope,beauty (appearance)
+curated:aspiciet_job,curated:aspicietis_1sam,False,aspiciet,will look,you shall watch
+curated:descenderit_job,curated:descenderit,False,descenderit,will have gone down,(if) goes down
+curated:cognoscet_job,curated:cognoscetis,False,cognoscet,will know,you (pl.) will know
+curated:vivam_job,curated:vivamus_neh,False,vivam,I will be alive,let us live
+curated:probas_job,curated:probassem_2chr,False,probas,you test (try),approve
+curated:peccatum_2_job,curated:peccatum,False,peccatum,transgression,sin
+curated:iniquitatis_2_job,curated:iniquitatis,False,iniquitatis,of rebellion (transgression),of iniquity
+curated:investiga_job,curated:investigandum_1sam,False,investiga,investigate!,searching for
+curated:flore_job,curated:florentia_2chr,False,flore,flower,blooming
+curated:risu_job,curated:risum,False,risu,with laughter,laughter
+curated:confusione_job,curated:confusionem_1sam,False,confusione,confusion (shame),shame
+curated:praecipit_job,curated:praecipitas_2sam,False,præcipit,commands,do you throw down
+curated:claudit_job,curated:claudite_4kgs,False,claudit,closes,shut!
+curated:turbine_job,curated:turbinem_4kgs,False,turbine,whirlwind,whirlwind
+curated:implet_job,curated:implete,False,implet,fills up,fulfill!
+curated:voluero_job,curated:voluero,False,voluero,I will have wished,I wish
+curated:condemnabit_job,curated:condemnabit_f1,False,condemnabit,will condemn,shall declare unclean
+curated:ignorabit_job,curated:ignorabitur,False,ignorabit,will not know,will be unknown
+curated:flagellat_job,curated:flagellatique,False,flagellat,flogs,and were scourged / beaten
+curated:cursore_job,curated:cursores_2chr,False,cursore,runner,runner
+curated:laboravi_job,curated:laboravit_3kgs,False,laboravi,I worked,toiled
+curated:aequo_equal_job,curated:aequo,False,æquo,equal (fair),equal (share)
+curated:valeat_job,curated:valeatis_4kgs,False,valeat,may be strong,(you) are able
+curated:miseria_job,curated:miseriam,False,miseria,misery,misery / distress
+curated:multiplicas_job,curated:multiplicasti_neh,False,multiplicas,you multiply,you multiplied
+curated:consumptus_job,curated:consumptus_2chr,False,consumptus,consumed,burn up
+curated:brevi_job,curated:brevis_jdt,False,brevi,short,short
+curated:ordo_order_job,curated:ordo_3kgs,False,ordo,order,row
+curated:lex_job,curated:lex,False,lex,law,law
+curated:excelsior_job,curated:excelsiorem,False,Excelsior,higher,higher
+curated:latior_job,curated:latiorem,False,latior,wider,a wider (larger)
+curated:considerat_job,curated:considerata,False,considerat,examines,surveyed (having been viewed)
+curated:erigitur_job,curated:erigitur_2chr,False,erigitur,is lifted up,raise
+curated:pullum_colt_job,curated:pullum,False,pullum,colt (young),colt
+curated:putat_job,curated:putatis,False,putat,thinks,you (pl.) think
+curated:tabernaculo_job,curated:tabernaculo,False,tabernaculo,tent (tabernacle),tent (of meeting)
+curated:injustitia_job,curated:injustitiam,False,injustitia,injustice,injustice
+curated:fulgor_job,curated:fulgore_2sam,False,fulgor,brightness,brightness
+curated:contempta_job,curated:contemptam,False,contempta,despised,despised
+curated:statutum_job,curated:statutum_esth,False,statutum,set up,appointed
+curated:abundant_job,curated:abundanter_tob,False,Abundant,they abound,abundantly
+curated:provocant_job,curated:provocantes_1chr,False,provocant,they call forth,provoking
+curated:subvertent_job,curated:subvertentes_2chr,False,subvertent,they will overturn,overturn
+curated:fune_job,curated:funebri,False,fune,rope,funeral
+curated:labium_lip_job,curated:labium,False,labium,lip (speech),language / speech (lit. lip)
+curated:producit_job,curated:producite,False,producit,leads forward,bring out!
+curated:multiplicat_job,curated:multiplicatae,False,multiplicat,multiplies,multiplied
+curated:perdit_job,curated:perditam,False,perdit,ruins,lost
+curated:immutat_job,curated:immutata_esth,False,immutat,changes,changed
+curated:mendacio_job,curated:mendaciorum_esth,False,mendacio,lie,of lies
+curated:turbabit_job,curated:turbabitur_2sam,False,turbabit,will disturb,will be disturbed
+curated:cineri_job,curated:cineribus,False,cineri,ashes,ashes
+curated:occiderit_job,curated:occiderit,False,occiderit,will have killed,(whoever) kills
+curated:responde_job,curated:respondeam_1chr,False,responde,answer!,I may answer
+curated:ostendis_job,curated:ostendisset,False,ostendis,you show,had shown
+curated:scribis_write_job,curated:scribis_esth,False,scribis,you write,scribes
+curated:semetipso_job,curated:semetipsos_2chr,False,semetipso,himself,he himself
+curated:expedit_job,curated:expedit_2chr,False,expedit,is expedient (profits),disengage
+curated:antiqui_job,curated:antiquis,False,antiqui,old,ancient (of old)
+curated:prohibent_job,curated:prohibentur,False,prohibent,they hinder,are forbidden
+curated:solis_alone_job,curated:solis,False,solis,alone,sun
+curated:credit_job,curated:credita_1chr,False,credit,trusts,entrusted
+curated:tribulatio_job,curated:tribulatione,False,tribulatio,tribulation,distress (tribulation)
+curated:vallabit_job,curated:vallabitis_4kgs,False,vallabit,will surround,you will surround
+curated:roboratus_job,curated:roboratus_2chr,False,roboratus,strengthened,give physical
+curated:cervice_job,curated:cervicem,False,cervice,neck,neck
+curated:arvina_job,curated:arvinam,False,arvina,fat,fat / suet
+curated:arescent_job,curated:arescentes_jdt,False,arescent,they will become dry,parched (drying up)
+curated:oliva_job,curated:olivae,False,oliva,olive tree,of the olive (tree)
+curated:congregatio_job,curated:congregatio,False,Congregatio,congregation,congregation / assembly
+curated:praeparat_job,curated:praeparata_esth,False,præparat,prepares,prepared
+curated:poteram_job,curated:poteramus,False,Poteram,I was able,could we
+curated:ora_mouths_job,curated:ora,False,ora,mouths,edge / border
+curated:facies_face_job,curated:facies,False,Facies,face,face
+curated:iniquitate_2_job,curated:iniquitate,False,iniquitate,violence,iniquity / wickedness
+curated:deum_job,curated:deum,False,Deum,God,God (acc.)
+curated:judicatur_job,curated:judicaturus_1sam,False,judicatur,is judged,about to judge
+curated:peccavi_2_job,curated:peccavi,False,peccavi,I have sinned,I have sinned
+curated:domine_job,curated:domine,False,Domine,O Lord,O Lord / master (voc.)
+curated:redacta_job,curated:redactae,False,redacta,brought (reduced),brought back / reduced
+curated:mundis_job,curated:mundissima,False,mundis,clean (pure),most clean (completely clean)
+curated:stravi_job,curated:stravissent_3kgs,False,stravi,I spread,(they) had saddled
+curated:infernum_job,curated:infernum,False,infernum,Sheol (realm of the dead),the netherworld (Sheol)
+curated:virtutis_strength_job,curated:virtutis_jdt,False,virtutis,of strength,of virtue
+curated:rete_job,curated:retento,False,rete,net,having been kept back
+curated:maculis_job,curated:maculis_f1,False,maculis,meshes (nets),with spots
+curated:sulphur_job,curated:sulphure,False,sulphur,brimstone,with brimstone (sulphur)
+curated:tabernacula_job,curated:tabernacula_neh,False,tabernacula,dwellings,booths
+curated:iniqui_job,curated:iniquitas,False,iniqui,unjust,iniquity / wickedness
+curated:ignorantia_job,curated:ignorantiam,False,ignorantia,ignorance,ignorance (inadvertence)
+curated:judicio_2_job,curated:judicio,False,judicio,judgment / legal case,judgment / legal case
+curated:afflixerit_psubj_job,curated:afflixerit,False,afflixerit,has afflicted,will have afflicted
+curated:calle_job,curated:calles,False,calle,path,paths (tracks)
+curated:arbori_job,curated:arboribus,False,arbori,to a tree,trees / on the trees
+curated:propinqui_job,curated:propinqui_ofkinsmannearrelative_hc,False,propinqui,kinsmen,of kinsman (near relative)
+curated:stulti_job,curated:stultitia,False,Stulti,foolish,folly
+curated:abominati_job,curated:abominatio,False,Abominati,having abhorred (abhorred),abomination
+curated:pelli_job,curated:pellibus,False,Pelli,to the skin,skins / hides
+curated:ferreo_job,curated:ferreos,False,ferreo,iron,iron
+curated:silice_job,curated:silicem,False,silice,pebble,flint (rock)
+curated:carne_job,curated:carne,False,carne,flesh,flesh
+curated:dormient_job,curated:dormientem_1sam,False,dormient,they will sleep,sleeping
+curated:dulce_job,curated:dulcedinem,False,dulce,pleasant,sweetness
+curated:sustinebit_job,curated:sustinebitis,False,sustinebit,will support,you shall bear (sustain)
+curated:dei_job,curated:dei,False,Dei,of God,of God / God's
+curated:domino_job,curated:domino,False,Domino,the LORD (YHWH),to / for / by / from the Lord (dat./abl.)
+curated:poenitentiam_job,curated:poenitentiam,False,pœnitentiam,repentance (penance),penance (repentance)
+curated:organi_job,curated:organis_1chr,False,organi,organ,instruments
+curated:ducunt_job,curated:ducuntur,False,Ducunt,they lead,are led (channelled)
+curated:inundatio_job,curated:inundationem,False,inundatio,flood,flood (abundance)
+curated:sciet_job,curated:scietis,False,sciet,will know,you will know
+curated:docebit_job,curated:docebitis,False,docebit,will teach,you shall teach
+curated:judicat_job,curated:judicate,False,judicat,judges,judge (pl.)
+curated:veritati_job,curated:veritatis_neh,False,veritati,truth,of truth
+curated:deo_job,curated:deo,False,Deo,to the Almighty,to/for God
+curated:esurienti_job,curated:esurientibus_tob,False,esurienti,hungry person,the hungry
+curated:conturbat_job,curated:conturbata_1sam,False,conturbat,confuses,troubled
+curated:cogitas_job,curated:cogitasti_2sam,False,cogitas,you think,have you thought
+curated:erectio_job,curated:erectionis,False,erectio,exaltation (uprising),of setting up
+curated:silicem_2_job,curated:silicem,False,silicem,flint (rock),flint (rock)
+curated:aureos_job,curated:aureos,False,aureos,of gold,of gold
+curated:munditia_job,curated:munditiae,False,munditia,cleanness,of cleanness
+curated:plagae_blow_job,curated:plagae,False,plagæ,of affliction (stroke),of the plague (slaughter)
+curated:cognoscam_job,curated:cognoscamus,False,cognoscam,I will know (may know),(that) we may know
+curated:proponat_job,curated:proponatur_esth,False,Proponat,may display,let it be set forth
+curated:perveniat_job,curated:perveniatur_jdt,False,perveniat,may come to,one comes
+curated:pes_job,curated:pessima,False,pes,foot,very wicked / worst
+curated:declinavi_job,curated:declinavit,False,declinavi,I deflected,turned aside
+curated:recessi_job,curated:recessisse_jdt,False,recessi,I receded,to have departed
+curated:diripuerunt_job,curated:diripuerunt_2chr,False,diripuerunt,they plundered (carried off),pull
+curated:praeparant_job,curated:praeparantur_1sam,False,præparant,they prepare,are prepared
+curated:homicida_job,curated:homicida_manslayer_hc,False,homicida,murderer,manslayer
+curated:adulteri_job,curated:adulterii,False,adulteri,of the adulterer,of adultery
+curated:observat_job,curated:observate_2sam,False,observat,watches,watch (pl.)
+curated:operiet_job,curated:operietis_4kgs,False,operiet,will cover,you will cover
+curated:aurora_job,curated:aurorae_2sam,False,aurora,dawn,of the dawn
+curated:levis_job,curated:levissimo,False,Levis,light (swift),very light (worthless)
+curated:obliviscatur_job,curated:obliviscaturque,False,Obliviscatur,may forget,and (until) he forgets
+curated:misericordia_job,curated:misericordia,False,misericordia,mercy,mercy
+curated:recordatione_job,curated:recordationem,False,recordatione,recollection,remembrance
+curated:parit_job,curated:pariter,False,parit,gives birth,together / at the same time
+curated:deus_job,curated:deus,False,Deus,God,God / deity
+curated:elevati_job,curated:elevatio,False,Elevati,lifted up,lifting (raising)
+curated:deum_2_job,curated:deum,False,Deum,God,God (acc.)
+curated:concordiam_job,curated:concordiam_2_esth,False,concordiam,harmony (peace),agreeing
+curated:gigantes_job,curated:gigantes_giant_hc,False,gigantes,giants,giant
+curated:perditioni_job,curated:perditionibus_tob,False,perditioni,to Abaddon (place of destruction),destruction
+curated:ligat_job,curated:ligatae_2sam,False,ligat,binds,bound
+curated:maria_job,curated:maria,False,maria,seas,seas
+curated:congregata_job,curated:congregata,False,congregata,gathered,gathered
+curated:audierimus_job,curated:audierimus,False,audierimus,we will have heard,we will have heard
+curated:rapiat_job,curated:rapiatur,False,rapiat,may drag off,may be taken (by force)
+curated:delectari_job,curated:delectaris_tob,False,delectari,to be delighted,you delight
+curated:opprimet_job,curated:opprimet,False,opprimet,will overwhelm,shall overwhelm (stone)
+curated:calore_job,curated:calore_1chr,False,calore,heat,Calor (proper name: Hammath)
+curated:subversa_job,curated:subversae,False,subversa,overturned,overthrown
+curated:sapphiri_job,curated:sapphirini,False,sapphiri,of sapphire,of sapphire
+curated:avis_nom_job,curated:avis,False,avis,bird,of a bird
+curated:excelsa_job,curated:excelsa,False,Excelsa,high (lofty),high / lofty
+curated:aethiopia_job,curated:aethiopiae_4kgs,False,Æthiopia,Ethiopia (proper name),of Ethiopia (proper name: Cush)
+curated:perditio_job,curated:perditio_tob,False,Perditio,Abaddon (place of destruction),destruction
+curated:gutturi_job,curated:gutturis,False,gutturi,throat,of the throat (crop)
+curated:reddebat_job,curated:reddebatque_4kgs,False,reddebat,was returning,and (he) paid
+curated:vestivi_job,curated:vestivit,False,vestivi,I clothed,overlaid / clothed
+curated:claudo_job,curated:claudos_2sam,False,claudo,to the lame,the lame
+curated:vultus_gen_job,curated:vultus_2sam,False,vultus,of countenance (face),faces
+curated:consolator_job,curated:consolatores_2sam,False,consolator,comforter,comforters
+curated:clamo_job,curated:clamor_1sam,False,Clamo,I cry out,cry
+curated:exaudis_job,curated:exaudisset_1chr,False,exaudis,you hear,(he) had heard
+curated:duritia_job,curated:duritiae,False,duritia,hardness,of hardness (stubbornness)
+curated:viventi_job,curated:viventibus,False,viventi,being alive,living (running)
+curated:requie_job,curated:requiem,False,requie,rest,rest
+curated:dinumerat_job,curated:dinumerationem_2chr,False,dinumerat,counts,counting
+curated:appendat_job,curated:appendatis_ezra,False,appendat,may weigh out,you (pl.) may weigh
+curated:perditionem_job,curated:perditionem,False,perditionem,Abaddon (place of destruction),destruction (perdition)
+curated:contempsi_job,curated:contempsisset_jdt,False,contempsi,I despised,had despised
+curated:judicandum_job,curated:judicandum_1chr,False,judicandum,judging,judging
+curated:negavi_job,curated:negavit,False,negavi,I denied,denied
+curated:miseratio_job,curated:miserationes_1chr,False,miseratio,pity,mercies
+curated:habuerit_psubj_job,curated:habuerit,False,habuerit,had,has
+curated:guttur_job,curated:gutturis,False,guttur,throat,of the throat (crop)
+curated:celavi_job,curated:celavit_1sam,False,celavi,I concealed,has hidden
+curated:expavi_job,curated:expavit,False,expavi,I became frightened,was struck with fear
+curated:despectio_job,curated:despectionem_neh,False,despectio,disdain,contempt (being despised)
+curated:tacui_job,curated:tacuissent_jdt,False,tacui,I was silent,they had grown silent
+curated:scribat_job,curated:scribatur_esth,False,scribat,may write,let it be written
+curated:afflixi_job,curated:afflixisti,False,afflixi,I afflicted,you have afflicted
+curated:spina_job,curated:spinae_2sam,False,spina,thorn,thorns
+curated:finita_job,curated:finita_2chr,False,Finita,ended (finished),limit
+curated:indignatus_job,curated:indignatus_2chr,False,indignatus,having been indignant (angry),deem unworthy
+curated:inspiratio_job,curated:inspiratione_2sam,False,inspiratio,inspiration,blast (breathing)
+curated:expectavi_job,curated:expectavit_1sam,False,Expectavi,I awaited,waited
+curated:coarctat_job,curated:coarctati,False,coarctat,narrows,hemmed in
+curated:deum_3_job,curated:deum,False,Deum,God,God (acc.)
+curated:factor_job,curated:factorem,False,factor,maker,maker
+curated:consiste_job,curated:consistent,False,consiste,stop!,will stand still
+curated:contendis_job,curated:contendisti,False,contendis,you contend (strive),you contended
+curated:responderit_psubj_job,curated:responderit,False,responderit,has answered,(if) she answers
+curated:repetit_job,curated:repetitione,False,repetit,returns to,claim (reclaiming)
+curated:avertat_job,curated:avertatur,False,avertat,may turn away from,may be turned away
+curated:increpat_job,curated:increpatione_2sam,False,Increpat,rebukes,rebuke
+curated:tecta_covered_job,curated:tecta,False,tecta,covered,covered
+curated:deliqui_job,curated:deliquit,False,deliqui,I have sinned (transgressed),did wrong (has offended)
+curated:interitum_job,curated:interitum_2chr,False,interitum,destruction (ruin),perish
+curated:gustu_job,curated:gustusque,False,gustu,tasting,and the taste
+curated:peccato_job,curated:peccato,False,peccato,transgression,sin
+curated:vocat_job,curated:vocata,False,vocat,calls,called / summoned
+curated:videntium_job,curated:videntium_4kgs,False,videntium,of onlookers (those who see),of the seers
+curated:pervenire_job,curated:pervenirent_tob,False,pervenire,to reach,they came
+curated:egeni_job,curated:egenis_tob,False,egeni,of the needy,the needy
+curated:peccata_3_job,curated:peccata,False,peccata,sins,sins
+curated:deus_2_job,curated:deus,False,Deus,God,God / deity
+curated:sonant_job,curated:sonantes,False,sonant,they sound (speak),sounding
+curated:addit_job,curated:additis_neh,False,addit,adds,you (pl.) add
+curated:judicium_job,curated:judicium,False,judicium,judgment,judgment / justice
+curated:rectum_job,curated:rectum,False,rectum,right,right / upright
+curated:suspice_job,curated:suspicetur_1sam,False,Suspice,look up to!,let (him) suspect
+curated:peccaveris_job,curated:peccaveris,False,peccaveris,you will have sinned,you sin
+curated:iniquitates_2_job,curated:iniquitates,False,iniquitates,rebellions (transgressions),iniquities
+curated:egeris_job,curated:egeris,False,egeris,you will have acted,(if) you do
+curated:nocebit_job,curated:nocebitis,False,nocebit,will harm,you shall (not) harm
+curated:docet_job,curated:docete,False,docet,teaches,teach (pl.)
+curated:infert_job,curated:infertur,False,infert,brings upon,is brought in
+curated:repetam_job,curated:repetamus_neh,False,Repetam,I will return to,let us demand back
+curated:abjicit_job,curated:abjicite,False,abjicit,casts away,cast away!
+curated:collocat_job,curated:collocata_1chr,False,collocat,places,placed
+curated:audierint_job,curated:audierint,False,audierint,they will have heard,(if) they (will not) hear
+curated:callidi_job,curated:callidior,False,callidi,crafty,more cunning / subtler
+curated:dei_2_job,curated:dei,False,Dei,of God,of God / God's
+curated:tempestate_storm_job,curated:tempestate_1chr,False,tempestate,storm (tempest),time
+curated:effeminatos_job,curated:effeminatos_3kgs,False,effeminatos,weakened,effeminate men
+curated:habente_job,curated:habentem,False,habente,having,having
+curated:pinguedine_job,curated:pinguedinem,False,pinguedine,fat,fat
+curated:aufert_job,curated:auferte,False,aufert,takes away,take away (pl.)
+curated:annuntiat_job,curated:annuntiata_1sam,False,Annuntiat,announces,reported
+curated:nivi_job,curated:nivis,False,nivi,snow,of snow
+curated:signat_job,curated:signata,False,signat,marks,sealed
+curated:bestia_job,curated:bestiae,False,bestia,beast,beasts / wild animals
+curated:lustrant_job,curated:lustrantes,False,lustrant,they review,surveying
+curated:duxerit_job,curated:duxerit,False,duxerit,will have led,has taken (in marriage)
+curated:misericordiae_job,curated:misericordiae,False,misericordiæ,of mercy,of mercy
+curated:praeceperit_psubj_job,curated:praeceperit,False,præceperit,has commanded,has commanded
+curated:fugabit_job,curated:fugabitur_tob,False,fugabit,will put to flight,will be driven away
+curated:circumdedi_job,curated:circumdedit,False,Circumdedi,I surrounded,put around
+curated:mortalium_job,curated:mortalium_esth,False,mortalium,mortal,of mortals
+curated:conjungere_job,curated:conjungeretur_tob,False,conjungere,to connect,might be joined
+curated:vesperum_job,curated:vesperum,False,vesperum,evening,evening
+curated:clamant_job,curated:clamante,False,clamant,they cry out,crying out (a herald crying)
+curated:conceptus_noun_job,curated:conceptus,False,conceptus,of conceiving (conception),conception(s)
+curated:perquirit_job,curated:perquirite_1chr,False,perquirit,searches everywhere for,search!
+curated:confringet_job,curated:confringetis,False,confringet,will break up,you shall break
+curated:penna_job,curated:pennas_2sam,False,Penna,feather,wings
+curated:cogente_job,curated:cogentes_2sam,False,cogente,compelling (constraining),urging
+curated:praebebis_job,curated:praebebisque_3kgs,False,præbebis,you will present,and you will provide
+curated:exultat_job,curated:exultatio_1sam,False,exultat,exults (rejoices),rejoicing
+curated:pharetra_job,curated:pharetras_1chr,False,pharetra,quiver,quivers
+curated:reputat_job,curated:reputata,False,reputat,esteems (reckons),reckoned (accounted)
+curated:deo_2_job,curated:deo,False,Deo,the Almighty,to/for God
+curated:circumda_job,curated:circumdabat_2chr,False,Circumda,surround!,surround
+curated:speciosis_job,curated:speciosissimam_2sam,False,speciosis,beautiful,very beautiful
+curated:disperge_job,curated:dispergeret,False,Disperge,scatter!,scattered
+curated:humilia_job,curated:humiliabis_2sam,False,humilia,humble! (bring low!),you will humble
+curated:contere_job,curated:conterens_3kgs,False,contere,crush!,breaking
+curated:absconde_job,curated:abscondebas_tob,False,Absconde,hide!,you hid
+curated:facies_faces_job,curated:facies,False,facies,faces,face
+curated:foveam_job,curated:foveam,False,foveam,pit,pit
+curated:foenum_job,curated:foenumque,False,fœnum,hay,and hay (grass)
+curated:nervi_job,curated:nerviceis,False,nervi,sinews,of sinew
+curated:ludent_job,curated:ludentem,False,ludent,they will play,playing
+curated:jordanis_job,curated:jordanis,False,Jordanis,Jordanis (proper name: Jordan),Jordanis (proper name: Jordan)
+curated:hamo_job,curated:hamon,False,hamo,hook,Hamon (proper name: Hammon)
+curated:deprecandum_job,curated:deprecandum_2chr,False,deprecandum,to entreat (supplicate),avert by prayer
+curated:splendor_job,curated:splendorem_jdt,False,splendor,brilliance,splendor
+curated:praecedit_job,curated:praecedite,False,præcedit,goes before,go before (pl.)
+curated:carnium_flesh_job,curated:carnium,False,carnium,of flesh,of flesh / meat
+curated:angeli_job,curated:angeli_1chr,False,angeli,of the angel,of the angel
+curated:apprehenderit_job,curated:apprehenderit_b1,False,apprehenderit,will have seized,will have seized
+curated:subsistere_job,curated:subsisterent_2sam,False,subsistere,to withstand (subsist),should stop
+curated:reputabit_job,curated:reputabitis,False,reputabit,will esteem (reckon),you shall reckon (count)
+curated:aestimabit_job,curated:aestimabitur,False,æstimabit,will value,shall be valued
+curated:radii_rays_job,curated:radii_3kgs,False,radii,rays (beams),spokes
+curated:semita_job,curated:semitae,False,semita,path,paths
+curated:poenitentiam_2_job,curated:poenitentiam,False,pœnitentiam,repentance (penance),penance (repentance)
+curated:poenitentiam_3_job,curated:poenitentiam,False,pœnitentiam,repentance (penance),penance (repentance)
+curated:diem_job,curated:diem,False,Diem,day,day (acc.)

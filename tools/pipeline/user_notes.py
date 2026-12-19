@@ -113,6 +113,7 @@ AGENT_EXEMPT_FIELDS = {
     ("curated:scribae_gen_2chr", "definition"): "scriba; noun m. gen. sg.",
     ("curated:scribae_ezra", "definition"): "scriba; noun m. dat. sg.",
     ("curated:scribaeque_neh", "definition"): "scriba; noun m. gen. sg. + -que",
+    ("curated:scribis_esth", "definition"): "scriba; noun m. abl. pl.",
 }
 
 

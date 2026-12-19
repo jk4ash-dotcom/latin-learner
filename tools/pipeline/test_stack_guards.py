@@ -12,8 +12,8 @@ import build_genesis_pack as B
 import scriba_v0119
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
-BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"), ("Tob", "tobit"), ("Jdt", "judith"))
-STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)", "(Tobias)", "(Judith)")
+BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"), ("Tob", "tobit"), ("Jdt", "judith"), ("Esth", "esther"), ("Job", "job"))
+STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)", "(Tobias)", "(Judith)", "(Esther)", "(Job)")
 OWN_BOOK_NOTES = {"curated:calcaverit_josh", "curated:confugerit_josh", "curated:reliqueris_rut"}
 
 
@@ -196,6 +196,8 @@ LOADERS = (
     ("2esdras", "second_esdras_rows", "second_esdras_scriba_glosses"),
     ("tobit", "tobit_rows", "tobit_scriba_glosses"),
     ("judith", "judith_rows", "judith_scriba_glosses"),
+    ("esther", "esther_rows", "esther_scriba_glosses"),
+    ("job", "job_rows", "job_scriba_glosses"),
 )
 
 
