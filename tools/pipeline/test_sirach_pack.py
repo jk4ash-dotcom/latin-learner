@@ -12,7 +12,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "cd3c89e6e42cd1bd9c51fa9f3ea3826b5d398edf8c483cebc417e2fc483e5b73"
-DRBO_SHA = "3b8fa706b409337d50ff5c1feb1fe61db7e3718a8a41378f0ebbb1837d11920b"
+DRBO_SHA = "f90c67cf79ddd04a35ce917e005cf50f946fe5394ab6f6021f0c63b26e046c4e"
 
 
 def load(rel: str):
@@ -42,17 +42,17 @@ class SirachPackTest(unittest.TestCase):
         self.assertEqual(DRBO_SHA, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         self.assertIn(DRBO_SHA, SOURCES)
         self.assertIn(DRBO_SHA, PINS)
-        self.assertEqual("0.1.46-poc", CATALOG["version"])
+        self.assertEqual("0.1.47-poc", CATALOG["version"])
         self.assertEqual("0.1.46-poc", SIR["meta"]["version"])
-        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom and Ecclesiasticus (POC)"))
-        self.assertEqual(26, len(CATALOG["books"]))
-        self.assertEqual(26, CATALOG["totals"]["books"])
-        self.assertEqual(20495, CATALOG["totals"]["verses"])
-        self.assertEqual(46662, len(GLOSSES))
-        self.assertEqual(46662, CATALOG["totals"]["glosses"])
+        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus and Isaias (POC)"))
+        self.assertEqual(27, len(CATALOG["books"]))
+        self.assertEqual(27, CATALOG["totals"]["books"])
+        self.assertEqual(21787, CATALOG["totals"]["verses"])
+        self.assertEqual(48361, len(GLOSSES))
+        self.assertEqual(48361, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(116, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(139, CATALOG["totals"]["englishGaps"])
 
     def test_sirach_structure_and_counts(self):
         self.assertEqual("Sir", SIR["meta"]["book"])
@@ -78,7 +78,7 @@ class SirachPackTest(unittest.TestCase):
             self.assertEqual(DRBO[f"Sir.{sc}.{sn}"], v["english"]["text"])
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [SIR] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [SIR, load("books/Isa.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 

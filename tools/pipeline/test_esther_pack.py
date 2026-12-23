@@ -146,17 +146,17 @@ class EstherPackTest(unittest.TestCase):
 
     def test_catalog_lists_esth_after_jdt(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Esth")
         self.assertEqual(("Esther", 18, 16, 275, "data/books/Esth.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.46-poc", "0.1.46-poc", 26, 20495, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus)"))
+        self.assertEqual(("0.1.47-poc", "0.1.47-poc", 27, 21787, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias)"))
         self.assertEqual("0.1.39-poc", ESTHER["meta"]["version"])
         self.assertEqual(("Esth", "Esther"), (ESTHER["meta"]["book"], ESTHER["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Esth.{v['chapter']}.{v['verse']}" for v in ESTHER["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 47", gradle)
-        self.assertIn('versionName = "0.1.46-poc"', gradle)
+        self.assertIn("versionCode = 48", gradle)
+        self.assertIn('versionName = "0.1.47-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []
@@ -200,7 +200,7 @@ class EstherPackTest(unittest.TestCase):
             self.assertTrue(gloss_at(ref)["note"].startswith("Hebrew check:"), ref)
         hebrew_source = [gid for gid in {w["glossId"] for w in words(ESTHER)} if GLOSSES[gid]["source"] == B.ESTHER_HEBREW_SOURCE]
         self.assertEqual(6, len(hebrew_source))
-        self.assertEqual(1470, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1505, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if not in_hebrew_part(ref) and "Hebrew check" in json.dumps(gloss_at(ref), ensure_ascii=False)])
 
     def test_greek_check_rows_in_the_greek_additions(self):

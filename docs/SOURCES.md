@@ -2446,7 +2446,7 @@ Esther follows drbo.org word for word, style included. With both tables every dr
   - The Clementine Vulgate Job (`JOB`) has 42 chapters and 1,070 verses and is Hebrew throughout. Hebrew-check notes follow the Hebrew sweep (23 applied "Latin is broader" primaries, 3 chesed tokens kept as "mercy"/"of mercy" with a note, 14 UNCERTAIN, 4 translated names, and other noted rows); the base Vulgate Latin text is never changed. 1:11 `benedixerit` is a future perfect and keeps the note "Future perfect.".
   - drbo.org prints Job as book 20, chapters 1–42 (`20001.htm`–`20042.htm`, titles "Douay-Rheims Bible, Job Chapter 1".."42"); `20043.htm` is "Webpage Not Found". drbo.org has 1,070 verses, one for one with the Vulgate.
   - Douay English: eng-dra has 1,069 verses. In chapter 32 eng-dra 32:18 holds the text of Vulgate 32:19 and eng-dra 32:19 is the dummy "dummy verses inserted by amos"; in chapter 39 eng-dra 39:34 holds the text of Vulgate 39:35 and eng-dra has no 39:35. `JOB_DOUAY_SOURCE` remaps Vulgate (32,19) to eng-dra (32,18) and Vulgate (39,35) to eng-dra (39,34). Vulgate 32:18 and 39:34 have no eng-dra text and are restored from drbo.org (`DRBO_RESTORES`).
-  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `3b8fa706b409337d50ff5c1feb1fe61db7e3718a8a41378f0ebbb1837d11920b`, 785 pages, 18,902 verses).
+  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `f90c67cf79ddd04a35ce917e005cf50f946fe5394ab6f6021f0c63b26e046c4e`, 851 pages, 18,902 verses).
 ### drbo.org chapter pages (Job)
 | Page | sha256 |
 |------|--------|
@@ -2763,6 +2763,72 @@ Esther follows drbo.org word for word, style included. With both tables every dr
 | https://www.drbo.org/chapter/26049.htm | e147e9b6e6488236bf9736394803fbde7f4f69367af0de9f4c52f1eb9c579dd2 |
 | https://www.drbo.org/chapter/26050.htm | e16639c4469adddec421128136df6563b8039249255234eb20e3bc7430907867 |
 | https://www.drbo.org/chapter/26051.htm | ee56d02077e4ee179b643382e6f87236eb73b7444243b8bb579e2b663fa4c174 |
+| https://www.drbo.org/chapter/27001.htm | 0d4a15b14782aa6931342f0e7cea6f30f01cce5bb352d3cd3104b17402d65665 |
+| https://www.drbo.org/chapter/27002.htm | 970764405cbcbde7e3fc3700ecddd0816d77c3d0e8295a07bbee2eca0cb7dfa6 |
+| https://www.drbo.org/chapter/27003.htm | e3340eacc1705c10c66d8927f171a09e3baa227c8eb262ffd4d80b8c448752a9 |
+| https://www.drbo.org/chapter/27004.htm | 95e0b45b8d8578fb07b4ca8497350bdb44ba1d557e5c8dfed7a155426ee1601c |
+| https://www.drbo.org/chapter/27005.htm | 9e68714faddec31e9407b7cc30ad4333de4725d253b7377c097d98065ab3df19 |
+| https://www.drbo.org/chapter/27006.htm | b111d4f75d34f7da44ba86753700118f9ff39320ac486177e8cc3244b8ac8e73 |
+| https://www.drbo.org/chapter/27007.htm | fc6a1ae1692279a1ba44a36cd3d955c1e4754426065a4ebd9c2f4d3f29d8891e |
+| https://www.drbo.org/chapter/27008.htm | d4192e3862571300e1665add9f1339cec3fb75d850e7a254a2d05622192c3e05 |
+| https://www.drbo.org/chapter/27009.htm | 05dfcbdc16305281c90bc408ef161aec988fd177a4f1bc27e87b804fbdc3bc70 |
+| https://www.drbo.org/chapter/27010.htm | 5c4b634f38d05fbd43855993596f5e5c7049eb49b0b31cc26cbb6c78c98fa088 |
+| https://www.drbo.org/chapter/27011.htm | 528a6eb5a4136233025554e26776b5688051e134a052d9b306dfc84e8e3c8ba1 |
+| https://www.drbo.org/chapter/27012.htm | 81882d400886a96b85779d440f2ca6d782ddf53f4e86c061810b40b18d5d1185 |
+| https://www.drbo.org/chapter/27013.htm | b237a032fbd97b47258783d567fc070f0806605e37f03d1d664e69aa4c1594a4 |
+| https://www.drbo.org/chapter/27014.htm | e071536bb033b34c9005c576d1fc3107954d1baff93ed29d291f5e1f255cb402 |
+| https://www.drbo.org/chapter/27015.htm | d5a024d197417c869712b29e2ab668aad0ae8a73388d3c9a22bc833c20217f73 |
+| https://www.drbo.org/chapter/27016.htm | 2cdf3b3892ca284ee86e8c670db5f8efa350e2709737ce4bc411cba550bedd1e |
+| https://www.drbo.org/chapter/27017.htm | 6caece0b2cb77fa55e4a603a4843d34403f93cd7f8999f022a75e2b0f290090d |
+| https://www.drbo.org/chapter/27018.htm | 82e099122140c1196238da674678fa1ea321ec2bcaae021c59ea147987748eb7 |
+| https://www.drbo.org/chapter/27019.htm | 4ad90c07425aed3d54e045f5ea1460f1133b5c3c473ddd3108b7b0bdbf8a4da3 |
+| https://www.drbo.org/chapter/27020.htm | 4bb4b7b7dcc5f19ab8b6496401b5aa344167371972ed7574df6afc37335a5c44 |
+| https://www.drbo.org/chapter/27021.htm | e3ff7ac1c2a64c8739f465ea59d7038fae93360d83dd151ed34160d61c4de1b1 |
+| https://www.drbo.org/chapter/27022.htm | fb64d27d028a4a409bfb7ff1b1fcb696a70afb5426d12d0dda43a743c3757867 |
+| https://www.drbo.org/chapter/27023.htm | 353d8339cf136def8f1dcd3f3d6aa908bca41d8595cc7cebc5661ccb53d1f592 |
+| https://www.drbo.org/chapter/27024.htm | 1d1584d60ae1808bdae5e1fe3074481f6bf6bcdf91967a22086d86bc6e35f5cb |
+| https://www.drbo.org/chapter/27025.htm | c1541a65bb8a7aae94f1e14e274b174fd3f99e020255e1af57a7e2ecae099342 |
+| https://www.drbo.org/chapter/27026.htm | d239ce1f2f1a2aa7109f399f0efa63d553e66febf53073160594e92bf7ef864e |
+| https://www.drbo.org/chapter/27027.htm | e976f84e3d5d4d85a65a64bece0e0d9c21020c00753cca6aabe37f26b91de5a0 |
+| https://www.drbo.org/chapter/27028.htm | c66de2657da8d826f3644a653322aa152e657df684c7071e1928b590cab1c57f |
+| https://www.drbo.org/chapter/27029.htm | 58883c0497c160fb3be5d5db7c9275914b36c8737fdc985e0012690bf46ef6c9 |
+| https://www.drbo.org/chapter/27030.htm | b2efc0b360bc2271e069d5cc3b61b508392cb1ad4b6416e6146b34187747f7b2 |
+| https://www.drbo.org/chapter/27031.htm | 2438af563dff27cc44ab550d1ed8ae6f5d30cba6a215d3c59644616176f4f8a0 |
+| https://www.drbo.org/chapter/27032.htm | 9e3960d1f6b602bfbc034334c62ed1b33a5d14d995dd06b6fb8d6a4b07cb9428 |
+| https://www.drbo.org/chapter/27033.htm | 2151d73a115712e102b2ec410bd125da04c6a5987cff7398794d36c51186263c |
+| https://www.drbo.org/chapter/27034.htm | 04469e617741f043b949a9ec6804dcf9f95a6b44af2d67ebaa8f30a84e6247ad |
+| https://www.drbo.org/chapter/27035.htm | 33054718ca1a12ed1e17d6008c547a37ba77682fbccdd95a93f8e14027645761 |
+| https://www.drbo.org/chapter/27036.htm | eb1801c8174d0acec652c254c7b32fafe8a747d0495c8144ff647749cf8accee |
+| https://www.drbo.org/chapter/27037.htm | 69f06e7aeaba76f60f1fbb17e5f961346e7f187b8c55d75ea1456392a921a965 |
+| https://www.drbo.org/chapter/27038.htm | 4ea94fdbe8d6d8b10d739d19ffad94dc5f9dd99719717361a6e5c95f9c3d6970 |
+| https://www.drbo.org/chapter/27039.htm | 6afe6db55328a2a7517b3f8877b042ce9bbb3d32ff2ffbd9cb25f881b34584dc |
+| https://www.drbo.org/chapter/27040.htm | 3c0ef102b5fb6cef3bc3190446456f52a0517df1ee72161445d74f3d9cb67076 |
+| https://www.drbo.org/chapter/27041.htm | c5e7c45cdf3d5da7574d52f46cb1e90934004b92190b2052288035ab900aa5d3 |
+| https://www.drbo.org/chapter/27042.htm | 4450d316bf2fd5a45c34c379c4d85103c258f76574a22f0ee94426d8fae9d788 |
+| https://www.drbo.org/chapter/27043.htm | 1be9f080d4935c29e5888818fb7e27644f8d1bfed701549e4011942b52df351b |
+| https://www.drbo.org/chapter/27044.htm | 85e45f151e873729a27a01c0b9f8089e4afb9f221561e7f182cc2f77d4f4d0b1 |
+| https://www.drbo.org/chapter/27045.htm | 43e90139ecf367b17126f0e986b5dbb8a6cf6d01bee81c1b12de49ddfc320616 |
+| https://www.drbo.org/chapter/27046.htm | 31eacffe8b2c0fd500ed5e273b14d2c66e8e76737d8772f4dd26081ebe82aabf |
+| https://www.drbo.org/chapter/27047.htm | d85ff73b32c5f12ca0b384de63d1f8bfd0c4c4a7e15edc69c472362bc0f13c22 |
+| https://www.drbo.org/chapter/27048.htm | 37f969637f6b9cc655f73f46bd6d08807b1771e5785e2a57bfb82df55379471a |
+| https://www.drbo.org/chapter/27049.htm | 34ebcccf8442ef1e7049b13e6f048459abaaddfa3533ca999e166933c138b06d |
+| https://www.drbo.org/chapter/27050.htm | 0595c7fa818c6e11cd45c00a9e83c669f59134e21f1beee92fa6a9cd690d0b13 |
+| https://www.drbo.org/chapter/27051.htm | 49c75dd05663cbef171e4d62d940ae5cc70e61f56074212bf8d1e217a5610150 |
+| https://www.drbo.org/chapter/27052.htm | 0a086257c9ec8867cd5f49a0f9feb52a415f4d49409ce9eebd0f34f38a733c26 |
+| https://www.drbo.org/chapter/27053.htm | 8490604b124c2da05e8df2ebc55d9885eda0c7efb623d3f452579000c554e523 |
+| https://www.drbo.org/chapter/27054.htm | 1b1859ba15af79b6b495414655e63a3138e2120627ea0b78a2a2e5813a408bf1 |
+| https://www.drbo.org/chapter/27055.htm | 59c2ea6953f3c25e79cd3e1c2f56e6360ebd1edf6e6ec645b279f99cfcb437e6 |
+| https://www.drbo.org/chapter/27056.htm | 35ce72a47db120a78cab65cf878ccfb9a124216917b925f0ca4b239130ede87e |
+| https://www.drbo.org/chapter/27057.htm | de88f8d6a47ac8f4738304c21679909e12faa75fc05ad3a5482a8d30aa11130b |
+| https://www.drbo.org/chapter/27058.htm | b73eeeb569e5cae250523c92477124e1109ce2e95897f70524c12a672c6448df |
+| https://www.drbo.org/chapter/27059.htm | 7825e977d9e6b3f239b2ff999222e1bddd238673ea59129e9c47311c46c7298f |
+| https://www.drbo.org/chapter/27060.htm | d0d9efa70a3fdd3882729e99aa4d87b015358aab6d3d651cb22621c9f1ea61d7 |
+| https://www.drbo.org/chapter/27061.htm | f45a0b39a56a8cc28de93287fb3be1c847287f67a903a374af314e1ce4089a73 |
+| https://www.drbo.org/chapter/27062.htm | b27f22445d0be75da013c496609bbde9a68f855c1301066a2d3b233a0cb11e9e |
+| https://www.drbo.org/chapter/27063.htm | b9f3334ff74564575635ae386f2cfa94be957f97614064d5d0d941959527ff25 |
+| https://www.drbo.org/chapter/27064.htm | c812729c4196f5325873f7b200effd4fca09f46e150a50d7104551dd60dd5481 |
+| https://www.drbo.org/chapter/27065.htm | 326342f32b67878a58d517ace6e0ad651976d8e5a4fc39c9d3d970133feac260 |
+| https://www.drbo.org/chapter/27066.htm | 1687d4069bad0fc37a441e25b7039b81f034d1f1677828b6e7b802ee14139a53 |
 ### Douay numbering, Job
 | Vulgate | eng-dra |
 |---------|---------|
@@ -3497,19 +3563,200 @@ Scriba Psalms gloss file `tools/pipeline/data/psalms_scriba_final.json` sha256 `
 | 6.12 | Sulamitess : return | Sulamitess: return | 1 |
 
 ### Douay OCR fixes, Wisdom
-Wisdom (`Wis`, `0.1.45-poc`) ships 19 chapters and 439 verses from `vendor/open-bibles/eng-dra-wisdom.zefania.xml` (extracted from `eng-dra.zefania.xml` book 80) verified word for word against drbo.org (`25001.htm`–`25019.htm`, 0/439 mismatches, 0 joins, 0 restores, 0 metaGaps). `WISDOM_DOUAY_FIXES` applies 7 counted error fixes in 7 verses (`Wis.1.3` `seperate` → `separate`, `Wis.8.7` `anad` → `and`, `Wis.10.1` `preseved` → `preserved`, `Wis.13.18` `suspplication` → `supplication`, `Wis.14.26` `uncleaness` → `uncleanness`, `Wis.15.6` `them,and` → `them, and`, `Wis.16.26` `preseveth` → `preserveth`), and `WISDOM_DOUAY_STYLE_FIXES` applies 2 counted spelling fixes (`Wis.13.11` `skilfully` → `skillfully`, `Wis.13.14` `vermillion` → `vermilion`).
+Wisdom (`Wis`, `0.1.45-poc`) ships 19 chapters and 439 verses from `vendor/open-bibles/eng-dra-wisdom.zefania.xml` (extracted from `eng-dra.zefania.xml` book 80) verified word for word against drbo.org (`25001.htm`–`25019.htm`, 0/439 mismatches, 0 joins, 0 restores, 0 metaGaps). `WISDOM_DOUAY_FIXES` applies 7 counted error fixes in 7 verses (`Wis.1.3` `seperate` → `separate`, `Wis.8.7` `anad` → `and`, `Wis.10.1` `preseved` → `preserved`, `Wis.13.18` `suspplication` → `supplication`, `Wis.14.26` `uncleaness` → `uncleanness`, `Wis.15.6` `them,and` → `them, and`, `Wis.16.26` `preseveth` → `preserveth`), and `WISDOM_DOUAY_STYLE_FIXES` applies 4 counted style fixes (`Wis.11.9` `Shewing` → `shewing`, `Wis.13.11` `skilfully` → `skillfully`, `Wis.13.14` `vermillion` → `vermilion`, `Wis.14.4` `Shewing` → `shewing`).
 
 | Verse | eng-dra | drbo.org | Count |
 |-------|---------|----------|-------|
 | 1.3 | seperate | separate | 1 |
 | 8.7 | anad | and | 1 |
 | 10.1 | preseved | preserved | 1 |
+| 11.9 | Shewing | shewing | 1 |
 | 13.11 | skilfully | skillfully | 1 |
 | 13.14 | vermillion | vermilion | 1 |
 | 13.18 | suspplication | supplication | 1 |
+| 14.4 | Shewing | shewing | 1 |
 | 14.26 | uncleaness | uncleanness | 1 |
 | 15.6 | them,and | them, and | 1 |
 | 16.26 | preseveth | preserveth | 1 |
 
 ### Douay source, Ecclesiasticus (Sirach)
 Ecclesiasticus (`Sir`, `0.1.46-poc`) ships 51 chapters and 1,592 verses from Clementine Vulgate USFX (`vendor/open-bibles/lat-clementine-sirach.usfx.xml`, book `SIR`). Because `eng-dra.zefania.xml` omits Ecclesiasticus, its Douay-Rheims Challoner text is sourced directly from pinned `vendor/drbo/drbo_douay.json` (`26001.htm`–`26051.htm`, 1,591 verses, 0/1,591 mismatches, 0 error fixes, 0 style fixes, 0 restores, 1 join / 1 metaGap: `Sir.29.17` joined with `Sir.29.16`, shifting `Sir.29.18`–`29.35` to drbo `Sir.29.17`–`29.34`).
+
+### Douay OCR fixes, Isaias (Isaiah)
+Isaias (`Isa`, `0.1.47-poc`) ships 66 chapters and 1,292 verses from `vendor/open-bibles/eng-dra-isaiah.zefania.xml`, verified word for word against drbo.org (`27001.htm`–`27066.htm`). `ISAIAH_DOUAY_FIXES` applies 146 counted fixes in 128 verses. Numbering: Vulgate 45:24–25 read eng-dra 45:25–26, Vulgate 46:13 reads eng-dra 46:12 (`ISAIAH_DOUAY_SOURCE`); Vulgate 46:12 is joined with 46:11 (`DOUAY_JOINED`). 22 verses ship the drbo.org text verbatim (`DRBO_RESTORES`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.1 | Amos I | Amos, | 1 |
+| 1.1 | of Juda | of Juda. | 1 |
+| 1.13 | tome | to me | 1 |
+| 1.19 | if | If | 1 |
+| 1.22 | dress | dross | 1 |
+| 1.23 | the run | they run | 1 |
+| 1.23 | cometh | cause cometh | 1 |
+| 1.25 | dress | dross | 1 |
+| 1.26 | And I will restore thy judges se they were before, and thy counsellors as of old. After this thou shalt be called the city of the just, a faithful city. | And I will restore thy judges as they were before, and thy counsellors as of old. After this thou shalt be called the city of the just, a faithful city. | 1 |
+| 2.21 | ,21And | And | 1 |
+| 3.3 | skilful | skillful | 1 |
+| 3.18 | end | and | 1 |
+| 5.21 | Woe to you that rue wise in your own eyes, and prudent in your own conceits. | Woe to you that are wise in your own eyes, and prudent in your own conceits. | 1 |
+| 5.24 | dame | flame | 1 |
+| 5.24 | se | as | 1 |
+| 5.28 | hint | flint | 1 |
+| 6.2 | hew | flew | 1 |
+| 6.13 | show as a turpentine tree, and as an oak that spreadeth its branches: that which shall stand therein, shall be a holy | shew as a turpentine tree, and as an oak that spreadeth its branches: that which shall stand therein, shall be a holy | 1 |
+| 7.1 | Basin | Rasin | 1 |
+| 7.3 | a in | in | 1 |
+| 7.3 | held | field | 1 |
+| 7.4 | end | and | 1 |
+| 7.8 | Basin | Rasin | 1 |
+| 8.1 | sway | away | 1 |
+| 8.6 | Basin | Rasin | 1 |
+| 8.9 | end | and | 1 |
+| 8.14 | or | of | 1 |
+| 9.4 | best | hast | 1 |
+| 9.17 | shell | shall | 1 |
+| 9.17 | bend | hand | 1 |
+| 9.20 | shell | shall | 1 |
+| 10.9 | kings  | kings | 1 |
+| 10.10 | king- dome | kingdoms | 1 |
+| 11.4 | land | and | 1 |
+| 13.5 | tile | the | 1 |
+| 13.13 | tierce | fierce | 1 |
+| 14.11 | ,11Thy | Thy | 1 |
+| 15.2 | ton | on | 1 |
+| 19.21 | per- form | perform | 1 |
+| 21.2 | unfaithfully  | unfaithfully | 1 |
+| 21.11 | eight | night | 1 |
+| 22.13 | to morrow | tomorrow | 1 |
+| 22.19 | From | from | 1 |
+| 24.5 | in- habitants | inhabitants | 1 |
+| 24.20 | fell | fall | 1 |
+| 24.23 | fend | And | 1 |
+| 26.14 | best | hast | 1 |
+| 27.1 | see | sea | 1 |
+| 27.4 | m | me | 1 |
+| 27.10 | wilderness  | wilderness | 1 |
+| 28.15 | said  | said | 1 |
+| 28.18 | Sour | your | 1 |
+| 28.20 | can- not | cannot | 1 |
+| 28.26 | judgment  | judgment | 1 |
+| 30.1 | sill | sin | 1 |
+| 30.3 | the- | the | 1 |
+| 30.18 | be may | he may | 1 |
+| 30.19 | For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, se soon as he shell hear, he will answer thee. | For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shall hear, he will answer thee. | 1 |
+| 30.24 | pro vender | provender | 1 |
+| 30.26 | se | as | 1 |
+| 30.30 | dame | flame | 1 |
+| 31.1 | me many | are many: and in horsemen, because they are very strong | 1 |
+| 31.1 | in horsemen, because they me very strong: | have not trusted in the Holy One of Israel, | 1 |
+| 31.1 | trusted in the Holy One of Israel, and have not sought | sought | 1 |
+| 31.3 | al | all | 1 |
+| 32.1 | shell | shall | 1 |
+| 32.8 | shah | shall | 1 |
+| 32.11 | yen | you | 1 |
+| 32.14 | docks | flocks | 1 |
+| 32.15 | Until the spirit be poured upon us from on high: and the desert shall be se a charmel, and charmel shall be counted for a forest. | Until the spirit be poured upon us from on high: and the desert shall be as a charmel, and charmel shall be counted for a forest. | 1 |
+| 33.21 | it place | a place | 1 |
+| 34.2 | if | is | 1 |
+| 34.3 | slink | stink | 1 |
+| 36.2 | held | field | 1 |
+| 36.16 | dg | fig | 1 |
+| 37.8 | end | and | 1 |
+| 37.8 | W For | For | 1 |
+| 37.11 | hare | have | 1 |
+| 37.24 | out | cut | 1 |
+| 37.24 | end | and | 1 |
+| 37.31 | upward  | upward | 1 |
+| 38.12 | out | cut | 1 |
+| 38.17 | best | hast | 1 |
+| 38.22 | bed | had | 1 |
+| 38.22 | shah be | shall be | 1 |
+| 38.22 | shah | shall | 1 |
+| 39.3 | Babylon | Babylon. | 1 |
+| 39.5 | Rear | Hear | 1 |
+| 40.6 | held | field | 1 |
+| 40.7 | dower | flower | 1 |
+| 40.20 | skilful | skillful | 1 |
+| 40.21 | earth  | earth | 1 |
+| 41.18 | bills | hills | 1 |
+| 41.26 | bath | hath | 1 |
+| 42.9 | head | hear | 1 |
+| 42.10 | Lora | Lord | 1 |
+| 43.5 | will. | will | 1 |
+| 43.21 | my- self | myself | 1 |
+| 43.27 | brat | first | 1 |
+| 44.6 | brat | first | 1 |
+| 45.14 | thins | thine | 1 |
+| 45.17 | as | an | 1 |
+| 45.17 | con- founded | confounded | 1 |
+| 47.10 | best trusted | hast trusted | 1 |
+| 47.10 | best said in thy heart: I am, and besides | hast said in thy heart: I am, and besides | 1 |
+| 47.14 | them- selves | themselves | 1 |
+| 47.14 | dames | flames | 1 |
+| 47.15 | best | hast | 1 |
+| 49.7 | end | and | 1 |
+| 49.9 | Shew | shew | 1 |
+| 49.18 | se | as | 1 |
+| 49.19 | end | and | 1 |
+| 50.11 | dames, | flames, | 1 |
+| 50.11 | dames | flames | 1 |
+| 51.21 | no | not | 1 |
+| 52.8 | shah | shall | 1 |
+| 52.8 | Sion | Sion. | 1 |
+| 53.8 | oh | off | 1 |
+| 54.6 | For the Lord hath called thee as woman forsaken and mourning in spirit, end se a wife cast off from her youth, said thy God. | For the Lord hath called thee as woman forsaken and mourning in spirit, and as a wife cast off from her youth, said thy God. | 1 |
+| 55.2 | breed | bread | 1 |
+| 55.3 | lire | live | 1 |
+| 55.12 | yen | you | 1 |
+| 55.12 | shah | shall | 1 |
+| 56.1 | Lord  | Lord | 1 |
+| 56.12 | to day | today | 1 |
+| 56.12 | to morrow | tomorrow | 1 |
+| 57.8 | best | hast | 1 |
+| 57.16 | end breathings | and breathings | 1 |
+| 58.2 | sad | and | 1 |
+| 58.4 | strife. | strife, | 1 |
+| 58.8 | end | and | 1 |
+| 58.11 | fail | fail. | 1 |
+| 59.13 | transgression  | transgression | 1 |
+| 59.14 | bath | hath | 1 |
+| 59.20 | a, | a | 1 |
+| 60.4 | shah | shall | 1 |
+| 60.13 | Ar | fir | 1 |
+| 61.3 | hint | him | 1 |
+| 62.6 | wails | walls | 1 |
+| 65.10 | hocks | flocks | 1 |
+| 65.17 | shell | shall | 1 |
+| 65.18 | end | and | 1 |
+| 66.4 | y because | because | 1 |
+| 66.12 | end | and | 1 |
+| 66.14 | shah | shall | 1 |
+| 66.24 | shah | shall | 1 |
+
+### drbo.org restores, Isaias
+
+| verse | drbo.org |
+|-------|----------|
+| Isa 5.1 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.2 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.3 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.4 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.5 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.6 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.7 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.8 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.9 | https://www.drbo.org/chapter/27005.htm |
+| Isa 5.10 | https://www.drbo.org/chapter/27005.htm |
+| Isa 22.25 | https://www.drbo.org/chapter/27022.htm |
+| Isa 25.1 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.2 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.3 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.4 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.5 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.6 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.7 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.8 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.9 | https://www.drbo.org/chapter/27025.htm |
+| Isa 25.10 | https://www.drbo.org/chapter/27025.htm |
+| Isa 45.23 | https://www.drbo.org/chapter/27045.htm |

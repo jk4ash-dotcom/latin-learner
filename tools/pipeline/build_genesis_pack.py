@@ -81,6 +81,7 @@ VULGATE_ECCLESIASTES = VENDOR / "open-bibles" / "lat-clementine-ecclesiastes.usf
 VULGATE_CANTICLE = VENDOR / "open-bibles" / "lat-clementine-canticle.usfx.xml"
 VULGATE_WISDOM = VENDOR / "open-bibles" / "lat-clementine-wisdom.usfx.xml"
 VULGATE_SIRACH = VENDOR / "open-bibles" / "lat-clementine-sirach.usfx.xml"
+VULGATE_ISAIAH = VENDOR / "open-bibles" / "lat-clementine-isaiah.usfx.xml"
 DOUAY_ESTHER = VENDOR / "open-bibles" / "eng-dra-esther.zefania.xml"
 DOUAY_JOB = VENDOR / "open-bibles" / "eng-dra-job.zefania.xml"
 DOUAY_PSALMS = VENDOR / "open-bibles" / "eng-dra-psalms.zefania.xml"
@@ -88,12 +89,13 @@ DOUAY_PROVERBS = VENDOR / "open-bibles" / "eng-dra-proverbs.zefania.xml"
 DOUAY_ECCLESIASTES = VENDOR / "open-bibles" / "eng-dra-ecclesiastes.zefania.xml"
 DOUAY_CANTICLE = VENDOR / "open-bibles" / "eng-dra-canticle.zefania.xml"
 DOUAY_WISDOM = VENDOR / "open-bibles" / "eng-dra-wisdom.zefania.xml"
+DOUAY_ISAIAH = VENDOR / "open-bibles" / "eng-dra-isaiah.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "3b8fa706b409337d50ff5c1feb1fe61db7e3718a8a41378f0ebbb1837d11920b"
+DRBO_DOUAY_SHA256 = "f90c67cf79ddd04a35ce917e005cf50f946fe5394ab6f6021f0c63b26e046c4e"
 
-PACK_VERSION = "0.1.46-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc", "Prov": "0.1.42-poc", "Eccl": "0.1.43-poc", "Song": "0.1.44-poc", "Wis": "0.1.45-poc", "Sir": "0.1.46-poc"}
+PACK_VERSION = "0.1.47-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc", "Prov": "0.1.42-poc", "Eccl": "0.1.43-poc", "Song": "0.1.44-poc", "Wis": "0.1.45-poc", "Sir": "0.1.46-poc", "Isa": "0.1.47-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -159,7 +161,7 @@ SECOND_KINGS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (5, 24): (5, 25),
     (5, 25): (5, 26),
 }
-DOUAY_JOINED: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"2Sam": {(13, 39): (13, 38)}, "Jdt": {(4, 6): (4, 5)}, "Ps": {(19, 10): (19, 9), (28, 11): (28, 10), (150, 6): (150, 5)}, "Sir": {(29, 17): (29, 16)}}
+DOUAY_JOINED: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"2Sam": {(13, 39): (13, 38)}, "Jdt": {(4, 6): (4, 5)}, "Ps": {(19, 10): (19, 9), (28, 11): (28, 10), (150, 6): (150, 5)}, "Sir": {(29, 17): (29, 16)}, "Isa": {(46, 12): (46, 11)}}
 THIRD_KINGS_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (6, 25): (6, 26),
     (6, 26): (6, 28),
@@ -274,9 +276,13 @@ DOUAY_DRBO_MERGED: dict[str, dict[tuple[int, int], tuple[tuple[int, int], ...]]]
         (125, 6): ((125, 6), (125, 7)),
         (135, 26): ((135, 26), (135, 27)),
     },
+    "Isa": {
+        (45, 23): ((45, 23), (45, 24)),
+    },
 }
 SIRACH_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {(29, v): (29, v - 1) for v in range(18, 36)}
-DOUAY_DRBO_SOURCES: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"Jdt": JUDITH_DOUAY_SOURCE, "Ps": PSALMS_DRBO_SOURCE, "Sir": SIRACH_DOUAY_SOURCE}
+ISAIAH_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {(45, 24): (45, 25), (45, 25): (45, 26), (46, 13): (46, 12)}
+DOUAY_DRBO_SOURCES: dict[str, dict[tuple[int, int], tuple[int, int]]] = {"Jdt": JUDITH_DOUAY_SOURCE, "Ps": PSALMS_DRBO_SOURCE, "Sir": SIRACH_DOUAY_SOURCE, "Isa": ISAIAH_DOUAY_SOURCE}
 
 
 PROVERBS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
@@ -1062,7 +1068,7 @@ JOB_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     (39, 35): (39, 34),
 }
 
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}, "Wis": {}, "Sir": SIRACH_DOUAY_SOURCE}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}, "Wis": {}, "Sir": SIRACH_DOUAY_SOURCE, "Isa": ISAIAH_DOUAY_SOURCE}
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
 DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
@@ -1123,6 +1129,30 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
     "Song": {},
     "Wis": {},
     "Sir": {},
+    "Isa": {
+        (5, 1): 'I will sing to my beloved the canticle of my cousin concerning his vineyard. My beloved had a vineyard on a hill in a fruitful place.',
+        (5, 2): 'And he fenced it in, and picked the stones out of it, and planted it with the choicest vines, and built a tower in the midst thereof, and set up a winepress therein: and he looked that it should bring forth grapes, and it broutht forth wild grapes.',
+        (5, 3): 'And now, O ye inhabitants of Jerusalem, and ye men of Juda, judge between me and my vineyard.',
+        (5, 4): 'What is there that I ought to do more to my vineyard, that I have not done to it?',
+        (5, 5): 'And now I will shew you what I will do to my vineyard. I will take away the hedge thereof, and it shall be wasted: I will break down the wall thereof, and it shall be trodden down.',
+        (5, 6): 'And I will make it desolate: it shall not be pruned, and it shall not be digged: but briers and thorns shall come up: and I will command the clouds to rain no rain upon it.',
+        (5, 7): 'For the vineyard of the Lord of hosts is the house of Israel: and the man of Juda, his pleasant plant: and I looked that he should do judgment, and behold iniquity: and do justice, and behold a cry.',
+        (5, 8): 'Woe to you that join house to house and lay field to field, even to the end of the place: shall you alone dwell in the midst of the earth?',
+        (5, 9): 'These things are in my ears, saith the Lord of hosts: unless many great and fair houses shall become desolate, without an inhabitant.',
+        (5, 10): 'For ten acres of vineyard shall yield one little measure, and thirty bushels of seed shall yield three bushels.',
+        (22, 25): 'In that day, saith the Lord of hosts, shall the peg be removed, that was fastened in the sure place: and it shall be broken and shall fall: and that which hung thereon, shall perish, because the Lord hath spoken it.',
+        (25, 1): 'O Lord, thou art my God, I will exalt thee, and give glory to thy name: for thou hast done wonderful things, thy designs of old faithful, amen.',
+        (25, 2): 'For thou hast reduced the city to a heap, the strong city to ruin, the house of strangers, to be no city, and to be no more built up for ever.',
+        (25, 3): 'Therefore shall a strong people praise thee, the city of mighty nations shall fear thee.',
+        (25, 4): 'Because thou hast been a strength to the poor, a strength to the needy in his distress: a refuge from the whirlwind, a shadow from the heat. For the blast of the mighty is like a whirlwind beating against a wall.',
+        (25, 5): 'Thou shalt bring down the tumult of strangers, as heat in thirst: and as with heat under a burning cloud, thou shalt make the branch of the mighty to wither away.',
+        (25, 6): 'And the Lord of hosts shall make unto all people in this mountain, a feast of fat things, a feast of wine, of fat things full of marrow, of wine purified from the lees.',
+        (25, 7): 'And he shall destroy in this mountain the face of the bond with which all people were tied, and the web that he began over all nations.',
+        (25, 8): 'He shall cast death down headlong for ever: and the Lord God shall wipe away tears from every face, and the reproach of his people he shall take away from off the whole earth: for the Lord hath spoken it.',
+        (25, 9): 'And they shall say in that day: Lo, this is our God, we have waited for him, and he will save us: this is the Lord, we have patiently waited for him, we shall rejoice and be joyfull in his salvation.',
+        (25, 10): 'For the hand of the Lord shall rest in this mountain: and Moab shall be trodden down under him, as straw is broken in pieces with the wain.',
+        (45, 23): 'I have sworn by myself, the word of justice shall go out of my mouth, and shall not return: For every knee shall be bowed to me, and every tongue shall swear.',
+    },
 }
 
 # Biblical Latin curated glosses — force correct primary for high-freq / false Whitaker.
@@ -5911,10 +5941,143 @@ WISDOM_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
     (16, 26): (("preseveth", "preserveth", 1),),
 }
 WISDOM_DOUAY_STYLE_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (11, 9): (("Shewing", "shewing", 1),),
     (13, 11): (("skilfully", "skillfully", 1),),
     (13, 14): (("vermillion", "vermilion", 1),),
+    (14, 4): (("Shewing", "shewing", 1),),
 }
-DOUAY_FIXES = {
+ISAIAH_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 1): (('Amos I', 'Amos,', 1), ('of Juda', 'of Juda.', 1)),
+    (1, 13): (('tome', 'to me', 1),),
+    (1, 19): (('if', 'If', 1),),
+    (1, 22): (('dress', 'dross', 1),),
+    (1, 23): (('the run', 'they run', 1), ('cometh', 'cause cometh', 1)),
+    (1, 25): (('dress', 'dross', 1),),
+    (1, 26): (('And I will restore thy judges se they were before, and thy counsellors as of old. After this thou shalt be called the city of the just, a faithful city.', 'And I will restore thy judges as they were before, and thy counsellors as of old. After this thou shalt be called the city of the just, a faithful city.', 1),),
+    (2, 21): ((',21And', 'And', 1),),
+    (3, 3): (('skilful', 'skillful', 1),),
+    (3, 18): (('end', 'and', 1),),
+    (5, 21): (('Woe to you that rue wise in your own eyes, and prudent in your own conceits.', 'Woe to you that are wise in your own eyes, and prudent in your own conceits.', 1),),
+    (5, 24): (('dame', 'flame', 1), ('se', 'as', 1)),
+    (5, 28): (('hint', 'flint', 1),),
+    (6, 2): (('hew', 'flew', 1),),
+    (6, 13): (('show as a turpentine tree, and as an oak that spreadeth its branches: that which shall stand therein, shall be a holy', 'shew as a turpentine tree, and as an oak that spreadeth its branches: that which shall stand therein, shall be a holy', 1),),
+    (7, 1): (('Basin', 'Rasin', 1),),
+    (7, 3): (('a in', 'in', 1), ('held', 'field', 1)),
+    (7, 4): (('end', 'and', 1),),
+    (7, 8): (('Basin', 'Rasin', 1),),
+    (8, 1): (('sway', 'away', 1),),
+    (8, 6): (('Basin', 'Rasin', 1),),
+    (8, 9): (('end', 'and', 1),),
+    (8, 14): (('or', 'of', 1),),
+    (9, 4): (('best', 'hast', 1),),
+    (9, 17): (('shell', 'shall', 1), ('bend', 'hand', 1)),
+    (9, 20): (('shell', 'shall', 1),),
+    (10, 9): (('kings ', 'kings', 1),),
+    (10, 10): (('king- dome', 'kingdoms', 1),),
+    (11, 4): (('land', 'and', 1),),
+    (13, 5): (('tile', 'the', 1),),
+    (13, 13): (('tierce', 'fierce', 1),),
+    (14, 11): ((',11Thy', 'Thy', 1),),
+    (15, 2): (('ton', 'on', 1),),
+    (19, 21): (('per- form', 'perform', 1),),
+    (21, 2): (('unfaithfully ', 'unfaithfully', 1),),
+    (21, 11): (('eight', 'night', 1),),
+    (22, 13): (('to morrow', 'tomorrow', 1),),
+    (22, 19): (('From', 'from', 1),),
+    (24, 5): (('in- habitants', 'inhabitants', 1),),
+    (24, 20): (('fell', 'fall', 1),),
+    (24, 23): (('fend', 'And', 1),),
+    (26, 14): (('best', 'hast', 1),),
+    (27, 1): (('see', 'sea', 1),),
+    (27, 4): (('m', 'me', 1),),
+    (27, 10): (('wilderness ', 'wilderness', 1),),
+    (28, 15): (('said ', 'said', 1),),
+    (28, 18): (('Sour', 'your', 1),),
+    (28, 20): (('can- not', 'cannot', 1),),
+    (28, 26): (('judgment ', 'judgment', 1),),
+    (30, 1): (('sill', 'sin', 1),),
+    (30, 3): (('the-', 'the', 1),),
+    (30, 18): (('be may', 'he may', 1),),
+    (30, 19): (('For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, se soon as he shell hear, he will answer thee.', 'For the people of Sion shall dwell in Jerusalem: weeping thou shalt not weep, he will surely have pity on thee: at the voice of thy cry, as soon as he shall hear, he will answer thee.', 1),),
+    (30, 24): (('pro vender', 'provender', 1),),
+    (30, 26): (('se', 'as', 1),),
+    (30, 30): (('dame', 'flame', 1),),
+    (31, 1): (('me many', 'are many: and in horsemen, because they are very strong', 1), ('in horsemen, because they me very strong:', 'have not trusted in the Holy One of Israel,', 1), ('trusted in the Holy One of Israel, and have not sought', 'sought', 1)),
+    (31, 3): (('al', 'all', 1),),
+    (32, 1): (('shell', 'shall', 1),),
+    (32, 8): (('shah', 'shall', 1),),
+    (32, 11): (('yen', 'you', 1),),
+    (32, 14): (('docks', 'flocks', 1),),
+    (32, 15): (('Until the spirit be poured upon us from on high: and the desert shall be se a charmel, and charmel shall be counted for a forest.', 'Until the spirit be poured upon us from on high: and the desert shall be as a charmel, and charmel shall be counted for a forest.', 1),),
+    (33, 21): (('it place', 'a place', 1),),
+    (34, 2): (('if', 'is', 1),),
+    (34, 3): (('slink', 'stink', 1),),
+    (36, 2): (('held', 'field', 1),),
+    (36, 16): (('dg', 'fig', 1),),
+    (37, 8): (('end', 'and', 1), ('W For', 'For', 1)),
+    (37, 11): (('hare', 'have', 1),),
+    (37, 24): (('out', 'cut', 1), ('end', 'and', 1)),
+    (37, 31): (('upward ', 'upward', 1),),
+    (38, 12): (('out', 'cut', 1),),
+    (38, 17): (('best', 'hast', 1),),
+    (38, 22): (('bed', 'had', 1), ('shah be', 'shall be', 1), ('shah', 'shall', 1)),
+    (39, 3): (('Babylon', 'Babylon.', 1),),
+    (39, 5): (('Rear', 'Hear', 1),),
+    (40, 6): (('held', 'field', 1),),
+    (40, 7): (('dower', 'flower', 1),),
+    (40, 20): (('skilful', 'skillful', 1),),
+    (40, 21): (('earth ', 'earth', 1),),
+    (41, 18): (('bills', 'hills', 1),),
+    (41, 26): (('bath', 'hath', 1),),
+    (42, 9): (('head', 'hear', 1),),
+    (42, 10): (('Lora', 'Lord', 1),),
+    (43, 5): (('will.', 'will', 1),),
+    (43, 21): (('my- self', 'myself', 1),),
+    (43, 27): (('brat', 'first', 1),),
+    (44, 6): (('brat', 'first', 1),),
+    (45, 14): (('thins', 'thine', 1),),
+    (45, 17): (('as', 'an', 1), ('con- founded', 'confounded', 1)),
+    (47, 10): (('best trusted', 'hast trusted', 1), ('best said in thy heart: I am, and besides', 'hast said in thy heart: I am, and besides', 1)),
+    (47, 14): (('them- selves', 'themselves', 1), ('dames', 'flames', 1)),
+    (47, 15): (('best', 'hast', 1),),
+    (49, 7): (('end', 'and', 1),),
+    (49, 9): (('Shew', 'shew', 1),),
+    (49, 18): (('se', 'as', 1),),
+    (49, 19): (('end', 'and', 1),),
+    (50, 11): (('dames,', 'flames,', 1), ('dames', 'flames', 1)),
+    (51, 21): (('no', 'not', 1),),
+    (52, 8): (('shah', 'shall', 1), ('Sion', 'Sion.', 1)),
+    (53, 8): (('oh', 'off', 1),),
+    (54, 6): (('For the Lord hath called thee as woman forsaken and mourning in spirit, end se a wife cast off from her youth, said thy God.', 'For the Lord hath called thee as woman forsaken and mourning in spirit, and as a wife cast off from her youth, said thy God.', 1),),
+    (55, 2): (('breed', 'bread', 1),),
+    (55, 3): (('lire', 'live', 1),),
+    (55, 12): (('yen', 'you', 1), ('shah', 'shall', 1)),
+    (56, 1): (('Lord ', 'Lord', 1),),
+    (56, 12): (('to day', 'today', 1), ('to morrow', 'tomorrow', 1)),
+    (57, 8): (('best', 'hast', 1),),
+    (57, 16): (('end breathings', 'and breathings', 1),),
+    (58, 2): (('sad', 'and', 1),),
+    (58, 4): (('strife.', 'strife,', 1),),
+    (58, 8): (('end', 'and', 1),),
+    (58, 11): (('fail', 'fail.', 1),),
+    (59, 13): (('transgression ', 'transgression', 1),),
+    (59, 14): (('bath', 'hath', 1),),
+    (59, 20): (('a,', 'a', 1),),
+    (60, 4): (('shah', 'shall', 1),),
+    (60, 13): (('Ar', 'fir', 1),),
+    (61, 3): (('hint', 'him', 1),),
+    (62, 6): (('wails', 'walls', 1),),
+    (65, 10): (('hocks', 'flocks', 1),),
+    (65, 17): (('shell', 'shall', 1),),
+    (65, 18): (('end', 'and', 1),),
+    (66, 4): (('y because', 'because', 1),),
+    (66, 12): (('end', 'and', 1),),
+    (66, 14): (('shah', 'shall', 1),),
+    (66, 24): (('shah', 'shall', 1),),
+}
+
+DOUAY_FIXES: dict[str, tuple[dict[tuple[int, int], tuple[tuple[str, str, int], ...]], ...]] = {
     "Gen": (GENESIS_DOUAY_FIXES, GENESIS_DOUAY_STYLE_FIXES),
     "Exo": (EXODUS_DOUAY_FIXES, EXODUS_DOUAY_STYLE_FIXES),
     "Lev": (LEVITICUS_DOUAY_FIXES, LEVITICUS_DOUAY_LINE_BREAK_FIXES),
@@ -5940,6 +6103,7 @@ DOUAY_FIXES = {
     "Song": (CANTICLE_DOUAY_FIXES, CANTICLE_DOUAY_STYLE_FIXES),
     "Wis": (WISDOM_DOUAY_FIXES, WISDOM_DOUAY_STYLE_FIXES),
     "Sir": (),
+    "Isa": (ISAIAH_DOUAY_FIXES,),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
@@ -11759,6 +11923,120 @@ def build_sirach(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str
     return pack, stats, notes
 
 
+ISAIAH_SCRIBA_FINAL = scriba_v0119.DATA / "isaiah_scriba_final.json"
+ISAIAH_SCRIBA_SHA256 = "4d5a822b9e3a499f1f5af09baca3a3a230e8dd6899b398bd0ad0c674ec821712"
+ISAIAH_SCRIBA_ROWS = 6278
+ISAIAH_KEY_REUSE = scriba_v0119.DATA / "isaiah_key_reuse_map.csv"
+ISAIAH_SOURCE = "curated Biblical Latin (Isaias); reviewed"
+ISAIAH_HEBREW_SOURCE = "curated Biblical Latin (Isaias); Hebrew check"
+
+
+def isaiah_rows() -> list[dict]:
+    raw = ISAIAH_SCRIBA_FINAL.read_bytes()
+    assert hashlib.sha256(raw).hexdigest() == ISAIAH_SCRIBA_SHA256, ISAIAH_SCRIBA_FINAL
+    rows = json.loads(raw)["rows"]
+    assert len(rows) == ISAIAH_SCRIBA_ROWS, len(rows)
+    unknown = {r["status"] for r in rows} - {"final"}
+    if unknown:
+        raise ValueError(f"unknown Isaias row status: {sorted(unknown)}")
+    return rows
+
+
+def isaiah_scriba_glosses(gloss_ids: dict) -> tuple[dict[tuple[str, int], tuple[str, dict]], dict[str, str], int]:
+    rows = isaiah_rows()
+    with ISAIAH_KEY_REUSE.open(encoding="utf-8", newline="") as f:
+        older = {r["new glossKey"]: r["older id"] for r in csv.DictReader(f) if r["same wording"] == "True"}
+    scriba_keys = {r["glossKey"] for r in rows}
+    earlier_ids = set(gloss_ids)
+    by_token: dict[tuple[str, int], tuple[str, dict]] = {}
+    notes: dict[str, str] = {}
+    on_earlier_ids = 0
+    for row in rows:
+        primary, note = scriba_row_text(row)
+        gid = scriba_row_id(row["glossKey"], older.get(row["glossKey"]), primary, note, gloss_ids, scriba_keys, "_isa")
+        on_earlier_ids += gid in earlier_ids
+        if gid not in gloss_ids:
+            definition = "; ".join(part for part in (row["lemma"], row["parse"]) if part) or None
+            source = ISAIAH_HEBREW_SOURCE if row.get("hebrewCheck") == "applied" else ISAIAH_SOURCE
+            gloss_ids[gid] = {**scriba_v0119._gloss(gid, primary, definition, note or scriba_v0119.NOTE), "source": source}
+            notes[gid] = gloss_ids[gid]["note"]
+        for tok_ref in row["tokenRefs"].split():
+            vref, idx = tok_ref.split("#")
+            key = (vref, int(idx))
+            assert key not in by_token, f"duplicate Isaias token {key}"
+            by_token[key] = (gid, row)
+    return by_token, notes, on_earlier_ids
+
+
+def build_isaiah(gloss_ids: dict, meta: dict) -> tuple[dict, dict, dict[str, str]]:
+    lat = parse_vulgate(VULGATE_ISAIAH, "ISA")
+    eng = parse_douay(DOUAY_ISAIAH)
+    entries_before = len(gloss_ids)
+    scriba, notes, on_earlier_ids = isaiah_scriba_glosses(gloss_ids)
+    verses_out = []
+    chapters_map: dict[int, list[str]] = defaultdict(list)
+    gaps: list[dict] = []
+    phonetic_pending = 0
+    for (c, v) in sorted(lat):
+        eng_text, eng_source, gap_bits = douay_english("Isa", c, v, eng)
+        gaps.extend(gap_bits)
+        vid = f"Isa.{c}.{v}"
+        words = []
+        for index, surface in enumerate(tokenize_latin(lat[(c, v)])):
+            gid, row = scriba.pop((f"{c}.{v}", index))
+            assert surface in row["surfaceForms"], (vid, index, surface)
+            phonetic, pending = token_phonetic(surface)
+            phonetic_pending += pending
+            words.append({
+                "la": surface,
+                "lemmaId": lemma_key(surface) or None,
+                "phonetic": phonetic,
+                "phoneticScheme": "ecclesiastical-italianate-v1",
+                "phoneticPending": pending,
+                "glossId": gid,
+            })
+        verses_out.append({
+            "id": vid,
+            "book": "Isa",
+            "chapter": c,
+            "verse": v,
+            "latin": lat[(c, v)],
+            "english": {"text": eng_text, "source": eng_source, "license": "Public Domain"} | douay_joined("Isa", c, v),
+            "words": words,
+        })
+        chapters_map[c].append(vid)
+    assert not scriba, sorted(scriba)[:5]
+    words_out = [w for verse in verses_out for w in verse["words"]]
+    pack = {
+        "meta": {
+            **meta,
+            "version": BOOK_VERSIONS["Isa"],
+            "scope": "Isaias (Clementine Vulgate)",
+            "book": "Isa",
+            "title": "Isaias",
+            "division": "Prophetic books",
+            "gaps": gaps,
+        },
+        "chapters": [{"book": "Isa", "chapter": c, "verseIds": chapters_map[c]} for c in sorted(chapters_map)],
+        "verses": verses_out,
+        "glosses": {},
+    }
+    stats = {
+        "chapters": len(chapters_map),
+        "verses": len(verses_out),
+        "tokens": len(words_out),
+        "distinctForms": len({w["lemmaId"] for w in words_out}),
+        "scribaRows": ISAIAH_SCRIBA_ROWS,
+        "scribaRowsOnEarlierIds": on_earlier_ids,
+        "glossStubTokens": sum(w["glossId"].startswith("stub:") for w in words_out),
+        "curatedTokens": sum(w["glossId"].startswith("curated:") for w in words_out),
+        "newGlossEntries": len(gloss_ids) - entries_before,
+        "phoneticPending": phonetic_pending,
+        "metaGaps": len(gaps),
+    }
+    return pack, stats, notes
+
+
 def build(out_root: Path = ROOT):
     if not __debug__:
         raise SystemExit("build_genesis_pack.py relies on assert checks; do not run it with python -O")
@@ -11944,20 +12222,23 @@ def build(out_root: Path = ROOT):
     song_pack, song_stats, song_notes = build_canticle(gloss_ids, pack["meta"])
     wis_pack, wis_stats, wis_notes = build_wisdom(gloss_ids, pack["meta"])
     sir_pack, sir_stats, sir_notes = build_sirach(gloss_ids, pack["meta"])
+    isa_pack, isa_stats, isa_notes = build_isaiah(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **job_notes}
     reviewed_notes = {**reviewed_notes, **ps_notes}
     reviewed_notes = {**reviewed_notes, **prov_notes}
     reviewed_notes = {**reviewed_notes, **eccl_notes}
     reviewed_notes = {**reviewed_notes, **song_notes}
     reviewed_notes = {**reviewed_notes, **wis_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats, prov_stats, eccl_stats, song_stats, wis_stats, sir_stats)
+    reviewed_notes = {**reviewed_notes, **sir_notes}
+    reviewed_notes = {**reviewed_notes, **isa_notes}
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats, prov_stats, eccl_stats, song_stats, wis_stats, sir_stats, isa_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom and Ecclesiasticus (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus)",
+        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus and Isaias (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -12220,6 +12501,16 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Sir.json",
                 "assetGz": "data/books/Sir.json.gz",
             },
+            {
+                "osis": "Isa",
+                "title": "Isaias",
+                "division": "Prophetic books",
+                "order": 26,
+                "chapters": isa_stats["chapters"],
+                "verses": isa_stats["verses"],
+                "asset": "data/books/Isa.json",
+                "assetGz": "data/books/Isa.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -12237,7 +12528,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack, "Prov": prov_pack, "Eccl": eccl_pack, "Song": song_pack, "Wis": wis_pack, "Sir": sir_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack, "Prov": prov_pack, "Eccl": eccl_pack, "Song": song_pack, "Wis": wis_pack, "Sir": sir_pack, "Isa": isa_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -12278,6 +12569,7 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Song.json", song_pack)
     write_json_gz(ASSETS / "books" / "Wis.json", wis_pack)
     write_json_gz(ASSETS / "books" / "Sir.json", sir_pack)
+    write_json_gz(ASSETS / "books" / "Isa.json", isa_pack)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
@@ -12454,6 +12746,7 @@ def build(out_root: Path = ROOT):
     (REPORTS / "pack_song.json").write_text(json.dumps(song_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_wis.json").write_text(json.dumps(wis_stats, indent=2) + "\n", encoding="utf-8")
     (REPORTS / "pack_sir.json").write_text(json.dumps(sir_stats, indent=2) + "\n", encoding="utf-8")
+    (REPORTS / "pack_isa.json").write_text(json.dumps(isa_stats, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(stats, indent=2))
     print(json.dumps(exodus_stats, indent=2))
     print(json.dumps(leviticus_stats, indent=2))

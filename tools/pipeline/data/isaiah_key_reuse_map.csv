@@ -1,0 +1,128 @@
+new glossKey,older id,same wording,surface,isaPrimary,earlierPrimary
+curated:volueritis_isa,curated:volueritis,False,volueritis,you (pl.) will have willed,(if) you will
+curated:audieritis_isa,curated:audieritis_1sam,False,audieritis,you (pl.) will have heard,you will have heard
+curated:nolueritis_isa,curated:nolueritis,False,nolueritis,you (pl.) will have refused,(if) you will not
+curated:homicidae_isa,curated:homicidae_4kgs,False,homicidæ,murderers,of a murderer
+curated:deus_isa,curated:deus_num,False,Deus,God,God
+curated:sacrificaverunt_isa,curated:sacrificaverunt_2chr,False,sacrificaverunt,they sacrificed,made offerings smoke
+curated:surrexerit_isa,curated:surrexerit_1sam,False,surrexerit,will have risen,will have risen
+curated:deus_2_isa,curated:deus_num,False,Deus,God,God
+curated:laverit_isa,curated:laverit,False,laverit,will have washed,has washed
+curated:iniquitas_isa,curated:iniquitas_1sam,False,iniquitas,bloodshed,iniquity
+curated:deus_3_isa,curated:deus_num,False,Deus,God,God
+curated:steterit_isa,curated:steterit_4kgs,False,steterit,will have stood,will have stood
+curated:inierit_isa,curated:inierit_1sam,False,inierit,has entered upon (formed),has made
+curated:virgo_isa,curated:virgo_4kgs,False,virgo,virgin,virgin
+curated:dixerint_isa,curated:dixerint_1sam,False,dixerint,they will have said,will have said
+curated:esurierit_isa,curated:esurierit_prov,False,esurierit,will have hungered,will have hungered (be hungry)
+curated:impleverit_isa,curated:impleverit,False,impleverit,will have completed,has filled
+curated:fugerint_isa,curated:fugerint,False,fugerint,they will have fled,they will have fled
+curated:occident_isa,curated:occident,False,occident,they shall kill,they shall kill
+curated:sepulchrum_isa,curated:sepulchrum,False,sepulchrum,grave (tomb),grave (tomb)
+curated:domino_isa,curated:domino_abl,False,Domino,the LORD (YHWH),the LORD (YHWH)
+curated:occidetur_isa,curated:occidetur,False,occidetur,will be pierced (thrust through),will be put to death
+curated:supervenerit_isa,curated:supervenerit_eccl,False,supervenerit,will have come upon,will have come upon
+curated:interficient_isa,curated:interficient,False,interficient,will kill,will kill
+curated:dominus_isa,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:bestiae_isa,curated:bestiae_4kgs,False,bestiæ,beasts,beasts
+curated:dederit_isa,curated:dederit_1chr,False,dederit,will have given,has given
+curated:inferos_isa,curated:inferos_3kgs,False,inferos,Sheol (realm of the dead),the dead (the netherworld)
+curated:testamenti_isa,curated:testamenti,False,testamenti,of the covenant (testament),of the covenant (testament)
+curated:viderint_isa,curated:viderint_4kgs,False,viderint,they will have seen,will have seen
+curated:domine_isa,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:misericordia_isa,curated:misericordia_1chr,False,misericordia,mercy,mercy
+curated:domini_isa,curated:domini_of_the_lord_1chr,False,domini,lords,of the LORD (YHWH)
+curated:fortis_isa,curated:fortis,False,fortis,Rock,strong
+curated:haereditatis_isa,curated:haereditatis_1chr,False,hæreditatis,of (your) inheritance,of the inheritance
+curated:cogitaverit_isa,curated:cogitaverit_2chr,False,cogitaverit,has purposed (devised),has determined
+curated:muneribus_isa,curated:muneribus_deu,False,muneribus,grain offerings,gifts (offerings)
+curated:deo_isa,curated:deo_god,False,Deo,God,God
+curated:tabernaculo_isa,curated:tabernaculo_tabernacle_1chr,False,tabernaculo,tent (of meeting),tabernacle
+curated:audierint_isa,curated:audierint,False,audierint,they will have heard,(if) they (will not) hear
+curated:robustos_isa,curated:robustos_1chr,False,robustos,strong,strong
+curated:habitaverint_isa,curated:habitaverint,False,habitaverint,they will have dwelt,they will have dwelt
+curated:fugerit_isa,curated:fugerit_3kgs,False,fugerit,will have fled,will have fled
+curated:regnaverit_isa,curated:regnaverit_has_become_king_3kgs,False,regnaverit,will have reigned,has become king
+curated:deo_2_isa,curated:deo_god,False,Deo,God,God
+curated:forti_isa,curated:forti,False,forti,Rock,strong (mighty)
+curated:posuerit_isa,curated:posuerit,False,posuerit,will have placed,put
+curated:luci_isa,curated:luci_4kgs,False,luci,groves,of the grove
+curated:aspexerit_isa,curated:aspexerit_b1,False,aspexerit,will have looked upon,will have looked at
+curated:manda_isa,curated:manda_ps,False,manda,command!,command!
+curated:exspecta_isa,curated:exspecta_ps,False,exspecta,wait for!,wait for!
+curated:manda_2_isa,curated:manda_ps,False,manda,command!,command!
+curated:exspecta_2_isa,curated:exspecta_ps,False,exspecta,wait for!,wait for!
+curated:transierit_isa,curated:transierit_3kgs,False,transierit,will have passed over,will have passed
+curated:deo_3_isa,curated:deo_god,False,Deo,God,God
+curated:dederint_isa,curated:dederint,False,dederint,they will have given,(if) they will not give
+curated:superbia_isa,curated:superbia,False,Superbia,with pride,with pride
+curated:dei_isa,curated:dei_num,False,Dei,of God,of God
+curated:seminaveris_isa,curated:seminaveris,False,seminaveris,you will have sown,you sow
+curated:ceciderint_isa,curated:ceciderint,False,ceciderint,they will have fallen,have fallen (out)
+curated:fortem_isa,curated:fortem_1sam,False,Fortem,Rock,strong
+curated:occurrerit_isa,curated:occurrerit_4kgs,False,occurrerit,will have met,will have come to meet
+curated:tabernaculis_isa,curated:tabernaculis_tents,False,tabernaculis,dwellings,tents
+curated:angeli_isa,curated:angeli_1chr,False,angeli,of the angel,of the angel
+curated:congregatae_isa,curated:congregatae,False,congregatæ,gathered,gathered
+curated:fecerim_isa,curated:fecerim,False,fecerim,I have done,I have done
+curated:interfecit_isa,curated:interfecit,False,interfecit,has devoted to destruction,killed
+curated:interfectionis_isa,curated:interfectionis_1sam,False,interfectionis,of devotion to destruction,of slaughter
+curated:daemonia_isa,curated:daemonia_ps,False,dæmonia,devils,devils
+curated:pilosus_isa,curated:pilosus_4kgs,False,pilosus,hairy,hairy
+curated:foveam_isa,curated:foveam_2sam,False,foveam,pit,pit
+curated:liberati_isa,curated:liberati_ps,False,liberati,redeemed (as kinsmen),freed
+curated:responderis_isa,curated:responderis_1sam,False,responderis,you will have answered,you have answered
+curated:eruerit_isa,curated:eruerit,False,eruerit,has rescued (delivered),rescued
+curated:subverterunt_isa,curated:subverterunt,False,subverterunt,have devoted to destruction,overturned (discouraged)
+curated:ambulaverim_isa,curated:ambulaverim_4kgs,False,ambulaverim,I have walked,I have walked
+curated:inferi_isa,curated:inferi_prov,False,inferi,of Sheol (realm of the dead),of Sheol (realm of the dead)
+curated:deum_isa,curated:deum_num,False,Deum,God,God
+curated:fecerit_isa,curated:fecerit_3kgs,False,fecerit,has done,did
+curated:genueris_isa,curated:genueris,False,genueris,you will have begotten,you shall beget
+curated:gloria_isa,curated:gloria,False,gloria,glory,glory
+curated:domini_2_isa,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:transieris_isa,curated:transieris_3kgs,False,transieris,you will have passed through,you will have passed on
+curated:ambulaveris_isa,curated:ambulaveris_3kgs,False,ambulaveris,you will have walked,you will have walked
+curated:oblatione_isa,curated:oblatione,False,oblatione,grain offering,offering
+curated:internecionem_isa,curated:internecionem_1sam,False,internecionem,devotion to destruction,utter destruction
+curated:misericordiam_isa,curated:misericordiam_1chr,False,misericordiam,mercy,mercy
+curated:redemit_isa,curated:redemit,False,redemit,has redeemed (as kinsman),redeemed
+curated:deus_4_isa,curated:deus_num,False,Deus,God,God
+curated:sceleribus_isa,curated:sceleribus,False,sceleribus,transgressions (rebellions),crimes
+curated:superbum_isa,curated:superbum_job,False,superbum,arrogant,arrogant
+curated:liberati_2_isa,curated:liberati_ps,False,liberati,redeemed (as kinsmen),freed
+curated:inique_isa,curated:inique,False,inique,unjustly,unjustly
+curated:converterit_isa,curated:converterit_ps,False,converterit,will have turned back,will have turned back
+curated:asperget_isa,curated:asperget,False,asperget,shall sprinkle,shall sprinkle
+curated:generationem_isa,curated:generationem,False,Generationem,generation,generation
+curated:scelus_isa,curated:scelus_1sam,False,scelus,transgression (rebellion),crime (wickedness)
+curated:fuerit_isa,curated:fuerit_1chr,False,fuerit,has been,will have been
+curated:peccato_isa,curated:peccato,False,peccato,guilt offering,sin
+curated:tabernaculorum_isa,curated:tabernaculorum_2chr,False,tabernaculorum,of dwellings,of booths
+curated:misericordias_isa,curated:misericordias_ps,False,misericordias,pity,mercies
+curated:tenuerint_isa,curated:tenuerint_sir,False,tenuerint,they will have held fast,they will have held
+curated:misericordiae_isa,curated:misericordiae_2chr,False,misericordiæ,of mercy,of mercy
+curated:dominus_2_isa,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:scelera_isa,curated:scelera,False,scelera,transgressions (rebellions),crimes / wickedness
+curated:dereliquerit_isa,curated:dereliquerit_3kgs,False,dereliquerit,has forsaken,has forsaken
+curated:despexeris_isa,curated:despexeris_2sam,False,despexeris,despise (prohibitive),you have despised
+curated:abstuleris_isa,curated:abstuleris_2chr,False,abstuleris,you will have taken away,you have taken away
+curated:effuderis_isa,curated:effuderis_1sam,False,effuderis,you will have poured out,you have shed
+curated:averteris_isa,curated:averteris_2chr,False,averteris,you will have turned away,turn away! (prohibitive)
+curated:glorificaveris_isa,curated:glorificaveris_1chr,False,glorificaveris,you will have glorified,(you) have glorified
+curated:comederit_isa,curated:comederit_1sam,False,comederit,will have eaten,will have eaten
+curated:peccare_isa,curated:peccare,False,Peccare,to transgress (rebel),to sin
+curated:venerit_isa,curated:venerit_3kgs,False,venerit,will have come,will have come
+curated:iniquitate_isa,curated:iniquitate_iniquity_2sam,False,iniquitate,transgression (rebellion),iniquity
+curated:servierit_isa,curated:servierit,False,servierit,will have served,will have served
+curated:dedero_isa,curated:dedero_ps,False,dedero,I will have given,I will have given
+curated:biberint_isa,curated:biberint,False,biberint,they will have drunk,will have drunk
+curated:redemptionis_isa,curated:redemptionis,False,redemptionis,of redemption (as kinsman),of redemption
+curated:miserationum_isa,curated:miserationum_neh,False,Miserationum,of mercies,of mercies
+curated:misericordiarum_isa,curated:misericordiarum_2chr,False,misericordiarum,of pity,of pity
+curated:memineris_isa,curated:memineris,False,memineris,remember (prohibitive),you may remember
+curated:sacrificaverunt_2_isa,curated:sacrificaverunt_2chr,False,sacrificaverunt,have burned incense,made offerings smoke
+curated:sedes_isa,curated:sedes_1sam,False,sedes,seat (throne),seats
+curated:dominus_3_isa,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:donum_isa,curated:donum,False,donum,grain offering,gift
+curated:munus_isa,curated:munus_bribe_ransom_hc_1sam,False,munus,grain offering,bribe (ransom)

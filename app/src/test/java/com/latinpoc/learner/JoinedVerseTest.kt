@@ -22,6 +22,7 @@ class JoinedVerseTest {
             it.ensureBook("Jdt")
             it.ensureBook("Ps")
             it.ensureBook("Sir")
+            it.ensureBook("Isa")
         }
     }
 
@@ -95,11 +96,32 @@ class JoinedVerseTest {
     }
 
     @Test
+    fun isaiah46_12ShowsTheJoinLineAndIsaiah45_23MergesDrbo23And24() {
+        val host = repo.verse("Isa.46.11")!!.english
+        val joined = repo.verse("Isa.46.12")!!.english
+        assertTrue(host.text.endsWith("Hear me, O ye hardhearted, who are far from justice."))
+        assertNull(host.joinedWith)
+        assertNull(DouayCopy.joinedLine(host))
+        assertEquals("", joined.text)
+        assertEquals("Isa.46.11", joined.joinedWith)
+        assertEquals("Joined with verse 11: the Douay–Rheims prints this verse's English there.", DouayCopy.joinedLine(joined))
+        val chapter46 = repo.chaptersFor("Isa").first { it.chapter == 46 }.verseIds
+        assertEquals(listOf("Isa.46.11", "Isa.46.12"), chapter46.subList(10, 12))
+
+        val merged = repo.verse("Isa.45.23")!!.english
+        assertTrue(merged.text.startsWith("I have sworn by myself,"))
+        assertTrue(merged.text.endsWith("and every tongue shall swear."))
+        assertNull(merged.joinedWith)
+        assertEquals(139, repo.catalog.totals.englishGaps)
+    }
+
+    @Test
     fun aVerseWithoutTheFieldStillParses() {
         assertNull(EnglishLine(text = "x").joinedWith)
         assertEquals(1, repo.chaptersFor("2Sam").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
         assertEquals(1, repo.chaptersFor("Jdt").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
         assertEquals(3, repo.chaptersFor("Ps").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
         assertEquals(1, repo.chaptersFor("Sir").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
+        assertEquals(1, repo.chaptersFor("Isa").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
     }
 }

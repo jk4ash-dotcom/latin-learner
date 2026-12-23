@@ -168,7 +168,7 @@ class SecondKingsPackTest(unittest.TestCase):
         self.assertNotIn((5, 11), set(B.SECOND_KINGS_DOUAY_SOURCE.values()))
 
     def test_13_39_is_joined_with_13_38_and_its_english_is_not_repeated(self):
-        self.assertEqual({"2Sam": {(13, 39): (13, 38)}, "Jdt": {(4, 6): (4, 5)}, "Ps": {(19, 10): (19, 9), (28, 11): (28, 10), (150, 6): (150, 5)}, "Sir": {(29, 17): (29, 16)}}, B.DOUAY_JOINED)
+        self.assertEqual({"2Sam": {(13, 39): (13, 38)}, "Jdt": {(4, 6): (4, 5)}, "Ps": {(19, 10): (19, 9), (28, 11): (28, 10), (150, 6): (150, 5)}, "Sir": {(29, 17): (29, 16)}, "Isa": {(46, 12): (46, 11)}}, B.DOUAY_JOINED)
         self.assertNotIn("2Sam.13.39", DRBO)
         host, joined = VERSES[(13, 38)]["english"], VERSES[(13, 39)]["english"]
         self.assertEqual(DRBO["2Sam.13.38"], host["text"])
@@ -239,8 +239,8 @@ class SecondKingsPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.30-poc", SECOND_KINGS["meta"]["version"])
-        self.assertEqual("0.1.46-poc", B.PACK_VERSION)
-        self.assertEqual(("0.1.46-poc", 26, 20495, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual("0.1.47-poc", B.PACK_VERSION)
+        self.assertEqual(("0.1.47-poc", 27, 21787, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         report = json.loads((ROOT / "reports" / "pack_2kings.json").read_text(encoding="utf-8"))
         self.assertEqual((24, 695, 14723, 3704, 0), (report["chapters"], report["verses"], report["tokens"], report["scribaRows"], report["glossStubTokens"]))
 
