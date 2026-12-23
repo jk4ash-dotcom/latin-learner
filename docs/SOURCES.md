@@ -2446,7 +2446,7 @@ Esther follows drbo.org word for word, style included. With both tables every dr
   - The Clementine Vulgate Job (`JOB`) has 42 chapters and 1,070 verses and is Hebrew throughout. Hebrew-check notes follow the Hebrew sweep (23 applied "Latin is broader" primaries, 3 chesed tokens kept as "mercy"/"of mercy" with a note, 14 UNCERTAIN, 4 translated names, and other noted rows); the base Vulgate Latin text is never changed. 1:11 `benedixerit` is a future perfect and keeps the note "Future perfect.".
   - drbo.org prints Job as book 20, chapters 1–42 (`20001.htm`–`20042.htm`, titles "Douay-Rheims Bible, Job Chapter 1".."42"); `20043.htm` is "Webpage Not Found". drbo.org has 1,070 verses, one for one with the Vulgate.
   - Douay English: eng-dra has 1,069 verses. In chapter 32 eng-dra 32:18 holds the text of Vulgate 32:19 and eng-dra 32:19 is the dummy "dummy verses inserted by amos"; in chapter 39 eng-dra 39:34 holds the text of Vulgate 39:35 and eng-dra has no 39:35. `JOB_DOUAY_SOURCE` remaps Vulgate (32,19) to eng-dra (32,18) and Vulgate (39,35) to eng-dra (39,34). Vulgate 32:18 and 39:34 have no eng-dra text and are restored from drbo.org (`DRBO_RESTORES`).
-  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `f90c67cf79ddd04a35ce917e005cf50f946fe5394ab6f6021f0c63b26e046c4e`, 851 pages, 18,902 verses).
+  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `5c22947f704705981768a3ec85cd259fad58fb6b63fecdf24580847217974214`, 903 pages, 18,902 verses).
 ### drbo.org chapter pages (Job)
 | Page | sha256 |
 |------|--------|
@@ -2829,6 +2829,58 @@ Esther follows drbo.org word for word, style included. With both tables every dr
 | https://www.drbo.org/chapter/27064.htm | c812729c4196f5325873f7b200effd4fca09f46e150a50d7104551dd60dd5481 |
 | https://www.drbo.org/chapter/27065.htm | 326342f32b67878a58d517ace6e0ad651976d8e5a4fc39c9d3d970133feac260 |
 | https://www.drbo.org/chapter/27066.htm | 1687d4069bad0fc37a441e25b7039b81f034d1f1677828b6e7b802ee14139a53 |
+| https://www.drbo.org/chapter/28001.htm | 3612a2ff23d5228542d6c6b260f51ebf85d88c6cceff5cb5988a69e426db1c68 |
+| https://www.drbo.org/chapter/28002.htm | 73375be5dadaee2e50ad637584226ccdc8aa8a21d0243f3bfff702fde2e62c4a |
+| https://www.drbo.org/chapter/28003.htm | db30ad14cfbe82eba9606a68adf00d6b54906d44bcda06ee19673520dd637d07 |
+| https://www.drbo.org/chapter/28004.htm | b2a69dda922c34a093cb63b4737c0d2dbcfebd06502592bc52a2113bea0f997a |
+| https://www.drbo.org/chapter/28005.htm | e22ffea7f6bf435b8e03530c7447bf87eaa7ab3e9b9768946c08e43754d6d274 |
+| https://www.drbo.org/chapter/28006.htm | 9737b374e994c33ec9ee1738c23b162d705a008836257909c9ba8c0bc902c96f |
+| https://www.drbo.org/chapter/28007.htm | a9c2ae6d2273621c3fa5da703d300af45a3518161e8d8fce9524ec3d508f1040 |
+| https://www.drbo.org/chapter/28008.htm | dd95618cb1bda9bcbcdcae4e7f065283e475518fd4357c6b63ddba2f6df3c428 |
+| https://www.drbo.org/chapter/28009.htm | bc1e76ca53d90c4e44123727d588232547713ccc3c083df5c73a43d7a1a98b0d |
+| https://www.drbo.org/chapter/28010.htm | e6fb6aaf86f49d456758d501e7220c5c5dd7a357067a48d16234398f78378a08 |
+| https://www.drbo.org/chapter/28011.htm | 6f11db101dd8b9741d02bac1256099b8620f548178dbd55b0658e393c94d746f |
+| https://www.drbo.org/chapter/28012.htm | a297355fa4344bb4f1d0124be47ee9b7104a0f1cf9d8831904102cf5bbecd90f |
+| https://www.drbo.org/chapter/28013.htm | dc509dd4bf81d7fe405f5bd14d81c8e74a001c895127a3b13b0ece9062dff8ee |
+| https://www.drbo.org/chapter/28014.htm | 56048f713859b1894b880eb5523c4c2edf97da276947e889fb1d923ea7b5cd69 |
+| https://www.drbo.org/chapter/28015.htm | 7755c39574bdb403052fbec0553c89dbbfb3a91291f65a76b08117d305252d32 |
+| https://www.drbo.org/chapter/28016.htm | f5039fceedb3822cc0d3b55114a950288e92cdf73dcf1914bb75a761448bf010 |
+| https://www.drbo.org/chapter/28017.htm | e9ff2fdf17bd797b2e639c6564fc751d2c3e30d79318fbc20db5b2abb962f9a4 |
+| https://www.drbo.org/chapter/28018.htm | 6be72fc8494b3f786c11ed78674b4a3d983afb798d9b5921232dbc665d4f42c5 |
+| https://www.drbo.org/chapter/28019.htm | 02a3a0b32f5ae33585dfb7414ee552c58689a30f9da84a3ae063525d26483207 |
+| https://www.drbo.org/chapter/28020.htm | ccb51e86a46bfd569e22795567ec302a780de7d4e0125a1b1952acb06ef8dd15 |
+| https://www.drbo.org/chapter/28021.htm | 400f5c0768b386ff430816d34be45a7c85fd0a33ed05d1fe0f844814c4763b05 |
+| https://www.drbo.org/chapter/28022.htm | b6a731c7bd9fb094d407abe6963176af19900dd9c383dd09017afd03d2ec63b3 |
+| https://www.drbo.org/chapter/28023.htm | 81e2abf788fe2f29883f886a570c2d1d641e240c10b40fcf798c6151fae46cc2 |
+| https://www.drbo.org/chapter/28024.htm | 4fb92e5af516e8c173ea54c10236dd49da4171ab6a7bb45b17b8b4c26665d005 |
+| https://www.drbo.org/chapter/28025.htm | 757732c683e6362e2d076dd1e451fb27c979b3eccb61a16650d2b783ac0d485a |
+| https://www.drbo.org/chapter/28026.htm | d4169b4dfa5fa4c3a3af9623c19a5a6004f3358c2a43f6e54e5a437407e55cf8 |
+| https://www.drbo.org/chapter/28027.htm | 2635a06414dd651845fa9432689d5aa04a6f5e627098f75a7dc7d7c8e3c87375 |
+| https://www.drbo.org/chapter/28028.htm | 1cc879b92bef770d8b833be061a7040c96006d691519dbb5ac6ba663aee331f9 |
+| https://www.drbo.org/chapter/28029.htm | 977f2c56334c8805d77927e590323120f747bc0879f201140ea0c4e7e3680ed5 |
+| https://www.drbo.org/chapter/28030.htm | 830b6487a9d8698ebfe59d32ba8b286ae3ebda3aa92b701ccf31643baf4f23a0 |
+| https://www.drbo.org/chapter/28031.htm | 0902635031de0d782dfc1c5af93e607b09d2be907f809467e13ba5e42987662d |
+| https://www.drbo.org/chapter/28032.htm | dfe7ee1f767cbfc89a2399fb5d385356c92fc7813d505264dfb2684dee433476 |
+| https://www.drbo.org/chapter/28033.htm | a77be59ffce1b6d36ca6b9ddcad968d0969648cff4056ef3312a2e59fac736dc |
+| https://www.drbo.org/chapter/28034.htm | 6aa50550793b3153fa242d58103e5f3a0f4f4e49adaca3026069bb5f5032f20d |
+| https://www.drbo.org/chapter/28035.htm | ed4e9afcbd3462711abd89cc5f79b02d78190cd3dacafa0b58094359dcef6a47 |
+| https://www.drbo.org/chapter/28036.htm | 1015b934db4e09bff8599f031a38aa20500ff8a28f667ae5ae96d858752bc9ac |
+| https://www.drbo.org/chapter/28037.htm | bdc8a05c644f9e6a2ee8f8fd33b986f7aa348f7b880526aa7da4790d5d4501ec |
+| https://www.drbo.org/chapter/28038.htm | 856eeb955285ad7a878a4f9baed7a765ba982b9dbfbde74c52d558e8438c7b46 |
+| https://www.drbo.org/chapter/28039.htm | 0a4079d49d87df49b17cc3d63d16c97fa225d52caa98bfcdafe10d820b76bc1f |
+| https://www.drbo.org/chapter/28040.htm | 8f1e1bbddaad34790b14a4445394172f183d228e6f32e9653b63e447f4eb2ae9 |
+| https://www.drbo.org/chapter/28041.htm | 086b8891bc7a17811a9aefc6bc26fbb7a8d3d251628e27857bf9ce8154c30af1 |
+| https://www.drbo.org/chapter/28042.htm | 45d737fe20b67117143f584d83bbb2d37fe46a436dd3848e5e30b3a6efc69342 |
+| https://www.drbo.org/chapter/28043.htm | ff935c6b7f643b3a6bae7378a0929a28901c8aa1bbda5e1e620615d56c95234d |
+| https://www.drbo.org/chapter/28044.htm | 4a44c8fbd737baf2d58cc1eafac643f132908bbf7c3892977ff7f50da0c54496 |
+| https://www.drbo.org/chapter/28045.htm | 101dc34d4cbde6709dc76377d112089d6a12906f04b14f0300cb2bfe8426097d |
+| https://www.drbo.org/chapter/28046.htm | 52f3c0d5b21b72b331e9022c1523549bb40b2e958f53258de93f56b13a9565b7 |
+| https://www.drbo.org/chapter/28047.htm | eebeb8591eb14bbb28947969002d37a35563539bc6e8661e4182c6a85e76566a |
+| https://www.drbo.org/chapter/28048.htm | 6d8f9e976537bbc294993bcc732f53bc89c2c4e7d66b9e0da577c91adaa1290b |
+| https://www.drbo.org/chapter/28049.htm | 19aeaf79b443abc95317914e8cf56f39b57d60c391f47f0de050874c86c182be |
+| https://www.drbo.org/chapter/28050.htm | 0196d5e904db9ec77a68102f6298a8de90d07053dec3fcec158dae48ed723616 |
+| https://www.drbo.org/chapter/28051.htm | 8af20eb19851e1a932f4399e75fc05a3751cd23691f70c96c9bc8044fed7213a |
+| https://www.drbo.org/chapter/28052.htm | 4ed87340d9210787573fb1c1047c6f411ed4846db6f513fde9650cf2b2ae8633 |
 ### Douay numbering, Job
 | Vulgate | eng-dra |
 |---------|---------|
@@ -3760,3 +3812,255 @@ Isaias (`Isa`, `0.1.47-poc`) ships 66 chapters and 1,292 verses from `vendor/ope
 | Isa 25.9 | https://www.drbo.org/chapter/27025.htm |
 | Isa 25.10 | https://www.drbo.org/chapter/27025.htm |
 | Isa 45.23 | https://www.drbo.org/chapter/27045.htm |
+
+### Douay OCR fixes, Jeremias (Jeremiah)
+Jeremias (`Jer`, `0.1.48-poc`) ships 52 chapters and 1,363 verses from `vendor/open-bibles/eng-dra-jeremiah.zefania.xml`, verified word for word against drbo.org (`28001.htm`–`28052.htm`). `JEREMIAH_DOUAY_FIXES` applies 230 counted fixes in 196 verses. Numbering (`JEREMIAH_DOUAY_SOURCE`): eng-dra 21:13 is a dummy verse ("dummy verses inserted by amos") and 21:15 holds drbo.org 21:14, so Vulgate 21:13–14 read eng-dra 21:14–15. eng-dra 31:32 is a dummy verse and 31:34 is blank, so Vulgate 31:32 reads eng-dra 31:33 and Vulgate 31:33–31:40 read eng-dra 31:35–31:42. No verse ships the drbo.org text as a restore.
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.16 | judgements | judgments | 1 |
+| 1.17 | presence : for | presence: for | 1 |
+| 2.7 | ad | and | 1 |
+| 2.9 | judgement | judgment | 1 |
+| 2.11 | gods,: but | gods: but | 1 |
+| 2.29 | judgement | judgment | 1 |
+| 2.33 | endeavor | endeavour | 1 |
+| 2.35 | judgement | judgment | 1 |
+| 3.2 | prostuted | prostituted | 1 |
+| 3.17 | thrown | throne | 1 |
+| 3.19 | cease | not cease | 1 |
+| 3.25 | theLord | the Lord | 1 |
+| 4.2 | judgement | judgment | 1 |
+| 4.9 | amazed | amazed. | 1 |
+| 4.18 | They | Thy | 1 |
+| 5.1 | fins | find | 1 |
+| 5.1 | judgement | judgment | 1 |
+| 5.4 | judgement | judgment | 1 |
+| 5.5 | known | know | 1 |
+| 5.5 | judgement | judgment | 1 |
+| 5.7 | thy | Thy | 1 |
+| 5.8 | neighbor | neighbour | 1 |
+| 5.19 | thou | Thou | 1 |
+| 5.24 | fullness | fulness | 1 |
+| 5.28 | andhave | and have | 1 |
+| 5.28 | judgement | judgment | 1 |
+| 6.12 | for my | forth my | 1 |
+| 6.15 | commmitted | committed | 1 |
+| 6.21 | neighbor | neighbour | 1 |
+| 7.5 | judgement | judgment | 1 |
+| 7.5 | neighbor | neighbour | 1 |
+| 7.6 | opress | oppress | 1 |
+| 7.19 | contenance | countenance | 1 |
+| 7.33 | non | none | 1 |
+| 7.34 | ot | to | 1 |
+| 7.34 | coice | voice | 1 |
+| 8.12 | know | known | 1 |
+| 9.4 | neighbor | neighbour | 1 |
+| 9.4 | his not | him not | 1 |
+| 9.20 | neighbor | neighbour | 1 |
+| 10.8 | shall | shall be | 1 |
+| 10.13 | for the | forth the | 1 |
+| 10.14 | knowledge | knowledge, | 1 |
+| 10.24 | judgement | judgment | 1 |
+| 11.3 | yethis | this | 1 |
+| 11.15 | muck | much | 1 |
+| 12.8 | is hath | it hath | 1 |
+| 12.14 | neighbors | neighbours | 1 |
+| 13.2 | accoding | according | 1 |
+| 13.13 | Jerusalem. with | Jerusalem, with | 1 |
+| 13.26 | my | thy | 1 |
+| 14.10 | his | this | 1 |
+| 14.16 | fanmine | famine | 1 |
+| 15.2 | to the sword, | for the sword, | 1 |
+| 15.2 | to captivity, | for captivity, | 1 |
+| 15.7 | form | from | 1 |
+| 16.6 | the land | this land | 1 |
+| 17.2 | high | the high | 1 |
+| 18.1 | from | to | 1 |
+| 18.1 | to the | from the | 1 |
+| 18.2 | to | into | 1 |
+| 18.4 | with clay | of clay | 1 |
+| 18.6 | you as | you, as | 1 |
+| 18.6 | potter, saith | potter, O house of Israel, saith | 1 |
+| 18.14 | Shall now | Shall | 1 |
+| 18.20 | so | to | 1 |
+| 18.20 | and | and to | 1 |
+| 19.13 | houses of Juda | houses of the kings of Juda | 1 |
+| 19.13 | roots | roofs | 1 |
+| 19.14 | people | the people | 1 |
+| 19.15 | and they | that they | 1 |
+| 20.8 | devistation | devastation | 1 |
+| 21.7 | sword , and | sword, and | 1 |
+| 21.12 | this | thus | 1 |
+| 21.12 | judgement | judgment | 1 |
+| 21.13 | dwelleth | dwellest | 1 |
+| 22.3 | judgement | judgment | 1 |
+| 22.8 | neighbor | neighbour | 1 |
+| 22.13 | judgement | judgment | 1 |
+| 22.21 | properity | prosperity | 1 |
+| 22.21 | thoiu | thou | 1 |
+| 23.5 | judgement | judgment | 1 |
+| 23.14 | peophets | prophets | 1 |
+| 23.14 | hand | hands | 1 |
+| 23.14 | that are | they are | 1 |
+| 23.14 | Gamorrha | Gomorrha | 1 |
+| 23.15 | and I | and | 1 |
+| 23.17 | tothem | to them | 1 |
+| 23.17 | to you | upon you | 1 |
+| 23.25 | prophesylies | prophesy lies | 1 |
+| 23.27 | neighbor | neighbour | 1 |
+| 23.30 | neighbor | neighbour | 1 |
+| 23.35 | neighbor | neighbour | 1 |
+| 23.38 | Tne | The | 1 |
+| 24.5 | oif | of | 1 |
+| 24.5 | own good | good | 1 |
+| 24.6 | be their God: and I will build | build | 1 |
+| 25.15 | nations | the nations | 1 |
+| 25.27 | Dring | Drink | 1 |
+| 25.31 | judgement with the | judgment with the | 1 |
+| 25.31 | judgement | judgment | 1 |
+| 25.36 | watsed | wasted | 1 |
+| 26.11 | judgement | judgment | 1 |
+| 26.12 | you | that you | 1 |
+| 26.13 | of the evil | him of the evil | 1 |
+| 26.16 | judgement | judgment | 1 |
+| 26.19 | they had | he had | 1 |
+| 27.3 | the of | the king of | 1 |
+| 27.10 | east | cast | 1 |
+| 27.11 | Will | I will | 1 |
+| 27.19 | hosts d | hosts | 1 |
+| 27.22 | re- stored | restored | 1 |
+| 29.1 | Jeremias, the | Jeremias the | 1 |
+| 29.2 | Jerusalem : | Jerusalem: | 1 |
+| 29.8 | hoses | hosts | 1 |
+| 29.13 | And | find | 1 |
+| 29.18 | pith | with | 1 |
+| 29.22 | fire : | fire: | 1 |
+| 29.26 | in- stead | instead | 1 |
+| 29.31 | lie : | lie: | 1 |
+| 30.5 | terror : there | terror: there | 1 |
+| 30.6 | children ? why | children? why | 1 |
+| 30.7 | Is | is | 1 |
+| 30.13 | up : thou | up: thou | 1 |
+| 30.16 | captivity : and | captivity: and | 1 |
+| 30.18 | I | I will | 1 |
+| 30.18 | place | high place | 1 |
+| 30.18 | found | founded | 1 |
+| 30.19 | few : and | few: and | 1 |
+| 30.20 | be permanent | shall be permanent | 1 |
+| 30.20 | me : and | me: and | 1 |
+| 30.20 | will | will visit | 1 |
+| 30.21 | them : and | them: and | 1 |
+| 30.24 | o | of | 1 |
+| 31.1 | and | Israel, and | 1 |
+| 31.2 | people | people that | 1 |
+| 31.2 | to | go to | 1 |
+| 31.3 | with | with an | 1 |
+| 31.4 | 0 | O | 1 |
+| 31.24 | docks | flocks | 1 |
+| 31.40 | Cedron, and the corner | Cedron, and to the corner | 1 |
+| 32.2 | o | of | 1 |
+| 32.7 | akin | next akin | 1 |
+| 32.8 | cam | came | 1 |
+| 32.8 | the to | the Lord, to | 1 |
+| 32.8 | held | field | 1 |
+| 32.8 | in in | in Anathoth in | 1 |
+| 32.8 | thins | thine | 1 |
+| 32.8 | this | that this | 1 |
+| 32.17 | 0 | O | 1 |
+| 32.22 | best | hast | 1 |
+| 32.36 | pestilence : | pestilence: | 1 |
+| 32.39 | days : and | days: and | 1 |
+| 32.44 | their | back their | 1 |
+| 33.4 | rue | are | 1 |
+| 33.26 | cast; off | cast off | 1 |
+| 34.15 | to day | today | 1 |
+| 34.20 | life : and | life: and | 1 |
+| 35.6 | answered : We | answered: We | 1 |
+| 35.13 | Lord ? | Lord? | 1 |
+| 35.18 | Cod | God | 1 |
+| 36.23 | Are | fire | 1 |
+| 36.25 | burn. the | burn the | 1 |
+| 37.4 | people r | people: | 1 |
+| 37.9 | al: the | all the | 1 |
+| 37.9 | Are | fire | 1 |
+| 37.12 | who I | who | 1 |
+| 38.2 | shell | shall | 1 |
+| 38.2 | pestilence : but | pestilence: but | 1 |
+| 38.10 | end | and | 1 |
+| 39.2 | the I | the | 1 |
+| 39.18 | sword : but | sword: but | 1 |
+| 40.3 | it : and | it: and | 1 |
+| 40.4 | come : and | come: and | 1 |
+| 40.9 | Chaldeass | Chaldeans | 1 |
+| 40.15 | Oodolias | Godolias | 1 |
+| 40.16 | Codolias | Godolias | 1 |
+| 41.8 | Ismahel : Kill | Ismahel: Kill | 1 |
+| 41.10 | Masphath : the | Masphath: the | 1 |
+| 42.6 | me | we | 1 |
+| 42.10 | plane | plant | 1 |
+| 42.21 | and ;you | and you | 1 |
+| 44.21 | Sour | your | 1 |
+| 44.24 | women : Hear | women: Hear | 1 |
+| 45.1 | there | these | 1 |
+| 45.5 | thyself ? Seek | thyself? Seek | 1 |
+| 45.5 | not : for | not: for | 1 |
+| 45.5 | Lord ! but | Lord! but | 1 |
+| 46.7 | rivers ? | rivers? | 1 |
+| 46.8 | hood | flood | 1 |
+| 46.16 | our nativity | of our nativity | 1 |
+| 46.25 | upon them | and upon them | 1 |
+| 46.26 | lives, into | lives, and into | 1 |
+| 48.11 | captivity : therefore | captivity: therefore | 1 |
+| 48.20 | Amen | Arnon | 1 |
+| 48.28 | Iike | like | 1 |
+| 48.39 | confounded ! And | confounded! And | 1 |
+| 48.42 | people : because | people: because | 1 |
+| 48.45 | Kesebon | Hesebon | 1 |
+| 48.45 | Seen | Seon | 1 |
+| 49.1 | cities ? | cities? | 1 |
+| 49.16 | hill : but | hill: but | 1 |
+| 49.19 | m | me | 1 |
+| 49.25 | joy ! | joy! | 1 |
+| 49.27 | rind | and | 1 |
+| 49.28 | Nabuchodonouor | Nabuchodonosor | 1 |
+| 49.30 | Asur | Asor | 1 |
+| 49.31 | so | go | 1 |
+| 49.32 | I all | all | 1 |
+| 49.36 | fear | four | 1 |
+| 49.37 | Lord : and | Lord: and | 1 |
+| 50.3 | beast:: yea | beast: yea | 1 |
+| 50.13 | hiss | shall hiss | 1 |
+| 50.15 | every where | everywhere | 1 |
+| 50.25 | wrath : for | wrath: for | 1 |
+| 50.29 | nose | none | 1 |
+| 50.34 | name : he | name: he | 1 |
+| 50.43 | a, woman | a woman | 1 |
+| 51.14 | saying : I | saying: I | 1 |
+| 51.23 | dock | flock | 1 |
+| 51.33 | thrashingfloor | threshingfloor | 1 |
+| 51.35 | Sion : and | Sion: and | 1 |
+| 51.44 | rations | nations | 1 |
+| 51.46 | land : and | land: and | 1 |
+| 51.54 | Chaldeans : | Chaldeans: | 1 |
+| 51.57 | whose | king whose | 1 |
+| 52.1 | Jerernias | Jeremias | 1 |
+| 52.3 | t hem | them | 1 |
+| 52.7 | about, ) sad | about,) and | 1 |
+| 52.28 | captive : in | captive: in | 1 |
+
+### Source table, Jeremias (Vulgate → eng-dra)
+
+| Vulgate | eng-dra |
+|---------|---------|
+| 21.13 | 21.14 |
+| 21.14 | 21.15 |
+| 31.32 | 31.33 |
+| 31.33 | 31.35 |
+| 31.34 | 31.36 |
+| 31.35 | 31.37 |
+| 31.36 | 31.38 |
+| 31.37 | 31.39 |
+| 31.38 | 31.40 |
+| 31.39 | 31.41 |
+| 31.40 | 31.42 |

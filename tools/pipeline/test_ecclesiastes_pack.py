@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "7b822be48403624ea96a40f718db228d480c1cb3ea0a26e73459ebf34497b8cc"
-DRBO_SHA = "f90c67cf79ddd04a35ce917e005cf50f946fe5394ab6f6021f0c63b26e046c4e"
+DRBO_SHA = "5c22947f704705981768a3ec85cd259fad58fb6b63fecdf24580847217974214"
 
 
 def load(rel: str):
@@ -65,16 +65,16 @@ class EcclesiastesPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(ECCL["meta"]["gaps"]))
-        self.assertEqual("0.1.47-poc", CATALOG["version"])
-        self.assertEqual(27, CATALOG["totals"]["books"])
-        self.assertEqual(21787, CATALOG["totals"]["verses"])
-        self.assertEqual(48361, CATALOG["totals"]["glosses"])
-        self.assertEqual(364742, CATALOG["totals"]["glossHits"])
-        self.assertEqual(347418, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.48-poc", CATALOG["version"])
+        self.assertEqual(28, CATALOG["totals"]["books"])
+        self.assertEqual(23150, CATALOG["totals"]["verses"])
+        self.assertEqual(49519, CATALOG["totals"]["glosses"])
+        self.assertEqual(394327, CATALOG["totals"]["glossHits"])
+        self.assertEqual(376960, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertIn("Ecclesiastes", CATALOG["scope"])
-        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias)", CATALOG["navOrder"])
+        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias)", CATALOG["navOrder"])
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.ECCLESIASTES_SCRIBA_FINAL.read_bytes()).hexdigest())

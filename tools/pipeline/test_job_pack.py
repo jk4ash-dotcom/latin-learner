@@ -160,7 +160,7 @@ class JobPackTest(unittest.TestCase):
     def test_drbo_job_pages_are_in_the_single_drbo_pin(self):
         raw = B.DRBO_DOUAY.read_bytes()
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(raw).hexdigest())
-        self.assertEqual("f90c67cf79ddd04a35ce917e005cf50f946fe5394ab6f6021f0c63b26e046c4e", B.DRBO_DOUAY_SHA256)
+        self.assertEqual("5c22947f704705981768a3ec85cd259fad58fb6b63fecdf24580847217974214", B.DRBO_DOUAY_SHA256)
         pages = [u for u in json.loads(raw)["pages"] if "/chapter/20" in u]
         self.assertEqual([f"https://www.drbo.org/chapter/20{c:03d}.htm" for c in range(1, 43)], pages)
         for url in pages:
@@ -193,11 +193,11 @@ class JobPackTest(unittest.TestCase):
 
     def test_catalog_lists_job_after_esth(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Job")
         self.assertEqual(("Job", 19, 42, 1070, "data/books/Job.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.47-poc", "0.1.47-poc", 27, 21787, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias)"))
+        self.assertEqual(("0.1.48-poc", "0.1.48-poc", 28, 23150, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias)"))
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []
@@ -245,8 +245,8 @@ class JobPackTest(unittest.TestCase):
         self.assertEqual(("benedixerit", "will have blessed", "Future perfect."), (TOKENS["1.11#13"]["la"], g["primary"], g["note"]))
         hebrew_source = [gid for gid in {w["glossId"] for w in words(JOB)} if GLOSSES[gid]["source"] == B.JOB_HEBREW_SOURCE]
         self.assertEqual(18, len(hebrew_source))
-        self.assertEqual(1505, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
-        self.assertEqual(1769, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(1543, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1854, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(1333, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(67, sum("Greek check" in g["source"] for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if "Greek check" in json.dumps(gloss_at(ref), ensure_ascii=False)])

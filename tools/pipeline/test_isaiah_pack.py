@@ -31,15 +31,15 @@ def words(pack):
 
 class IsaiahPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.47-poc", CATALOG["version"])
-        self.assertEqual(27, CATALOG["totals"]["books"])
-        self.assertEqual(21787, CATALOG["totals"]["verses"])
-        self.assertEqual(48361, CATALOG["totals"]["glosses"])
+        self.assertEqual("0.1.48-poc", CATALOG["version"])
+        self.assertEqual(28, CATALOG["totals"]["books"])
+        self.assertEqual(23150, CATALOG["totals"]["verses"])
+        self.assertEqual(49519, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(139, CATALOG["totals"]["englishGaps"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus and Isaias (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias)"))
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias and Jeremias (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias)"))
         self.assertEqual("0.1.47-poc", ISA["meta"]["version"])
         self.assertEqual("Isa", ISA["meta"]["book"])
         self.assertEqual("Isaias", ISA["meta"]["title"])
@@ -82,7 +82,7 @@ class IsaiahPackTest(unittest.TestCase):
         isa_hebrew_notes = [g for gid, g in GLOSSES.items() if gid.endswith("_isa") and "Hebrew check:" in (g.get("note") or "")]
         self.assertEqual(90, len(isa_hebrew_notes))
         total_hebrew_notes = [g for g in GLOSSES.values() if "Hebrew check:" in (g.get("note") or "")]
-        self.assertEqual(1628, len(total_hebrew_notes))
+        self.assertEqual(1713, len(total_hebrew_notes))
 
     def test_future_perfect_lepra_and_agent_hygiene(self):
         fp_tokens = 0

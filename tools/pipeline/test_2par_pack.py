@@ -134,16 +134,16 @@ class SecondParPackTest(unittest.TestCase):
 
     def test_catalog_lists_2chr_after_1chr(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "2Chr")
         self.assertEqual(("2 Paralipomenon", 13, 36, 822, "data/books/2Chr.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.47-poc", "0.1.47-poc", 27, 21787, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.48-poc", "0.1.48-poc", 28, 23150, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.34-poc", SECOND_PAR["meta"]["version"])
         self.assertEqual(("2Chr", "2 Paralipomenon"), (SECOND_PAR["meta"]["book"], SECOND_PAR["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"2Chr.{v['chapter']}.{v['verse']}" for v in SECOND_PAR["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 48", gradle)
-        self.assertIn('versionName = "0.1.47-poc"', gradle)
+        self.assertIn("versionCode = 49", gradle)
+        self.assertIn('versionName = "0.1.48-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []

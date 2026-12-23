@@ -98,8 +98,8 @@ class JudgesPackTest(unittest.TestCase):
         self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg"], [b["osis"] for b in books][:7])
         judg = books[6]
         self.assertEqual(("Judges", 6, 21, 618, "data/books/Judg.json.gz"), (judg["title"], judg["order"], judg["chapters"], judg["verses"], judg["assetGz"]))
-        self.assertEqual((27, 21787, 0), (CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
-        self.assertEqual(("0.1.27-poc", "0.1.47-poc", "0.1.26-poc"), (JUDGES["meta"]["version"], CATALOG["version"], EARLIER[-1]["meta"]["version"]))
+        self.assertEqual((28, 23150, 0), (CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.27-poc", "0.1.48-poc", "0.1.26-poc"), (JUDGES["meta"]["version"], CATALOG["version"], EARLIER[-1]["meta"]["version"]))
         self.assertEqual(("Judg", "Judges"), (JUDGES["meta"]["book"], JUDGES["meta"]["title"]))
         self.assertEqual(["Judg"], sorted({v["book"] for v in JUDGES["verses"]} | {c["book"] for c in JUDGES["chapters"]}))
         self.assertTrue(all(v["id"] == f"Judg.{v['chapter']}.{v['verse']}" for v in JUDGES["verses"]))

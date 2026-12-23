@@ -1,0 +1,127 @@
+new glossKey,older id,same wording,surface,jerPrimary,earlierPrimary
+curated:mandavero_jer,curated:mandavero_2chr,False,mandavero,I will have commanded,I will have commanded
+curated:miserans_jer,curated:miserans_isa,False,miserans,pitying,pitying
+curated:laveris_jer,curated:laveris,False,laveris,you will have washed,you wash
+curated:maculata_jer,curated:maculata,False,maculata,stained (defiled),blemished (spotted)
+curated:peccato_jer,curated:peccato,False,peccato,sin,sin
+curated:dimiserit_jer,curated:dimiserit_1sam,False,dimiserit,will have sent away (divorced),should leave off
+curated:duxerit_jer,curated:duxerit_deu,False,duxerit,will have married (taken),will have taken (in marriage)
+curated:vestieris_jer,curated:vestieris_isa,False,vestieris,you will have clothed,you will be clothed
+curated:praevaricationes_jer,curated:praevaricationes_ps,False,prævaricationes,transgressions (rebellions),transgressions
+curated:dixeritis_jer,curated:dixeritis_4kgs,False,dixeritis,you (pl.) will have said,you will have said
+curated:feceritis_jer,curated:feceritis_1sam,False,feceritis,you (pl.) will have done,you have done
+curated:ambulaveritis_jer,curated:ambulaveritis_deu,False,ambulaveritis,you (pl.) will have walked,you (pl.) will have walked
+curated:occidere_jer,curated:occidere,False,occidere,to murder,to kill
+curated:fecerimus_jer,curated:fecerimus,False,fecerimus,we have done,we will have done
+curated:morticinum_jer,curated:morticinum_num,False,morticinum,carcass (dead body),corpse (dead body)
+curated:peccato_2_jer,curated:peccato,False,peccato,sin,sin
+curated:perierit_jer,curated:perierit_1sam,False,perierit,has perished,will have perished
+curated:deus_jer,curated:deus_num,False,Deus,God,God
+curated:misericordiam_jer,curated:misericordiam_1chr,False,misericordiam,mercy,mercy
+curated:dii_jer,curated:dii_1chr,False,Dii,gods,gods
+curated:caelos_jer,curated:caelos_1chr,False,cælos,heavens,heavens
+curated:terram_jer,curated:terram_land,False,terram,earth,land
+curated:fecerunt_jer,curated:fecerunt_made,False,fecerunt,made,made
+curated:pereant_jer,curated:pereant,False,pereant,may (they) perish,may (they) perish
+curated:terra_jer,curated:terra_land,False,terra,earth,land
+curated:caelo_jer,curated:caelo_deu,False,cælo,heaven,heaven
+curated:libandum_jer,curated:libandum,False,libandum,for pouring (a libation),for pouring (a libation)
+curated:victimam_jer,curated:victimam,False,victimam,victim (for sacrifice),victim (for sacrifice)
+curated:panem_jer,w:pan,False,panem,bread,bread
+curated:victimam_2_jer,curated:victimam,False,victimam,victim (for sacrifice),victim (for sacrifice)
+curated:haereditatem_jer,curated:haereditatem,False,hæreditatem,inheritance (possession),inheritance (possession)
+curated:visitaverit_jer,curated:visitaverit_b1,False,visitaverit,will have visited,will have visited
+curated:dixeris_jer,curated:dixeris_2sam,False,dixeris,you will have said,you will have said
+curated:rupibus_jer,curated:rupibus_job,False,rupibus,cliffs (rocks),cliffs (rocks)
+curated:obtulerint_jer,curated:obtulerint_ezra,False,obtulerint,they will have offered,will have offered
+curated:victimas_jer,curated:victimas_deu,False,victimas,grain offerings,victims (sacrifices)
+curated:fuero_jer,curated:fuero_3kgs,False,fuero,I will have been,will have been
+curated:introiero_jer,curated:introiero_ps,False,introiero,I will have entered,I will have entered
+curated:interficiam_jer,curated:interficiam_3kgs,False,interficiam,I will kill,I will kill
+curated:interfeci_jer,curated:interfeci_1chr,False,interfeci,I have killed,I have killed
+curated:occidit_jer,curated:occidit,False,occidit,went down (set),killed
+curated:sacrificantes_jer,curated:sacrificantes_wis,False,sacrificantes,sacrificing,sacrificing
+curated:egerit_jer,curated:egerit_2chr,False,egerit,will have done (repented),will have done
+curated:praeterierit_jer,curated:praeterierit,False,præterierit,will have passed by,passed
+curated:dereliquerint_jer,curated:dereliquerint_ps,False,dereliquerint,they have forsaken,they will have forsaken
+curated:fecerint_jer,curated:fecerint_they_have_done_4kgs,False,fecerint,they have done (made),(they) have done
+curated:sacrificaverunt_jer,curated:sacrificaverunt_2chr,False,sacrificaverunt,they burned incense (turned into smoke),made offerings smoke
+curated:habitaverit_jer,curated:habitaverit,False,habitaverit,will have dwelt,has dwelt (sojourns)
+curated:transfugerit_jer,curated:transfugerit,False,transfugerit,will have gone over (deserted),went over
+curated:inique_jer,curated:inique,False,inique,violently (do violence),unjustly
+curated:posuero_jer,curated:posuero_3kgs,False,posuero,I will have made (set),I will have made
+curated:adoraverint_jer,curated:adoraverint,False,adoraverint,they have worshiped,(they) worship
+curated:domine_jer,curated:domine_1chr,False,domine,"lord (human master, voc.)",O Lord
+curated:justus_jer,curated:justus,False,justus,just,just
+curated:dominus_jer,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:interrogaverit_jer,curated:interrogaverit_deu,False,interrogaverit,will have asked,will have asked
+curated:interficiam_2_jer,curated:interficiam_3kgs,False,interficiam,I will devote to destruction,I will kill
+curated:exercituum_jer,curated:exercituum_1chr,False,exercituum,of hosts,of hosts
+curated:noluerint_jer,curated:noluerint_b1,False,noluerint,they will have refused,they will have been unwilling
+curated:columbae_jer,curated:columbae,False,columbæ,of a dove (pigeon),of a dove (pigeon)
+curated:domini_jer,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:congregatus_jer,curated:congregatus,False,congregatus,assembled (gathered as an assembly),gathered
+curated:coetum_jer,curated:coetum,False,cœtum,assembly,assembly
+curated:subjecerit_jer,curated:subjecerit,False,subjecerit,will have submitted,will have subdued
+curated:noluerit_jer,curated:noluerit_deu,False,noluerit,will have refused,will have been unwilling
+curated:coeperint_jer,curated:coeperint,False,cœperint,they will have begun,will have begun
+curated:quaesieritis_jer,curated:quaesieritis_2chr,False,quæsieritis,you (pl.) will have sought,you (pl.) will have sought
+curated:audierint_jer,curated:audierint,False,audierint,they have heard (listened),(if) they (will not) hear
+curated:tabernaculorum_jer,curated:tabernaculorum_2chr,False,tabernaculorum,of tents (dwellings),of booths
+curated:tectis_jer,curated:tectis_wis,False,tectis,dwellings,roofs
+curated:coetus_jer,curated:coetus,False,cœtus,congregation,assembly
+curated:miserans_2_jer,curated:miserans_isa,False,miserans,pitying,pitying
+curated:coetus_2_jer,curated:coetus,False,cœtus,assembly,assembly
+curated:misericordia_jer,curated:misericordia_1chr,False,misericordia,mercy,mercy
+curated:liberavit_jer,curated:liberavit_1sam,False,liberavit,redeemed as kinsman,delivered
+curated:vaga_jer,curated:vaga,False,vaga,wandering (wayward),wandering (spreading)
+curated:circumdabit_jer,curated:circumdabit_4kgs,False,circumdabit,will put round,will put round
+curated:defecerint_jer,curated:defecerint_jdt,False,defecerint,they will have failed,will have failed
+curated:potuerint_jer,curated:potuerint,False,potuerint,they will have been able,they will have been able
+curated:propinquus_jer,curated:propinquus,False,propinquus,kinsman-redeemer (right of redemption),relative (near kinsman)
+curated:sacrificabant_jer,curated:sacrificabant_4kgs,False,sacrificabant,they were burning incense (turning into smoke),were sacrificing
+curated:fecero_jer,curated:fecero_1sam,False,fecero,I will have done,I will have done
+curated:remanserit_jer,curated:remanserit_1sam,False,remanserit,has remained,will have remained
+curated:misericordia_2_jer,curated:misericordia_1chr,False,misericordia,mercy,mercy
+curated:justus_2_jer,curated:justus,False,justus,just,just
+curated:incendat_jer,curated:incendat_may_turn_into_hc,False,incendat,may turn into smoke (burn incense),may turn into smoke
+curated:sacrificum_jer,curated:sacrificum_grain_offering_hc,False,sacrificum,grain offering,grain offering
+curated:exieris_jer,curated:exieris_2sam,False,exieris,you will have gone out,you will have gone out
+curated:nolueris_jer,curated:nolueris_deu,False,nolueris,you will have refused,you will have been unwilling
+curated:venerint_jer,curated:venerint_1chr,False,venerint,they will have come,will have come
+curated:occidit_2_jer,curated:occidit,False,occidit,slaughtered,killed
+curated:elegeris_jer,curated:elegeris,False,elegeris,you will have chosen,(if) you choose
+curated:munera_jer,curated:munera_lev,False,munera,grain offerings,gifts (offerings)
+curated:interfecit_jer,curated:interfecit,False,interfecit,slaughtered,killed
+curated:responderit_jer,curated:responderit_1sam,False,responderit,will have answered,will have answered
+curated:miserit_jer,curated:miserit_1chr,False,miserit,will have sent,has sent
+curated:audierimus_jer,curated:audierimus,False,audierimus,we will have heard,we will have heard
+curated:intraveritis_jer,curated:intraveritis,False,intraveritis,you (pl.) will have entered,you (pl.) will have entered
+curated:domini_2_jer,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:fugerint_jer,curated:fugerint,False,fugerint,they will have fled (escaped),they will have fled
+curated:multitudo_jer,curated:multitudo_assembly_hc_1chr,False,multitudo,assembly,assembly
+curated:sacrificemus_jer,curated:sacrificemus,False,sacrificemus,we may burn incense (turn into smoke),(that) we may sacrifice
+curated:sacrificare_jer,curated:sacrificare,False,sacrificare,to burn incense (turn into smoke),to sacrifice
+curated:sacrificium_jer,curated:sacrificium,False,sacrificium,incense offering,sacrifice
+curated:audieritis_jer,curated:audieritis_1sam,False,audieritis,you (pl.) have heard (obeyed),you will have heard
+curated:ambulaveritis_2_jer,curated:ambulaveritis_deu,False,ambulaveritis,you (pl.) have walked,you (pl.) will have walked
+curated:perrexeris_jer,curated:perrexeris,False,perrexeris,you will have gone,you go
+curated:dei_jer,curated:dei_num,False,Dei,of God,of God
+curated:praeceperit_jer,curated:praeceperit_2sam,False,præceperit,has charged (commanded),will have commanded
+curated:peccavimus_jer,curated:peccavimus,False,peccavimus,we have incurred guilt,we sinned
+curated:congregationem_jer,curated:congregationem_ps,False,congregationem,assembly,congregation (assembly)
+curated:reliquero_jer,curated:reliquero_1sam,False,reliquero,I will have left,I will have left
+curated:dominantium_jer,curated:dominantium,False,dominantium,of lords (of those who rule),of lords (of those who rule)
+curated:visita_jer,curated:visita_ps,False,visita,visit!,visit!
+curated:interfice_jer,curated:interfice_1chr,False,interfice,devote to destruction!,kill!
+curated:interficite_jer,curated:interficite,False,interficite,devote (pl.) to destruction!,kill!
+curated:dracones_jer,curated:dracones,False,dracones,serpents (large snakes),serpents (large snakes)
+curated:detraxerint_jer,curated:detraxerint_prov,False,detraxerint,they will have dragged away,they will have despised (disparaged)
+curated:cor_jer,w:cor,False,cor,heart,heart
+curated:levaverunt_jer,curated:levaverunt_1sam,False,levaverunt,lifted up,lifted up
+curated:interficite_2_jer,curated:interficite,False,interficite,devote (pl.) to destruction!,kill!
+curated:delicto_jer,curated:delicto_offense_num,False,delicto,guilt,offense
+curated:victimam_3_jer,curated:victimam,False,victimam,victim (for sacrifice),victim (for sacrifice)
+curated:ascenderit_jer,curated:ascenderit_3kgs,False,ascenderit,will have gone up,will have gone up
+curated:firmaverit_jer,curated:firmaverit,False,firmaverit,will have fortified,has confirmed
+curated:compleveris_jer,curated:compleveris_2sam,False,compleveris,you will have finished,you will have finished

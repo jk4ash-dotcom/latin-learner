@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.47-poc",
+  "version": "0.1.48-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus and Isaias (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias and Jeremias (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -275,16 +275,26 @@
       "verses": 1292,
       "asset": "data/books/Isa.json",
       "assetGz": "data/books/Isa.json.gz"
+    },
+    {
+      "osis": "Jer",
+      "title": "Jeremias",
+      "division": "Prophetic books",
+      "order": 27,
+      "chapters": 52,
+      "verses": 1363,
+      "asset": "data/books/Jer.json",
+      "assetGz": "data/books/Jer.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 27,
-    "verses": 21787,
-    "glosses": 48361,
-    "glossHits": 364742,
-    "glossCurated": 347418,
+    "books": 28,
+    "verses": 23150,
+    "glosses": 49519,
+    "glossHits": 394327,
+    "glossCurated": 376960,
     "glossStubs": 0,
     "phoneticPending": 0,
     "englishGaps": 139
