@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "f8f82ce1aec3b05b683e636e356e9cfeaf451f15009b00aa59e0bc91594f41ef"
-DRBO_SHA = "572fe6093d86eb2db0f0a6f46c355022b30d6008ca2b2ccf74aa572533f28aa6"
+DRBO_SHA = "3b8fa706b409337d50ff5c1feb1fe61db7e3718a8a41378f0ebbb1837d11920b"
 
 
 def load(rel: str):
@@ -34,7 +34,6 @@ DRBO = {k: t for k, t in B.load_drbo_douay().items() if k.startswith("Song.")}
 SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
 PINS = (ROOT / "vendor" / "SOURCE_PINS.md").read_text(encoding="utf-8")
 
-# 8:7 dederit is a conditional perfect subjunctive (si dederit), not a future perfect.
 PSUBJ_NOT_FP = {"8.7#11": "curated:dederit_song"}
 
 AUDIT_FIXES = {
@@ -59,16 +58,16 @@ class CanticlePackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(SONG["meta"]["gaps"]))
-        self.assertEqual("0.1.44-poc", CATALOG["version"])
-        self.assertEqual(24, CATALOG["totals"]["books"])
-        self.assertEqual(18464, CATALOG["totals"]["verses"])
-        self.assertEqual(43262, CATALOG["totals"]["glosses"])
-        self.assertEqual(312047, CATALOG["totals"]["glossHits"])
-        self.assertEqual(294919, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.46-poc", CATALOG["version"])
+        self.assertEqual(26, CATALOG["totals"]["books"])
+        self.assertEqual(20495, CATALOG["totals"]["verses"])
+        self.assertEqual(46662, CATALOG["totals"]["glosses"])
+        self.assertEqual(340084, CATALOG["totals"]["glossHits"])
+        self.assertEqual(322810, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertTrue(CATALOG["scope"].endswith("Psalms, Proverbs, Ecclesiastes and Canticle of Canticles (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)"))
+        self.assertTrue(CATALOG["scope"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom and Ecclesiasticus (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus)"))
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.CANTICLE_SCRIBA_FINAL.read_bytes()).hexdigest())
@@ -77,7 +76,16 @@ class CanticlePackTest(unittest.TestCase):
         self.assertIn(DRBO_SHA, PINS)
         self.assertEqual(116, len(DRBO))
         for v in SONG["verses"]:
-            self.assertEqual(B.douay_tokens(DRBO[v["id"]]), B.douay_tokens(v["english"]["text"]), v["id"])
+            self.assertEqual(DRBO[v["id"]], v["english"]["text"], v["id"])
+        by_id = {v["id"]: v["english"]["text"] for v in SONG["verses"]}
+        for ref, bad, good in (
+            ("Song.3.8", "war : every", "war: every"),
+            ("Song.3.10", "purple : the", "purple: the"),
+            ("Song.6.12", "Sulamitess : return", "Sulamitess: return"),
+        ):
+            self.assertIn(good, by_id[ref], ref)
+            self.assertNotIn(bad, by_id[ref], ref)
+            self.assertIn(f"| {ref.split('.', 1)[1]} | {bad} | {good} | 1 |", SOURCES)
 
     def test_no_future_perfects_and_conditional_perfect_subjunctive(self):
         for ref, gid in PSUBJ_NOT_FP.items():

@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "7b822be48403624ea96a40f718db228d480c1cb3ea0a26e73459ebf34497b8cc"
-DRBO_SHA = "572fe6093d86eb2db0f0a6f46c355022b30d6008ca2b2ccf74aa572533f28aa6"
+DRBO_SHA = "3b8fa706b409337d50ff5c1feb1fe61db7e3718a8a41378f0ebbb1837d11920b"
 
 
 def load(rel: str):
@@ -34,7 +34,6 @@ DRBO = {k: t for k, t in B.load_drbo_douay().items() if k.startswith("Eccl.")}
 SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
 PINS = (ROOT / "vendor" / "SOURCE_PINS.md").read_text(encoding="utf-8")
 
-# True perfect subjunctives (prohibitive ne, indirect statement/question, quasi-clauses): not future perfects.
 FP_EXEMPT_PSUBJ = {
     "5.5#1": "curated:dederis_eccl",
     "7.14#9": "curated:despexerit_eccl",
@@ -66,16 +65,16 @@ class EcclesiastesPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(ECCL["meta"]["gaps"]))
-        self.assertEqual("0.1.44-poc", CATALOG["version"])
-        self.assertEqual(24, CATALOG["totals"]["books"])
-        self.assertEqual(18464, CATALOG["totals"]["verses"])
-        self.assertEqual(43262, CATALOG["totals"]["glosses"])
-        self.assertEqual(312047, CATALOG["totals"]["glossHits"])
-        self.assertEqual(294919, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.46-poc", CATALOG["version"])
+        self.assertEqual(26, CATALOG["totals"]["books"])
+        self.assertEqual(20495, CATALOG["totals"]["verses"])
+        self.assertEqual(46662, CATALOG["totals"]["glosses"])
+        self.assertEqual(340084, CATALOG["totals"]["glossHits"])
+        self.assertEqual(322810, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertIn("Ecclesiastes", CATALOG["scope"])
-        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)", CATALOG["navOrder"])
+        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus)", CATALOG["navOrder"])
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.ECCLESIASTES_SCRIBA_FINAL.read_bytes()).hexdigest())
@@ -84,7 +83,11 @@ class EcclesiastesPackTest(unittest.TestCase):
         self.assertIn(DRBO_SHA, PINS)
         self.assertEqual(222, len(DRBO))
         for v in ECCL["verses"]:
-            self.assertEqual(B.douay_tokens(DRBO[v["id"]]), B.douay_tokens(v["english"]["text"]), v["id"])
+            self.assertEqual(DRBO[v["id"]], v["english"]["text"], v["id"])
+        by_id = {v["id"]: v["english"]["text"] for v in ECCL["verses"]}
+        self.assertIn("defence: but", by_id["Eccl.7.13"])
+        self.assertNotIn("defence : but", by_id["Eccl.7.13"])
+        self.assertIn("| 7.13 | defence : but | defence: but | 1 |", SOURCES)
 
     def test_future_perfects_and_perfect_subjunctives(self):
         fp = 0
@@ -108,7 +111,6 @@ class EcclesiastesPackTest(unittest.TestCase):
         g = GLOSSES[TOKENS["9.10#18"]["glossId"]]
         self.assertEqual("Sheol (realm of the dead)", g["primary"])
         self.assertTrue(g["note"].startswith("Latin is broader; Hebrew check:"))
-        # Different Latin rendering keeps the Latin gloss (inferos at 9:3 is not Sheol)
         g93 = GLOSSES[TOKENS["9.3#29"]["glossId"]]
         self.assertEqual("the dead", g93["primary"])
         self.assertIn("Hebrew check:", g93["note"])

@@ -25,7 +25,9 @@ object BookTitles {
         "Ps" to "Psalms",
         "Prov" to "Proverbs",
         "Eccl" to "Ecclesiastes",
-        "Song" to "Canticle of Canticles"
+        "Song" to "Canticle of Canticles",
+        "Wis" to "Wisdom",
+        "Sir" to "Ecclesiasticus"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

@@ -12,8 +12,8 @@ import build_genesis_pack as B
 import scriba_v0119
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
-BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"), ("Tob", "tobit"), ("Jdt", "judith"), ("Esth", "esther"), ("Job", "job"), ("Ps", "psalms"), ("Prov", "proverbs"), ("Eccl", "ecclesiastes"), ("Song", "canticle"))
-STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)", "(Tobias)", "(Judith)", "(Esther)", "(Job)", "(Psalms)", "(Proverbs)", "(Ecclesiastes)", "(Canticle of Canticles)")
+BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"), ("Tob", "tobit"), ("Jdt", "judith"), ("Esth", "esther"), ("Job", "job"), ("Ps", "psalms"), ("Prov", "proverbs"), ("Eccl", "ecclesiastes"), ("Song", "canticle"), ("Wis", "wisdom"), ("Sir", "sirach"))
+STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)", "(Tobias)", "(Judith)", "(Esther)", "(Job)", "(Psalms)", "(Proverbs)", "(Ecclesiastes)", "(Canticle of Canticles)", "(Wisdom)")
 OWN_BOOK_NOTES = {"curated:calcaverit_josh", "curated:confugerit_josh", "curated:reliqueris_rut"}
 
 
@@ -202,6 +202,8 @@ LOADERS = (
     ("proverbs", "proverbs_rows", "proverbs_scriba_glosses"),
     ("ecclesiastes", "ecclesiastes_rows", "ecclesiastes_scriba_glosses"),
     ("canticle", "canticle_rows", "canticle_scriba_glosses"),
+    ("wisdom", "wisdom_rows", "wisdom_scriba_glosses"),
+    ("sirach", "sirach_rows", "sirach_scriba_glosses"),
 )
 
 
@@ -216,7 +218,7 @@ class LepraCheckTest(unittest.TestCase):
                 p.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
                 with mock.patch.object(B, "LEVITICUS_SCRIBA_FINAL", p):
                     return getattr(B, loader)({})
-        rows = [dict(r) for r in getattr(B, rows_fn)()]
+        rows = [dict(getattr(B, rows_fn)()[0])]
         mutate(rows)
         with mock.patch.object(B, rows_fn, lambda: rows):
             return getattr(B, loader)({})

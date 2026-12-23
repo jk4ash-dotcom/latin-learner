@@ -1,0 +1,483 @@
+new glossKey,older id,same wording,surface,sirPrimary,earlierPrimary
+curated:vitam_sir,curated:vitam,False,vitam,life,life
+curated:verborum_sir,curated:verborum,False,verborum,of words,of words
+curated:verba_sir,curated:verba,False,verba,words,words
+curated:domini_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:deo_sir,curated:deo_god,False,Deo,God,God
+curated:dei_sir,curated:dei_num,False,Dei,of God,of God
+curated:sapientiae_sir,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:verbum_sir,w:verb,False,verbum,word,word
+curated:dei_2_sir,curated:dei_num,False,Dei,of God,of God
+curated:mandata_sir,curated:mandata_statutes_hc_1chr,False,mandata,commandments,statutes
+curated:disciplina_sir,curated:disciplina_jdt,False,disciplina,instruction (wisdom),instruction (wisdom)
+curated:altissimus_sir,curated:altissimus,False,altissimus,the Most High,the Most High
+curated:omnipotens_sir,curated:omnipotens_tob,False,omnipotens,almighty,almighty
+curated:rex_sir,w:rex,False,rex,king,king
+curated:deus_sir,curated:deus_num,False,Deus,God,God
+curated:sancto_sir,curated:sancto,False,Sancto,holy (place),holy (place)
+curated:dei_3_sir,curated:dei_num,False,Dei,of God,of God
+curated:sapientia_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:apparuerit_sir,curated:apparuerit,False,apparuerit,will have appeared,(that) has appeared
+curated:timor_sir,w:timor,False,timor,fear,fear
+curated:scientiae_sir,curated:scientiae,False,scientiæ,of knowledge,of knowledge
+curated:cor_sir,w:cor,False,cor,heart,heart
+curated:deum_sir,curated:deum_num,False,Deum,God,God
+curated:dei_4_sir,curated:dei_num,False,Dei,of God,of God
+curated:timor_2_sir,w:timor,False,Timor,fear,fear
+curated:domini_2_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:peccatum_sir,curated:peccatum_1chr,False,peccatum,sin,sin
+curated:timore_sir,w:timor,False,timore,fear,fear
+curated:dei_5_sir,curated:dei_num,False,Dei,of God,of God
+curated:justitiam_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:accesseris_sir,curated:accesseris,False,accesseris,you have approached,you will have approached
+curated:fueris_sir,curated:fueris_3kgs,False,fueris,you have been,you will have been
+curated:animae_sir,curated:animae_3kgs,False,animæ,of the soul / living beings,for (his) soul
+curated:dei_6_sir,curated:dei_num,False,Dei,of God,of God
+curated:justitia_sir,curated:justitia_3kgs,False,justitia,righteousness,righteousness
+curated:timore_2_sir,w:timor,False,timore,fear,fear
+curated:verba_2_sir,curated:verba,False,verba,words,words
+curated:intellectus_sir,curated:intellectus,False,intellectus,understanding,understanding
+curated:dei_7_sir,curated:dei_num,False,Dei,of God,of God
+curated:deo_2_sir,curated:deo_god,False,Deo,God,God
+curated:vita_sir,curated:vita,False,vita,life,life
+curated:fuerit_sir,curated:fuerit_1chr,False,fuerit,will have been,will have been
+curated:patientiam_sir,curated:patientiam_job,False,patientiam,endurance,endurance
+curated:argentum_sir,w:argent,False,argentum,silver,silver
+curated:deo_3_sir,curated:deo_god,False,Deo,God,God
+curated:timorem_sir,w:timor,False,timorem,fear,fear
+curated:corda_sir,curated:corda,False,corda,hearts,hearts
+curated:filii_sir,curated:filii_sons,False,filii,sons,sons
+curated:mandatis_sir,curated:exo_mandatis,False,mandatis,commandments,commandments
+curated:deo_4_sir,curated:deo_god,False,Deo,God,God
+curated:coeperit_sir,curated:coeperit_1sam,False,cœperit,will have begun,will have begun
+curated:mandata_2_sir,curated:mandata_statutes_hc_1chr,False,mandata,commandments,statutes
+curated:patientiam_2_sir,curated:patientiam_job,False,patientiam,endurance,endurance
+curated:sapientiae_2_sir,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:deum_2_sir,curated:deum_num,False,Deum,God,God
+curated:oratione_sir,curated:oratione_2sam,False,oratione,prayer,prayer
+curated:vita_2_sir,curated:vita,False,vita,life,life
+curated:dominis_sir,curated:dominis_2chr,False,dominis,"sovereign Lord, master",rule
+curated:patientia_sir,curated:patientia_job,False,patientia,patience,patience
+curated:defecerit_sir,curated:defecerit_2sam,False,defecerit,will have fainted,will have fainted
+curated:matris_sir,curated:matris,False,matris,of the mother,of the mother
+curated:justitia_2_sir,curated:justitia_3kgs,False,justitia,"almsgiving, charitable deed",righteousness
+curated:quaesieris_sir,curated:quaesieris_1chr,False,quæsieris,you have sought,you will have sought
+curated:deus_2_sir,curated:deus_num,False,Deus,God,God
+curated:sapientia_2_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:sapientiam_sir,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:justitiae_sir,curated:justitiae,False,justitiæ,"almsgiving, charitable deed",of justice (righteousness)
+curated:deus_3_sir,curated:deus_num,False,Deus,God,God
+curated:eleemosynam_sir,curated:eleemosynam_tob,False,eleemosynam,alms,alms
+curated:despexeris_sir,curated:despexeris_2sam,False,despexeris,you have despised,you have despised
+curated:afflixeris_sir,curated:afflixeris_2chr,False,afflixeris,you have afflicted,you will have afflicted
+curated:anima_sir,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:justitiae_2_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:scientiam_sir,curated:scientiam_2chr,False,scientiam,skill,skill
+curated:intellectum_sir,curated:intellectum,False,intellectum,understanding,understanding
+curated:justitiae_3_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:inimici_sir,curated:inimici_levfix,False,inimici,enemies,enemies
+curated:mendacium_sir,curated:mendacium,False,mendacium,lie,lie
+curated:scientia_sir,curated:scientia_2chr,False,scientia,knowledge / skill,knowledge
+curated:justitiae_4_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:mendacio_sir,curated:mendacio_job,False,mendacio,lie,lie
+curated:justitia_3_sir,curated:justitia_3kgs,False,justitia,righteousness,righteousness
+curated:anima_2_sir,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:inimicos_sir,curated:inimicos,False,inimicos,enemies,enemies
+curated:iniquas_sir,curated:iniquas_job,False,iniquas,unjust (wicked),violent (unjust)
+curated:dixeris_sir,curated:dixeris_2sam,False,dixeris,you have said,you will have said
+curated:vita_3_sir,curated:vita,False,vita,life,life
+curated:altissimus_2_sir,curated:altissimus,False,Altissimus,the Most High,the Most High
+curated:lingua_sir,curated:lingua,False,lingua,with the tongue,with the tongue
+curated:domini_3_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:justitiae_5_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:verbo_sir,curated:verbo_deu,False,verbo,word,word
+curated:amico_sir,curated:amico,False,amico,friend,friend
+curated:inimicus_sir,curated:inimicus,False,inimicus,enemy,enemy
+curated:verbum_2_sir,w:verb,False,Verbum,word,word
+curated:absconderit_sir,curated:absconderit,False,absconderit,will have hidden,hid
+curated:auri_sir,curated:auri,False,auri,of gold,of gold
+curated:argenti_sir,curated:argenti,False,argenti,of silver,of silver
+curated:sapientia_3_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:dei_8_sir,curated:dei_num,False,Dei,of God,of God
+curated:intellectus_2_sir,curated:intellectus,False,intellectus,understanding,understanding
+curated:vitae_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:inclinaveris_sir,curated:inclinaveris_prov,False,inclinaveris,you will have inclined,you will have inclined
+curated:corde_sir,w:cord,False,corde,heart,heart
+curated:dei_9_sir,curated:dei_num,False,Dei,of God,of God
+curated:laudis_sir,curated:laudis_tob,False,laudis,of praise,of praise
+curated:videris_sir,curated:videris_3kgs,False,videris,you will have seen,you will have seen
+curated:deum_3_sir,curated:deum_num,False,Deum,God,God
+curated:cordis_sir,curated:cordis_1chr,False,cordis,of the heart,of the heart
+curated:deus_4_sir,curated:deus_num,False,Deus,God,God
+curated:deo_5_sir,curated:deo_god,False,Deo,God,God
+curated:altissimo_sir,curated:altissimo_ps,False,altissimo,high,high
+curated:deus_5_sir,curated:deus_num,False,Deus,God,God
+curated:oderis_sir,curated:oderis_f1,False,oderis,you have hated,you should hate
+curated:timore_3_sir,w:timor,False,timore,fear,fear
+curated:domini_4_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:servum_sir,curated:servum_b1,False,servum,household servant,servant
+curated:servus_sir,curated:servus_num,False,Servus,household servant,servant
+curated:feceris_sir,curated:feceris_1chr,False,feceris,you will have done,you will have done
+curated:deum_4_sir,curated:deum_num,False,Deum,God,God
+curated:anima_3_sir,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:sacerdotes_sir,curated:sacerdotes,False,sacerdotes,priests,priests
+curated:mandatum_sir,curated:mandatum_1chr,False,mandatum,commandment,commandment
+curated:initia_sir,curated:exo_initia_a524,False,initia,beginnings (firstfruits),(first) portions
+curated:argentum_2_sir,w:argent,False,argentum,silver,silver
+curated:inimico_sir,curated:inimico_2sam,False,inimico,enemy,enemy
+curated:peccatorum_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:spoponderis_sir,curated:spoponderis_prov,False,spoponderis,you will have become surety,you will have become surety (pledged)
+curated:consilium_sir,curated:consilium_1chr,False,consilium,counsel,counsel
+curated:consilium_2_sir,curated:consilium_1chr,False,consilium,counsel,counsel
+curated:cor_2_sir,w:cor,False,cor,heart,heart
+curated:accesseris_2_sir,curated:accesseris,False,accesseris,you will have approached,you will have approached
+curated:mortis_sir,curated:mortis,False,mortis,of death,of death
+curated:prudentibus_sir,curated:prudentibus_prov,False,prudentibus,to the prudent (wise),aware
+curated:dei_10_sir,curated:dei_num,False,Dei,of God,of God
+curated:praeceptis_sir,curated:praeceptis_3kgs,False,præceptis,precepts (commands),precepts (commands)
+curated:altissimi_sir,curated:altissimi,False,Altissimi,of the Most High,of the Most High
+curated:sapientia_4_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:seniorum_sir,curated:seniorum_1chr,False,seniorum,of the elders,of the elders
+curated:memineris_sir,curated:memineris,False,memineris,you may remember,you may remember
+curated:animam_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:tenuerit_sir,curated:tenuerit_prov,False,tenuerit,will have held fast,will have held fast
+curated:deus_6_sir,curated:deus_num,False,Deus,God,God
+curated:servo_sir,curated:servo_num,False,Servo,household servant,servant
+curated:peccantem_sir,curated:peccantem_prov,False,Peccantem,sinning (one who sins),transgressing (rebelling)
+curated:timorem_2_sir,w:timor,False,timorem,fear,fear
+curated:laudes_sir,curated:laudes_2chr,False,laudes,praises,recommend
+curated:altissimi_2_sir,curated:altissimi,False,Altissimi,of the Most High,of the Most High
+curated:fueris_2_sir,curated:fueris_3kgs,False,fueris,you will have been,you will have been
+curated:paupertas_sir,curated:paupertas_tob,False,paupertas,poverty,poverty
+curated:sapientia_5_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:disciplina_2_sir,curated:disciplina_jdt,False,disciplina,instruction (wisdom),instruction (wisdom)
+curated:scientia_2_sir,curated:scientia_2chr,False,scientia,knowledge / skill,knowledge
+curated:legis_sir,curated:legis,False,legis,of the law,of the law
+curated:mors_sir,curated:mors,False,mors,death,death
+curated:testamento_sir,curated:testamento_ps,False,testamento,"covenant, pact",will
+curated:mandatorum_sir,curated:mandatorum,False,mandatorum,of the commandments,of the commandments
+curated:peccatorum_2_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:deo_6_sir,curated:deo_god,False,Deo,God,God
+curated:laudes_2_sir,curated:laudes_2chr,False,laudes,praises,recommend
+curated:maculam_sir,curated:maculam_deu,False,maculam,blemish (stain),blemish (spot)
+curated:alienigenam_sir,curated:alienigenam_neh,False,alienigenam,stranger (foreigner),stranger (foreigner)
+curated:benefeceris_sir,curated:benefeceris_ps,False,benefeceris,you will have done good,you will have done good
+curated:domino_sir,curated:domino_abl,False,Domino,the LORD (YHWH),the LORD (YHWH)
+curated:dederis_sir,curated:dederis_3kgs,False,dederis,you have given,you will have given
+curated:declinaveris_sir,curated:declinaveris,False,declinaveris,you will have turned aside,you will have turned aside
+curated:invenerit_sir,curated:invenerit_1sam,False,invenerit,will have found,will have found
+curated:inimicus_2_sir,curated:inimicus,False,inimicus,enemy,enemy
+curated:tetigerit_sir,curated:tetigerit,False,tetigerit,will have touched,touches / touched
+curated:superbiam_sir,curated:superbiam,False,superbiam,pride,pride
+curated:habueris_sir,curated:habueris_2chr,False,habueris,you will have had,you will have had
+curated:deo_7_sir,curated:deo_god,False,Deo,God,God
+curated:sapientia_6_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:vita_4_sir,curated:vita,False,vita,life,life
+curated:deum_5_sir,curated:deum_num,False,Deum,God,God
+curated:sancto_2_sir,curated:sancto,False,sancto,holy (place),holy (place)
+curated:ceciderit_sir,curated:ceciderit_1sam,False,ceciderit,will have fallen,will have fallen
+curated:superbia_sir,curated:superbia,False,superbia,with pride,with pride
+curated:verbo_2_sir,curated:verbo_deu,False,verbo,word,word
+curated:aurum_sir,curated:aurum,False,aurum,gold,gold
+curated:fecerit_sir,curated:fecerit_3kgs,False,fecerit,will have done,did
+curated:testamentum_sir,curated:testamentum_ps,False,testamentum,"covenant, pact",testament (covenant)
+curated:pauperi_sir,curated:pauperi,False,pauperi,poor (man),poor (man)
+curated:justitiam_2_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:justitia_4_sir,curated:justitia_3kgs,False,justitia,righteousness,righteousness
+curated:dei_11_sir,curated:dei_num,False,Dei,of God,of God
+curated:justitiae_6_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:vitae_2_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:sapientiae_3_sir,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:intellectus_3_sir,curated:intellectus,False,intellectus,understanding,understanding
+curated:laus_sir,curated:laus,False,laus,praise,praise
+curated:laus_2_sir,curated:laus,False,laus,praise,praise
+curated:feceris_2_sir,curated:feceris_1chr,False,feceris,you have done,you will have done
+curated:consilii_sir,curated:consilii_2chr,False,consilii,debate,debate
+curated:placuerit_sir,curated:placuerit_3kgs,False,placuerit,will have pleased,will have pleased
+curated:filiorum_sir,curated:filiorum,False,filiorum,of the sons (children),of the sons (children)
+curated:patria_sir,curated:patria_esth,False,patria,native land (country),native land (country)
+curated:peccatis_sir,curated:peccatis,False,peccatis,sins,sins
+curated:verbi_sir,curated:verbi_neh,False,verbi,of the word,of the word
+curated:cordis_2_sir,curated:cordis_1chr,False,cordis,of the heart,of the heart
+curated:misericordia_sir,curated:misericordia_1chr,False,misericordia,"almsgiving, charitable deed",mercy
+curated:intellectum_2_sir,curated:intellectum,False,intellectum,understanding,understanding
+curated:conspexerit_sir,curated:conspexerit,False,conspexerit,will have beheld,has seen
+curated:deus_7_sir,curated:deus_num,False,Deus,God,God
+curated:sapientiam_2_sir,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:consilium_3_sir,curated:consilium_1chr,False,consilium,counsel,counsel
+curated:testamentum_2_sir,curated:testamentum_ps,False,Testamentum,"covenant, pact",testament (covenant)
+curated:justitiam_3_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:justitiae_7_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:dei_12_sir,curated:dei_num,False,Dei,of God,of God
+curated:orationis_sir,curated:orationis_eccl,False,orationis,prayer,of a speech
+curated:sancti_sir,curated:sancti_1chr,False,sancti,holy,of the Holy (place)
+curated:mortem_sir,w:mort,False,mortem,death,death
+curated:misericordia_2_sir,curated:misericordia_1chr,False,misericordia,"almsgiving, charitable deed",mercy
+curated:rex_2_sir,w:rex,False,rex,king,king
+curated:gratia_sir,curated:gratia_2sam,False,gratia,kindness,kindness
+curated:cordis_3_sir,curated:cordis_1chr,False,cordis,of the heart,of the heart
+curated:justitiam_4_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:medicinam_sir,curated:medicinam_prov,False,medicinam,remedy (healing),remedy (healing)
+curated:dei_13_sir,curated:dei_num,False,Dei,of God,of God
+curated:animam_2_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:justitiam_5_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:vitae_3_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:iniquitate_sir,curated:iniquitate_iniquity_2sam,False,iniquitate,iniquity / wickedness,iniquity
+curated:vita_5_sir,curated:vita,False,vita,life,life
+curated:animam_3_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:corde_2_sir,w:cord,False,corde,heart,heart
+curated:intellexerit_sir,curated:intellexerit,False,intellexerit,he has understood,has understood (realizes)
+curated:dixerit_sir,curated:dixerit_3kgs,False,dixerit,he has said,he will have said
+curated:dixerit_2_sir,curated:dixerit_3kgs,False,dixerit,will have said,he will have said
+curated:peccatorum_3_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:timore_4_sir,w:timor,False,timore,fear,fear
+curated:altissimi_3_sir,curated:altissimi,False,Altissimi,of the Most High,of the Most High
+curated:verbum_3_sir,w:verb,False,verbum,word,word
+curated:humilitate_sir,curated:humilitate_ps,False,humilitate,insignificance,insignificance
+curated:oratione_2_sir,curated:oratione_2sam,False,oratione,prayer,prayer
+curated:peccatum_2_sir,curated:peccatum_1chr,False,peccatum,sin,sin
+curated:animam_4_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:levabit_sir,curated:levabit_f1,False,levabit,will lift up,shall wave (as a wave offering)
+curated:gratiae_sir,curated:gratiae_wis,False,gratiæ,of grace (favor),to grace (bounty)
+curated:justitiam_6_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:judicum_sir,curated:judicum,False,judicum,of judges,of judges
+curated:peccatorum_4_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:justitiam_7_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:cor_3_sir,w:cor,False,Cor,heart,heart
+curated:sapientiam_3_sir,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:audierit_sir,curated:audierit_1sam,False,audierit,will have heard,will have heard
+curated:manserit_sir,curated:manserit_job,False,manserit,will have remained,will have remained
+curated:filio_sir,w:fili,False,filio,to the son,son
+curated:verbum_4_sir,w:verb,False,verbum,word,word
+curated:abieris_sir,curated:abieris_1sam,False,abieris,you have gone away,you will have gone away
+curated:peccato_sir,curated:peccato,False,peccato,sin,sin
+curated:praeceptis_2_sir,curated:praeceptis_3kgs,False,præceptis,precepts (commands),precepts (commands)
+curated:dei_14_sir,curated:dei_num,False,Dei,of God,of God
+curated:evenerint_sir,curated:evenerint_1sam,False,evenerint,they will have come to pass,will have come to pass
+curated:deus_8_sir,curated:deus_num,False,Deus,God,God
+curated:custodierit_sir,curated:custodierit_1chr,False,custodierit,will have kept,(he) kept
+curated:dei_15_sir,curated:dei_num,False,Dei,of God,of God
+curated:servus_2_sir,curated:servus_num,False,servus,household servant,servant
+curated:juraverit_sir,curated:juraverit,False,juraverit,will have sworn,has sworn
+curated:deus_9_sir,curated:deus_num,False,Deus,God,God
+curated:anima_4_sir,curated:anima_soul_person,False,Anima,soul (person),soul (person)
+curated:incendat_sir,curated:incendat_may_turn_into_hc,False,incendat,may kindle (burn),may turn into smoke
+curated:corda_2_sir,curated:corda,False,corda,hearts,hearts
+curated:intellexerit_2_sir,curated:intellexerit,False,intellexerit,will have understood,has understood (realizes)
+curated:timorem_3_sir,w:timor,False,timorem,fear,fear
+curated:domini_5_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:deliquit_sir,curated:deliquit_2chr,False,deliquit,has sinned (offended),did wrong (has offended)
+curated:deo_8_sir,curated:deo_god,False,Deo,God,God
+curated:ecclesiis_sir,curated:ecclesiis_ps,False,ecclesiis,in assemblies,assemblies
+curated:sancta_sir,curated:sancta,False,sancta,holy,holy
+curated:laudem_sir,curated:laudem_2chr,False,laudem,praise,thank offering
+curated:corda_3_sir,curated:corda,False,corda,hearts,hearts
+curated:domini_6_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:sanctorum_sir,curated:sanctorum_of_holies_1chr,False,sanctorum,of holy (things),of holies
+curated:sion_sir,curated:sion_1chr,False,Sion,Sion (proper name: Zion),Sion (proper name: Zion)
+curated:mater_sir,curated:mater,False,mater,mother,mother
+curated:timoris_sir,curated:timoris_tob,False,timoris,of fear,of fear
+curated:sanctae_sir,curated:sanctae,False,sanctæ,of holy,of holy
+curated:gratia_2_sir,curated:gratia_2sam,False,gratia,kindness,kindness
+curated:vitae_4_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:vitam_2_sir,curated:vitam,False,vitam,life,life
+curated:vitae_5_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:testamentum_3_sir,curated:testamentum_ps,False,testamentum,"covenant, pact",testament (covenant)
+curated:israel_sir,curated:israel,False,Israël,Israel,Israel
+curated:david_sir,curated:david_1chr,False,David,David (proper name),David (proper name)
+curated:regem_sir,w:reg,False,regem,king,king
+curated:sapientiam_4_sir,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:domino_2_sir,curated:domino_abl,False,Domino,the LORD (YHWH),the LORD (YHWH)
+curated:sapientiam_5_sir,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:sanctum_sir,curated:sanctum,False,sanctum,holy,holy
+curated:intellectus_4_sir,curated:intellectus,False,intellectus,understanding,understanding
+curated:amicum_sir,curated:amicum,False,amicum,friend,friend
+curated:justitiam_8_sir,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:auri_2_sir,curated:auri,False,auri,of gold,of gold
+curated:scientiam_2_sir,curated:scientiam_2chr,False,scientiam,skill,skill
+curated:timor_3_sir,w:timor,False,Timor,fear,fear
+curated:dei_16_sir,curated:dei_num,False,Dei,of God,of God
+curated:peccatorum_5_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:ambulaverit_sir,curated:ambulaverit_3kgs,False,ambulaverit,will have walked,has walked
+curated:inimicorum_sir,curated:inimicorum_3kgs,False,inimicorum,of the enemies,of the enemies
+curated:vitae_6_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:sancta_2_sir,curated:sancta,False,sancta,holy,holy
+curated:mandata_3_sir,curated:mandata_statutes_hc_1chr,False,mandata,commandments,statutes
+curated:dei_17_sir,curated:dei_num,False,Dei,of God,of God
+curated:corde_3_sir,w:cord,False,corde,heart,heart
+curated:sanctae_2_sir,curated:sanctae,False,sanctæ,of holy,of holy
+curated:laudes_3_sir,curated:laudes_2chr,False,laudes,praises,recommend
+curated:iniquitates_sir,curated:iniquitates,False,iniquitates,iniquities,iniquities
+curated:sanctus_sir,curated:sanctus,False,sanctus,holy,holy
+curated:verbum_5_sir,w:verb,False,verbum,word,word
+curated:anima_5_sir,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:amici_sir,curated:amici,False,amici,of a friend,of a friend
+curated:animae_2_sir,curated:animae_3kgs,False,animæ,of the soul / living beings,for (his) soul
+curated:consilium_4_sir,curated:consilium_1chr,False,consilium,counsel,counsel
+curated:deo_9_sir,curated:deo_god,False,Deo,God,God
+curated:timorem_4_sir,w:timor,False,timorem,fear,fear
+curated:dei_18_sir,curated:dei_num,False,Dei,of God,of God
+curated:ignorantiam_sir,curated:ignorantiam,False,ignorantiam,ignorance,ignorance (inadvertence)
+curated:lingua_2_sir,curated:lingua,False,lingua,with the tongue,with the tongue
+curated:mortem_2_sir,w:mort,False,mortem,death,death
+curated:amicum_2_sir,curated:amicum,False,amicum,friend,friend
+curated:infernus_sir,curated:infernus_job,False,infernus,"Hades, realm of the dead",Sheol (realm of the dead)
+curated:linguam_sir,w:lingu,False,linguam,language,tongue
+curated:lingua_3_sir,curated:lingua,False,lingua,with the tongue,with the tongue
+curated:inimicorum_2_sir,curated:inimicorum_3kgs,False,inimicorum,of the enemies,of the enemies
+curated:mortem_3_sir,w:mort,False,mortem,death,death
+curated:potuerit_sir,curated:potuerit_3kgs,False,potuerit,will have been able,could
+curated:beneficio_sir,curated:beneficio_esth,False,beneficio,by kindness (benefit),by the kindness
+curated:pecuniam_sir,curated:pecuniam_2chr,False,pecuniam,"silver, silver money",money
+curated:corde_4_sir,w:cord,False,corde,heart,heart
+curated:pauperis_sir,curated:pauperis,False,pauperis,of the poor (man),of the poor (man)
+curated:inimicum_sir,curated:inimicum,False,inimicum,enemy,enemy
+curated:mandatum_2_sir,curated:mandatum_1chr,False,mandatum,commandment,commandment
+curated:domini_7_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:amicorum_sir,w:amic,False,amicorum,"friendly, dear, fond of","friendly, dear, fond of"
+curated:animae_3_sir,curated:animae_3kgs,False,animæ,of the soul / living beings,for (his) soul
+curated:animae_4_sir,curated:animae_3kgs,False,animæ,of the soul / living beings,for (his) soul
+curated:justitiae_8_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:argento_sir,curated:argento,False,argento,silver,silver
+curated:census_sir,curated:census_neh,False,census,wealth (substance),of the record (register)
+curated:perseverans_sir,curated:perseverans_f1,False,perseverans,persevering (steadfast),persistent (lasting)
+curated:iniquitatis_sir,curated:iniquitatis,False,iniquitatis,of iniquity,of iniquity
+curated:deo_10_sir,curated:deo_god,False,Deo,God,God
+curated:animam_5_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:offensionis_sir,curated:offensionis_4kgs,False,offensionis,of stumbling (offense),of offence
+curated:vita_6_sir,curated:vita,False,vita,life,life
+curated:domino_3_sir,curated:domino_abl,False,Domino,the LORD (YHWH),the LORD (YHWH)
+curated:sanctorum_2_sir,curated:sanctorum_of_holies_1chr,False,sanctorum,of holy (things),of holies
+curated:viderit_sir,curated:viderit_1sam,False,viderit,will have seen,has seen
+curated:vitam_3_sir,curated:vitam,False,vitam,life,life
+curated:mors_2_sir,curated:mors,False,mors,death,death
+curated:verbum_6_sir,w:verb,False,verbum,word,word
+curated:sapientia_7_sir,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:auri_3_sir,curated:auri,False,auri,of gold,of gold
+curated:auri_4_sir,curated:auri,False,auri,of gold,of gold
+curated:gratia_3_sir,curated:gratia_2sam,False,gratia,kindness,kindness
+curated:benedictionem_sir,curated:benedictionem_1sam,False,benedictionem,blessing (present),blessing (present)
+curated:animae_5_sir,curated:animae_3kgs,False,animæ,of the soul / living beings,for (his) soul
+curated:mandata_4_sir,curated:mandata_statutes_hc_1chr,False,mandata,commandments,statutes
+curated:dei_19_sir,curated:dei_num,False,Dei,of God,of God
+curated:praeceptum_sir,curated:praeceptum_statute_hc_1chr,False,præceptum,command,statute
+curated:servum_2_sir,curated:servum_b1,False,servum,household servant,servant
+curated:verbum_7_sir,w:verb,False,verbum,word,word
+curated:expertus_sir,curated:expertus_esth,False,expertus,having experienced (tried),having experienced
+curated:maculata_sir,curated:maculata,False,maculata,defiled (stained),blemished (spotted)
+curated:dominus_sir,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:justitiae_9_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:deus_10_sir,curated:deus_num,False,Deus,God,God
+curated:tangit_sir,curated:tangit,False,tangit,touches,touches
+curated:iniquitate_2_sir,curated:iniquitate_iniquity_2sam,False,iniquitate,iniquity / wickedness,iniquity
+curated:peccatis_2_sir,curated:peccatis,False,peccatis,sins,sins
+curated:misericordiam_sir,curated:misericordiam_1chr,False,misericordiam,"almsgiving, charitable deed",mercy
+curated:peccatis_3_sir,curated:peccatis,False,peccatis,sins,sins
+curated:decimas_sir,curated:decimas_tenths,False,decimas,tenths,tenths
+curated:sacrificum_sir,curated:sacrificum_grain_offering_hc,False,sacrificum,sacrificial (priest / offering),grain offering
+curated:dominus_2_sir,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:deum_6_sir,curated:deum_num,False,Deum,God,God
+curated:patientiam_3_sir,curated:patientiam_job,False,patientiam,endurance,endurance
+curated:dei_20_sir,curated:dei_num,False,Dei,of God,of God
+curated:deus_11_sir,curated:deus_num,False,deus,God,God
+curated:verbis_sir,curated:verbis,False,verbis,words,words
+curated:servorum_sir,curated:servorum_1chr,False,servorum,of the servants,of the servants
+curated:justitiae_10_sir,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:amicus_sir,curated:amicus,False,amicus,friend,friend
+curated:praesumptio_sir,curated:praesumptio_eccl,False,præsumptio,presumption (boldness),presumption
+curated:justitia_5_sir,curated:justitia_3kgs,False,justitia,righteousness,righteousness
+curated:sancto_3_sir,curated:sancto,False,sancto,holy (place),holy (place)
+curated:cognoveris_sir,curated:cognoveris_1chr,False,cognoveris,you will have known,(you) have known
+curated:timorem_5_sir,w:timor,False,timorem,fear,fear
+curated:dei_21_sir,curated:dei_num,False,Dei,of God,of God
+curated:sancti_2_sir,curated:sancti_1chr,False,sancti,holy,of the Holy (place)
+curated:verbum_8_sir,w:verb,False,Verbum,word,word
+curated:altissimus_3_sir,curated:altissimus,False,Altissimus,the Most High,the Most High
+curated:medicamenta_sir,curated:medicamenta_tob,False,medicamenta,medicines (remedies),medicines
+curated:altissimus_4_sir,curated:altissimus,False,Altissimus,the Most High,the Most High
+curated:mundabit_sir,curated:mundabit,False,mundabit,will cleanse,shall cleanse (declare clean)
+curated:judicis_sir,curated:judicis,False,judicis,of the judge,of the judge
+curated:animam_6_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:lege_sir,curated:lege,False,lege,law,law
+curated:altissimi_4_sir,curated:altissimi,False,Altissimi,of the Most High,of the Most High
+curated:voluerit_sir,curated:voluerit_1chr,False,voluerit,will have willed,has wanted
+curated:testamenti_sir,curated:testamenti,False,testamenti,"covenant, pact",of the covenant (testament)
+curated:requieverit_sir,curated:requieverit,False,requieverit,will have rested,it rested
+curated:gratiam_sir,curated:gratiam_num,False,gratiam,favor,favor
+curated:sanctis_sir,curated:sanctis,False,sanctis,holy (things),holy (things)
+curated:melodiam_sir,curated:melodiam_1chr,False,melodiam,melody (song),melody
+curated:inferno_sir,curated:inferno_job,False,inferno,"Hades, realm of the dead",Sheol (realm of the dead)
+curated:peccatorum_6_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:peccatorum_7_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:domini_8_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:fueritis_sir,curated:fueritis_3kgs,False,fueritis,you (pl.) will have been,you (pl.) will have been
+curated:testamento_2_sir,curated:testamento_ps,False,testamento,"covenant, pact",will
+curated:steteris_sir,curated:steteris_1sam,False,steteris,you have stood,you should stand still
+curated:gratiam_2_sir,curated:gratiam_num,False,gratiam,favor,favor
+curated:amicorum_2_sir,w:amic,False,amicorum,"friendly, dear, fond of","friendly, dear, fond of"
+curated:senioribus_sir,curated:senioribus,False,senioribus,elders (old men),elders (old men)
+curated:iniquitas_sir,curated:iniquitas_1sam,False,iniquitas,iniquity,iniquity
+curated:iniquitas_2_sir,curated:iniquitas_1sam,False,iniquitas,iniquity,iniquity
+curated:dominus_3_sir,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:scientiam_3_sir,curated:scientiam_2chr,False,scientiam,skill,skill
+curated:consilio_sir,curated:consilio_1chr,False,consilio,counsel,counsel
+curated:dominus_4_sir,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:omnipotens_2_sir,curated:omnipotens_tob,False,omnipotens,almighty,almighty
+curated:potueritis_sir,curated:potueritis,False,potueritis,you (pl.) will have been able,you (pl.) will have been able
+curated:laude_sir,curated:laude_esth,False,laude,praise,praise
+curated:fuerint_sir,curated:fuerint_3kgs,False,fuerint,they have been,will have been
+curated:sancta_3_sir,curated:sancta,False,sancta,holy,holy
+curated:testamento_3_sir,curated:testamento_ps,False,testamento,"covenant, pact",will
+curated:testamentum_4_sir,curated:testamentum_ps,False,testamentum,"covenant, pact",testament (covenant)
+curated:dominus_5_sir,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:misericordiae_sir,curated:misericordiae_2chr,False,misericordiæ,of mercy,of mercy
+curated:gratiam_3_sir,curated:gratiam_num,False,gratiam,favor,favor
+curated:templo_sir,curated:templo_1chr,False,templo,"sanctuary, inner temple",temple
+curated:laudem_2_sir,curated:laudem_2chr,False,laudem,praise,thank offering
+curated:sacrificium_sir,curated:sacrificium,False,sacrificium,sacrifice,sacrifice
+curated:successor_sir,curated:successor_successor_hc,False,successor,successor,successor
+curated:dei_22_sir,curated:dei_num,False,Dei,of God,of God
+curated:sanctus_2_sir,curated:sanctus,False,sanctus,holy,holy
+curated:sancto_4_sir,curated:sancto,False,sancto,holy (place),holy (place)
+curated:sanctorum_3_sir,curated:sanctorum_of_holies_1chr,False,sanctorum,of holy (things),of holies
+curated:omnipotentem_sir,curated:omnipotentem_job,False,omnipotentem,the Almighty,the Almighty
+curated:vitae_7_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:vitae_8_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:omnipotentem_2_sir,curated:omnipotentem_job,False,omnipotentem,the Almighty,the Almighty
+curated:dominum_sir,curated:dominum_lord_1chr,False,Dominum,the LORD (YHWH),lord
+curated:deum_7_sir,curated:deum_num,False,Deum,God,God
+curated:vitae_9_sir,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:inimicorum_3_sir,curated:inimicorum_3kgs,False,inimicorum,of the enemies,of the enemies
+curated:salomon_sir,curated:salomon_1chr,False,Salomon,Salomon (proper name: Solomon),Salomon (proper name: Solomon)
+curated:patribus_sir,curated:patribus_fathers,False,patribus,fathers,fathers
+curated:praecepta_sir,curated:praecepta_precepts_commandments_1chr,False,præcepta,precepts (commandments),precepts (commandments)
+curated:domini_9_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:dei_23_sir,curated:dei_num,False,Dei,of God,of God
+curated:domini_10_sir,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:mortem_4_sir,w:mort,False,mortem,death,death
+curated:deo_11_sir,curated:deo_god,False,Deo,God,God
+curated:rabsacen_sir,curated:rabsacen_4kgs,False,Rabsacen,Rabsaces (proper name: Rabshakeh),Rabsaces (proper name: Rabshakeh)
+curated:peccatorum_8_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:inimicis_sir,curated:inimicis,False,inimicis,enemies,enemies
+curated:peccatorum_9_sir,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:pietatem_sir,curated:pietatem_esth,False,pietatem,godliness (piety),loyalty (piety)
+curated:peccatum_3_sir,curated:peccatum_1chr,False,peccatum,sin,sin
+curated:timorem_6_sir,w:timor,False,timorem,fear,fear
+curated:matris_2_sir,curated:matris,False,matris,of the mother,of the mother
+curated:templum_sir,curated:templum_1chr,False,templum,"sanctuary, inner temple",temple
+curated:mortem_5_sir,w:mort,False,mortem,death,death
+curated:animam_7_sir,curated:animam_num,False,animam,soul (self),soul (self)
+curated:templum_2_sir,curated:templum_1chr,False,templum,"sanctuary, inner temple",temple
+curated:templo_2_sir,curated:templo_1chr,False,templo,"sanctuary, inner temple",temple
+curated:dei_24_sir,curated:dei_num,False,Dei,of God,of God
+curated:regis_sir,curated:regis,False,Regis,of the king,of the king
+curated:deum_8_sir,curated:deum_num,False,Deum,God,God
+curated:orationem_sir,curated:orationem_3kgs,False,orationem,prayer,prayer
+curated:matris_3_sir,curated:matris,False,matris,of the mother,of the mother
+curated:dei_25_sir,curated:dei_num,False,Dei,of God,of God
+curated:oratio_sir,curated:oratio_2chr,False,Oratio,speech,speech
+curated:filii_2_sir,curated:filii_sons,False,filii,sons,sons
+curated:deum_9_sir,curated:deum_num,False,Deum,God,God
+curated:dominum_2_sir,curated:dominum_lord_1chr,False,Dominum,the LORD (YHWH),lord
+curated:laudem_3_sir,curated:laudem_2chr,False,laudem,praise,thank offering
+curated:templum_3_sir,curated:templum_1chr,False,templum,"sanctuary, inner temple",temple

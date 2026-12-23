@@ -1,0 +1,124 @@
+new glossKey,older id,same wording,surface,wisPrimary,earlierPrimary
+curated:judicium_wis,curated:judicium_num,False,judicium,judgment,judgment
+curated:deum_wis,curated:deum_num,False,Deum,God,God
+curated:dei_wis,curated:dei_num,False,Dei,of God,of God
+curated:justitiae_wis,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:diaboli_wis,curated:diaboli_3kgs,False,diaboli,of the devil,of the devil
+curated:mortis_wis,curated:mortis,False,mortis,of death,of death
+curated:respectus_wis,curated:respectus_ps,False,respectus,looking back,looking back
+curated:justi_wis,curated:justi_4kgs,False,justi,just,just
+curated:creatura_wis,curated:creatura_jdt,False,creatura,creature,creature
+curated:deum_2_wis,curated:deum_num,False,Deum,God,God
+curated:dei_2_wis,curated:dei_num,False,Dei,of God,of God
+curated:sapientiae_wis,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:iniquo_wis,curated:iniquo_2chr,False,iniquo,wicked,wicked
+curated:vitae_wis,curated:vitae_3kgs,False,vitæ,of life / lives,of life
+curated:fuerint_wis,curated:fuerint_3kgs,False,fuerint,they will have been,will have been
+curated:eduxerit_wis,curated:eduxerit_num_b1,False,eduxerit,she will have withdrawn,brought out
+curated:iniquis_wis,curated:iniquis_ps,False,iniquis,unjust,unjust
+curated:fuerit_wis,curated:fuerit_1chr,False,fuerit,he will have been,will have been
+curated:sensus_wis,curated:sensus_4kgs,False,sensus,senses,sense (hearing)
+curated:malitia_wis,curated:malitia_1chr,False,malitia,"worthlessness, triviality",wickedness
+curated:deo_wis,curated:deo_god,False,Deo,God,God
+curated:iniquitatum_wis,curated:iniquitatum_job,False,iniquitatum,of iniquities,of iniquities
+curated:dei_3_wis,curated:dei_num,False,Dei,of God,of God
+curated:mortuus_wis,curated:mortuus,False,mortuus,died (dead),died (dead)
+curated:vitam_wis,curated:vitam,False,vitam,life,life
+curated:deus_wis,curated:deus_num,False,Deus,God,God
+curated:intelligentiae_wis,curated:intelligentiae_job,False,intelligentiæ,intelligence,intelligence
+curated:praeterierit_wis,curated:praeterierit,False,præterierit,it will have passed by,passed
+curated:inferno_wis,curated:inferno_job,False,inferno,hell (the underworld),Sheol (realm of the dead)
+curated:cogitatio_wis,curated:cogitatio,False,cogitatio,"care, concern",thought
+curated:sancto_wis,curated:sancto,False,sancto,holy (place),holy (place)
+curated:venti_wis,curated:venti_2sam,False,venti,of the wind,of the wind
+curated:sapientia_wis,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:cogitationes_wis,curated:cogitationes,False,cogitationes,thoughts,thoughts
+curated:justitiae_2_wis,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:deus_2_wis,curated:deus_num,False,Deus,God,God
+curated:reges_wis,curated:reges,False,reges,kings,kings
+curated:custodierint_wis,curated:custodierint_3kgs,False,custodierint,they will have kept,(they) will have kept
+curated:justa_wis,curated:justa,False,justa,just (true),just (true)
+curated:juste_wis,curated:juste,False,juste,"justly, rightly, lawfully, legitimately, justifiably",justly
+curated:providentia_wis,curated:providentia_jdt,False,providentia,"thought, purpose",providence
+curated:lumen_wis,curated:lumen_tob,False,lumen,light,light
+curated:sapientiae_2_wis,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:dei_4_wis,curated:dei_num,False,Dei,of God,of God
+curated:lucem_wis,curated:lucem_1sam,False,lucem,light (acc.),light
+curated:regnis_wis,curated:regnis_1chr,False,regnis,kingdoms,kingdoms
+curated:lumen_2_wis,curated:lumen_tob,False,lumen,light,light
+curated:sapientia_2_wis,curated:sapientia,False,sapientia,"understanding, practical wisdom",wisdom
+curated:disciplina_wis,curated:disciplina_jdt,False,disciplina,instruction (wisdom),instruction (wisdom)
+curated:virtutes_wis,curated:virtutes_ps,False,virtutes,"workings, activities",strengths
+curated:dei_5_wis,curated:dei_num,False,Dei,of God,of God
+curated:lucis_wis,curated:lucis_2chr,False,lucis,of light,Lucius
+curated:nationes_wis,curated:nationes,False,nationes,nations,nations
+curated:luci_wis,curated:luci_4kgs,False,luci,to light,of the grove
+curated:disciplinae_wis,curated:disciplinae_prov,False,disciplinæ,"knowledge, understanding",of instruction (discipline)
+curated:virtutem_wis,curated:virtutem_1chr,False,virtutem,strength,strength
+curated:scientiae_wis,curated:scientiae,False,scientiæ,of knowledge,of knowledge
+curated:cogitationis_wis,curated:cogitationis_ps,False,cogitationis,thinking,thinking
+curated:sapientia_3_wis,curated:sapientia,False,sapientia,"understanding, practical wisdom",wisdom
+curated:sapientiae_3_wis,curated:sapientiae,False,sapientiæ,"understanding, practical wisdom",of wisdom
+curated:cordis_wis,curated:cordis_1chr,False,cordis,of the heart,of the heart
+curated:deus_3_wis,curated:deus_num,False,Deus,God,God
+curated:providentiae_wis,curated:providentiae_tob,False,providentiæ,of providence (care),of providence (care)
+curated:dederis_wis,curated:dederis_3kgs,False,dederis,you will have given,you will have given
+curated:miseris_wis,curated:miseris_3kgs,False,miseris,you will have sent,you will have sent
+curated:domine_wis,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:deo_2_wis,curated:deo_god,False,Deo,God,God
+curated:homicidii_wis,curated:homicidii_of_murder_hc,False,homicidii,of murder,of murder
+curated:aqua_wis,curated:aqua,False,aqua,water,water
+curated:misericordia_wis,curated:misericordia_1chr,False,misericordia,"tender affection, compassion",mercy
+curated:observant_wis,curated:observant_esth,False,observant,they keep (observe),they observe
+curated:sapientia_4_wis,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:justum_wis,curated:justum,False,justum,just (right),just (right)
+curated:dei_6_wis,curated:dei_num,False,Dei,of God,of God
+curated:justis_wis,curated:justis_esth,False,justis,just,just
+curated:luce_wis,curated:luce_3kgs,False,luce,light,light
+curated:mare_wis,w:mare,False,mare,sea,sea
+curated:ignium_wis,curated:ignium,False,ignium,of fires,of fires
+curated:virtuti_wis,curated:virtuti_jdt,False,virtuti,"might, dominion",to virtue
+curated:domine_2_wis,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:sacrificia_wis,curated:sacrificia,False,sacrificia,sacrifices,sacrifices
+curated:poenitentiae_wis,curated:poenitentiae_job,False,pœnitentiæ,of repentance,regret
+curated:dominus_wis,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:volueris_wis,curated:volueris_1chr,False,volueris,you will have willed,you will have wanted
+curated:scientia_wis,curated:scientia_2chr,False,scientia,knowledge / skill,knowledge
+curated:solem_wis,curated:solem,False,solem,sun,sun
+curated:anima_wis,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:mare_2_wis,w:mare,False,mare,sea,sea
+curated:idolum_wis,curated:idolum,False,idolum,idol,idol
+curated:tentationem_wis,curated:tentationem_tob,False,tentationem,snare (temptation),trial
+curated:sacrificia_2_wis,curated:sacrificia,False,sacrificia,sacrifices,sacrifices
+curated:iniqua_wis,curated:iniqua_prov,False,iniqua,unjust,violence
+curated:deum_3_wis,curated:deum_num,False,deum,God,God
+curated:regibus_wis,curated:regibus_1chr,False,regibus,kings,kings
+curated:homicidium_wis,curated:homicidium_killing_manslaughter_hc,False,homicidium,murder,killing (manslaughter)
+curated:dei_7_wis,curated:dei_num,False,Dei,of God,of God
+curated:anima_2_wis,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:justitiam_wis,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:justitiam_2_wis,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:virtutem_2_wis,curated:virtutem_1chr,False,virtutem,"might, power",strength
+curated:sculpta_wis,curated:sculpta,False,sculpta,engraved,engraved
+curated:anima_3_wis,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:terrae_wis,curated:terrae_of_the_land,False,terræ,of the land,of the land
+curated:spiritum_wis,curated:spiritum,False,spiritum,spirit,spirit
+curated:iniquis_2_wis,curated:iniquis_ps,False,iniquis,unjust,unjust
+curated:domine_3_wis,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:exierit_wis,curated:exierit_1sam,False,exierit,it will have gone out,will have come out
+curated:nationem_wis,curated:nationem_esth,False,nationem,nation,nation
+curated:angelorum_wis,curated:angelorum_ps,False,angelorum,of angels,of angels
+curated:crediderint_wis,curated:crediderint,False,crediderint,they will have believed,(if) they (will not) believe
+curated:domine_4_wis,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:verba_wis,curated:verba,False,verba,words,words
+curated:iniqui_wis,curated:iniqui_job,False,iniqui,unjust,unjust
+curated:sapientiae_4_wis,curated:sapientiae,False,sapientiæ,"understanding, practical wisdom",of wisdom
+curated:tenebrarum_wis,curated:tenebrarum_deut,False,tenebrarum,of darkness,of darkness
+curated:sanctis_wis,curated:sanctis,False,Sanctis,holy (things),holy (things)
+curated:justorum_wis,curated:justorum_2sam,False,justorum,of the just,of the just
+curated:sacrificabant_wis,curated:sacrificabant_4kgs,False,sacrificabant,they were sacrificing,were sacrificing
+curated:justi_2_wis,curated:justi_4kgs,False,justi,just,just
+curated:justitiae_3_wis,curated:justitiae,False,justitiæ,"divinity, divine nature",of justice (righteousness)
+curated:justos_wis,curated:justos_3kgs,False,justos,righteous,righteous
+curated:mortis_2_wis,curated:mortis,False,mortis,of death,of death
+curated:populis_wis,curated:populis,False,populis,peoples,peoples

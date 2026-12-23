@@ -21,6 +21,7 @@ class JoinedVerseTest {
             it.ensureBook("2Sam")
             it.ensureBook("Jdt")
             it.ensureBook("Ps")
+            it.ensureBook("Sir")
         }
     }
 
@@ -80,10 +81,25 @@ class JoinedVerseTest {
     }
 
     @Test
+    fun sirach29_17ShowsTheJoinLineAndSirach29_16CarriesTheSharedEnglishOnce() {
+        val host = repo.verse("Sir.29.16")!!.english
+        val joined = repo.verse("Sir.29.17")!!.english
+        assertTrue(host.text.endsWith("and better than the spear:"))
+        assertNull(host.joinedWith)
+        assertNull(DouayCopy.joinedLine(host))
+        assertEquals("", joined.text)
+        assertEquals("Sir.29.16", joined.joinedWith)
+        assertEquals("Joined with verse 16: the Douay–Rheims prints this verse's English there.", DouayCopy.joinedLine(joined))
+        val chapter = repo.chaptersFor("Sir").first { it.chapter == 29 }.verseIds
+        assertEquals(listOf("Sir.29.16", "Sir.29.17"), chapter.subList(15, 17))
+    }
+
+    @Test
     fun aVerseWithoutTheFieldStillParses() {
         assertNull(EnglishLine(text = "x").joinedWith)
         assertEquals(1, repo.chaptersFor("2Sam").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
         assertEquals(1, repo.chaptersFor("Jdt").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
         assertEquals(3, repo.chaptersFor("Ps").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
+        assertEquals(1, repo.chaptersFor("Sir").flatMap { it.verseIds }.count { repo.verse(it)!!.english.joinedWith != null })
     }
 }

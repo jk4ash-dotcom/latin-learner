@@ -130,16 +130,16 @@ class FirstEsdrasPackTest(unittest.TestCase):
 
     def test_catalog_lists_ezra_after_2chr(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Ezra")
         self.assertEqual(("1 Esdras", 14, 10, 280, "data/books/Ezra.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.44-poc", "0.1.44-poc", 24, 18464, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.46-poc", "0.1.46-poc", 26, 20495, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.35-poc", FIRST_ESDRAS["meta"]["version"])
         self.assertEqual(("Ezra", "1 Esdras"), (FIRST_ESDRAS["meta"]["book"], FIRST_ESDRAS["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Ezra.{v['chapter']}.{v['verse']}" for v in FIRST_ESDRAS["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 45", gradle)
-        self.assertIn('versionName = "0.1.44-poc"', gradle)
+        self.assertIn("versionCode = 47", gradle)
+        self.assertIn('versionName = "0.1.46-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []

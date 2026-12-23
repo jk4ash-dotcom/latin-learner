@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "09c53eec28d3581170fdb5a10ab1fac7d887330b81740cbb5409a15cc9d72dba"
-DRBO_SHA = "572fe6093d86eb2db0f0a6f46c355022b30d6008ca2b2ccf74aa572533f28aa6"
+DRBO_SHA = "3b8fa706b409337d50ff5c1feb1fe61db7e3718a8a41378f0ebbb1837d11920b"
 
 
 def load(rel: str):
@@ -74,15 +74,15 @@ class ProverbsPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(PROV["meta"]["gaps"]))
-        self.assertEqual("0.1.44-poc", CATALOG["version"])
-        self.assertEqual(24, CATALOG["totals"]["books"])
-        self.assertEqual(18464, CATALOG["totals"]["verses"])
-        self.assertEqual(43262, CATALOG["totals"]["glosses"])
-        self.assertEqual(312047, CATALOG["totals"]["glossHits"])
-        self.assertEqual(294919, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.46-poc", CATALOG["version"])
+        self.assertEqual(26, CATALOG["totals"]["books"])
+        self.assertEqual(20495, CATALOG["totals"]["verses"])
+        self.assertEqual(46662, CATALOG["totals"]["glosses"])
+        self.assertEqual(340084, CATALOG["totals"]["glossHits"])
+        self.assertEqual(322810, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)", CATALOG["navOrder"])
+        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus)", CATALOG["navOrder"])
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.PROVERBS_SCRIBA_FINAL.read_bytes()).hexdigest())
@@ -111,17 +111,14 @@ class ProverbsPackTest(unittest.TestCase):
     def test_hebrew_checks_and_chesed_ruling(self):
         prov_heb = [gid for gid, g in GLOSSES.items() if g.get("source") == B.PROVERBS_HEBREW_SOURCE]
         self.assertEqual(27, len(prov_heb))
-        # Spot-check non-chesed CHANGE (Sheol, Abaddon, Rephaim, kinsman-redeemer)
         self.assertEqual("Sheol (realm of the dead)", GLOSSES[TOKENS["1.12#3"]["glossId"]]["primary"])
         self.assertEqual("Abaddon (destruction)", GLOSSES[TOKENS["15.11#2"]["glossId"]]["primary"])
         self.assertEqual("Rephaim (shades of the dead)", GLOSSES[TOKENS["9.18#5"]["glossId"]]["primary"])
         self.assertEqual("kinsman-redeemer (go'el)", GLOSSES[TOKENS["23.11#0"]["glossId"]]["primary"])
-        # Spot-check chesed standing ruling: Latin gloss kept as mercy/clemency + Hebrew check note
         for ref in ("3.3#0", "14.22#4", "16.6#0", "20.28#0", "21.21#4"):
             g = GLOSSES[TOKENS[ref]["glossId"]]
             self.assertEqual("mercy", g["primary"], ref)
             self.assertIn("Hebrew check:", g["note"], ref)
-        # Spot-check UNCERTAIN (8:30 componens amon crux)
         g830 = GLOSSES[TOKENS["8.30#4"]["glossId"]]
         self.assertIn("Hebrew check:", g830["note"])
 

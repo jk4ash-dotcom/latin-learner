@@ -43,6 +43,8 @@ GENERATED = [
     "app/src/main/assets/data/books/Prov.json.gz",
     "app/src/main/assets/data/books/Eccl.json.gz",
     "app/src/main/assets/data/books/Song.json.gz",
+    "app/src/main/assets/data/books/Wis.json.gz",
+    "app/src/main/assets/data/books/Sir.json.gz",
     "reports/pack_2paralipomenon.json",
     "reports/pack_1esdras.json",
     "reports/pack_2esdras.json",
@@ -54,6 +56,8 @@ GENERATED = [
     "reports/pack_prov.json",
     "reports/pack_eccl.json",
     "reports/pack_song.json",
+    "reports/pack_wis.json",
+    "reports/pack_sir.json",
     "reports/pack_ruth.json",
 ]
 

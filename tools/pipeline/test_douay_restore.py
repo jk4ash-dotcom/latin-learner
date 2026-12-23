@@ -13,9 +13,9 @@ import build_genesis_pack as B
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SOURCES = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
 DRBO = B.load_drbo_douay()
-PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song")}
+PACKS = {osis: json.loads(gzip.decompress((DATA / "books" / f"{osis}.json.gz").read_bytes())) for osis in ("Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir")}
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
-ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS), "Deut": B.parse_douay(B.DOUAY_DEUTERONOMY), "Josh": B.parse_douay(B.DOUAY_JOSHUA), "Judg": B.parse_douay(B.DOUAY_JUDGES), "Ruth": B.parse_douay(B.DOUAY_RUTH), "1Sam": B.parse_douay(B.DOUAY_FIRST_KINGS), "2Sam": B.parse_douay(B.DOUAY_SECOND_KINGS), "1Kgs": B.parse_douay(B.DOUAY_THIRD_KINGS), "2Kgs": B.parse_douay(B.DOUAY_FOURTH_KINGS), "1Chr": B.parse_douay(B.DOUAY_FIRST_PAR), "2Chr": B.parse_douay(B.DOUAY_SECOND_PAR), "Ezra": B.parse_douay(B.DOUAY_FIRST_ESDRAS), "Neh": B.parse_douay(B.DOUAY_SECOND_ESDRAS), "Tob": B.parse_douay(B.DOUAY_TOBIT), "Jdt": B.parse_douay(B.DOUAY_JUDITH), "Esth": B.parse_douay(B.DOUAY_ESTHER), "Job": B.parse_douay(B.DOUAY_JOB), "Ps": B.parse_douay(B.DOUAY_PSALMS), "Prov": B.parse_douay(B.DOUAY_PROVERBS), "Eccl": B.parse_douay(B.DOUAY_ECCLESIASTES), "Song": B.parse_douay(B.DOUAY_CANTICLE)}
+ENG = {"Gen": B.parse_douay(B.DOUAY), "Exo": B.parse_douay(B.DOUAY_EXODUS), "Lev": B.parse_douay(B.DOUAY_LEVITICUS), "Deut": B.parse_douay(B.DOUAY_DEUTERONOMY), "Josh": B.parse_douay(B.DOUAY_JOSHUA), "Judg": B.parse_douay(B.DOUAY_JUDGES), "Ruth": B.parse_douay(B.DOUAY_RUTH), "1Sam": B.parse_douay(B.DOUAY_FIRST_KINGS), "2Sam": B.parse_douay(B.DOUAY_SECOND_KINGS), "1Kgs": B.parse_douay(B.DOUAY_THIRD_KINGS), "2Kgs": B.parse_douay(B.DOUAY_FOURTH_KINGS), "1Chr": B.parse_douay(B.DOUAY_FIRST_PAR), "2Chr": B.parse_douay(B.DOUAY_SECOND_PAR), "Ezra": B.parse_douay(B.DOUAY_FIRST_ESDRAS), "Neh": B.parse_douay(B.DOUAY_SECOND_ESDRAS), "Tob": B.parse_douay(B.DOUAY_TOBIT), "Jdt": B.parse_douay(B.DOUAY_JUDITH), "Esth": B.parse_douay(B.DOUAY_ESTHER), "Job": B.parse_douay(B.DOUAY_JOB), "Ps": B.parse_douay(B.DOUAY_PSALMS), "Prov": B.parse_douay(B.DOUAY_PROVERBS), "Eccl": B.parse_douay(B.DOUAY_ECCLESIASTES), "Song": B.parse_douay(B.DOUAY_CANTICLE), "Wis": B.parse_douay(B.DOUAY_WISDOM)}
 LEVITICUS_KEPT = {
     (22, 19): ("beeves", "calves"), (22, 21): ("beeves", "calves"), (9, 4): ("to day", "today"), (25, 18): ("fulfil", "fulfill"),
     (3, 14): ("parts :", "parts:"), (8, 12): ("him :", "him:"), (10, 9): ("generations :", "generations:"), (11, 11): ("detestable :", "detestable:"),
@@ -76,7 +76,7 @@ class DouayRestoreTest(unittest.TestCase):
                 self.assertEqual(max(scores.values()), scores[src[1]], (osis, c, v, src))
 
     def test_restores_are_drbo_verbatim_and_the_only_gaps(self):
-        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}, "Josh": {(2, 10), (18, 21)}, "Judg": {(6, 10)}, "Ruth": set(), "1Sam": set(), "2Sam": {(5, 10)}, "1Kgs": set(), "2Kgs": set(), "1Chr": set(), "2Chr": set(), "Ezra": set(), "Neh": set(), "Tob": set(), "Jdt": set(), "Esth": set(), "Job": {(32, 18), (39, 34)}, "Ps": {(15, 10), (42, 5), (72, 5), (72, 6), (125, 6), (127, 3), (135, 26), (141, 4), (144, 13)}, "Prov": set(), "Eccl": set(), "Song": set()},
+        self.assertEqual({"Gen": {(20, 16), (27, 23), (38, 16), (38, 26), (40, 9)}, "Exo": {(9, 21)}, "Lev": set(), "Deut": {(1, 43), (11, 32), (26, 7)}, "Josh": {(2, 10), (18, 21)}, "Judg": {(6, 10)}, "Ruth": set(), "1Sam": set(), "2Sam": {(5, 10)}, "1Kgs": set(), "2Kgs": set(), "1Chr": set(), "2Chr": set(), "Ezra": set(), "Neh": set(), "Tob": set(), "Jdt": set(), "Esth": set(), "Job": {(32, 18), (39, 34)}, "Ps": {(15, 10), (42, 5), (72, 5), (72, 6), (125, 6), (127, 3), (135, 26), (141, 4), (144, 13)}, "Prov": set(), "Eccl": set(), "Song": set(), "Wis": set(), "Sir": set()},
                          {osis: set(table) for osis, table in B.DRBO_RESTORES.items()})
         for osis in ("Gen", "Exo", "Lev", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra"):
             joined = B.DOUAY_JOINED.get(osis, {})
@@ -88,7 +88,7 @@ class DouayRestoreTest(unittest.TestCase):
                 self.assertEqual(DRBO[f"{osis}.{key[0]}.{key[1]}"], text)
                 self.assertEqual((text, B.DRBO_RESTORE_SOURCE), tuple(verses(osis)[key]["english"][f] for f in ("text", "source")))
                 self.assertIn(f"| {osis} {key[0]}.{key[1]} | https://www.drbo.org/chapter/", SOURCES)
-        self.assertEqual(115, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(116, CATALOG["totals"]["englishGaps"])
         self.assertEqual(86, len(PACKS["Num"]["meta"]["gaps"]))
 
     def test_deut_1_43_and_26_7_are_restored_from_drbo_where_eng_dra_holds_a_dummy_and_a_cut_off_verse(self):
@@ -123,7 +123,7 @@ class DouayRestoreTest(unittest.TestCase):
                         self.assertIn(f"| {key[0]}.{key[1]} | {wrong} | {right} | {count} |", SOURCES)
                 self.assertEqual(text, shipped[key]["english"]["text"], (osis, key))
         counts = {osis: [(len(t), sum(len(f) for f in t.values())) for t in tables] for osis, tables in B.DOUAY_FIXES.items()}
-        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)], "Deut": [(58, 59), (24, 25)], "Josh": [(37, 39), (21, 22)], "Judg": [(19, 19), (5, 6)], "Ruth": [(1, 1)], "1Sam": [(21, 23), (19, 20)], "2Sam": [(24, 25), (3, 4)], "1Kgs": [(78, 81), (4, 4)], "2Kgs": [(70, 75), (4, 5)], "1Chr": [(54, 58), (3, 3)], "2Chr": [(68, 72), (9, 9)], "Ezra": [(21, 21), (1, 1)], "Neh": [(46, 53), (1, 1)], "Tob": [(1, 1), (2, 3)], "Jdt": [(18, 18), (2, 2)], "Esth": [(19, 19), (4, 6)], "Job": [(145, 163), (1, 1)], "Ps": [(104, 123), (285, 302)], "Prov": [(33, 34), (21, 21)], "Eccl": [(7, 7), (0, 0)], "Song": [(3, 3), (0, 0)]}, counts)
+        self.assertEqual({"Gen": [(239, 261), (69, 76)], "Exo": [(28, 30), (25, 27)], "Lev": [(43, 45), (2, 2)], "Deut": [(58, 59), (24, 25)], "Josh": [(37, 39), (21, 22)], "Judg": [(19, 19), (5, 6)], "Ruth": [(1, 1)], "1Sam": [(21, 23), (19, 20)], "2Sam": [(24, 25), (3, 4)], "1Kgs": [(78, 81), (4, 4)], "2Kgs": [(70, 75), (4, 5)], "1Chr": [(54, 58), (3, 3)], "2Chr": [(68, 72), (9, 9)], "Ezra": [(21, 21), (1, 1)], "Neh": [(46, 53), (1, 1)], "Tob": [(1, 1), (2, 3)], "Jdt": [(18, 18), (2, 2)], "Esth": [(19, 19), (4, 6)], "Job": [(145, 163), (1, 1)], "Ps": [(104, 123), (285, 302)], "Prov": [(33, 34), (21, 21)], "Eccl": [(7, 7), (1, 1)], "Song": [(3, 3), (3, 3)], "Wis": [(7, 7), (2, 2)], "Sir": []}, counts)
         self.assertEqual({(14, 36): (("after- wards", "afterwards", 1),), (25, 30): (("can- not", "cannot", 1),)}, B.LEVITICUS_DOUAY_LINE_BREAK_FIXES)
         self.assertIn("### Douay line-break fixes, Leviticus", SOURCES)
 

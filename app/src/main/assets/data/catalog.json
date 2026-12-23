@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.44-poc",
+  "version": "0.1.46-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes and Canticle of Canticles (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom and Ecclesiasticus (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -245,18 +245,38 @@
       "verses": 116,
       "asset": "data/books/Song.json",
       "assetGz": "data/books/Song.json.gz"
+    },
+    {
+      "osis": "Wis",
+      "title": "Wisdom",
+      "division": "Wisdom books",
+      "order": 24,
+      "chapters": 19,
+      "verses": 439,
+      "asset": "data/books/Wis.json",
+      "assetGz": "data/books/Wis.json.gz"
+    },
+    {
+      "osis": "Sir",
+      "title": "Ecclesiasticus",
+      "division": "Wisdom books",
+      "order": 25,
+      "chapters": 51,
+      "verses": 1592,
+      "asset": "data/books/Sir.json",
+      "assetGz": "data/books/Sir.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 24,
-    "verses": 18464,
-    "glosses": 43262,
-    "glossHits": 312047,
-    "glossCurated": 294919,
+    "books": 26,
+    "verses": 20495,
+    "glosses": 46662,
+    "glossHits": 340084,
+    "glossCurated": 322810,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 115
+    "englishGaps": 116
   }
 }
