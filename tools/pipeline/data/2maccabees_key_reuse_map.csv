@@ -210,7 +210,7 @@ curated:audiret_2macc,curated:audiret,False,audiret,might hear,might hear
 curated:audito_2macc,curated:audito,False,Audito,having heard,having heard
 curated:audivimus_2macc,curated:audivimus,False,audivimus,we heard,we heard
 curated:augmenta_2macc,curated:augmenta_prov,False,augmenta,increases (additions),increases (additions)
-curated:aulam_2macc,curated:aulam_1macc,False,aulam,hall,hall
+curated:aulam_2macc,curated:aulam_1macc,False,aulam,"palace, royal quarters","palace, royal quarters"
 curated:aurea_2macc,curated:aurea_num,False,aurea,golden,golden
 curated:auream_2macc,curated:auream,False,auream,golden,golden
 curated:aureis_2macc,curated:aureis,False,aureis,golden,golden
@@ -361,7 +361,7 @@ curated:cominus_2macc,curated:cominus_3kgs,False,cominus,hand to hand,hand to ha
 curated:commentariis_2macc,curated:commentariis_2chr,False,commentariis,records,records
 curated:commiscuit_2macc,curated:commiscuit_2sam,False,Commiscuit,kneaded,kneaded
 curated:commiserunt_2macc,curated:commiserunt_sir,False,commiserunt,"bring together, unite, join, connect","bring together, unite, join, connect"
-curated:commisit_2macc,curated:commisit_1macc,False,commisit,brought together,brought together
+curated:commisit_2macc,curated:commisit_1macc,False,commisit,"joined battle, committed, entrusted","joined battle, committed, entrusted"
 curated:committere_2macc,curated:committere_sir,False,committere,"to bring together, unite, join, connect","to bring together, unite, join, connect"
 curated:commoti_2macc,curated:commoti_ps,False,commoti,shaken,shaken
 curated:commune_2macc,curated:commune_deu,False,commune,common (all together),common (all together)
@@ -409,7 +409,7 @@ curated:consecuti_2macc,curated:consecuti_1sam,False,consecuti,overtook,overtook
 curated:consecutus_2macc,curated:consecutus,False,consecutus,having overtaken,having overtaken
 curated:conserva_2macc,curated:conserva_3kgs,False,conserva,keep!,keep!
 curated:conservabant_2macc,curated:conservabant,False,conservabant,were saving (alive),were saving (alive)
-curated:conservare_2macc,curated:conservare_1macc,False,conservare,to keep ,to keep 
+curated:conservare_2macc,curated:conservare_1macc,False,conservare,to keep,to keep
 curated:conservet_2macc,curated:conservet_ps,False,conservet,may keep safe,may keep safe
 curated:considerabat_2macc,curated:considerabat,False,considerabat,was considering,was considering
 curated:considerans_2macc,curated:considerans_job,False,Considerans,examining,examining
@@ -421,7 +421,7 @@ curated:consolabitur_2macc,curated:consolabitur,False,consolabitur,will comfort,
 curated:conspersi_2macc,curated:conspersi,False,conspersi,mixed,mixed
 curated:conspicit_2macc,curated:conspicit_sir,False,conspicit,beholds (sees),beholds (sees)
 curated:constanter_2macc,curated:constanter_1macc,False,constanter,firmly,firmly
-curated:constantes_2macc,curated:constantes_1macc,False,constantes,ing,ing
+curated:constantes_2macc,curated:constantes_1macc,False,constantes,steadfast,steadfast
 curated:consternatus_2macc,curated:consternatus,False,consternatus,dismayed / thrown into confusion,dismayed / thrown into confusion
 curated:constitue_2macc,curated:constitue_num,False,Constitue,appoint,appoint
 curated:constituere_2macc,curated:constituere_isa,False,constituere,to set up,to set up
@@ -495,7 +495,7 @@ curated:credita_2macc,curated:credita_1chr,False,credita,entrusted,entrusted
 curated:creditam_2macc,curated:creditam,False,creditam,entrusted,entrusted
 curated:crepidinem_2macc,curated:crepidinem,False,crepidinem,edge / bank,edge / bank
 curated:crescens_2macc,curated:crescens_1chr,False,crescens,growing,growing
-curated:criminibus_2macc,curated:criminibus_1macc,False,criminibus,,
+curated:criminibus_2macc,curated:criminibus_1macc,False,criminibus,charges,charges
 curated:cruciatus_2macc,curated:cruciatus_eccl,False,cruciatus,tormented,tormented
 curated:crudelem_2macc,curated:crudelem_job,False,crudelem,cruel,cruel
 curated:crudelis_2macc,curated:crudelis_job,False,crudelis,cruel,cruel
@@ -551,12 +551,12 @@ curated:datus_2macc,curated:datus_ps,False,datus,given,given
 curated:datae_2macc,curated:datae,False,datæ,given,given
 curated:david_2macc,curated:david_1sam,False,David,David (proper name),David (proper name)
 curated:de_2macc,curated:de_from,False,De,from,from
-curated:debellabat_2macc,curated:debellabat_1macc,False,debellabat,was fighting  a finish,was fighting  a finish
+curated:debellabat_2macc,curated:debellabat_1macc,False,debellabat,was subduing,was subduing
 curated:decem_2macc,curated:decem_2chr,False,decem,ten,ten
 curated:deceptus_2macc,curated:deceptus,False,deceptus,deceived,deceived
 curated:decimus_2macc,curated:decimus_1chr,False,decimus,tenth,tenth
 curated:decipi_2macc,curated:decipi_eccl,False,decipi,to be deceived,to be deceived
-curated:declarabat_2macc,curated:declarabat_1macc,False,declarabat,was ing known,was ing known
+curated:declarabat_2macc,curated:declarabat_1macc,False,declarabat,was showing,was showing
 curated:decori_2macc,curated:decori_2sam,False,decori,comely,comely
 curated:decoris_2macc,curated:decoris_ps,False,decoris,glory,glory
 curated:decorum_2macc,curated:decorum_1chr,False,decorum,comely,comely
@@ -762,7 +762,7 @@ curated:elephantorum_2macc,curated:elephantorum_3kgs,False,elephantorum,of eleph
 curated:elephantos_2macc,curated:elephantos_1macc,False,elephantos,elephant,elephant
 curated:eloquio_2macc,curated:eloquio_prov,False,eloquio,in speech (utterance),in speech (utterance)
 curated:enim_2macc,curated:enim,False,enim,for,for
-curated:enuntiavit_2macc,curated:enuntiavit_1macc,False,Enuntiavit,ed ,ed 
+curated:enuntiavit_2macc,curated:enuntiavit_1macc,False,Enuntiavit,reported,reported
 curated:eo_2macc,curated:eo_him,False,Eo,him,him
 curated:eodem_2macc,curated:eodem,False,Eodem,(the) same,(the) same
 curated:eorum_2macc,curated:eorum_their,False,eorum,their,their
@@ -824,10 +824,10 @@ curated:exercitatus_2macc,curated:exercitatus_ps,False,exercitatus,practiced,pra
 curated:exercitu_2macc,curated:exercitu_jdg,False,exercitu,army,army
 curated:exercitum_2macc,curated:exercitum_jdg,False,exercitum,army,army
 curated:exercitus_2macc,curated:exercitus_army_host,False,exercitus,army (host),army (host)
-curated:exiit_2macc,curated:exiit_1macc,False,exiit, , 
+curated:exiit_2macc,curated:exiit_1macc,False,exiit,went out,went out
 curated:exire_2macc,curated:exire,False,exire,to go out,to go out
 curated:exisset_2macc,curated:exisset_jdt,False,exisset,she had gone out,she had gone out
-curated:existimantes_2macc,curated:existimantes_1macc,False,existimantes,ing,ing
+curated:existimantes_2macc,curated:existimantes_1macc,False,existimantes,thinking,thinking
 curated:exitum_2macc,curated:exitum_2sam,False,exitum,going out,going out
 curated:exivit_2macc,curated:exivit,False,Exivit,went out (came),went out (came)
 curated:exposito_2macc,curated:exposito_wis,False,exposito,exposed (cast out),exposed (cast out)
@@ -866,7 +866,7 @@ curated:factam_2macc,curated:factam_wis,False,factam,made,made
 curated:factis_2macc,curated:factis,False,factis,formed (made),formed (made)
 curated:facto_2macc,curated:facto,False,Facto,done / having come about,done / having come about
 curated:factum_2macc,curated:factum_happened,False,factum,happened,happened
-curated:facturum_2macc,curated:facturum_1macc,False,facturum,about to ,about to 
+curated:facturum_2macc,curated:facturum_1macc,False,facturum,about to do,about to do
 curated:factus_2macc,curated:factus_1sam,False,factus,made,made
 curated:factae_2macc,curated:factae,False,factæ,came / became,came / became
 curated:falcibus_2macc,curated:falcibus_isa,False,falcibus,sickle. scythes,sickle. scythes
@@ -901,7 +901,7 @@ curated:festinanter_2macc,curated:festinanter,False,Festinanter,in haste,in hast
 curated:festinate_2macc,curated:festinate_2sam,False,festinate,hasten (pl.),hasten (pl.)
 curated:fiat_2macc,curated:fiat_4kgs,False,fiat,let it be,let it be
 curated:fide_2macc,curated:fide_4kgs,False,fide,faith (good faith),faith (good faith)
-curated:fidelium_2macc,curated:fidelium_1macc,False,fidelium,,
+curated:fidelium_2macc,curated:fidelium_1macc,False,fidelium,faithful,faithful
 curated:fidem_2macc,curated:fidem_1sam,False,fidem,faithfulness,faithfulness
 curated:fiducia_2macc,curated:fiducia_4kgs,False,fiducia,confidence,confidence
 curated:fiebant_2macc,curated:fiebant_4kgs,False,Fiebant,were made,were made
@@ -925,7 +925,7 @@ curated:flagellatus_2macc,curated:flagellatus_ps,False,flagellatus,scourged,scou
 curated:flamma_2macc,curated:flamma,False,flamma,flame,flame
 curated:flammis_2macc,curated:flammis,False,flammis,with flames (by fire),with flames (by fire)
 curated:fletu_2macc,curated:fletu,False,fletu,weeping,weeping
-curated:flexus_2macc,curated:flexus_1macc,False,flexus,bent,bent
+curated:flexus_2macc,curated:flexus_1macc,False,flexus,moved,moved
 curated:fluctibus_2macc,curated:fluctibus,False,fluctibus,waves,waves
 curated:fluere_2macc,curated:fluere,False,fluere,to flow,to flow
 curated:fluxu_2macc,curated:fluxu,False,fluxu,flow (discharge),flow (discharge)
@@ -1055,7 +1055,7 @@ curated:honoratur_2macc,curated:honoratur_sir,False,honoratur,"respect, honor","
 curated:honoravit_2macc,curated:honoravit_sir,False,honoravit,"respect, honor","respect, honor"
 curated:honore_2macc,curated:honore,False,honore,honor,honor
 curated:honorem_2macc,curated:honorem_2sam,False,honorem,honour,honour
-curated:honores_2macc,curated:honores_f1,False,honores,you should honor (favor),you should honor (favor)
+curated:honores_2macc,curated:honores_1macc,False,honores,honours,honours
 curated:hora_2macc,curated:hora,False,hora,hour,hour
 curated:horror_2macc,curated:horror_jdt,False,horror,horror,horror
 curated:hortatus_2macc,curated:hortatus_tob,False,hortatus,exhorted,exhorted
@@ -1358,7 +1358,7 @@ curated:liberavit_2macc,curated:liberavit,False,liberavit,delivered,delivered
 curated:libris_2macc,curated:libris_2chr,False,libris,balance,balance
 curated:libro_2macc,curated:libro,False,libro,book,book
 curated:librorum_2macc,curated:librorum_ezra,False,librorum,of the books,of the books
-curated:libros_2macc,curated:libros_2chr,False,libros,balance,balance
+curated:libros_2macc,curated:libros_eccl,False,libros,books,books
 curated:librum_2macc,curated:librum,False,librum,book,book
 curated:licet_2macc,curated:licet,False,licet,it is permitted,it is permitted
 curated:ligna_2macc,curated:ligna_wood,False,ligna,wood,wood
@@ -1367,7 +1367,7 @@ curated:loca_2macc,curated:loca_num,False,loca,places,places
 curated:loci_2macc,curated:loci_num,False,loci,of (the) place,of (the) place
 curated:locis_2macc,curated:locis_b1,False,locis,places,places
 curated:loco_2macc,curated:loco_num,False,loco,place,place
-curated:locorum_2macc,curated:locorum_1macc,False,locorum,of seat,of seat
+curated:locorum_2macc,curated:locorum_1macc,False,locorum,of places,of places
 curated:locum_2macc,curated:locum_place,False,locum,place,place
 curated:locus_2macc,curated:locus,False,locus,place,place
 curated:locutus_2macc,curated:locutus_spoke,False,locutus,spoke,spoke
@@ -1595,7 +1595,7 @@ curated:narravit_2macc,curated:narravit,False,narravit,told / related,told / rel
 curated:nationes_2macc,curated:nationes,False,nationes,nations,nations
 curated:nationibus_2macc,curated:nationibus,False,nationibus,nations,nations
 curated:nationum_2macc,curated:nationum,False,nationum,of nations,of nations
-curated:natos_2macc,curated:natos_1macc,False,natos,having been produced spontaneously,having been produced spontaneously
+curated:natos_2macc,curated:natos_1macc,False,natos,children,children
 curated:navibus_2macc,curated:navibus_3kgs,False,navibus,ships,ships
 curated:navium_2macc,curated:navium,False,navium,of ships,of ships
 curated:ne_2macc,curated:ne_prov,False,Ne,lest / do not,lest / do not
@@ -1603,7 +1603,6 @@ curated:nec_2macc,curated:nec,False,nec,nor (and not),nor (and not)
 curated:nece_2macc,curated:nece_esth,False,nece,slaughter (death),slaughter (death)
 curated:necem_2macc,curated:necem_2chr,False,necem,slaughter (death),slaughter (death)
 curated:necessaria_2macc,curated:necessaria,False,necessaria,necessary (things),necessary (things)
-curated:necessarios_2macc,curated:necessarios_1macc,False,necessarios,,
 curated:necessarium_2macc,curated:necessarium,False,necessarium,necessary,necessary
 curated:necessitate_2macc,curated:necessitate,False,necessitate,need (distress),need (distress)
 curated:necessitatem_2macc,curated:necessitatem_esth,False,necessitatem,necessity (distress),necessity (distress)
@@ -2359,7 +2358,7 @@ curated:siquando_2macc,curated:siquando,False,siquando,if ever / whenever,if eve
 curated:sis_2macc,curated:sis_you_should_be,False,sis,you should be,you should be
 curated:sit_2macc,curated:sit_may_be,False,sit,may be,may be
 curated:sobrietatem_2macc,curated:sobrietatem_wis,False,sobrietatem,temperance (sobriety),temperance (sobriety)
-curated:societate_2macc,curated:societate_1macc,False,societate,society,society
+curated:societate_2macc,curated:societate_1macc,False,societate,alliance,alliance
 curated:sociis_2macc,curated:sociis,False,sociis,companions,companions
 curated:socius_2macc,curated:socius_job,False,socius,associate,associate
 curated:sol_2macc,curated:sol,False,sol,sun,sun

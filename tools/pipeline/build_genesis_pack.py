@@ -1346,7 +1346,7 @@ SECOND_MACC_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     **{(14, v): (15, v) for v in range(1, 47)},
     **{(15, v): (16, v) for v in range(1, 41)},
 }
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}, "Wis": {}, "Sir": SIRACH_DOUAY_SOURCE, "Isa": ISAIAH_DOUAY_SOURCE, "Jer": JEREMIAH_DOUAY_SOURCE, "Lam": {}, "Bar": BARUCH_DOUAY_SOURCE, "Ezek": EZEKIEL_DOUAY_SOURCE, "Dan": DANIEL_DOUAY_SOURCE, "Hos": {}, "Joel": {}, "Amos": {}, "Obad": {}, "Jonah": {}, "Mic": MICAH_DOUAY_SOURCE, "Nah": {}, "Hab": {}, "Zeph": {}, "Hag": {}, "Zech": {}, "Mal": {}, "1Macc": {}, "2Macc": {}, "1Macc": {}, "2Macc": SECOND_MACC_DOUAY_SOURCE}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}, "Wis": {}, "Sir": SIRACH_DOUAY_SOURCE, "Isa": ISAIAH_DOUAY_SOURCE, "Jer": JEREMIAH_DOUAY_SOURCE, "Lam": {}, "Bar": BARUCH_DOUAY_SOURCE, "Ezek": EZEKIEL_DOUAY_SOURCE, "Dan": DANIEL_DOUAY_SOURCE, "Hos": {}, "Joel": {}, "Amos": {}, "Obad": {}, "Jonah": {}, "Mic": MICAH_DOUAY_SOURCE, "Nah": {}, "Hab": {}, "Zeph": {}, "Hag": {}, "Zech": {}, "Mal": {}, "1Macc": {}, "2Macc": SECOND_MACC_DOUAY_SOURCE}
 
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
@@ -13879,8 +13879,8 @@ def build_malachi(gloss_ids: dict[str, dict], meta: dict):
 
 
 MACCABEES_ROWS = {
-    "1 Machabees": ("1maccabees_scriba_final.json", "e38c52c3d88b64e2fa8897e86e3b49d32d7ab50f300903d2f8d84080c2da10c3", 3706),
-    "2 Machabees": ("2maccabees_scriba_final.json", "fd6cf95dc22f97a41c46de52b45e8e6e4fbc3dd538cad64d463302f8e7b66cb4", 4097),
+    "1 Machabees": ("1maccabees_scriba_final.json", "243fe64bec02882c89f99257e95b3b2cdebb9c7cb07b1edf5e90a206f65b62e2", 3706),
+    "2 Machabees": ("2maccabees_scriba_final.json", "e4d1f3a5c109a58a8949d4a0b714b1b60b5b2a74d828e458e26011eabd7f6cd7", 4097),
 }
 
 
@@ -14802,6 +14802,24 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Mal.json", mal_pack)
     write_json_gz(ASSETS / "books" / "1Macc.json", m1_pack)
     write_json_gz(ASSETS / "books" / "2Macc.json", m2_pack)
+    def gloss_control_strings(value):
+        if isinstance(value, str):
+            yield value
+        elif isinstance(value, dict):
+            for k, v in value.items():
+                yield from gloss_control_strings(k)
+                yield from gloss_control_strings(v)
+        elif isinstance(value, (list, tuple)):
+            for v in value:
+                yield from gloss_control_strings(v)
+
+    for gid, gloss in gloss_ids.items():
+        for text in gloss_control_strings(gid):
+            if any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
+                raise ValueError(f"gloss id carries a control character: {gid!r}")
+        for text in gloss_control_strings(gloss):
+            if any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
+                raise ValueError(f"gloss {gid} carries a control character: {text!r}")
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(

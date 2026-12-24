@@ -32,8 +32,8 @@ BOOKS = {
         "distinct": 3613,
         "curated": 16594,
         "whitaker": 21,
-        "reused": 2745,
-        "new": 961,
+        "reused": 2744,
+        "new": 962,
         "rows": 3706,
         "greek_checks": 102,
         "greek_changes": 3,
@@ -58,8 +58,8 @@ BOOKS = {
         "distinct": 4020,
         "curated": 10478,
         "whitaker": 20,
-        "reused": 2770,
-        "new": 1327,
+        "reused": 2769,
+        "new": 1328,
         "rows": 4097,
         "greek_checks": 85,
         "greek_changes": 10,
@@ -89,7 +89,7 @@ class MaccabeesPackTest(unittest.TestCase):
         self.assertEqual(46, len(CATALOG["books"]))
         self.assertEqual(46, CATALOG["totals"]["books"])
         self.assertEqual(27858, CATALOG["totals"]["verses"])
-        self.assertEqual(55056, CATALOG["totals"]["glosses"])
+        self.assertEqual(55058, CATALOG["totals"]["glosses"])
         self.assertEqual(485663, CATALOG["totals"]["glossHits"])
         self.assertEqual(468105, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -237,7 +237,7 @@ class MaccabeesPackTest(unittest.TestCase):
             for w in ws
             if "_1macc" in str(w["glossId"]) or "_2macc" in str(w["glossId"])
         }
-        self.assertEqual(2288, len(own))
+        self.assertEqual(2290, len(own))
         self.assertEqual([], sorted(k for k in own if "/" in (GLOSSES[k].get("note") or "")))
 
     def test_proper_name_fallback_fixes(self):
@@ -276,6 +276,69 @@ class MaccabeesPackTest(unittest.TestCase):
         }
         self.assertEqual([], sorted(s for s in fallback if not s[:1].isupper()))
         self.assertEqual([], sorted(fallback & {"Dejice", "Præestote", "Helladam", "Utque", "Cypriarches", "Pentecosten", "Antiochidi"}))
+
+
+    def test_r2_no_control_characters_in_glosses_or_scriba_sources(self):
+        def strings(value):
+            if isinstance(value, str):
+                yield value
+            elif isinstance(value, dict):
+                for k, v in value.items():
+                    yield k
+                    yield from strings(v)
+            elif isinstance(value, list):
+                for v in value:
+                    yield from strings(v)
+
+        sources = {
+            "glosses.json.gz": GLOSSES,
+            "1maccabees_scriba_final.json": json.loads((DATA / "1maccabees_scriba_final.json").read_text(encoding="utf-8")),
+            "2maccabees_scriba_final.json": json.loads((DATA / "2maccabees_scriba_final.json").read_text(encoding="utf-8")),
+        }
+        for name, obj in sources.items():
+            bad = [t for t in strings(obj) if any(ord(c) < 0x20 or ord(c) == 0x7F for c in t)]
+            self.assertEqual([], bad[:5], name)
+
+    def test_r2_critic_gloss_fixes(self):
+        words = {
+            osis: {v["id"]: v["words"] for v in PACKS[osis]["verses"]}
+            for osis in ORDER
+        }
+        for osis, ref, idx, la, gid, primary, definition in (
+            ("1Macc", "1.41", 17, "honores", "curated:honores_1macc", "honours", "honor; noun m. acc. pl."),
+            ("2Macc", "4.15", 3, "honores", "curated:honores_1macc", "honours", "honor; noun m. acc. pl."),
+            ("2Macc", "4.15", 1, "patrios", "curated:patrios_2macc", "ancestral", "patrius; adj. m. acc. pl."),
+            ("2Macc", "4.15", 6, "græcas", "curated:graecas_2macc", "Greek", "Graecus; adj. f. acc. pl."),
+            ("2Macc", "4.15", 7, "glorias", "curated:glorias_2macc", "glories", "gloria; noun f. acc. pl."),
+            ("2Macc", "4.15", 9, "arbitrabantur", "curated:arbitrabantur_2macc", "considered, esteemed", "arbitror; verb 1st dep. impf. ind. 3rd pl."),
+            ("2Macc", "6.29", 24, "arbitrabantur", "curated:arbitrabantur_2macc", "considered, esteemed", "arbitror; verb 1st dep. impf. ind. 3rd pl."),
+            ("1Macc", "1.6", 3, "decidit", "curated:decidit_1macc", "fell down, laid himself down", "decido; verb perf. ind. act. 3rd sg."),
+            ("1Macc", "6.8", 14, "decidit", "curated:decidit_1macc", "fell down, laid himself down", "decido; verb perf. ind. act. 3rd sg."),
+            ("1Macc", "1.46", 3, "libros", "curated:libros_eccl", "books", "liber; noun m. acc. pl."),
+            ("1Macc", "1.59", 1, "libros", "curated:libros_eccl", "books", "liber; noun m. acc. pl."),
+            ("1Macc", "3.48", 2, "libros", "curated:libros_eccl", "books", "liber; noun m. acc. pl."),
+            ("1Macc", "12.9", 8, "libros", "curated:libros_eccl", "books", "liber; noun m. acc. pl."),
+            ("2Macc", "2.13", 16, "libros", "curated:libros_eccl", "books", "liber; noun m. acc. pl."),
+            ("2Macc", "4.3", 11, "necessarios", "curated:necessarios_2macc", "friends, kinsmen", "necessarius; noun m. acc. pl."),
+            ("1Macc", "10.39", 13, "necessarios", "curated:necessarios_1macc", "necessary", "necessari; adj. acc. pl."),
+        ):
+            w = words[osis][f"{osis}.{ref}"][idx]
+            self.assertEqual(la, w["la"], (osis, ref, idx))
+            self.assertEqual(gid, str(w["glossId"]), (osis, ref, idx))
+            self.assertNotEqual("curated:honores_f1", str(w["glossId"]), (osis, ref, idx))
+            self.assertEqual(primary, GLOSSES[gid]["primary"], gid)
+            self.assertEqual(definition, GLOSSES[gid]["definition"], gid)
+        for osis in ORDER:
+            for vid, ws in words[osis].items():
+                for w in ws:
+                    if w["la"].lower() == "honores":
+                        self.assertEqual("curated:honores_1macc", str(w["glossId"]), vid)
+                    if w["la"].lower() == "libros":
+                        self.assertEqual("curated:libros_eccl", str(w["glossId"]), vid)
+        with (DATA / "2maccabees_key_reuse_map.csv").open("r", encoding="utf-8", newline="") as fh:
+            rows = list(csv.DictReader(fh))
+        self.assertEqual(2769, len(rows))
+        self.assertEqual([], [r for r in rows if r["older id"] == "curated:necessarios_1macc"])
 
 
 if __name__ == "__main__":

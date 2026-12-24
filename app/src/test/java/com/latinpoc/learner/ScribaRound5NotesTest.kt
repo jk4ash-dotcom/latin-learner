@@ -99,6 +99,7 @@ class ScribaRound5NotesTest {
             "curated:scribaeque_neh" to "scriba; noun m. gen. sg. + -que",
             "curated:scribis_esth" to "scriba; noun m. abl. pl.",
             "curated:scribae_ps" to "scriba; noun m. gen. sg.",
+            "curated:scribas_1macc" to "scriba; noun m. acc. pl.",
         )
         val exemptDef = exemptDefs[g.id] == g.definition
         val normalizedId = if (g.id == "curated:scriba_4kgs" || g.id == "curated:scriba_1chr") null else g.id.replace(':', ' ').replace('_', ' ')

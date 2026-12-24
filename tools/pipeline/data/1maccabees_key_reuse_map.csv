@@ -1059,7 +1059,6 @@ curated:hominibus_1macc,curated:hominibus_men,False,hominibus,men,men
 curated:hominum_1macc,curated:hominum,False,hominum,of men (people),of men (people)
 curated:homo_1macc,curated:homo,False,Homo,man (human being),man (human being)
 curated:honore_1macc,curated:honore,False,honore,honor,honor
-curated:honores_1macc,curated:honores_f1,False,honores,you should honor (favor),you should honor (favor)
 curated:honorifice_1macc,curated:honorifice_tob,False,honorifice,honourably,honourably
 curated:horum_1macc,curated:horum,False,horum,of these (things),of these (things)
 curated:hostes_1macc,curated:hostes,False,hostes,enemies,enemies
@@ -1347,7 +1346,7 @@ curated:libertatem_1macc,curated:libertatem_tob,False,libertatem,freedom,freedom
 curated:libri_1macc,curated:libri_4kgs,False,libri,of the book,of the book
 curated:libris_1macc,curated:libris_2chr,False,libris,balance,balance
 curated:libro_1macc,curated:libro,False,libro,book,book
-curated:libros_1macc,curated:libros_2chr,False,libros,balance,balance
+curated:libros_1macc,curated:libros_eccl,False,libros,books,books
 curated:liceat_1macc,curated:liceat,False,liceat,it may be allowed,it may be allowed
 curated:ligna_1macc,curated:ligna_wood,False,ligna,wood,wood
 curated:ligni_1macc,curated:ligni_2sam,False,ligni,of the wood,of the wood
