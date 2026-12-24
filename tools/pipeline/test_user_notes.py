@@ -206,7 +206,7 @@ class LeftoverGuardTest(unittest.TestCase):
                 text = text.replace(EXODUS_STUB_POLICY, b"")
             if path.name.endswith((".json", ".json.gz")):
                 data = json.loads(text)
-                if path.name in ("Matt.json.gz", "Mark.json.gz"):
+                if path.name in ("Matt.json.gz", "Mark.json.gz", "Luke.json.gz", "John.json.gz", "Luke.json.gz", "John.json.gz"):
                     for verse in data["verses"]:
                         verse["english"]["text"] = re.sub(r"\bJames\b", "Jacobus", verse["english"]["text"])
                 if isinstance(data, dict) and "verses" in data:
@@ -256,6 +256,7 @@ class LeftoverGuardTest(unittest.TestCase):
             ("curated:jacobi_matt", "primary"): "of James",
             ("curated:jacobum_matt", "primary"): "James",
             ("curated:jacobo_mark", "primary"): "James",
+            ("curated:scribae_c8v3_john", "definition"): "scriba; noun m. nom. pl.",
         }, user_notes.AGENT_EXEMPT_FIELDS)
         scribe = shipped_glosses()["curated:scribe_2sam"]
         self.assertEqual([], user_notes.agent_text_in(scribe))

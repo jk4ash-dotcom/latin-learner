@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "09c53eec28d3581170fdb5a10ab1fac7d887330b81740cbb5409a15cc9d72dba"
-DRBO_SHA = "e1b89deddd43d03bd74f889bf3a34a792737ded307279849055a5375e07404f0"
+DRBO_SHA = "a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f"
 
 
 def load(rel: str):
@@ -74,15 +74,15 @@ class ProverbsPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(PROV["meta"]["gaps"]))
-        self.assertEqual("0.1.67-poc", CATALOG["version"])
-        self.assertEqual(48, CATALOG["totals"]["books"])
-        self.assertEqual(29605, CATALOG["totals"]["verses"])
-        self.assertEqual(56403, CATALOG["totals"]["glosses"])
-        self.assertEqual(512517, CATALOG["totals"]["glossHits"])
-        self.assertEqual(494915, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.68-poc", CATALOG["version"])
+        self.assertEqual(50, CATALOG["totals"]["books"])
+        self.assertEqual(31635, CATALOG["totals"]["verses"])
+        self.assertEqual(57562, CATALOG["totals"]["glosses"])
+        self.assertEqual(544691, CATALOG["totals"]["glossHits"])
+        self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark)", CATALOG["navOrder"])
+        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John)", CATALOG["navOrder"])
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.PROVERBS_SCRIBA_FINAL.read_bytes()).hexdigest())

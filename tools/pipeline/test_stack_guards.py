@@ -226,6 +226,8 @@ LOADERS = (
     ("2maccabees", "second_macc_rows", "second_macc_scriba_glosses"),
     ("matthew", "matt_rows", "matt_scriba_glosses"),
     ("mark", "mark_rows", "mark_scriba_glosses"),
+    ("luke", "luke_rows", "luke_scriba_glosses"),
+    ("john", "john_rows", "john_scriba_glosses"),
 )
 
 

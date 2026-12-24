@@ -16,7 +16,7 @@ DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 FP_EXEMPT_PSUBJ = {"5.1#3"}
 SCRIBA_SHA = "fa99908eb90c6c522dc2d82d160857ac4312942919f2b09a09afc1f923f8c503"
 REUSE_SHA = "30adb226efd88ff973caa16b4ab7a2d88e9dfbeaf1b31f8bd80632e84601b0ee"
-DRBO_SHA = "e1b89deddd43d03bd74f889bf3a34a792737ded307279849055a5375e07404f0"
+DRBO_SHA = "a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f"
 LETTERS = {
     "Aleph": "Aleph (Hebrew letter)", "Beth": "Beth (Hebrew letter)", "Ghimel": "Ghimel (Hebrew letter: Gimel)",
     "Daleth": "Daleth (Hebrew letter)", "He": "He (Hebrew letter)", "Vau": "Vau (Hebrew letter: Waw)",
@@ -42,7 +42,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 LAM = load_gz("books/Lam.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark")]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in LAM["verses"] for i, w in enumerate(v["words"])}
 
@@ -53,20 +53,20 @@ def words(pack):
 
 class LamentationsPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.67-poc", CATALOG["version"])
-        self.assertEqual(48, CATALOG["totals"]["books"])
-        self.assertEqual(29605, CATALOG["totals"]["verses"])
-        self.assertEqual(56403, CATALOG["totals"]["glosses"])
-        self.assertEqual(512517, CATALOG["totals"]["glossHits"])
-        self.assertEqual(494915, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.68-poc", CATALOG["version"])
+        self.assertEqual(50, CATALOG["totals"]["books"])
+        self.assertEqual(31635, CATALOG["totals"]["verses"])
+        self.assertEqual(57562, CATALOG["totals"]["glosses"])
+        self.assertEqual(544691, CATALOG["totals"]["glossHits"])
+        self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(142, CATALOG["totals"]["englishGaps"])
-        self.assertEqual("Mark", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Matt", CATALOG["books"][-2]["osis"])
-        self.assertEqual("Mark", CATALOG["books"][-1]["title"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew and Mark (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark)"))
+        self.assertEqual(151, CATALOG["totals"]["englishGaps"])
+        self.assertEqual("John", CATALOG["books"][-1]["osis"])
+        self.assertEqual("Luke", CATALOG["books"][-2]["osis"])
+        self.assertEqual("John", CATALOG["books"][-1]["title"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke and John (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John)"))
         self.assertEqual("0.1.49-poc", LAM["meta"]["version"])
         self.assertEqual("Lam", LAM["meta"]["book"])
         self.assertEqual("Lamentations", LAM["meta"]["title"])
@@ -74,8 +74,8 @@ class LamentationsPackTest(unittest.TestCase):
         jer = load_gz("books/Jer.json.gz")
         self.assertEqual("0.1.48-poc", jer["meta"]["version"])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 68", gradle)
-        self.assertIn('versionName = "0.1.67-poc"', gradle)
+        self.assertIn("versionCode = 69", gradle)
+        self.assertIn('versionName = "0.1.68-poc"', gradle)
 
     def test_counts_and_zero_stubs_or_pending_phonetics(self):
         self.assertEqual(5, len(LAM["chapters"]))
@@ -125,7 +125,7 @@ class LamentationsPackTest(unittest.TestCase):
         self.assertIn("Prologue and chapter 5 heading", sources)
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [LAM, load_gz("books/Bar.json.gz"), load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [LAM, load_gz("books/Bar.json.gz"), load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 

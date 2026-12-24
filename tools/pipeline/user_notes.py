@@ -121,6 +121,7 @@ AGENT_EXEMPT_FIELDS = {
     ("curated:jacobi_matt", "primary"): "of James",
     ("curated:jacobum_matt", "primary"): "James",
     ("curated:jacobo_mark", "primary"): "James",
+    ("curated:scribae_c8v3_john", "definition"): "scriba; noun m. nom. pl.",
 }
 
 

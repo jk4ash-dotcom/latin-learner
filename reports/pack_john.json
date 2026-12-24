@@ -1,0 +1,15 @@
+{
+  "book": "John",
+  "chapters": 21,
+  "verses": 879,
+  "tokens": 14092,
+  "distinctWords": 2549,
+  "glossStubTokens": 0,
+  "curatedTokens": 14061,
+  "whitakerTokens": 31,
+  "phoneticPending": 0,
+  "metaGaps": 9,
+  "scribaRowsOnEarlierIds": 2194,
+  "newGlossEntries": 428,
+  "glossCount": 57585
+}
