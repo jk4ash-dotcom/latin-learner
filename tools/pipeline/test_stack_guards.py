@@ -210,6 +210,12 @@ LOADERS = (
     ("baruch", "baruch_rows", "baruch_scriba_glosses"),
     ("ezekiel", "ezekiel_rows", "ezekiel_scriba_glosses"),
     ("daniel", "daniel_rows", "daniel_scriba_glosses"),
+    ("hosea", "hosea_rows", "hosea_scriba_glosses"),
+    ("joel", "joel_rows", "joel_scriba_glosses"),
+    ("amos", "amos_rows", "amos_scriba_glosses"),
+    ("obadiah", "obadiah_rows", "obadiah_scriba_glosses"),
+    ("jonah", "jonah_rows", "jonah_scriba_glosses"),
+    ("micah", "micah_rows", "micah_scriba_glosses"),
 )
 
 

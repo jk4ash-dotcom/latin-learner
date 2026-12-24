@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.52-poc",
+  "version": "0.1.58-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel and Daniel (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas and Micheas (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -325,18 +325,78 @@
       "verses": 531,
       "asset": "data/books/Dan.json",
       "assetGz": "data/books/Dan.json.gz"
+    },
+    {
+      "osis": "Hos",
+      "title": "Osee",
+      "division": "Prophetic books",
+      "order": 32,
+      "chapters": 14,
+      "verses": 198,
+      "asset": "data/books/Hos.json",
+      "assetGz": "data/books/Hos.json.gz"
+    },
+    {
+      "osis": "Joel",
+      "title": "Joel",
+      "division": "Prophetic books",
+      "order": 33,
+      "chapters": 3,
+      "verses": 73,
+      "asset": "data/books/Joel.json",
+      "assetGz": "data/books/Joel.json.gz"
+    },
+    {
+      "osis": "Amos",
+      "title": "Amos",
+      "division": "Prophetic books",
+      "order": 34,
+      "chapters": 9,
+      "verses": 147,
+      "asset": "data/books/Amos.json",
+      "assetGz": "data/books/Amos.json.gz"
+    },
+    {
+      "osis": "Obad",
+      "title": "Abdias",
+      "division": "Prophetic books",
+      "order": 35,
+      "chapters": 1,
+      "verses": 21,
+      "asset": "data/books/Obad.json",
+      "assetGz": "data/books/Obad.json.gz"
+    },
+    {
+      "osis": "Jonah",
+      "title": "Jonas",
+      "division": "Prophetic books",
+      "order": 36,
+      "chapters": 4,
+      "verses": 48,
+      "asset": "data/books/Jonah.json",
+      "assetGz": "data/books/Jonah.json.gz"
+    },
+    {
+      "osis": "Mic",
+      "title": "Micheas",
+      "division": "Prophetic books",
+      "order": 37,
+      "chapters": 7,
+      "verses": 104,
+      "asset": "data/books/Mic.json",
+      "assetGz": "data/books/Mic.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 32,
-    "verses": 25320,
-    "glosses": 51761,
-    "glossHits": 438095,
-    "glossCurated": 420626,
+    "books": 38,
+    "verses": 25911,
+    "glosses": 52332,
+    "glossHits": 449236,
+    "glossCurated": 431743,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 139
+    "englishGaps": 140
   }
 }

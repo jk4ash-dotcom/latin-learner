@@ -33,7 +33,13 @@ object BookTitles {
         "Lam" to "Lamentations",
         "Bar" to "Baruch",
         "Ezek" to "Ezechiel",
-        "Dan" to "Daniel"
+        "Dan" to "Daniel",
+        "Hos" to "Osee",
+        "Joel" to "Joel",
+        "Amos" to "Amos",
+        "Obad" to "Abdias",
+        "Jonah" to "Jonas",
+        "Mic" to "Micheas"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

@@ -1,0 +1,31 @@
+new glossKey,older id,same wording,surface,amosPrimary,earlierPrimary
+curated:sceleribus_amos,curated:sceleribus,False,sceleribus,transgressions,crimes
+curated:sceleribus_2_amos,curated:sceleribus,False,sceleribus,transgressions,crimes
+curated:violaverit_amos,curated:violaverit_ezek,False,violaverit,he has violated,will have defiled (violated)
+curated:tenuerit_amos,curated:tenuerit_sir,False,tenuerit,he has kept,will have held fast
+curated:melchom_amos,curated:melchom_1chr,False,Melchom,Melchom (proper name: Milcom),Melchom (proper name: Milcom)
+curated:vendiderit_amos,curated:vendiderit,False,vendiderit,he has sold,sells
+curated:habuerit_amos,curated:habuerit_3kgs,False,habuerit,he will have had,will have had
+curated:apprehenderit_amos,curated:apprehenderit_b1,False,apprehenderit,he will have seized,will have seized
+curated:ceperit_amos,curated:ceperit_josh,False,ceperit,it will have caught,will have taken
+curated:fecerit_amos,curated:fecerit_3kgs,False,fecerit,he will have done,did
+curated:revelaverit_amos,curated:revelaverit,False,revelaverit,he will have revealed,has uncovered
+curated:iniquitatem_amos,curated:iniquitatem_lev,False,iniquitatem,violence,iniquity (guilt)
+curated:plaga_amos,curated:plaga_1chr,False,plaga,"corner, side",slaughter (blow)
+curated:sacrificate_amos,curated:sacrificate,False,sacrificate,burn incense!,sacrifice!
+curated:arcturum_amos,curated:arcturum_job,False,Arcturum,Arcturus,Arcturus (proper name)
+curated:scelera_amos,curated:scelera,False,scelera,transgressions,crimes / wickedness
+curated:obtuleritis_amos,curated:obtuleritis_b1,False,obtuleritis,you (pl.) will have offered,you (pl.) will have offered
+curated:munera_amos,curated:munera_lev,False,munera,grain offerings,gifts (offerings)
+curated:sacrificium_amos,curated:sacrificium,False,sacrificium,grain offering,sacrifice
+curated:tabernaculum_amos,curated:tabernaculum_tent_1chr,False,tabernaculum,tent (of meeting),tent
+curated:moloch_amos,curated:moloch_3kgs,False,Moloch,Moloch,Moloch (proper name: Molech)
+curated:imaginem_amos,curated:imaginem,False,imaginem,image,image
+curated:idolorum_amos,curated:idolorum,False,idolorum,of idols,of idols
+curated:iniquitatis_amos,curated:iniquitatis,False,iniquitatis,violence,of iniquity
+curated:fuerint_amos,curated:fuerint_3kgs,False,fuerint,they will have been,will have been
+curated:comburet_amos,curated:comburet,False,comburet,shall burn up,shall burn up
+curated:trullam_2_amos,curated:trullam_amos,False,trullam,plasterer's trowel,plasterer's trowel
+curated:delicto_amos,curated:delicto_offense_num,False,delicto,offense,offense
+curated:descenderint_amos,curated:descenderint_b1,False,descenderint,they will have gone down,they went down
+curated:infernum_amos,curated:infernum_bar,False,infernum,Sheol,"Hades, realm of the dead"

@@ -98,7 +98,7 @@ class ThirdKingsPackTest(unittest.TestCase):
 
     def test_catalog_lists_3kings_after_2kings(self):
         books = CATALOG["books"]
-        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan"], [b["osis"] for b in books])
+        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic"], [b["osis"] for b in books])
         book = books[10]
         self.assertEqual(("3 Kings", 10, 22, 817, "data/books/1Kgs.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
         self.assertEqual(("1Kgs", "3 Kings", "0.1.31-poc"), (THIRD_KINGS["meta"]["book"], THIRD_KINGS["meta"]["title"], THIRD_KINGS["meta"]["version"]))
@@ -163,7 +163,7 @@ class ThirdKingsPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.31-poc", THIRD_KINGS["meta"]["version"])
-        self.assertEqual("0.1.52-poc", B.PACK_VERSION)
+        self.assertEqual("0.1.58-poc", B.PACK_VERSION)
         report = json.loads((ROOT / "reports" / "pack_3kings.json").read_text(encoding="utf-8"))
         self.assertEqual((22, 817, 17319, 4074, 0), (report["chapters"], report["verses"], report["tokens"], report["scribaRows"], report["glossStubTokens"]))
 

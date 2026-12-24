@@ -4388,3 +4388,140 @@ Daniel (`Dan`, `0.1.52-poc`) ships 14 chapters and 531 verses from `vendor/open-
 | 13.58 | together., | together. | 1 |
 | 13.62 | fulfil | fulfill | 1 |
 | 14.41 | bad | had | 1 |
+
+### Douay OCR fixes, Minor Prophets batch 1
+
+Osee, Joel, Amos, Abdias, Jonas and Micheas (Minor Prophets batch 1, `0.1.53-poc` to `0.1.58-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`33001.htm` to `38007.htm`, 38 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,014 pages (sha256 47a0477b12a81f22e56172adbbbbbe47c3e63cb2b5cf0f0a9f0e0632a0f2e253); the 976 earlier pages are unchanged.
+
+Osee (`Hos`, `0.1.53-poc`) ships 14 chapters and 198 verses from `vendor/open-bibles/lat-clementine-hosea.usfx.xml` (sha256 cefbce3c0d0df08286129bc8e03660f22100c43e467503c416b5c17e830688f7, USFX book HOS) and `vendor/open-bibles/eng-dra-hosea.zefania.xml` (sha256 a1e10dec6fd83789ddc1c4b98724d820cb592bc529ff7cb5251125dd0ae1b2ee, eng-dra book 28), checked against drbo.org (`33001.htm` to `33014.htm`).
+
+There is no restore (0 restores). 27 counted exact-string fixes in 27 verses make every Osee verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.2 | Osse | Osee | 1 |
+| 1.7 | Iwill | I will | 1 |
+| 2.16 | me : | me: | 1 |
+| 2.22 | core | corn | 1 |
+| 3.1 | adulteress : | adulteress: | 1 |
+| 4.5 | to day | today | 1 |
+| 4.14 | shell | shall | 1 |
+| 6.9 | out Sichem | out of Sichem | 1 |
+| 6.11 | back captivity | back the captivity | 1 |
+| 7.7 | judges : | judges: | 1 |
+| 7.13 | them : | them: | 1 |
+| 8.5 | cleansed ? | cleansed? | 1 |
+| 8.7 | meal; end if | meal; and if | 1 |
+| 10.5 | king of Bethaven | kine of Bethaven | 1 |
+| 11.1 | Israel Israel | Israel passed away. Because Israel | 1 |
+| 11.4 | love : | love: | 1 |
+| 11.6 | sha.ll | shall | 1 |
+| 12.6 | God : | God: | 1 |
+| 12.8 | be- come | become | 1 |
+| 12.13 | pre- served | preserved | 1 |
+| 13.2 | more : | more: | 1 |
+| 13.3 | morning aloud | morning cloud | 1 |
+| 13.9 | 0 Israel | O Israel | 1 |
+| 13.10 | saidst: Q Give | saidst: Give | 1 |
+| 13.13 | snail | shall | 1 |
+| 13.14 | death : | death: | 1 |
+| 13.15 | brothers: s the | brothers: the | 1 |
+
+Joel (`Joel`, `0.1.54-poc`) ships 3 chapters and 73 verses from `vendor/open-bibles/lat-clementine-joel.usfx.xml` (sha256 a67ea44dfe55317e475b9f1aee310a2ac009d9eff2825a25e95673ecb5a809f6, USFX book JOL) and `vendor/open-bibles/eng-dra-joel.zefania.xml` (sha256 8b58845edd62289921e72f22f018e548e241318003fdbb50fdfb3d6f0fd7f390, eng-dra book 29), checked against drbo.org (`34001.htm` to `34003.htm`).
+
+There is no restore (0 restores). 1 counted exact-string fix in 1 verse makes every Joel verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.19 | 0 Lord | O Lord | 1 |
+
+Amos (`Amos`, `0.1.55-poc`) ships 9 chapters and 147 verses from `vendor/open-bibles/lat-clementine-amos.usfx.xml` (sha256 d10e1c0e9d4059c4dd95c0669ded32313a0eec9dcf9dec20cb531f7feed73c2e, USFX book AMO) and `vendor/open-bibles/eng-dra-amos.zefania.xml` (sha256 4b6e81d17ae940257c988f10aed42d8752b3a051bc4fc17e127f3168102ac9ef, eng-dra book 35), checked against drbo.org (`35001.htm` to `35009.htm`).
+
+Amos 9:15 is printed by the Douay together with 9:14 (drbo.org has no separate 9:15), so `DOUAY_JOINED["Amos"] = {(9, 15): (9, 14)}` ships it joined with 9:14. This is the one new English gap.
+
+There is no restore (0 restores). 7 counted exact-string fixes in 7 verses make every Amos verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.2 | will seed | will send | 1 |
+| 3.4 | nothing ? | nothing? | 1 |
+| 3.5 | somewhat ? | somewhat? | 1 |
+| 5.12 | grievous sine | grievous sins | 1 |
+| 5.16 | skilful | skillful | 1 |
+| 6.11 | shall any to him | shall say to him | 1 |
+| 9.3 | thence : | thence: | 1 |
+
+Abdias (`Obad`, `0.1.56-poc`) ships 1 chapter and 21 verses from `vendor/open-bibles/lat-clementine-obadiah.usfx.xml` (sha256 8b849faaf1f204d2dd6bd38a7f055df1af24fa08bd1df7b05fa0a1e73f05b73d, USFX book OBA) and `vendor/open-bibles/eng-dra-obadiah.zefania.xml` (sha256 511138fcd391a657769af886f03dc10a2d5656eaf18ffc1d81a67157eeb3ec0b, eng-dra book 31), checked against drbo.org (`36001.htm` to `36001.htm`).
+
+There is no restore (0 restores). 4 counted exact-string fixes in 4 verses make every Abdias verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.3 | ground ? | ground? | 1 |
+| 1.5 | enough ? | enough? | 1 |
+| 1.8 | Esau ? | Esau? | 1 |
+| 1.20 | Bospho- rus | Bosphorus | 1 |
+
+Jonas (`Jonah`, `0.1.57-poc`) ships 4 chapters and 48 verses from `vendor/open-bibles/lat-clementine-jonah.usfx.xml` (sha256 b1ed9c3a9a308a407881b7292b3ad46e7055c7f57e6dcf5ac9af3043889de757, USFX book JON) and `vendor/open-bibles/eng-dra-jonah.zefania.xml` (sha256 137c30fe50e30f199977460cdf4239dcd5465e0d4eacf871bee47772bd93977e, eng-dra book 32), checked against drbo.org (`37001.htm` to `37004.htm`).
+
+There is no restore (0 restores). 2 counted exact-string fixes in 2 verses make every Jonas verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.5 | and Jones | and Jonas | 1 |
+| 4.6 | fatigued): | fatigued), | 1 |
+
+Micheas (`Mic`, `0.1.58-poc`) ships 7 chapters and 104 verses from `vendor/open-bibles/lat-clementine-micah.usfx.xml` (sha256 854e6986b91aebf83d46c9b3acad76371c626c98e7c8fcfcce9085cae79862c6, USFX book MIC) and `vendor/open-bibles/eng-dra-micah.zefania.xml` (sha256 13216ff909de69701841b8a05e81ff2c3d515b8be20589cadc42b86e7f3cad2d, eng-dra book 33), checked against drbo.org (`38001.htm` to `38007.htm`).
+
+The eng-dra text of Micheas 6 has a dummy verse at 6:5 ("dummy verses inserted by amos"), and 6:6 is the real 6:5, with 6:8 to 6:18 holding the real 6:6 to 6:16. `MICAH_DOUAY_SOURCE` maps 6:5 to eng-dra 6:6 and 6:6 to 6:16 to eng-dra 6:8 to 6:18, so no verse is restored.
+
+There is no restore (0 restores). 5 counted exact-string fixes in 5 verses make every Micheas verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.5 | Jerusalem ? | Jerusalem? | 1 |
+| 1.10 | weep ya not | weep ye not | 1 |
+| 1.14 | Geth : | Geth: | 1 |
+| 2.3 | Lord : | Lord: | 1 |
+| 5.8 | docks of sheep | flocks of sheep | 1 |
+
+| drbo.org page | sha256 |
+|---------------|--------|
+| https://www.drbo.org/chapter/33001.htm | 4157cd9d9f98953983c6ddc91d3cecae5438144a84f7217884de68d8f923788a |
+| https://www.drbo.org/chapter/33002.htm | 62f0bee799b3c3a17997d2b298238bd8867d5c4ca3edf4546d35e2205b3521f8 |
+| https://www.drbo.org/chapter/33003.htm | 2b5e7505190a07b0c6321bfa108ecfbb2fa4da6e8aae2133044caf190c68458a |
+| https://www.drbo.org/chapter/33004.htm | e52a5ed1f6a4509e34638533ee1a2097d07da309951857c5da5dba9140cb7a2a |
+| https://www.drbo.org/chapter/33005.htm | 7b599035191a482ae1385faad0327ef4633b4ca2f02d4b648886e72373060eba |
+| https://www.drbo.org/chapter/33006.htm | 53bd76dc444843c8103a3f160604b841314cca0df3801158aaa5cbed295a4b48 |
+| https://www.drbo.org/chapter/33007.htm | 7a119d8a31080ab1d41e4aab6cf076fe3d0542f0bb96458577ffc50aff97cb64 |
+| https://www.drbo.org/chapter/33008.htm | b98c89d5cfa208b3fd2095266da2e25d784d6c8e864952776076c78291a38fa1 |
+| https://www.drbo.org/chapter/33009.htm | 5f9317424e960751584f5d459848e9bbcc428ebdebb06b4a1270a033b8849971 |
+| https://www.drbo.org/chapter/33010.htm | e91f016381f31810d8d44e3e31266b7fdf09d02a3652ef8d1b240dd8adab65a1 |
+| https://www.drbo.org/chapter/33011.htm | bbb92655ddd9e3ad23383102a1005fc0cc4e652e960ab75c8e5cb7c0971b31da |
+| https://www.drbo.org/chapter/33012.htm | 1d70c8f1bb261fd4dd77aaf81c6a8522a6810afc639c186486a37449ab1c717f |
+| https://www.drbo.org/chapter/33013.htm | 27a7f4e9cbb9e62add744d140e241a0f5ee929971c351e17395e642693443b4d |
+| https://www.drbo.org/chapter/33014.htm | 51ef0a79512a1faedecc60741b9072ff43604a170d95d64d569e448f92187b77 |
+| https://www.drbo.org/chapter/34001.htm | 253987a929e1cb50b750482f0aa17206a3092038254d6b25c1c5140fa82b11c9 |
+| https://www.drbo.org/chapter/34002.htm | a6574591760bb0e90f40a2b24790090248b79bc1eb7a763c7cce78cb791da855 |
+| https://www.drbo.org/chapter/34003.htm | b94d9823f23e3427b99300ef7d98fffe11b1d00ac52cee8046a27251bab7c8f9 |
+| https://www.drbo.org/chapter/35001.htm | aab99fac50cd95e91f8f917a1cc2872ec1e40f4f76a33613e2fbec65d766d6f4 |
+| https://www.drbo.org/chapter/35002.htm | f2fecd1a8703e8444e7313ebd0cdf02833411a3c16cee80a830d95d45046c3cd |
+| https://www.drbo.org/chapter/35003.htm | f10331bf4e7541d687ab0da452b02a0b19cfd8b0a0a39bf14006ec0c31d1d060 |
+| https://www.drbo.org/chapter/35004.htm | 7f473097e842ece4d3d381fe95a35120208b9786565abc326cf1a232347feb21 |
+| https://www.drbo.org/chapter/35005.htm | 82594021f9a5aeb25e9a10d796803f32666d9600c654468f670fa0c0f17cc2e2 |
+| https://www.drbo.org/chapter/35006.htm | e5e4944465b379a1dfa70b5cf37e749f2b8339e3b9cbcb66dbe4f1a077a9cd89 |
+| https://www.drbo.org/chapter/35007.htm | 0bfc4ef0b90f23af7891c76878279984418e2c6150a11ccfbd37c8db0e74b109 |
+| https://www.drbo.org/chapter/35008.htm | aa41fd9692e77f0656ad941336d17a06c7180e55724531f387f954aaec2c27c3 |
+| https://www.drbo.org/chapter/35009.htm | 4160cc375640e3c30fb8745ffcb1a666fcd85abf555bb871bb648a4ba911c113 |
+| https://www.drbo.org/chapter/36001.htm | 423ab7a1c2b4e4d7de2321856b45ef899e0525d2048cb09ff5b9cd61dd9ec90f |
+| https://www.drbo.org/chapter/37001.htm | e38b25cfb259848804aa9b3b3e621e398b6a1deb96c867fae263ce8cf7b070ed |
+| https://www.drbo.org/chapter/37002.htm | 40d617463fa2ed308d7cdcfd232e5949b02bc883d841ec2b4af347f276720b20 |
+| https://www.drbo.org/chapter/37003.htm | 5bae4d0de27c139c27d43dc3d4a620001526a3333ab1d5cdf5582fe4ed146182 |
+| https://www.drbo.org/chapter/37004.htm | b95a05198f54b7936fa460bbeea5308b26ac16aabccf32dccd5dc26eb4e8b73a |
+| https://www.drbo.org/chapter/38001.htm | b8b59b423bbba3c4dbe3d25501599dd3115aa3b9975546ddb439d8bca41f1417 |
+| https://www.drbo.org/chapter/38002.htm | 98afb17cf22cffd530525e9d70a1c45c6b00b8711c15eb8b7edfc40a63d16eaa |
+| https://www.drbo.org/chapter/38003.htm | 86fd863d1911693774bfed78ed0109816c5101f8bcdbc0277c4fed57ec17054d |
+| https://www.drbo.org/chapter/38004.htm | bd5b20c8b3fb3629f2bb2f8da393cb54a2fc432d5f656240f406d4d9e642cc20 |
+| https://www.drbo.org/chapter/38005.htm | 96da69b3cc1991f0ef96bfadcf6c04c002c0357eb2e0ff3ad3d18202b7bed5fc |
+| https://www.drbo.org/chapter/38006.htm | 322968a561f3ab83d9167137c5e264c0272d0e682e6eb1066d8fbbcc9febad13 |
+| https://www.drbo.org/chapter/38007.htm | 8ed49ce3154e0bf0de3b519d24fab4aaaee0c3fde289ae63ab606f514761863d |

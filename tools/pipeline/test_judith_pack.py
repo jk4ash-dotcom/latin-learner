@@ -138,16 +138,16 @@ class JudithPackTest(unittest.TestCase):
 
     def test_catalog_lists_jdt_after_tob(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Jdt")
         self.assertEqual(("Judith", 17, 16, 346, "data/books/Jdt.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.52-poc", "0.1.52-poc", 32, 25320, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.58-poc", "0.1.58-poc", 38, 25911, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.38-poc", JUDITH["meta"]["version"])
         self.assertEqual(("Jdt", "Judith"), (JUDITH["meta"]["book"], JUDITH["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Jdt.{v['chapter']}.{v['verse']}" for v in JUDITH["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 53", gradle)
-        self.assertIn('versionName = "0.1.52-poc"', gradle)
+        self.assertIn("versionCode = 59", gradle)
+        self.assertIn('versionName = "0.1.58-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []
@@ -185,7 +185,7 @@ class JudithPackTest(unittest.TestCase):
         self.assertEqual(4, len(greek_source))
         for gid in greek_source:
             self.assertIn("Greek check:", GLOSSES[gid].get("note") or "", gid)
-        self.assertEqual(1609, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1698, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if "Hebrew check" in json.dumps(gloss_at(ref), ensure_ascii=False)])
 
     def test_learner_text_has_no_agent_or_process_words(self):

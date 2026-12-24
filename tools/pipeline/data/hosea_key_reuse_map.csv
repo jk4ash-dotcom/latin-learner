@@ -1,0 +1,32 @@
+new glossKey,older id,same wording,surface,hosPrimary,earlierPrimary
+curated:misericordia_hos,curated:misericordia_1chr,False,misericordia,mercy,mercy
+curated:homicidium_hos,curated:homicidium_killing_manslaughter_hc,False,homicidium,murder,killing (manslaughter)
+curated:fuerint_hos,curated:fuerint_3kgs,False,fuerint,they will have been,will have been
+curated:victimas_hos,curated:victimas_deu,False,victimas,victims (sacrifices),victims (sacrifices)
+curated:sordes_hos,curated:sordes,False,sordes,filth,filth
+curated:ultorem_hos,curated:ultorem,False,ultorem,avenging (avenger),avenging (avenger)
+curated:misericordiam_hos,curated:misericordiam_1chr,False,misericordiam,mercy,mercy
+curated:civitas_hos,curated:civitas,False,civitas,city,city
+curated:insidiaretur_hos,curated:insidiaretur_esth,False,insidiaretur,he was lying in wait,he might lay snares
+curated:fuerint_2_hos,curated:fuerint_3kgs,False,fuerint,they will have gone forth,will have been
+curated:coetus_hos,curated:coetus,False,cœtus,of the congregation,assembly
+curated:praevaricati_hos,curated:praevaricati_deu,False,prævaricati,transgressed,transgressed (having transgressed)
+curated:redemi_hos,curated:redemi_isa,False,redemi,I redeemed,I have redeemed (as kinsman)
+curated:praevaricati_2_hos,curated:praevaricati_deu,False,prævaricati,transgressed,transgressed (having transgressed)
+curated:telas_hos,curated:telas_isa,False,telas,webs,webs
+curated:fecerit_hos,curated:fecerit_3kgs,False,fecerit,it will have made,did
+curated:frondosa_hos,curated:frondosa_ezek,False,frondosa,leafy (abounding in foliage),leafy (abounding in foliage)
+curated:aeditui_hos,curated:aeditui_ezek,False,æditui,idol priests,temple attendants (custodians)
+curated:misericordiae_hos,curated:misericordiae_2chr,False,misericordiæ,of mercy,of mercy
+curated:venerit_hos,curated:venerit_3kgs,False,venerit,he will have come,will have come
+curated:sacrificabant_hos,curated:sacrificabant_4kgs,False,sacrificabant,they burned incense,were sacrificing
+curated:testis_hos,curated:testis,False,testis,witness,witness
+curated:descendit_hos,curated:descendit_num,False,descendit,came down,came down
+curated:perditio_hos,curated:perditio_job,False,Perditio,destruction,Abaddon (place of destruction)
+curated:mortis_hos,curated:mortis,False,mortis,of Sheol,of death
+curated:morsus_hos,curated:morsus_wis,False,morsus,bites,bites
+curated:consolatio_hos,curated:consolatio_job,False,consolatio,consolation,consolation
+curated:desolabit_hos,curated:desolabit_isa,False,desolabit,it will lay waste,will forsake
+curated:pereat_hos,curated:pereat,False,Pereat,(that nothing) perish,(that nothing) perish
+curated:dirigam_hos,curated:dirigam_isa,False,dirigam,I will arrange,I will arrange
+curated:praevaricatores_hos,curated:praevaricatores_2sam,False,prævaricatores,transgressors,transgressors
