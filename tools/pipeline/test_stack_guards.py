@@ -216,6 +216,12 @@ LOADERS = (
     ("obadiah", "obadiah_rows", "obadiah_scriba_glosses"),
     ("jonah", "jonah_rows", "jonah_scriba_glosses"),
     ("micah", "micah_rows", "micah_scriba_glosses"),
+    ("nahum", "nahum_rows", "nahum_scriba_glosses"),
+    ("habakkuk", "habakkuk_rows", "habakkuk_scriba_glosses"),
+    ("zephaniah", "zephaniah_rows", "zephaniah_scriba_glosses"),
+    ("haggai", "haggai_rows", "haggai_scriba_glosses"),
+    ("zechariah", "zechariah_rows", "zechariah_scriba_glosses"),
+    ("malachi", "malachi_rows", "malachi_scriba_glosses"),
 )
 
 

@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "7b822be48403624ea96a40f718db228d480c1cb3ea0a26e73459ebf34497b8cc"
-DRBO_SHA = "47a0477b12a81f22e56172adbbbbbe47c3e63cb2b5cf0f0a9f0e0632a0f2e253"
+DRBO_SHA = "db4d27a8b9620bf942b5a5697afcccd3d306a8d2bb48adb81c279bf05cb2adc5"
 
 
 def load(rel: str):
@@ -65,16 +65,16 @@ class EcclesiastesPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(ECCL["meta"]["gaps"]))
-        self.assertEqual("0.1.58-poc", CATALOG["version"])
-        self.assertEqual(38, CATALOG["totals"]["books"])
-        self.assertEqual(25911, CATALOG["totals"]["verses"])
-        self.assertEqual(52332, CATALOG["totals"]["glosses"])
-        self.assertEqual(449236, CATALOG["totals"]["glossHits"])
-        self.assertEqual(431743, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.64-poc", CATALOG["version"])
+        self.assertEqual(44, CATALOG["totals"]["books"])
+        self.assertEqual(26371, CATALOG["totals"]["verses"])
+        self.assertEqual(52768, CATALOG["totals"]["glosses"])
+        self.assertEqual(458550, CATALOG["totals"]["glossHits"])
+        self.assertEqual(441033, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertIn("Ecclesiastes", CATALOG["scope"])
-        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas)", CATALOG["navOrder"])
+        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias)", CATALOG["navOrder"])
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.ECCLESIASTES_SCRIBA_FINAL.read_bytes()).hexdigest())

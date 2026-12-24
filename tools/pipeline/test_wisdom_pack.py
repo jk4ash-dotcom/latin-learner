@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "5c64a411a8ec533fe37ffbb80d5bf97b851f25720d31d377959a1e7ec802f223"
-DRBO_SHA = "47a0477b12a81f22e56172adbbbbbe47c3e63cb2b5cf0f0a9f0e0632a0f2e253"
+DRBO_SHA = "db4d27a8b9620bf942b5a5697afcccd3d306a8d2bb48adb81c279bf05cb2adc5"
 
 
 def load(rel: str):
@@ -73,20 +73,20 @@ class WisdomPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(WIS["meta"]["gaps"]))
-        self.assertEqual("0.1.58-poc", CATALOG["version"])
-        self.assertEqual(38, CATALOG["totals"]["books"])
-        self.assertEqual(25911, CATALOG["totals"]["verses"])
-        self.assertEqual(52332, CATALOG["totals"]["glosses"])
-        self.assertEqual(449236, CATALOG["totals"]["glossHits"])
-        self.assertEqual(431743, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.64-poc", CATALOG["version"])
+        self.assertEqual(44, CATALOG["totals"]["books"])
+        self.assertEqual(26371, CATALOG["totals"]["verses"])
+        self.assertEqual(52768, CATALOG["totals"]["glosses"])
+        self.assertEqual(458550, CATALOG["totals"]["glossHits"])
+        self.assertEqual(441033, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual("Mic", CATALOG["books"][-1]["osis"])
-        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas and Micheas (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas)"))
+        self.assertEqual("Mal", CATALOG["books"][-1]["osis"])
+        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias and Malachias (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias)"))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 59", gradle)
-        self.assertIn('versionName = "0.1.58-poc"', gradle)
+        self.assertIn("versionCode = 65", gradle)
+        self.assertIn('versionName = "0.1.64-poc"', gradle)
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.WISDOM_SCRIBA_FINAL.read_bytes()).hexdigest())

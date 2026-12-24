@@ -1,0 +1,16 @@
+new glossKey,older id,same wording,surface,habPrimary,earlierPrimary
+curated:injustitiam_hab,curated:injustitiam,False,injustitiam,violence,injustice
+curated:tabernacula_hab,curated:tabernacula_tents_tabernacles,False,tabernacula,dwellings,tents (tabernacles)
+curated:visus_hab,curated:visus,False,visus,vision,seemed
+curated:fecerit_hab,curated:fecerit_3kgs,False,fecerit,it will have made,did
+curated:incredulus_hab,curated:incredulus,False,incredulus,unbelieving,unbelieving
+curated:fide_hab,curated:fide_1chr,False,fide,"faith, faithfulness",faith (good faith)
+curated:vinum_hab,w:vin,False,vinum,wine,wine
+curated:infernus_hab,curated:infernus_prov,False,infernus,Sheol (realm of the dead),Sheol (realm of the dead)
+curated:fuerint_hab,curated:fuerint_3kgs,False,fuerint,they will have been,will have been
+curated:iniquitatem_hab,curated:iniquitatem_lev,False,iniquitatem,violence,iniquity (guilt)
+curated:iniquitas_hab,curated:iniquitas_1sam,False,iniquitas,violence,iniquity
+curated:iniquitate_hab,curated:iniquitate_iniquity_2sam,False,iniquitate,violence,iniquity
+curated:fueris_hab,curated:fueris_3kgs,False,fueris,you will have been,you will have been
+curated:bellatorum_hab,curated:bellatorum,False,bellatorum,of warriors,of warriors
+curated:jesu_hab,curated:jesu_sir,False,Jesu,"Jesus, savior",of Jesus (proper name)

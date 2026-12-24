@@ -1,0 +1,25 @@
+new glossKey,older id,same wording,surface,malPrimary,earlierPrimary
+curated:dracones_mal,curated:dracones,False,dracones,serpents (large snakes),serpents (large snakes)
+curated:dixerit_mal,curated:dixerit_3kgs,False,dixerit,she will have said,he will have said
+curated:dominum_mal,curated:dominum_lord_1chr,False,dominum,"master, lord",lord
+curated:munus_mal,curated:munus_bribe_ransom_hc_1sam,False,munus,grain offering,bribe (ransom)
+curated:oblatio_mal,curated:oblatio_offering,False,oblatio,grain offering,offering
+curated:munus_2_mal,curated:munus_bribe_ransom_hc_1sam,False,munus,grain offering,bribe (ransom)
+curated:nolueritis_mal,curated:nolueritis,False,nolueritis,you (pl.) will have refused,(if) you will not
+curated:fecerit_mal,curated:fecerit_3kgs,False,fecerit,he will have done,did
+curated:magistrum_mal,curated:magistrum,False,magistrum,"master, teacher",chief / master (of)
+curated:munus_3_mal,curated:munus_bribe_ransom_hc_1sam,False,munus,grain offering,bribe (ransom)
+curated:sacrificium_mal,curated:sacrificium,False,sacrificium,grain offering,sacrifice
+curated:unus_mal,curated:unus_num,False,unus,one,one
+curated:residuum_mal,curated:residuum,False,residuum,left over,left over
+curated:odio_mal,curated:odio,False,odio,hatred,hatred
+curated:habueris_mal,curated:habueris_2chr,False,habueris,you will have held,you will have had
+curated:dimitte_mal,curated:dimitte_forgive_3kgs,False,dimitte,let go,forgive!
+curated:iniquitas_mal,curated:iniquitas_1sam,False,iniquitas,violence,iniquity
+curated:sacrificia_mal,curated:sacrificia,False,sacrificia,grain offerings,sacrifices
+curated:opprimunt_mal,curated:opprimunt_esth,False,opprimunt,they oppress,they oppress
+curated:affliget_mal,curated:affliget_2sam,False,affliget,shall afflict (oppress),shall afflict (oppress)
+curated:configitis_2_mal,curated:configitis_mal,False,configitis,you (pl.) fasten,you (pl.) fasten
+curated:dicimus_mal,curated:dicimus_esth,False,dicimus,"we say, call",we say
+curated:liber_mal,curated:liber,False,liber,book,book
+curated:fuerint_mal,curated:fuerint_3kgs,False,fuerint,they will have been,will have been

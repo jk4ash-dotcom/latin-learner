@@ -31,15 +31,15 @@ def words(pack):
 
 class IsaiahPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.58-poc", CATALOG["version"])
-        self.assertEqual(38, CATALOG["totals"]["books"])
-        self.assertEqual(25911, CATALOG["totals"]["verses"])
-        self.assertEqual(52332, CATALOG["totals"]["glosses"])
+        self.assertEqual("0.1.64-poc", CATALOG["version"])
+        self.assertEqual(44, CATALOG["totals"]["books"])
+        self.assertEqual(26371, CATALOG["totals"]["verses"])
+        self.assertEqual(52768, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(140, CATALOG["totals"]["englishGaps"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas and Micheas (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas)"))
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias and Malachias (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias)"))
         self.assertEqual("0.1.47-poc", ISA["meta"]["version"])
         self.assertEqual("Isa", ISA["meta"]["book"])
         self.assertEqual("Isaias", ISA["meta"]["title"])
@@ -82,7 +82,7 @@ class IsaiahPackTest(unittest.TestCase):
         isa_hebrew_notes = [g for gid, g in GLOSSES.items() if gid.endswith("_isa") and "Hebrew check:" in (g.get("note") or "")]
         self.assertEqual(90, len(isa_hebrew_notes))
         total_hebrew_notes = [g for g in GLOSSES.values() if "Hebrew check:" in (g.get("note") or "")]
-        self.assertEqual(1944, len(total_hebrew_notes))
+        self.assertEqual(2019, len(total_hebrew_notes))
 
     def test_future_perfect_lepra_and_agent_hygiene(self):
         fp_tokens = 0

@@ -130,16 +130,16 @@ class TobitPackTest(unittest.TestCase):
 
     def test_catalog_lists_tob_after_neh(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Tob")
         self.assertEqual(("Tobias", 16, 14, 298, "data/books/Tob.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.58-poc", "0.1.58-poc", 38, 25911, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.64-poc", "0.1.64-poc", 44, 26371, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.37-poc", TOBIT["meta"]["version"])
         self.assertEqual(("Tob", "Tobias"), (TOBIT["meta"]["book"], TOBIT["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Tob.{v['chapter']}.{v['verse']}" for v in TOBIT["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 59", gradle)
-        self.assertIn('versionName = "0.1.58-poc"', gradle)
+        self.assertIn("versionCode = 65", gradle)
+        self.assertIn('versionName = "0.1.64-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []
@@ -177,7 +177,7 @@ class TobitPackTest(unittest.TestCase):
         self.assertEqual(17, len(greek_source))
         for gid in greek_source:
             self.assertIn("Greek check:", GLOSSES[gid].get("note") or "", gid)
-        self.assertEqual(1698, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1773, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if "Hebrew check" in json.dumps(gloss_at(ref), ensure_ascii=False)])
 
     def test_learner_text_has_no_agent_or_process_words(self):

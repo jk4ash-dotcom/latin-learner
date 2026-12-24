@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.58-poc",
+  "version": "0.1.64-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas and Micheas (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias and Malachias (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -385,16 +385,76 @@
       "verses": 104,
       "asset": "data/books/Mic.json",
       "assetGz": "data/books/Mic.json.gz"
+    },
+    {
+      "osis": "Nah",
+      "title": "Nahum",
+      "division": "Prophetic books",
+      "order": 38,
+      "chapters": 3,
+      "verses": 47,
+      "asset": "data/books/Nah.json",
+      "assetGz": "data/books/Nah.json.gz"
+    },
+    {
+      "osis": "Hab",
+      "title": "Habacuc",
+      "division": "Prophetic books",
+      "order": 39,
+      "chapters": 3,
+      "verses": 56,
+      "asset": "data/books/Hab.json",
+      "assetGz": "data/books/Hab.json.gz"
+    },
+    {
+      "osis": "Zeph",
+      "title": "Sophonias",
+      "division": "Prophetic books",
+      "order": 40,
+      "chapters": 3,
+      "verses": 53,
+      "asset": "data/books/Zeph.json",
+      "assetGz": "data/books/Zeph.json.gz"
+    },
+    {
+      "osis": "Hag",
+      "title": "Aggeus",
+      "division": "Prophetic books",
+      "order": 41,
+      "chapters": 2,
+      "verses": 38,
+      "asset": "data/books/Hag.json",
+      "assetGz": "data/books/Hag.json.gz"
+    },
+    {
+      "osis": "Zech",
+      "title": "Zacharias",
+      "division": "Prophetic books",
+      "order": 42,
+      "chapters": 14,
+      "verses": 211,
+      "asset": "data/books/Zech.json",
+      "assetGz": "data/books/Zech.json.gz"
+    },
+    {
+      "osis": "Mal",
+      "title": "Malachias",
+      "division": "Prophetic books",
+      "order": 43,
+      "chapters": 4,
+      "verses": 55,
+      "asset": "data/books/Mal.json",
+      "assetGz": "data/books/Mal.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 38,
-    "verses": 25911,
-    "glosses": 52332,
-    "glossHits": 449236,
-    "glossCurated": 431743,
+    "books": 44,
+    "verses": 26371,
+    "glosses": 52768,
+    "glossHits": 458550,
+    "glossCurated": 441033,
     "glossStubs": 0,
     "phoneticPending": 0,
     "englishGaps": 140

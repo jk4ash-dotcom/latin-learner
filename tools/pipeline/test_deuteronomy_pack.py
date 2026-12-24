@@ -194,12 +194,12 @@ class DeuteronomyPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.25-poc", DEUTERONOMY["meta"]["version"])
-        self.assertEqual("0.1.58-poc", B.PACK_VERSION)
+        self.assertEqual("0.1.64-poc", B.PACK_VERSION)
         self.assertEqual(["0.1.24-poc"] * 4, [book["meta"]["version"] for book in EARLIER])
-        self.assertEqual(("0.1.58-poc", 38, 25911, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.64-poc", 44, 26371, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 59", gradle)
-        self.assertIn('versionName = "0.1.58-poc"', gradle)
+        self.assertIn("versionCode = 65", gradle)
+        self.assertIn('versionName = "0.1.64-poc"', gradle)
 
 
 if __name__ == "__main__":

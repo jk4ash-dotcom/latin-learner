@@ -1,0 +1,20 @@
+new glossKey,older id,same wording,surface,nahPrimary,earlierPrimary
+curated:liber_nah,curated:liber,False,Liber,book,book
+curated:spinae_nah,curated:spinae_2sam,False,spinæ,thorns,thorns
+curated:convivium_nah,curated:convivium_3kgs,False,convivium,feast,feast
+curated:fuerint_nah,curated:fuerint_3kgs,False,fuerint,they will have been,will have been
+curated:virgam_nah,curated:virgam_esth,False,virgam,yoke-bar,scepter (rod)
+curated:interficiam_nah,curated:interficiam_3kgs,False,interficiam,I will cut off,I will kill
+curated:umbraculum_nah,curated:umbraculum_job,False,umbraculum,shelter,shelter
+curated:solum_nah,curated:solum,False,solum,"ground, floor",only (alone)
+curated:captivus_nah,curated:captivus_isa,False,captivus,prisoner of war (captive),prisoner of war (captive)
+curated:ollae_nah,curated:ollae_job,False,ollæ,of a pot (cauldron),of a pot (cauldron)
+curated:interfectae_nah,curated:interfectae_killed_slain_hc,False,interfectæ,"slain, killed",killed (slain)
+curated:viderit_nah,curated:viderit_1sam,False,viderit,he will have seen,has seen
+curated:fluminibus_nah,curated:fluminibus,False,fluminibus,"Nile canals, streams",rivers
+curated:custodes_nah,curated:custodes_1chr,False,Custodes,guards,guards
+curated:parvuli_nah,curated:parvuli_4kgs,False,parvuli,"little ones, children",little
+curated:fuerint_2_nah,curated:fuerint_3kgs,False,fuerint,they have been,will have been
+curated:sepelientur_nah,curated:sepelientur_job,False,sepelientur,they will be buried,they will be buried
+curated:obscura_nah,curated:obscura_wis,False,obscura,secret (hidden),secret (hidden)
+curated:plaga_nah,curated:plaga_1chr,False,plaga,"wound, blow",slaughter (blow)

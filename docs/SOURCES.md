@@ -4435,7 +4435,7 @@ There is no restore (0 restores). 1 counted exact-string fix in 1 verse makes ev
 |-------|---------|----------|-------|
 | 1.19 | 0 Lord | O Lord | 1 |
 
-Amos (`Amos`, `0.1.55-poc`) ships 9 chapters and 147 verses from `vendor/open-bibles/lat-clementine-amos.usfx.xml` (sha256 d10e1c0e9d4059c4dd95c0669ded32313a0eec9dcf9dec20cb531f7feed73c2e, USFX book AMO) and `vendor/open-bibles/eng-dra-amos.zefania.xml` (sha256 4b6e81d17ae940257c988f10aed42d8752b3a051bc4fc17e127f3168102ac9ef, eng-dra book 35), checked against drbo.org (`35001.htm` to `35009.htm`).
+Amos (`Amos`, `0.1.55-poc`) ships 9 chapters and 147 verses from `vendor/open-bibles/lat-clementine-amos.usfx.xml` (sha256 d10e1c0e9d4059c4dd95c0669ded32313a0eec9dcf9dec20cb531f7feed73c2e, USFX book AMO) and `vendor/open-bibles/eng-dra-amos.zefania.xml` (sha256 4b6e81d17ae940257c988f10aed42d8752b3a051bc4fc17e127f3168102ac9ef, eng-dra book 30), checked against drbo.org (`35001.htm` to `35009.htm`).
 
 Amos 9:15 is printed by the Douay together with 9:14 (drbo.org has no separate 9:15), so `DOUAY_JOINED["Amos"] = {(9, 15): (9, 14)}` ships it joined with 9:14. This is the one new English gap.
 
@@ -4525,3 +4525,100 @@ There is no restore (0 restores). 5 counted exact-string fixes in 5 verses make 
 | https://www.drbo.org/chapter/38005.htm | 96da69b3cc1991f0ef96bfadcf6c04c002c0357eb2e0ff3ad3d18202b7bed5fc |
 | https://www.drbo.org/chapter/38006.htm | 322968a561f3ab83d9167137c5e264c0272d0e682e6eb1066d8fbbcc9febad13 |
 | https://www.drbo.org/chapter/38007.htm | 8ed49ce3154e0bf0de3b519d24fab4aaaee0c3fde289ae63ab606f514761863d |
+
+### Douay OCR fixes, Minor Prophets batch 2
+
+Nahum, Habacuc, Sophonias, Aggeus, Zacharias and Malachias (Minor Prophets batch 2, `0.1.59-poc` to `0.1.64-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`39001.htm` to `44004.htm`, 29 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,043 pages (sha256 db4d27a8b9620bf942b5a5697afcccd3d306a8d2bb48adb81c279bf05cb2adc5); the 1,014 earlier pages are unchanged.
+
+Nahum (`Nah`, `0.1.59-poc`) ships 3 chapters and 47 verses from `vendor/open-bibles/lat-clementine-nahum.usfx.xml` (sha256 2d829b2ab9f12bcdbf0a2e779f1170d36cf854f982ff08b57cd389224d855a3a, USFX book NAM) and `vendor/open-bibles/eng-dra-nahum.zefania.xml` (sha256 dc257631b98a6380c92f8ef45a30549195c7568607f5b741e4691f3a371c4ee6, eng-dra book 34), checked against drbo.org (`39001.htm` to `39003.htm`).
+
+There is no restore (0 restores). 1 counted exact-string fix in 1 verse makes every Nahum verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.4 | dower of Libanus | flower of Libanus | 1 |
+
+Habacuc (`Hab`, `0.1.60-poc`) ships 3 chapters and 56 verses from `vendor/open-bibles/lat-clementine-habakkuk.usfx.xml` (sha256 7121807d7e6f23608581b1eab4e000933ad747bf2fabe5744e7c154e9a2753b0, USFX book HAB) and `vendor/open-bibles/eng-dra-habakkuk.zefania.xml` (sha256 99aed135c08650cce5e5d0b1d0955302beb3ee3a55c500c2653a192eaa8b3eed, eng-dra book 35), checked against drbo.org (`40001.htm` to `40003.htm`).
+
+There is no restore (0 restores) and no fix is needed (0 fixes); every Habacuc verse matches drbo.org byte for byte (0 mismatches).
+
+Sophonias (`Zeph`, `0.1.61-poc`) ships 3 chapters and 53 verses from `vendor/open-bibles/lat-clementine-zephaniah.usfx.xml` (sha256 655690a9ed93e2aaf0ae227e23bd25d6a7856b4eeb735bdc94a32652a2c26fc6, USFX book ZEP) and `vendor/open-bibles/eng-dra-zephaniah.zefania.xml` (sha256 e02b9dd89653477d5188a253cf86cb3f8c53e7151c9768cceb68684a48b336c1, eng-dra book 36), checked against drbo.org (`41001.htm` to `41003.htm`).
+
+There is no restore (0 restores) and no fix is needed (0 fixes); every Sophonias verse matches drbo.org byte for byte (0 mismatches).
+
+Aggeus (`Hag`, `0.1.62-poc`) ships 2 chapters and 38 verses from `vendor/open-bibles/lat-clementine-haggai.usfx.xml` (sha256 face9c465d95a0fa0b8ed6da01f1ac89791316eac93609fcf017ebbdd50254d3, USFX book HAG) and `vendor/open-bibles/eng-dra-haggai.zefania.xml` (sha256 c5a25a2cd8df6977ab07ba7e13f00d052348e5691ea6ab6519aaa7ba89219b85, eng-dra book 37), checked against drbo.org (`42001.htm` to `42002.htm`).
+
+There is no restore (0 restores) and no fix is needed (0 fixes); every Aggeus verse matches drbo.org byte for byte (0 mismatches).
+
+Zacharias (`Zech`, `0.1.63-poc`) ships 14 chapters and 211 verses from `vendor/open-bibles/lat-clementine-zechariah.usfx.xml` (sha256 25a0c70ab2a9d2aaa407ce361fef2d3c51358d9a30f02f45df47b74a15d9a82b, USFX book ZEC) and `vendor/open-bibles/eng-dra-zechariah.zefania.xml` (sha256 992f19cb3ce6bd5eaf34faec0d12c67a2e7aab26f343ca1cdd9e85ba5754d7c3, eng-dra book 38), checked against drbo.org (`43001.htm` to `43014.htm`).
+
+There is no restore (0 restores). 26 counted exact-string fixes in 25 verses make every Zacharias verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.9 | my Lord ? | my Lord? | 1 |
+| 1.17 | good things : | good things: | 1 |
+| 2.13 | his .holy | his. holy | 1 |
+| 3.7 | Beep my charge | keep my charge | 1 |
+| 3.8 | then and thy friends | thou and thy friends | 1 |
+| 3.10 | shell call | shall call | 1 |
+| 6.4 | an- gel | angel | 1 |
+| 6.7 | earth : | earth: | 1 |
+| 6.9 | saying : | saying: | 1 |
+| 8.7 | hosts : | hosts: | 1 |
+| 8.23 | hosts : | hosts: | 1 |
+| 9.5 | confounded : | confounded: | 1 |
+| 9.12 | double at, I declare to day. | double as I declare today. | 1 |
+| 9.16 | as the dock of his people | as the flock of his people | 1 |
+| 10.2 | as a dock: | as a flock: | 1 |
+| 11.1 | 0 Libanus | O Libanus | 1 |
+| 11.7 | the hock of slaughter | the flock of slaughter | 1 |
+| 11.7 | poor of the dock. | poor of the flock. | 1 |
+| 12.1 | in him : | in him: | 1 |
+| 13.3 | thou best spoken | thou hast spoken | 1 |
+| 13.4 | to deceive : | to deceive: | 1 |
+| 13.5 | ex- ample | example | 1 |
+| 14.5 | flee r as you fled | flee as you fled | 1 |
+| 14.7 | nor night : | nor night: | 1 |
+| 14.10 | wine- presses. | winepresses. | 1 |
+| 14.12 | where with | wherewith | 1 |
+
+Malachias (`Mal`, `0.1.64-poc`) ships 4 chapters and 55 verses from `vendor/open-bibles/lat-clementine-malachi.usfx.xml` (sha256 a5920dcf0882c7f25c1062303cb034ed5a61ca4bf36f7a5793b4f52bc316266f, USFX book MAL) and `vendor/open-bibles/eng-dra-malachi.zefania.xml` (sha256 f46f656b5c9c64e0347eeb26253b18db2c24716c0b345d3e60438b09eb7f9671, eng-dra book 39), checked against drbo.org (`44001.htm` to `44004.htm`).
+
+There is no restore (0 restores). 1 counted exact-string fix in 1 verse makes every Malachias verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.11 | strange God. | strange god. | 1 |
+
+| drbo.org page | sha256 |
+|---------------|--------|
+| https://www.drbo.org/chapter/39001.htm | ad767ddcb7a60a47ec3d3511f4b0ed9a47835f36c66a8a1154540439b95b0add |
+| https://www.drbo.org/chapter/39002.htm | ca938491f1a8aabd2875130a2673c4b40696c4a4f0e68085fcfd8b0f229e877e |
+| https://www.drbo.org/chapter/39003.htm | 4e717bbf88f0dca740893e2b01def1ab1b25c9fd00f75a0dfc9c0cce84416b21 |
+| https://www.drbo.org/chapter/40001.htm | 561e65d7b2b59893f4f2347ca24ee52fc0565e97ec8daca43146b7c5f9c9122f |
+| https://www.drbo.org/chapter/40002.htm | 395ab752e742d21547f6fecfd6ed7f35157831101f3a43a47096715613e0f493 |
+| https://www.drbo.org/chapter/40003.htm | 26e589ac43f91c807bf36a74fd35d0ab76d6727058e5c88438e4eaa193ba6c33 |
+| https://www.drbo.org/chapter/41001.htm | 4ca425bed605bf9d351881855d55e13694e6a5d1787fdefcc1b0ca1bea8e463e |
+| https://www.drbo.org/chapter/41002.htm | c22c156288cdacc67aa0e0c1cd5d5c0a87537493a59d0f869d0975d48a1135a0 |
+| https://www.drbo.org/chapter/41003.htm | 4c99d2d069083b335cc46f06bbe0deae38a00cea6e27a8d8a10fb54f0fb0e8fa |
+| https://www.drbo.org/chapter/42001.htm | 61d021817cefc09325772c3046cd777f1875017b9e00f95756a7a64835c99f12 |
+| https://www.drbo.org/chapter/42002.htm | 0d47564ee079a148fc038f196a864866b107bea1569d98b2692819ee05d68039 |
+| https://www.drbo.org/chapter/43001.htm | b48a9a34a6e02b5bde271b2a4227c5d5f5b9548c48f963cd8128e900b478cc92 |
+| https://www.drbo.org/chapter/43002.htm | 25d81f8056d2b22d9f3bc700e83ad41f7cc34fe270ed5b6f0766d2c058cf46b4 |
+| https://www.drbo.org/chapter/43003.htm | 3b55d10afad1cfb14e9e314ae362349ddc9a5dafd33eb21a5f14f0e3e255bb94 |
+| https://www.drbo.org/chapter/43004.htm | f6f3f1a7cfec61fb250fef6080c6e7c99d8f07d15d7d54431d7082cfb4257801 |
+| https://www.drbo.org/chapter/43005.htm | 9c6f7c7c7ce667d60953b643e1e04c5790b3650fbfad90acd64d3ffc249d669c |
+| https://www.drbo.org/chapter/43006.htm | 612450b00be657f8f00c6ca1278156a52a7ba14c42221dcbf57d5fa16ff98c5a |
+| https://www.drbo.org/chapter/43007.htm | 9a7b686bbb95252377750877c14b87f08d3579b661c44b482c6c639f6e710882 |
+| https://www.drbo.org/chapter/43008.htm | 1d8e16f09e715c510cc9ab31d7cfcec6b937ca1b40701c3746de1158876cd3f1 |
+| https://www.drbo.org/chapter/43009.htm | 4256997d4179730fa744914ae367f8b74b3023facc25f423f11acfd2de0af109 |
+| https://www.drbo.org/chapter/43010.htm | 06b5f4af155d991f4248f4e319baed0a487f5391eff1c890addb402f94046651 |
+| https://www.drbo.org/chapter/43011.htm | b0988b9810e9b3e100fc482161382f30ccd19cf2a358cf51913eb25460896215 |
+| https://www.drbo.org/chapter/43012.htm | 173555cd07e66c9316a9af7db99c20f43834e8a654b4a5fa2477192c9c3ede0d |
+| https://www.drbo.org/chapter/43013.htm | 5915854767a7a3ba1976186de2c8001c643e333c08e26a7f46d0ec9ed113b2bf |
+| https://www.drbo.org/chapter/43014.htm | 780af1010c9bc80d825796755288a7e6804cdc95572d3118ccc03486395c803c |
+| https://www.drbo.org/chapter/44001.htm | c58dbb1716a9214b51618d69e52df54321c10cc00e4c457d6da50d28c5195ac5 |
+| https://www.drbo.org/chapter/44002.htm | 43f9b2939710665f7c9f989916316b9e03eedc56d982b6b3d5e679e3949e36ea |
+| https://www.drbo.org/chapter/44003.htm | 90737ff23bb4a9c43a601c558eedb6dcee1ec9e37f740adab78bcea777a20c8a |
+| https://www.drbo.org/chapter/44004.htm | 7f831baeef8d31996e2c7d42a8c557986ace5470e9bc73369cd29247d7e4600c |
