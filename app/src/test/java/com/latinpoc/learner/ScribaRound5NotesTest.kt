@@ -100,7 +100,7 @@ class ScribaRound5NotesTest {
             "curated:scribis_esth" to "scriba; noun m. abl. pl.",
             "curated:scribae_ps" to "scriba; noun m. gen. sg.",
             "curated:scribas_1macc" to "scriba; noun m. acc. pl.",
-            "curated:scribae_c23v14_matt" to "scriba; noun m. nom. pl.",
+            "curated:scribae_c23v14_matt" to "scriba; noun m. voc. pl.",
         )
         val exemptPrimaries = mapOf(
             "curated:jacobus_matt" to "James",

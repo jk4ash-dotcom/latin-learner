@@ -13946,8 +13946,8 @@ def build_malachi(gloss_ids: dict[str, dict], meta: dict):
 
 MACCABEES_ROWS = {
     "1 Machabees": ("1maccabees_scriba_final.json", "243fe64bec02882c89f99257e95b3b2cdebb9c7cb07b1edf5e90a206f65b62e2", 3706),
-    "Matthew": ("matthew_scriba_final.json", "f50f1b799a5bff200304881d820324c322f5c724f65730c49a1ffa7e6ecac015", 4012),
-    "Mark": ("mark_scriba_final.json", "2bc096f49f41e9bdea77bcef484d53fa0fbbb22ffb5ad5873b7dd3f8b2d10113", 2959),
+    "Matthew": ("matthew_scriba_final.json", "d361285692864ff390673aba9ae21a43bb90af49365e9af5bd14645c1c1f1b98", 4018),
+    "Mark": ("mark_scriba_final.json", "2ad3f8288019d89d73bcad8605550efa9f10a6adc2a9242fe91d7219ab0d45cc", 2962),
     "2 Machabees": ("2maccabees_scriba_final.json", "2fb620de4d605e610aae1d307e5750989c8af0ee872b2cb750bb0a32a94d8a9d", 4098),
 }
 

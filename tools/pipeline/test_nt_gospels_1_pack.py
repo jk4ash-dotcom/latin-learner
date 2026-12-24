@@ -31,9 +31,9 @@ BOOKS = {
         "distinct": 3934,
         "curated": 16517,
         "whitaker": 26,
-        "reused": 3138,
-        "new": 874,
-        "rows": 4012,
+        "reused": 3131,
+        "new": 887,
+        "rows": 4018,
         "greek_checks": 76,
         "fp_tokens": 67,
         "fp_exempt": ['juraveris'],
@@ -55,8 +55,8 @@ BOOKS = {
         "curated": 10293,
         "whitaker": 18,
         "reused": 2513,
-        "new": 446,
-        "rows": 2959,
+        "new": 449,
+        "rows": 2962,
         "greek_checks": 54,
         "fp_tokens": 47,
         "fp_exempt": ['prohibueritis'],
@@ -81,7 +81,7 @@ class NtGospels1PackTest(unittest.TestCase):
         self.assertEqual(48, len(CATALOG["books"]))
         self.assertEqual(48, CATALOG["totals"]["books"])
         self.assertEqual(29605, CATALOG["totals"]["verses"])
-        self.assertEqual(56379, CATALOG["totals"]["glosses"])
+        self.assertEqual(56395, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         for osis, spec in BOOKS.items():

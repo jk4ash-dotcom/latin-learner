@@ -251,7 +251,7 @@ class LeftoverGuardTest(unittest.TestCase):
             ("curated:scribis_esth", "definition"): "scriba; noun m. abl. pl.",
             ("curated:scribae_ps", "definition"): "scriba; noun m. gen. sg.",
             ("curated:scribas_1macc", "definition"): "scriba; noun m. acc. pl.",
-            ("curated:scribae_c23v14_matt", "definition"): "scriba; noun m. nom. pl.",
+            ("curated:scribae_c23v14_matt", "definition"): "scriba; noun m. voc. pl.",
             ("curated:jacobus_matt", "primary"): "James",
             ("curated:jacobi_matt", "primary"): "of James",
             ("curated:jacobum_matt", "primary"): "James",
