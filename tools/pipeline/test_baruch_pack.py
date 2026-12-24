@@ -22,7 +22,7 @@ SCRIBA_SHA = "2f97f3cb44c5e8df1529190521d0bd20dbeac0405a3ed9d8e599a5682284a0ad"
 REUSE_SHA = "9527e34c6ffc6d9842ab6b675e58626e153b8b57a0e2c47f66e98167069e9558"
 DOUAY_SHA = "1d70591886976c34989d1cef5e4cc1dbb9f497a92f5a51b80ee2b42d903e3f35"
 LATIN_SHA = "c9a7d450d021d398f7d920060791aad5df913b98a1f571086b9ee672bdda5eee"
-DRBO_SHA = "a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f"
+DRBO_SHA = "72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851"
 TRAPS = {
     "5.1#11": "beauty", "1.9#1": "had taken (carried away)", "1.10#15": "meat offering",
     "4.3#1": "give (hand over)", "4.28#10": "as much", "5.8#7": "of sweetness (sweet-smelling)",
@@ -39,7 +39,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 BAR = load_gz("books/Bar.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John")]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in BAR["verses"] for i, w in enumerate(v["words"])}
 
@@ -50,30 +50,30 @@ def words(pack):
 
 class BaruchPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.68-poc", CATALOG["version"])
-        self.assertEqual("0.1.68-poc", B.PACK_VERSION)
-        self.assertEqual(50, CATALOG["totals"]["books"])
-        self.assertEqual(31635, CATALOG["totals"]["verses"])
-        self.assertEqual(57595, CATALOG["totals"]["glosses"])
-        self.assertEqual(544691, CATALOG["totals"]["glossHits"])
-        self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.69-poc", CATALOG["version"])
+        self.assertEqual("0.1.69-poc", B.PACK_VERSION)
+        self.assertEqual(52, CATALOG["totals"]["books"])
+        self.assertEqual(33072, CATALOG["totals"]["verses"])
+        self.assertEqual(59222, CATALOG["totals"]["glosses"])
+        self.assertEqual(568077, CATALOG["totals"]["glossHits"])
+        self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(151, CATALOG["totals"]["englishGaps"])
-        self.assertEqual("John", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Luke", CATALOG["books"][-2]["osis"])
-        self.assertEqual("John", CATALOG["books"][-1]["title"])
-        self.assertEqual(49, CATALOG["books"][-1]["order"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke and John (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John)"))
+        self.assertEqual(169, CATALOG["totals"]["englishGaps"])
+        self.assertEqual("Rom", CATALOG["books"][-1]["osis"])
+        self.assertEqual("Acts", CATALOG["books"][-2]["osis"])
+        self.assertEqual("Romans", CATALOG["books"][-1]["title"])
+        self.assertEqual(51, CATALOG["books"][-1]["order"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts and Romans (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans)"))
         self.assertEqual("0.1.50-poc", BAR["meta"]["version"])
         self.assertEqual("Bar", BAR["meta"]["book"])
         self.assertEqual("Baruch", BAR["meta"]["title"])
         self.assertEqual("Prophetic books", BAR["meta"]["division"])
         self.assertEqual("0.1.49-poc", load_gz("books/Lam.json.gz")["meta"]["version"])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 69", gradle)
-        self.assertIn('versionName = "0.1.68-poc"', gradle)
+        self.assertIn("versionCode = 70", gradle)
+        self.assertIn('versionName = "0.1.69-poc"', gradle)
         titles = (ROOT / "app" / "src" / "main" / "java" / "com" / "latinpoc" / "learner" / "data" / "BookTitles.kt").read_text(encoding="utf-8")
         self.assertIn('"Bar" to "Baruch"', titles)
 
@@ -140,7 +140,7 @@ class BaruchPackTest(unittest.TestCase):
             self.assertIn(f"| https://www.drbo.org/chapter/3000{ch}.htm |", sources)
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [BAR, load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [BAR, load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] + [load_gz("books/Acts.json.gz")] + [load_gz("books/Rom.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 
@@ -175,8 +175,8 @@ class BaruchPackTest(unittest.TestCase):
         self.assertTrue(all("Latin is broader; Greek check:" in (g.get("note") or "") for g in applied))
         bar_greek = [g for gid, g in GLOSSES.items() if gid.endswith("_bar") and "Greek check:" in (g.get("note") or "")]
         self.assertEqual(40, len(bar_greek))
-        self.assertEqual(513, sum("Greek check" in g["source"] for g in GLOSSES.values()))
-        self.assertEqual(1833, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(690, sum("Greek check" in g["source"] for g in GLOSSES.values()))
+        self.assertEqual(2010, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(1773, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
         self.assertEqual(2019, sum("Hebrew check:" in (g.get("note") or "") for g in GLOSSES.values()))
         draft = json.loads(B.BARUCH_SCRIBA_FINAL.read_text(encoding="utf-8"))

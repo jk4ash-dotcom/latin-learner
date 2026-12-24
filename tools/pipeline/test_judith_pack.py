@@ -138,16 +138,16 @@ class JudithPackTest(unittest.TestCase):
 
     def test_catalog_lists_jdt_after_tob(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Jdt")
         self.assertEqual(("Judith", 17, 16, 346, "data/books/Jdt.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.68-poc", "0.1.68-poc", 50, 31635, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.69-poc", "0.1.69-poc", 52, 33072, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.38-poc", JUDITH["meta"]["version"])
         self.assertEqual(("Jdt", "Judith"), (JUDITH["meta"]["book"], JUDITH["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Jdt.{v['chapter']}.{v['verse']}" for v in JUDITH["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 69", gradle)
-        self.assertIn('versionName = "0.1.68-poc"', gradle)
+        self.assertIn("versionCode = 70", gradle)
+        self.assertIn('versionName = "0.1.69-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []

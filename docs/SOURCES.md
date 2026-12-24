@@ -4820,6 +4820,12 @@ Luke (`Luke`, `0.1.68-poc`) ships 24 chapters and 1,151 verses from `vendor/open
 
 John (`John`, `0.1.68-poc`) ships 21 chapters and 879 verses from `vendor/open-bibles/lat-clementine-john.usfx.xml` (sha256 6cbfc8a5463d6534245a4c398d304b069fb903b4fd165e1b258201f6b7051a19, USFX book JHN) and `vendor/open-bibles/eng-dra-john.zefania.xml` (sha256 2f330d2f60f3cc6d83d5b9f786709dc234aaec3f755ac97b5df490dd0c2f175b, eng-dra book 43), checked against drbo.org (`50001.htm` to `50021.htm`).
 
+Acts (`Acts`, `0.1.69-poc`) and Romans (`Rom`, `0.1.69-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`51001.htm` to `52016.htm`, 44 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,207 pages (sha256 72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851); the 1,163 earlier pages are unchanged.
+
+Acts (`Acts`, `0.1.69-poc`) ships 28 chapters and 1,004 verses from `vendor/open-bibles/lat-clementine-acts.usfx.xml` (sha256 df3408510c7af162bfc584f9acf7ee59e5d443a8d9373a9393ff4154dc8588e2, USFX book ACT) and `vendor/open-bibles/eng-dra-acts.zefania.xml` (sha256 0af1b84c4489fa520c8721c8781a4f5077e2fcf38c4e1d7723614fec07f0bac6, eng-dra book 44), checked against drbo.org (`51001.htm` to `51028.htm`).
+
+Romans (`Rom`, `0.1.69-poc`) ships 16 chapters and 433 verses from `vendor/open-bibles/lat-clementine-romans.usfx.xml` (sha256 a6f9fe9318e08b1e079eeb994ae8a885a4f4c2a14d8e16262b702fff00846ee5, USFX book ROM) and `vendor/open-bibles/eng-dra-romans.zefania.xml` (sha256 eacbeb3eaf594c5a9996c498e86882837ece92bf1052e3446df1c373dc770dcd, eng-dra book 45), checked against drbo.org (`52001.htm` to `52016.htm`).
+
 Matthew (`Matt`, `0.1.67-poc`) ships 28 chapters and 1,070 verses from `vendor/open-bibles/lat-clementine-matthew.usfx.xml` (sha256 a9991192fcada1c5ef9ff6c173c3533900ffa76f095cb94bc6fb459824060856, USFX book MAT) and `vendor/open-bibles/eng-dra-matthew.zefania.xml` (sha256 ab5c57318d47f0a492afb2e37d02891df2eb34e829c3053b9065f4847fec6dae, eng-dra book 40), checked against drbo.org (`47001.htm` to `47028.htm`).
 
 eng-dra Matthew 12:42 runs straight into 12:43 after a "Transfer interrupted!" break, and 12:43 is a dummy verse ("dummy verses inserted by amos"), so both verses ship the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). There are 2 restores. 32 counted exact-string fixes in 31 verses make every Matthew verse match drbo.org byte for byte (0 mismatches).
@@ -4945,6 +4951,37 @@ John: 11 verses with OCR fixes, 2 shifts (`4.17` from `eng-dra` `4.16` where ver
 | 19.24 | cast lot. | cast lots. | 1 |
 | 19.29 | vinegar and hyssop | vinegar about hyssop | 1 |
 
+### Douay OCR fixes, Acts and Romans
+
+Acts: 18 verses with OCR fixes, 0 shifts, 0 restores (1,004/1,004 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.26 | any tongue | my tongue | 1 |
+| 3.10 | Beartiful | Beautiful | 1 |
+| 5.16 | neighboring | neighbouring | 1 |
+| 5.17 | prist | priest | 1 |
+| 8.28 | this chariot | his chariot | 1 |
+| 9.2 | wemen | women | 1 |
+| 9.11 | Stait | Strait | 1 |
+| 10.25 | Cornelius came to meet him, Cornelius came to meet him, | Cornelius came to meet him, | 1 |
+| 17.30 | every where | everywhere | 1 |
+| 18.9 | nights | night | 1 |
+| 21.16 | Mnason | Manson | 1 |
+| 21.25 | strangles | strangled | 1 |
+| 21.28 | every where | everywhere | 1 |
+| 21.37 | May speak | May I speak | 1 |
+| 23.20 | to morrow | tomorrow | 1 |
+| 24.16 | toward God | towards God | 1 |
+| 25.22 | To morrow | Tomorrow | 1 |
+| 28.22 | every where | everywhere | 1 |
+
+Romans: 1 verse with OCR fixes, 2 shifts (`9.10` from `eng-dra` `9.1` and `11.10` from `eng-dra` `11.1`), and 18 restores (`9.1`–`9.9` and `11.1`–`11.9`, replaced by `dummy verses inserted by amos` upstream and absent from `eng-dra`) (433/433 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.27 | fulfil | fulfill | 1 |
+
 | drbo.org page | sha256 |
 |---------------|--------|
 | https://www.drbo.org/chapter/45001.htm | 9425f866120c1ce5f0654bd858d08d6618ed42323d31ff6057ee8d79d8c4c954 |
@@ -5067,3 +5104,47 @@ John: 11 verses with OCR fixes, 2 shifts (`4.17` from `eng-dra` `4.16` where ver
 | https://www.drbo.org/chapter/50019.htm | aafdc189b4c15e0ef6cfcab1f38379bd7abbf663cce10c8b74ccfb5896b00a0e |
 | https://www.drbo.org/chapter/50020.htm | 537c8444649d268cc5a022055c15e171f3822adb71780d482adac94853ba2c21 |
 | https://www.drbo.org/chapter/50021.htm | 28ec1492f056874557349d7dff6b78cab384d2f0d7db5687b84c50001677a8a6 |
+| https://www.drbo.org/chapter/51001.htm | d61a29772c0a9b64ab09c6c95a3ce80e31df3ea53040a159668b50fb6529bda3 |
+| https://www.drbo.org/chapter/51002.htm | 84f90f2a0cd83c3271a3042c36eff3ce12dea28b0a2e502bc275d88771c14314 |
+| https://www.drbo.org/chapter/51003.htm | dfc259ac21474841d1b599f8df2b72607eb8a3182953c77d16c33afaac805a0b |
+| https://www.drbo.org/chapter/51004.htm | f4a7c47f2d29ff21f7d526e25e6cc83890e857e04f47168a71ea20eb1814afb7 |
+| https://www.drbo.org/chapter/51005.htm | 3873daeda673b406dabc70dfb0cd24786148fddc125ed2c0f0ea81a0923c3801 |
+| https://www.drbo.org/chapter/51006.htm | 96681c29bf7fba78669e945cf49ad95c34642c79a44aa314237a2648b1a6034e |
+| https://www.drbo.org/chapter/51007.htm | 5fd56def43a948a58fac095a337e4e208025b8927a2d5968d3b70273fdbc6474 |
+| https://www.drbo.org/chapter/51008.htm | e2210c24d7a0bafcb3d04a439309357e9e18e52215902e9952c8c557c243ffd8 |
+| https://www.drbo.org/chapter/51009.htm | f36e882be3f4b8fbcd2e45eebe4455432a32c60d6581d30d4a49e6b2e1116b80 |
+| https://www.drbo.org/chapter/51010.htm | 11d7e3d27312d3d4d53c800e6b810d86a30b90b56ec4ec188da664567c807b1f |
+| https://www.drbo.org/chapter/51011.htm | a8e46a5edc4f02ecb5d94fb18b956bd898023092b85f0ff62d89b958b04925c7 |
+| https://www.drbo.org/chapter/51012.htm | 44cf079620087cbd7639eb2a3f91df42acb393dd7e8c4cec5822381e954346e7 |
+| https://www.drbo.org/chapter/51013.htm | ab546ad8f8b7a95a876fb5fef4df7dee8ee2ad46aeab9f17a2c1594b673d84e5 |
+| https://www.drbo.org/chapter/51014.htm | a5f8a66f36bab923d313e270e5ba78e77536470a9bec865a27ec12e300622a26 |
+| https://www.drbo.org/chapter/51015.htm | f1b3046893a6013b142f0cca0571cfaeb84469446db096afe4a6e37d78bbe8d1 |
+| https://www.drbo.org/chapter/51016.htm | 746c1c2d790db0d8560ddd1533f63ac7bbf0b180fb53b693640051d332f2efe5 |
+| https://www.drbo.org/chapter/51017.htm | 7b913254dc95aa9a981454a4926f759f14b56ac877cb9f088bc33d395b8c1ee8 |
+| https://www.drbo.org/chapter/51018.htm | b5dc1b8e6d03c9c2a80104a7aa1e0e5f003fb9464cd11840b1caa3b70453d02e |
+| https://www.drbo.org/chapter/51019.htm | f29c09eab51b8d4a6c4f8f78d09a8eda7a150734c9b0e2b1afc4cd0c833cc709 |
+| https://www.drbo.org/chapter/51020.htm | 93a0b7121377fbeee3bf1f24fe4574c428c3be9c6dc32b155a90ca52a9ca6750 |
+| https://www.drbo.org/chapter/51021.htm | 6208f11d88f3187f39145fa42752d3cfec8024532c4e31d31db34105888b3875 |
+| https://www.drbo.org/chapter/51022.htm | 5f91cacdb13d1a2ed2128c87c33d7cea6e6295775f8a2ca72f95830c6b3e70d1 |
+| https://www.drbo.org/chapter/51023.htm | da417d8aad89bdb6814607e07a1676b55bab8001acd0612bb0b69fb3fc2c6397 |
+| https://www.drbo.org/chapter/51024.htm | 7a06b2e8d8106e5deddb0fa735daae30e50630eda8b8edb588d7ef46317739bd |
+| https://www.drbo.org/chapter/51025.htm | c1441b2b2ecdbd282fba30dbab445888328a75db5ec849fa6c6f639afc417851 |
+| https://www.drbo.org/chapter/51026.htm | d38680f00d44f3996ff9544a94120e280fbf8e344ea94f93baa6694a62cbf77c |
+| https://www.drbo.org/chapter/51027.htm | d190f5852feb709d0860e161415212fdc101bedc98d2d2cb44faafdb1b9757f6 |
+| https://www.drbo.org/chapter/51028.htm | 781ece3cd03d110c570addab8c800690b37df09b7ab5b2f48e4e346cda277295 |
+| https://www.drbo.org/chapter/52001.htm | a0668a91491d5747e5943180788a5936bf35a145a297efa7e2bfb14ad1dbbbcf |
+| https://www.drbo.org/chapter/52002.htm | 551229116fc91b0b2f1aae88b913cade1f771b9e1e5ca6dee773af4f7caa968d |
+| https://www.drbo.org/chapter/52003.htm | bcd06e9931ce1dfb329313624eae1b15646c962e34af19f96e92f405acf83f42 |
+| https://www.drbo.org/chapter/52004.htm | dc08be59a9dcc1ae0393669f1c9f1a3df3d3e1140f54c75fcd1522be609d3c97 |
+| https://www.drbo.org/chapter/52005.htm | 4d09e617dd2f9baf7ea72608e08b9d9524f3981e97504471a9aa0c8b40569cae |
+| https://www.drbo.org/chapter/52006.htm | 2f9005fa7b0c0498f51904482a94d94309b426e604908512922fb60a1dc30345 |
+| https://www.drbo.org/chapter/52007.htm | 954df90d522c81be9be5c18072bd7b244c474dc60501a63cef28a29ca9e8cc25 |
+| https://www.drbo.org/chapter/52008.htm | 53379cbb0535042536810667ac19b6f71e8ef721eb0db8636a843d1f24fcbc67 |
+| https://www.drbo.org/chapter/52009.htm | 06ebb3fdb8d56d2f7a9594ba9c828f23b2918c547219b6286bec08bea8f3086a |
+| https://www.drbo.org/chapter/52010.htm | 2a71dbcad640029f81f7b8de72ef83133eb7762a44106dc48c6fe8a8a171adff |
+| https://www.drbo.org/chapter/52011.htm | 7a34a06b2cb01548f09dc8a4cc76616003c43d858abb3babca8b58a499671cf2 |
+| https://www.drbo.org/chapter/52012.htm | fe62cf088cbf942a0c3b8bd458888f3662aa4e71cd829c10c5bc0f784ab01428 |
+| https://www.drbo.org/chapter/52013.htm | f7a930010e1a7e13e4aba965df03bb7833b33ce565f8997caf0b409936415ef6 |
+| https://www.drbo.org/chapter/52014.htm | ee5254fdb85e9b196cd44b431d23196e21b5745d50a790171e0ce73ba3bb2daf |
+| https://www.drbo.org/chapter/52015.htm | bc2ddccbf839a5bbbbdc33fa0a3c9f0d0e3d2183282214c509c2cb35d4c11b29 |
+| https://www.drbo.org/chapter/52016.htm | 121d6c0f40d25752f6a8cd539717289c3d3167fe9998d74171179926e589e2c7 |

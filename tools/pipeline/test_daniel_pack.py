@@ -25,7 +25,7 @@ SCRIBA_SHA = "3e23de9dde2778a98670ce5c53bf40f3e3e23a3dd4e23c526921ea379839ff18"
 REUSE_SHA = "862b7c1666bb6c8b8957cff7125b20cfc93b32760fe832c84f12bbea3b09ea61"
 DOUAY_SHA = "faadfaff0c7bc2e396f00b1d2fc48339a339a957d24925b2df4bd800149463d7"
 LATIN_SHA = "51eb0713108f51c369886c9be720426bfd66d316650d96ca31d3e16b74111314"
-DRBO_SHA = "a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f"
+DRBO_SHA = "72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851"
 SOFER_SHA = "2191294dc5ad4793a0b676f33d4c249abfe5b67677a80813b507bf6873d1f0a5e"
 GRAMMATEUS_SHA = "92037ceb060c1cd871d86d5078377e91578b13d7615619a2c5488dd4b2642779"
 CHAPTER_VERSES = [21, 49, 100, 34, 31, 28, 28, 27, 27, 21, 45, 13, 65, 42]
@@ -70,7 +70,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 DAN = load_gz("books/Dan.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John")]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in DAN["verses"] for i, w in enumerate(v["words"])}
 DRAFT = json.loads(B.DANIEL_SCRIBA_FINAL.read_text(encoding="utf-8"))
@@ -82,26 +82,26 @@ def words(pack):
 
 class DanielPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.68-poc", CATALOG["version"])
-        self.assertEqual("0.1.68-poc", B.PACK_VERSION)
+        self.assertEqual("0.1.69-poc", CATALOG["version"])
+        self.assertEqual("0.1.69-poc", B.PACK_VERSION)
         self.assertEqual("0.1.52-poc", B.BOOK_VERSIONS["Dan"])
         self.assertEqual("0.1.51-poc", B.BOOK_VERSIONS["Ezek"])
-        self.assertEqual(50, CATALOG["totals"]["books"])
-        self.assertEqual(31635, CATALOG["totals"]["verses"])
-        self.assertEqual(57595, CATALOG["totals"]["glosses"])
-        self.assertEqual(544691, CATALOG["totals"]["glossHits"])
-        self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
+        self.assertEqual(52, CATALOG["totals"]["books"])
+        self.assertEqual(33072, CATALOG["totals"]["verses"])
+        self.assertEqual(59222, CATALOG["totals"]["glosses"])
+        self.assertEqual(568077, CATALOG["totals"]["glossHits"])
+        self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(151, CATALOG["totals"]["englishGaps"])
-        self.assertEqual(50, len(CATALOG["books"]))
-        self.assertEqual("John", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Luke", CATALOG["books"][-2]["osis"])
-        self.assertEqual("John", CATALOG["books"][-1]["title"])
-        self.assertEqual(49, CATALOG["books"][-1]["order"])
-        self.assertEqual((21, 879), (CATALOG["books"][-1]["chapters"], CATALOG["books"][-1]["verses"]))
-        self.assertTrue(CATALOG["scope"].endswith("Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke and John (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John)"))
+        self.assertEqual(169, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(52, len(CATALOG["books"]))
+        self.assertEqual("Rom", CATALOG["books"][-1]["osis"])
+        self.assertEqual("Acts", CATALOG["books"][-2]["osis"])
+        self.assertEqual("Romans", CATALOG["books"][-1]["title"])
+        self.assertEqual(51, CATALOG["books"][-1]["order"])
+        self.assertEqual((16, 433), (CATALOG["books"][-1]["chapters"], CATALOG["books"][-1]["verses"]))
+        self.assertTrue(CATALOG["scope"].endswith("Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts and Romans (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans)"))
         self.assertEqual("0.1.52-poc", DAN["meta"]["version"])
         self.assertEqual("Dan", DAN["meta"]["book"])
         self.assertEqual("Daniel", DAN["meta"]["title"])
@@ -109,13 +109,13 @@ class DanielPackTest(unittest.TestCase):
         self.assertNotIn("order", DAN["meta"])
         self.assertEqual(set(load_gz("books/Ezek.json.gz")["meta"]), set(DAN["meta"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 69", gradle)
-        self.assertIn('versionName = "0.1.68-poc"', gradle)
+        self.assertIn("versionCode = 70", gradle)
+        self.assertIn('versionName = "0.1.69-poc"', gradle)
         titles = (ROOT / "app" / "src" / "main" / "java" / "com" / "latinpoc" / "learner" / "data" / "BookTitles.kt").read_text(encoding="utf-8")
         self.assertIn('"Dan" to "Daniel"', titles)
         pin = (ROOT / "app" / "src" / "test" / "java" / "com" / "latinpoc" / "learner" / "ShippedCatalogPinTest.kt").read_text(encoding="utf-8")
         self.assertIn('it.ensureBook("Dan")', pin)
-        self.assertIn("assertEquals(69, BuildConfig.VERSION_CODE)", pin)
+        self.assertIn("assertEquals(70, BuildConfig.VERSION_CODE)", pin)
 
     def test_counts_and_zero_stubs_or_pending_phonetics(self):
         self.assertEqual(14, len(DAN["chapters"]))
@@ -194,7 +194,7 @@ class DanielPackTest(unittest.TestCase):
             self.assertIn(f"https://www.drbo.org/chapter/320{ch:02d}.htm", sources)
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [DAN] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [DAN] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] + [load_gz("books/Acts.json.gz")] + [load_gz("books/Rom.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 
@@ -258,8 +258,8 @@ class DanielPackTest(unittest.TestCase):
         self.assertEqual(1773, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
         self.assertEqual(2019, sum("Hebrew check:" in (g.get("note") or "") for g in GLOSSES.values()))
         self.assertEqual(13, sum("Aramaic check:" in (g.get("note") or "") for g in GLOSSES.values()))
-        self.assertEqual(1833, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
-        self.assertEqual(513, sum("Greek check" in g["source"] for g in GLOSSES.values()))
+        self.assertEqual(2010, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(690, sum("Greek check" in g["source"] for g in GLOSSES.values()))
 
     def test_future_perfect_exemptions_lepra_and_agent_hygiene(self):
         fp = set()

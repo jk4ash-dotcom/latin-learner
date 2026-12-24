@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "7b822be48403624ea96a40f718db228d480c1cb3ea0a26e73459ebf34497b8cc"
-DRBO_SHA = "a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f"
+DRBO_SHA = "72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851"
 
 
 def load(rel: str):
@@ -65,16 +65,16 @@ class EcclesiastesPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(ECCL["meta"]["gaps"]))
-        self.assertEqual("0.1.68-poc", CATALOG["version"])
-        self.assertEqual(50, CATALOG["totals"]["books"])
-        self.assertEqual(31635, CATALOG["totals"]["verses"])
-        self.assertEqual(57595, CATALOG["totals"]["glosses"])
-        self.assertEqual(544691, CATALOG["totals"]["glossHits"])
-        self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.69-poc", CATALOG["version"])
+        self.assertEqual(52, CATALOG["totals"]["books"])
+        self.assertEqual(33072, CATALOG["totals"]["verses"])
+        self.assertEqual(59222, CATALOG["totals"]["glosses"])
+        self.assertEqual(568077, CATALOG["totals"]["glossHits"])
+        self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertIn("Ecclesiastes", CATALOG["scope"])
-        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John)", CATALOG["navOrder"])
+        self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans)", CATALOG["navOrder"])
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.ECCLESIASTES_SCRIBA_FINAL.read_bytes()).hexdigest())

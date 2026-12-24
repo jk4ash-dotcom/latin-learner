@@ -1,0 +1,15 @@
+{
+  "book": "Rom",
+  "chapters": 16,
+  "verses": 433,
+  "tokens": 6607,
+  "distinctWords": 1969,
+  "glossStubTokens": 0,
+  "curatedTokens": 6604,
+  "whitakerTokens": 3,
+  "phoneticPending": 0,
+  "metaGaps": 18,
+  "scribaRowsOnEarlierIds": 1590,
+  "newGlossEntries": 458,
+  "glossCount": 59245
+}

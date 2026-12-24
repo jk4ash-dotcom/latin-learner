@@ -84,29 +84,29 @@ PACKS = {
 
 class MaccabeesPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.68-poc", CATALOG["version"])
-        self.assertEqual("0.1.68-poc", B.PACK_VERSION)
-        self.assertEqual(50, len(CATALOG["books"]))
-        self.assertEqual(50, CATALOG["totals"]["books"])
-        self.assertEqual(31635, CATALOG["totals"]["verses"])
-        self.assertEqual(57595, CATALOG["totals"]["glosses"])
-        self.assertEqual(544691, CATALOG["totals"]["glossHits"])
-        self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.69-poc", CATALOG["version"])
+        self.assertEqual("0.1.69-poc", B.PACK_VERSION)
+        self.assertEqual(52, len(CATALOG["books"]))
+        self.assertEqual(52, CATALOG["totals"]["books"])
+        self.assertEqual(33072, CATALOG["totals"]["verses"])
+        self.assertEqual(59222, CATALOG["totals"]["glosses"])
+        self.assertEqual(568077, CATALOG["totals"]["glossHits"])
+        self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(151, CATALOG["totals"]["englishGaps"])
-        self.assertIn("1 Machabees, 2 Machabees, Matthew, Mark, Luke and John (POC)", CATALOG["scope"])
-        self.assertIn("1 Machabees, 2 Machabees, Matthew, Mark, Luke, John)", CATALOG["navOrder"])
-        self.assertEqual(ORDER, [b["osis"] for b in CATALOG["books"][-6:-4]])
+        self.assertEqual(169, CATALOG["totals"]["englishGaps"])
+        self.assertIn("1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts and Romans (POC)", CATALOG["scope"])
+        self.assertIn("1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans)", CATALOG["navOrder"])
+        self.assertEqual(ORDER, [b["osis"] for b in CATALOG["books"][-8:-6]])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 69", gradle)
-        self.assertIn('versionName = "0.1.68-poc"', gradle)
+        self.assertIn("versionCode = 70", gradle)
+        self.assertIn('versionName = "0.1.69-poc"', gradle)
         titles = (ROOT / "app" / "src" / "main" / "java" / "com" / "latinpoc" / "learner" / "data" / "BookTitles.kt").read_text(encoding="utf-8")
         self.assertIn('"1Macc" to "1 Machabees"', titles)
         self.assertIn('"2Macc" to "2 Machabees"', titles)
         pin = (ROOT / "app" / "src" / "test" / "java" / "com" / "latinpoc" / "learner" / "ShippedCatalogPinTest.kt").read_text(encoding="utf-8")
-        self.assertIn("assertEquals(69, BuildConfig.VERSION_CODE)", pin)
-        self.assertIn('assertEquals("0.1.68-poc", repo.metaVersion)', pin)
+        self.assertIn("assertEquals(70, BuildConfig.VERSION_CODE)", pin)
+        self.assertIn('assertEquals("0.1.69-poc", repo.metaVersion)', pin)
 
     def test_per_book_counts_real_telemetry_and_zero_stubs(self):
         for osis, spec in BOOKS.items():
@@ -133,9 +133,9 @@ class MaccabeesPackTest(unittest.TestCase):
 
     def test_drbo_parity_zero_restores_and_counted_ocr_fixes(self):
         drbo_obj = json.loads(B.DRBO_DOUAY.read_text(encoding="utf-8"))
-        self.assertEqual(1163, len(drbo_obj["pages"]))
-        self.assertEqual(31632, len(drbo_obj["verses"]))
-        self.assertEqual("a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f", hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
+        self.assertEqual(1207, len(drbo_obj["pages"]))
+        self.assertEqual(33069, len(drbo_obj["verses"]))
+        self.assertEqual("72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851", hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         self.assertIn("### Douay OCR fixes, 1 and 2 Machabees", SOURCES_MD)
         for osis, spec in BOOKS.items():
             self.assertEqual({}, B.DRBO_RESTORES[osis])

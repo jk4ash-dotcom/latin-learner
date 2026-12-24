@@ -228,6 +228,8 @@ LOADERS = (
     ("mark", "mark_rows", "mark_scriba_glosses"),
     ("luke", "luke_rows", "luke_scriba_glosses"),
     ("john", "john_rows", "john_scriba_glosses"),
+    ("acts", "acts_rows", "acts_scriba_glosses"),
+    ("romans", "romans_rows", "romans_scriba_glosses"),
 )
 
 

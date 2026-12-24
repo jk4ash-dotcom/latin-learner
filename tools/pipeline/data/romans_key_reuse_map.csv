@@ -1,0 +1,1591 @@
+new glossKey,older id,same wording,surface,romPrimary,earlierPrimary
+curated:a_rom,curated:a_from,False,a,from,from
+curated:ab_rom,curated:ab_from,False,ab,from,from
+curated:abba_rom,curated:abba_mark,False,Abba,Father,Father
+curated:abrahae_rom,curated:abrahae,False,Abrahæ,Abraham (gen./dat.),Abraham (gen./dat.)
+curated:abraham_rom,curated:abraham,False,Abraham,Abraham,Abraham
+curated:abscondito_rom,curated:abscondito,False,abscondito,secret (hidden place),secret (hidden place)
+curated:absit_rom,curated:absit,False,Absit,far be it,far be it
+curated:absque_rom,curated:absque_without,False,absque,without,without
+curated:abundantia_rom,curated:abundantia,False,abundantia,abundance / plenty,abundance / plenty
+curated:abundantiam_rom,curated:abundantiam,False,abundantiam,abundance / plenty,abundance / plenty
+curated:abundavit_rom,curated:abundavit_ps,False,abundavit,abounded,abounded
+curated:abyssum_rom,curated:abyssum_job,False,abyssum,deep,deep
+curated:ac_rom,curated:ac,False,ac,and,and
+curated:accepimus_rom,curated:accepimus_1chr,False,accepimus,we received,we received
+curated:accepistis_rom,curated:accepistis_mal,False,accepistis,you (pl.) taken,you (pl.) taken
+curated:accepit_rom,curated:accepit_1chr,False,accepit,took,took
+curated:accepta_rom,curated:accepta_3kgs,False,accepta,received,received
+curated:acceptio_rom,curated:acceptio_2chr,False,acceptio,taking,taking
+curated:accepto_rom,curated:accepto,False,accepto,having taken,having taken
+curated:accessum_rom,curated:accessum_2macc,False,accessum,access,access
+curated:accipientes_rom,curated:accipientes_jdt,False,accipientes,taking,taking
+curated:achaia_rom,curated:achaia_acts,False,Achaia,Achaia,Achaia
+curated:acquiescunt_rom,curated:acquiescunt_1macc,False,acquiescunt,agree,agree
+curated:actum_rom,curated:actum_1sam,False,actum,done,done
+curated:ad_rom,curated:ad_to,False,ad,to,to
+curated:adae_rom,curated:adae,False,Adæ,to/for Adam (dat.),to/for Adam (dat.)
+curated:adam_rom,curated:adam,False,Adam,Adam,Adam
+curated:adducam_rom,curated:adducam,False,adducam,I will bring (lead),I will bring (lead)
+curated:adducit_rom,curated:adducit,False,adducit,brings,brings
+curated:adhaerentes_rom,curated:adhaerentes,False,adhærentes,clinging,clinging
+curated:adhuc_rom,curated:adhuc_num,False,adhuc,still,still
+curated:adjutor_rom,curated:adjutor_ps,False,adjutor,helper,helper
+curated:adjutorem_rom,curated:adjutorem_ps,False,adjutorem,helper,helper
+curated:adjutores_rom,curated:adjutores_1macc,False,adjutores,assistant,assistant
+curated:adjuvat_rom,curated:adjuvat_1chr,False,adjuvat,helps,helps
+curated:adultera_rom,curated:adultera,False,adultera,adulteress,adulteress
+curated:adulterabis_rom,curated:adulterabis_matt,False,adulterabis,you will commit adultery,you will commit adultery
+curated:adversum_rom,curated:adversum,False,adversum,against,against
+curated:adversus_rom,curated:adversus,False,adversus,against,against
+curated:aedificarem_rom,curated:aedificarem_1chr,False,ædificarem,I might build,I might build
+curated:aedificationis_rom,curated:aedificationis_ezra,False,ædificationis,of the building,of the building
+curated:aemulationem_rom,curated:aemulationem_ps,False,æmulationem,rivalry,rivalry
+curated:aequitate_rom,curated:aequitate_3kgs,False,æquitate,uprightness,uprightness
+curated:aestimati_rom,curated:aestimati_ps,False,æstimati,counted (esteemed),counted (esteemed)
+curated:aeterna_rom,curated:aeterna_ps,False,æterna,eternal,eternal
+curated:aeternam_rom,curated:aeternam_tob,False,æternam,eternal,eternal
+curated:aeterni_rom,curated:aeterni_bar,False,æterni,everlasting,everlasting
+curated:aeternis_rom,curated:aeternis_ps,False,æternis,eternal,eternal
+curated:agebant_rom,curated:agebant_1sam,False,agebant,took,took
+curated:agis_rom,curated:agis,False,agis,you do,you do
+curated:agit_rom,curated:agit_prov,False,agit,drives,drives
+curated:ago_rom,curated:ago_job,False,ago,I do (perform),I do (perform)
+curated:agunt_rom,curated:agunt_2chr,False,agunt,square actus,square actus
+curated:aguntur_rom,curated:aguntur_1macc,False,aguntur,they are done (conducted),they are done (conducted)
+curated:ait_rom,curated:ait_said,False,ait,said,said
+curated:aiunt_rom,curated:aiunt_jer,False,aiunt,they say,they say
+curated:alia_rom,curated:alia_lev,False,alia,other,other
+curated:aliam_rom,curated:aliam,False,aliam,another,another
+curated:alienum_rom,curated:alienum,False,alienum,foreign / strange,foreign / strange
+curated:alio_rom,curated:alio_num,False,alio,another,another
+curated:alioquin_rom,curated:alioquin,False,Alioquin,otherwise,otherwise
+curated:aliquam_rom,curated:aliquam,False,aliquam,some,some
+curated:aliquando_rom,curated:aliquando,False,aliquando,ever,ever
+curated:aliquem_rom,curated:aliquem,False,aliquem,someone,someone
+curated:aliqui_rom,curated:aliqui,False,aliqui,some,some
+curated:aliquid_rom,curated:aliquid_lev,False,aliquid,anything (something),anything (something)
+curated:aliquos_rom,curated:aliquos,False,aliquos,some (people),some (people)
+curated:aliud_rom,curated:aliud,False,aliud,other / something else,other / something else
+curated:alium_rom,curated:alium,False,alium,another,another
+curated:alius_rom,curated:alius_1sam,False,Alius,other,other
+curated:alta_rom,curated:alta_ps,False,alta,high,high
+curated:altaria_rom,curated:altaria,False,altaria,altars,altars
+curated:alter_rom,curated:alter_the_other,False,alter,the other,the other
+curated:alterius_rom,curated:alterius,False,alterius,of the other,of the other
+curated:alterum_rom,curated:alterum_another,False,alterum,another,another
+curated:alterutrum_rom,curated:alterutrum_1sam,False,alterutrum,one another,one another
+curated:altitudo_rom,curated:altitudo_3kgs,False,altitudo,height,height
+curated:altum_rom,curated:altum,False,altum,the height (on high),the height (on high)
+curated:amaritudine_rom,curated:amaritudine_4kgs,False,amaritudine,bitterness,bitterness
+curated:ambulant_rom,curated:ambulant_3kgs,False,ambulant,walk,walk
+curated:ambulas_rom,curated:ambulas_ps,False,ambulas,you walk,you walk
+curated:ambulemus_rom,curated:ambulemus_3kgs,False,ambulemus,(we) may walk,(we) may walk
+curated:amen_rom,curated:amen,False,Amen,amen (so be it),amen (so be it)
+curated:amissio_rom,curated:amissio_acts,False,amissio,loss,loss
+curated:amplius_rom,curated:amplius_num,False,amplius,more,more
+curated:an_rom,curated:an_num,False,an,or,or
+curated:anathema_rom,curated:anathema,False,anathema,anathema (devoted to destruction),anathema (devoted to destruction)
+curated:andronicum_rom,curated:andronicum_2macc,False,Andronicum,Andronicum (proper name),Andronicum (proper name)
+curated:angeli_rom,curated:angeli_matt,False,angeli,angels,angels
+curated:angustia_rom,curated:angustia,False,angustia,distress (straits),distress (straits)
+curated:anima_rom,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:animam_rom,curated:animam_num,False,animam,soul (self),soul (self)
+curated:annis_rom,curated:annis_num,False,annis,years,years
+curated:annorum_rom,curated:annorum,False,annorum,years old,years old
+curated:annuntiatum_rom,curated:annuntiatum_isa,False,annuntiatum,announced,announced
+curated:annuntiatur_rom,curated:annuntiatur_acts,False,annuntiatur,is announced,is announced
+curated:ante_rom,curated:ante_before_lev,False,ante,before (in front of),before (in front of)
+curated:apostolus_rom,curated:apostolus_john,False,Apostolus,apostle,apostle
+curated:appareat_rom,curated:appareat,False,appareat,let (it) appear,let (it) appear
+curated:apparui_rom,curated:apparui,False,apparui,I appeared,I appeared
+curated:apprehenderunt_rom,curated:apprehenderunt,False,apprehenderunt,seized (took hold of),seized (took hold of)
+curated:appropinquavit_rom,curated:appropinquavit_job,False,appropinquavit,approached,approached
+curated:apta_rom,curated:apta,False,apta,fit (suited),fit (suited)
+curated:apud_rom,curated:apud_with,False,apud,with,with
+curated:arena_rom,curated:arena,False,arena,sand,sand
+curated:arma_rom,curated:arma_1sam,False,arma,armour,armour
+curated:ascendet_rom,curated:ascendet,False,ascendet,will go up,will go up
+curated:asiae_rom,curated:asiae_1macc,False,Asiæ,of Asia,of Asia
+curated:aspidum_rom,curated:aspidum,False,aspidum,of asps,of asps
+curated:assumite_rom,curated:assumite,False,assumite,take!,take!
+curated:assumpsit_rom,curated:assumpsit,False,assumpsit,took (put on),took (put on)
+curated:assumptio_rom,curated:assumptio_ps,False,assumptio,adoption,adoption
+curated:astitit_rom,curated:astitit_ps,False,astitit,stood at,stood at
+curated:atque_rom,curated:atque,False,atque,and,and
+curated:audeat_rom,curated:audeat_2sam,False,audeat,dares,dares
+curated:audet_rom,curated:audet_job,False,audet,dares,dares
+curated:audiant_rom,curated:audiant,False,audiant,may hear,may hear
+curated:audient_rom,curated:audient,False,audient,they will hear / listen to,they will hear / listen to
+curated:audierunt_rom,curated:audierunt,False,audierunt,heard,heard
+curated:auditu_rom,curated:auditu_2sam,False,auditu,hearing,hearing
+curated:auditui_rom,curated:auditui_ps,False,auditui,hearing,hearing
+curated:auditus_rom,curated:auditus_sir,False,auditus,heard,heard
+curated:aures_rom,curated:aures,False,aures,ears,ears
+curated:aut_rom,curated:aut,False,aut,or,or
+curated:autem_rom,curated:autem_and,False,autem,and,and
+curated:avaritia_rom,curated:avaritia_amos,False,avaritia,greed,greed
+curated:avertat_rom,curated:avertat_job,False,avertat,may turn away from,may turn away from
+curated:baal_rom,curated:baal,False,Baal,Baal (proper name),Baal (proper name)
+curated:baptismum_rom,curated:baptismum_neh,False,baptismum,washing (baptism),washing (baptism)
+curated:baptizati_rom,curated:baptizati_luke,False,baptizati,baptized,baptized
+curated:barbaris_rom,curated:barbaris_2macc,False,barbaris,foreign,foreign
+curated:beati_rom,curated:beati_3kgs,False,Beati,blessed,blessed
+curated:beatus_rom,curated:beatus,False,Beatus,blessed (happy),blessed (happy)
+curated:bene_rom,curated:bene,False,Bene,well,well
+curated:benedicite_rom,curated:benedicite,False,Benedicite,bless!,bless!
+curated:benedictiones_rom,w:benediction,False,benedictiones,blessing,blessing
+curated:benedictionis_rom,curated:benedictionis,False,benedictionis,of blessing,of blessing
+curated:benedictus_rom,curated:benedictus,False,benedictus,blessed,blessed
+curated:benjamin_rom,curated:benjamin_num,False,Benjamin,Benjamin,Benjamin
+curated:bibere_rom,curated:bibere,False,bibere,to drink,to drink
+curated:blasphematur_rom,curated:blasphematur_isa,False,blasphematur,is blasphemed,is blasphemed
+curated:bona_rom,curated:bona_good,False,bona,good,good
+curated:bonam_rom,curated:bonam,False,bonam,good,good
+curated:boni_rom,curated:boni,False,boni,good (anything good),good (anything good)
+curated:bonitate_rom,curated:bonitate_ezra,False,bonitate,goodness,goodness
+curated:bonitatem_rom,curated:bonitatem_ps,False,bonitatem,goodness,goodness
+curated:bonitatis_rom,curated:bonitatis_wis,False,bonitatis,of goodness,of goodness
+curated:bono_rom,curated:bono_1sam,False,bono,good,good
+curated:bonum_rom,curated:bonum,False,bonum,good,good
+curated:caderent_rom,curated:caderent,False,caderent,might fall,might fall
+curated:cadit_rom,curated:cadit,False,cadit,falls,falls
+curated:caecorum_rom,curated:caecorum_isa,False,cæcorum,of blind persons,of blind persons
+curated:caelo_rom,curated:caelo_deu,False,cælo,heaven,heaven
+curated:caelum_rom,curated:caelum,False,cælum,heaven / sky,heaven / sky
+curated:cantabo_rom,curated:cantabo_2sam,False,cantabo,I will sing,I will sing
+curated:captionem_rom,curated:captionem_ps,False,captionem,deception,deception
+curated:caput_rom,curated:caput_1sam,False,caput,head,head
+curated:carbones_rom,curated:carbones_2sam,False,carbones,coals,coals
+curated:carissimi_rom,curated:carissimi_song,False,carissimi,dearly beloved,dearly beloved
+curated:caritas_rom,curated:caritas_prov,False,caritas,charity,charity
+curated:caritate_rom,curated:caritate_prov,False,caritate,charity,charity
+curated:caritatem_rom,curated:caritatem_song,False,caritatem,charity (love),charity (love)
+curated:carne_rom,curated:carne,False,carne,flesh,flesh
+curated:carnem_rom,curated:carnem,False,carnem,flesh,flesh
+curated:carni_rom,curated:carni,False,carni,flesh,flesh
+curated:carnis_rom,curated:carnis,False,carnis,of the flesh,of the flesh
+curated:caro_rom,curated:caro,False,caro,flesh,flesh
+curated:causa_rom,curated:causa_num,False,causa,cause,cause
+curated:ceciderunt_rom,curated:ceciderunt,False,ceciderunt,fell,fell
+curated:cenchris_rom,curated:cenchris_acts,False,Cenchris,kind of snake,kind of snake
+curated:centum_rom,curated:centum_1chr,False,centum,a hundred,a hundred
+curated:certus_rom,curated:certus_wis,False,Certus,sure (steadfast),sure (steadfast)
+curated:cervices_rom,curated:cervices,False,cervices,neck,neck
+curated:ceteri_rom,curated:ceteri_jdg,False,ceteri,the rest,the rest
+curated:ceteris_rom,curated:ceteris_num,False,ceteris,other (the rest),other (the rest)
+curated:christi_rom,curated:christi_matt,False,Christi,of Christ,of Christ
+curated:christo_rom,curated:christo_matt,False,Christo,Christ,Christ
+curated:christum_rom,curated:christum_matt,False,Christum,Christ,Christ
+curated:christus_rom,curated:christus_matt,False,Christus,"Christ, Anointed One","Christ, Anointed One"
+curated:ciba_rom,curated:ciba_prov,False,ciba,feed!,feed!
+curated:cibo_rom,curated:cibo,False,cibo,food,food
+curated:cibum_rom,curated:cibum_ezra,False,cibum,food,food
+curated:circuitum_rom,curated:circuitum_num,False,circuitum,circuit,circuit
+curated:circumcisione_rom,curated:circumcisione_acts,False,circumcisione,circumcision,circumcision
+curated:circumcisionem_rom,curated:circumcisionem,False,circumcisionem,circumcision,circumcision
+curated:circumcisionis_rom,curated:circumcisionis,False,circumcisionis,of circumcision,of circumcision
+curated:civitatis_rom,curated:civitatis,False,civitatis,of the city,of the city
+curated:clamat_rom,curated:clamat,False,clamat,cries (out),cries (out)
+curated:coepero_rom,curated:coepero_amos,False,cœpero,I will have begun,I will have begun
+curated:cogitationibus_rom,curated:cogitationibus_ps,False,cogitationibus,thinking,thinking
+curated:cogitationum_rom,curated:cogitationum_wis,False,cogitationum,of thoughts,of thoughts
+curated:cognati_rom,curated:cognati_jdg,False,cognati,of the kinsman,of the kinsman
+curated:cognatos_rom,curated:cognatos,False,cognatos,kinsmen (relatives),kinsmen (relatives)
+curated:cognatum_rom,curated:cognatum,False,cognatum,(his) kinsman,(his) kinsman
+curated:cogniti_rom,curated:cogniti_lam,False,cogniti,recognized (known),recognized (known)
+curated:cognoverunt_rom,curated:cognoverunt,False,cognoverunt,have known,have known
+curated:cognovi_rom,curated:cognovi_2sam,False,cognovi,I know,I know
+curated:cognovissent_rom,curated:cognovissent,False,cognovissent,had realized / perceived,had realized / perceived
+curated:cognovit_rom,curated:cognovit,False,cognovit,knew,knew
+curated:coluerunt_rom,curated:coluerunt,False,coluerunt,worshipped (served),worshipped (served)
+curated:comessationibus_rom,curated:comessationibus,False,comessationibus,to revelling,to revelling
+curated:commendo_rom,curated:commendo_ps,False,Commendo,I entrust,I entrust
+curated:commune_rom,curated:commune_deu,False,commune,common (all together),common (all together)
+curated:commutaverunt_rom,curated:commutaverunt_ezek,False,commutaverunt,they have changed,they have changed
+curated:compunctionis_rom,curated:compunctionis_ps,False,compunctionis,puncture,puncture
+curated:conclusit_rom,curated:conclusit,False,Conclusit,has shut (up / in),has shut (up / in)
+curated:concubitu_rom,curated:concubitu,False,concubitu,lying with (intercourse),lying with (intercourse)
+curated:concupiscentiam_rom,curated:concupiscentiam_ps,False,concupiscentiam,longing,longing
+curated:concupiscentiis_rom,curated:concupiscentiis_dan,False,concupiscentiis,longings,longings
+curated:concupisces_rom,curated:concupisces_deu,False,concupisces,you will covet,you will covet
+curated:condemnas_rom,curated:condemnas_job,False,condemnas,you condemn,you condemn
+curated:condemnationem_rom,curated:condemnationem_ezra,False,condemnationem,condemnation,condemnation
+curated:condemnet_rom,curated:condemnet_job,False,condemnet,may condemn,may condemn
+curated:confessio_rom,curated:confessio_ps,False,confessio,confession,confession
+curated:confidis_rom,curated:confidis_4kgs,False,confidis,do you trust,do you trust
+curated:confido_rom,curated:confido_ps,False,confido,I have confidence in,I have confidence in
+curated:confirmare_rom,curated:confirmare_ezek,False,confirmare,to strengthen,to strengthen
+curated:confitebitur_rom,curated:confitebitur_ps,False,confitebitur,will confess,will confess
+curated:confitebor_rom,curated:confitebor,False,confitebor,I will praise,I will praise
+curated:confortatus_rom,curated:confortatus,False,confortatus,strengthened,strengthened
+curated:confundetur_rom,curated:confundetur_ps,False,confundetur,will be poured,will be poured
+curated:confundit_rom,curated:confundit_prov,False,confundit,pours,pours
+curated:conscientia_rom,curated:conscientia_eccl,False,conscientia,conscience,conscience
+curated:conscientiam_rom,curated:conscientiam_acts,False,conscientiam,knowledge,knowledge
+curated:consecuta_rom,curated:consecuta_hos,False,consecuta,follow,follow
+curated:consecuti_rom,curated:consecuti_1sam,False,consecuti,overtook,overtook
+curated:consecutus_rom,curated:consecutus,False,consecutus,having overtaken,having overtaken
+curated:consentientes_rom,curated:consentientes_sir,False,consentientes,joining,joining
+curated:consentiunt_rom,curated:consentiunt_esth,False,consentiunt,they agree,they agree
+curated:consideravit_rom,curated:consideravit_prov,False,consideravit,examine,examine
+curated:consiliarius_rom,curated:consiliarius_1chr,False,consiliarius,counsellor,counsellor
+curated:consolari_rom,curated:consolari_tob,False,consolari,to be comforted,to be comforted
+curated:consolationem_rom,curated:consolationem_jdt,False,consolationem,consolation,consolation
+curated:constituentur_rom,curated:constituentur_1macc,False,constituentur,will be appointed,will be appointed
+curated:constituti_rom,curated:constituti_1sam,False,constituti,placed,placed
+curated:contentione_rom,curated:contentione_job,False,contentione,contention,contention
+curated:conterat_rom,curated:conterat_crushes,False,conterat,crushes,crushes
+curated:contigit_rom,curated:contigit_tob,False,contigit,it happened,it happened
+curated:contra_rom,curated:contra_against,False,contra,against,against
+curated:contristatur_rom,curated:contristatur_tob,False,contristatur,is grieved,is grieved
+curated:contritio_rom,curated:contritio_ps,False,contritio,grief,grief
+curated:contumeliam_rom,curated:contumeliam_1chr,False,contumeliam,insult,insult
+curated:contumeliis_rom,curated:contumeliis_prov,False,contumeliis,reproaches (indignities),reproaches (indignities)
+curated:conveniunt_rom,curated:conveniunt_sir,False,conveniunt,"be appropriate to, fit, be correctly shaped, consistent","be appropriate to, fit, be correctly shaped, consistent"
+curated:cor_rom,curated:cor_2chr,False,cor,heart,heart
+curated:coram_rom,curated:coram_num,False,coram,before,before
+curated:corda_rom,curated:corda,False,corda,hearts,hearts
+curated:corde_rom,curated:corde_2chr,False,corde,heart,heart
+curated:cordi_rom,curated:cordi_2chr,False,cordi,heart,heart
+curated:cordibus_rom,curated:cordibus_deu,False,cordibus,hearts,hearts
+curated:cordis_rom,curated:cordis_3kgs,False,cordis,of the heart,of the heart
+curated:corpora_rom,curated:corpora,False,corpora,bodies,bodies
+curated:corpore_rom,curated:corpore,False,corpore,body,body
+curated:corporis_rom,curated:corporis,False,corporis,of the body,of the body
+curated:corpus_rom,curated:corpus,False,corpus,body,body
+curated:corruptibilis_rom,curated:corruptibilis_2macc,False,corruptibilis,corruptible,corruptible
+curated:corruptionis_rom,curated:corruptionis_dan,False,corruptionis,of corruption,of corruption
+curated:creatori_rom,curated:creatori_2macc,False,Creatori,creator,creator
+curated:creatura_rom,curated:creatura_jdt,False,creatura,creature,creature
+curated:creaturae_rom,curated:creaturae_tob,False,creaturæ,creatures,creatures
+curated:credent_rom,curated:credent,False,credent,they will believe,they will believe
+curated:credenti_rom,curated:credenti_ezek,False,credenti,believer,believer
+curated:credentibus_rom,curated:credentibus_mark,False,credentibus,trusting,trusting
+curated:credentium_rom,curated:credentium_acts,False,credentium,trusting,trusting
+curated:credideris_rom,curated:credideris_john,False,credideris,you will have believed,you will have believed
+curated:crediderunt_rom,curated:crediderunt,False,crediderunt,believed,believed
+curated:credidimus_rom,curated:credidimus_bar,False,credidimus,we believed (trusted),we believed (trusted)
+curated:credidit_rom,curated:credidit,False,Credidit,believed,believed
+curated:credimus_rom,curated:credimus_matt,False,credimus,we trust,we trust
+curated:credit_rom,curated:credit_job,False,credit,trusts,trusts
+curated:credita_rom,curated:credita_1chr,False,credita,entrusted,entrusted
+curated:credunt_rom,curated:credunt_2chr,False,credunt,believe,believe
+curated:crucifixus_rom,curated:crucifixus_matt,False,crucifixus,crucified,crucified
+curated:cubilibus_rom,curated:cubilibus_ps,False,cubilibus,beds,beds
+curated:cui_rom,curated:cui_to_him,False,cui,to him,to him
+curated:cujus_rom,curated:cujus_num,False,cujus,whose,whose
+curated:cum_rom,curated:cum_with,False,cum,with,with
+curated:cunctae_rom,curated:cunctae,False,cunctæ,all,all
+curated:cunctis_rom,curated:cunctis_all,False,cunctis,all,all
+curated:curam_rom,curated:curam,False,curam,care (charge),care (charge)
+curated:currentis_rom,curated:currentis_4kgs,False,currentis,running,running
+curated:custodiamus_rom,curated:custodiamus_3kgs,False,custodiamus,(we) may keep,(we) may keep
+curated:custodiat_rom,curated:custodiat_num,False,custodiat,may keep (guard),may keep (guard)
+curated:da_rom,curated:da_give_1sam,False,da,give,give
+curated:damnationem_rom,curated:damnationem_luke,False,damnationem,condemnation,condemnation
+curated:damnatus_rom,curated:damnatus_2macc,False,damnatus,condemned,condemned
+curated:damnavit_rom,curated:damnavit_2macc,False,damnavit,condemned,condemned
+curated:dans_rom,curated:dans,False,dans,giving,giving
+curated:data_rom,curated:data,False,data,given,given
+curated:date_rom,curated:date,False,date,give!,give!
+curated:datus_rom,curated:datus_ps,False,datus,given,given
+curated:david_rom,curated:david_1sam,False,David,David (proper name),David (proper name)
+curated:de_rom,curated:de_from,False,de,from,from
+curated:debeatis_rom,curated:debeatis,False,debeatis,(what) you ought / must,(what) you ought / must
+curated:debemus_rom,curated:debemus_2sam,False,Debemus,we ought,we ought
+curated:debent_rom,curated:debent,False,debent,ought / must,ought / must
+curated:debita_rom,curated:debita_matt,False,debita,owed,owed
+curated:debitores_rom,curated:debitores_isa,False,debitores,debtors (one who owes),debtors (one who owes)
+curated:debitum_rom,curated:debitum_wis,False,debitum,debt (what is owed),debt (what is owed)
+curated:declinate_rom,curated:declinate_ps,False,declinate,deflect! (pl.),deflect! (pl.)
+curated:declinaverunt_rom,curated:declinaverunt_1sam,False,declinaverunt,turned aside,turned aside
+curated:dedit_rom,curated:dedit,False,Dedit,gave,gave
+curated:deducere_rom,curated:deducere_acts,False,deducere,to lead down,to lead down
+curated:dei_rom,curated:dei_num,False,Dei,of God,of God
+curated:delicta_rom,curated:delicta,False,delicta,offenses (wrongs),offenses (wrongs)
+curated:delictis_rom,curated:delictis_ps,False,delictis,sins (offenses),sins (offenses)
+curated:delicto_rom,curated:delicto_offering,False,delicto,guilt offering,guilt offering
+curated:delictum_rom,curated:delictum,False,delictum,offense (guilt),offense (guilt)
+curated:deo_rom,curated:deo_god,False,Deo,God,God
+curated:descendet_rom,curated:descendet,False,descendet,will go down,will go down
+curated:desideria_rom,curated:desideria_ps,False,desideria,desires,desires
+curated:desideriis_rom,curated:desideriis_ps,False,desideriis,desires,desires
+curated:destruatur_rom,curated:destruatur_matt,False,destruatur,is demolished,is demolished
+curated:destruere_rom,curated:destruere_2sam,False,destruere,to throw down,to throw down
+curated:det_rom,curated:det_may_give,False,det,may give,may give
+curated:detractores_rom,curated:detractores_ezek,False,detractores,detractors (defamer),detractors (defamer)
+curated:deum_rom,curated:deum_num,False,Deum,God,God
+curated:deus_rom,curated:deus_num,False,Deus,God,God
+curated:dexteram_rom,curated:dexteram,False,dexteram,right (hand),right (hand)
+curated:dicemus_rom,curated:dicemus,False,dicemus,we will say,we will say
+curated:dicentes_rom,curated:dicentes_1sam,False,dicentes,saying,saying
+curated:dicere_rom,curated:dicere,False,dicere,to say,to say
+curated:diceret_rom,curated:diceret_josh,False,diceret,might say,might say
+curated:dices_rom,curated:dices,False,Dices,you shall say,you shall say
+curated:dicimus_rom,curated:dicimus_esth,False,Dicimus,we say,we say
+curated:dicis_rom,curated:dicis,False,dicis,you say,you say
+curated:dicit_rom,curated:dicit,False,dicit,says,says
+curated:dico_rom,curated:dico_4kgs,False,dico,I tell,I tell
+curated:dictum_rom,curated:dictum,False,dictum,said,said
+curated:die_rom,curated:die,False,die,on/in the day (abl.),on/in the day (abl.)
+curated:diem_rom,curated:diem_b1,False,diem,day,day
+curated:dies_rom,curated:dies_days,False,dies,days,days
+curated:diffusa_rom,curated:diffusa_ps,False,diffusa,diffused,diffused
+curated:digne_rom,curated:digne_2chr,False,digne,worthily,worthily
+curated:digni_rom,curated:digni_tob,False,digni,worthy,worthy
+curated:dilectam_rom,curated:dilectam,False,dilectam,beloved,beloved
+curated:dilectio_rom,curated:dilectio_song,False,Dilectio,love,love
+curated:dilectis_rom,curated:dilectis_ps,False,dilectis,loved,loved
+curated:dilectum_rom,curated:dilectum_song,False,dilectum,beloved,beloved
+curated:dilexi_rom,curated:dilexi_ps,False,dilexi,I loved,I loved
+curated:dilexit_rom,curated:dilexit,False,dilexit,he loved,he loved
+curated:diligatis_rom,curated:diligatis,False,diligatis,you (pl.) may love,you (pl.) may love
+curated:diligentibus_rom,curated:diligentibus,False,diligentibus,to those who love,to those who love
+curated:diliges_rom,curated:diliges,False,diliges,you shall love,you shall love
+curated:diligit_rom,curated:diligit,False,diligit,loves,loves
+curated:discernit_rom,curated:discernit_ps,False,discernit,separates (sets apart),separates (sets apart)
+curated:dives_rom,curated:dives_2sam,False,dives,rich (man),rich (man)
+curated:divisit_rom,curated:divisit,False,divisit,he divided,he divided
+curated:divitiae_rom,curated:divitiae_1chr,False,divitiæ,riches,riches
+curated:divitiarum_rom,curated:divitiarum_esth,False,divitiarum,of riches,of riches
+curated:divitias_rom,curated:divitias_3kgs,False,divitias,riches,riches
+curated:divulgata_rom,curated:divulgata_2macc,False,divulgata,published,published
+curated:dixeris_rom,curated:dixeris_sir,False,dixeris,you have said,you have said
+curated:doces_rom,curated:doces_matt,False,doces,you teach,you teach
+curated:docet_rom,curated:docet_job,False,docet,teaches,teaches
+curated:doctrina_rom,curated:doctrina,False,doctrina,teaching / learning,teaching / learning
+curated:doctrinae_rom,curated:doctrinae_prov,False,doctrinæ,of doctrine (learning),of doctrine (learning)
+curated:doctrinam_rom,curated:exo_doctrinam_r22_job,False,doctrinam,teaching / instruction,teaching / instruction
+curated:dolo_rom,curated:dolo,False,dolo,deceit,deceit
+curated:dolor_rom,curated:dolor_job,False,dolor,pain,pain
+curated:dolose_rom,curated:dolose_ps,False,dolose,deceitfully,deceitfully
+curated:dominabitur_rom,curated:dominabitur,False,dominabitur,will rule over,will rule over
+curated:dominatur_rom,curated:dominatur,False,dominatur,rules,rules
+curated:domine_rom,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:dominetur_rom,curated:dominetur_jdg,False,dominetur,should rule,should rule
+curated:domini_rom,curated:domini_luke,False,Domini,of the Lord,of the Lord
+curated:domino_2_rom,curated:domino_master_matt,False,domino,to the master,to the master
+curated:domino_rom,curated:domino,False,Domino,to / for / by / from the Lord (dat./abl.),to / for / by / from the Lord (dat./abl.)
+curated:dominum_rom,curated:dominum_luke,False,Dominum,the Lord,the Lord
+curated:dominus_rom,curated:dominus_matt,False,Dominus,the Lord,the Lord
+curated:domo_rom,curated:domo_num,False,domo,house,house
+curated:dona_rom,curated:dona_1sam,False,dona,gifts,gifts
+curated:donationes_rom,curated:donationes_1macc,False,donationes,donation,donation
+curated:donavit_rom,curated:donavit,False,donavit,gave (graciously),gave (graciously)
+curated:donec_rom,curated:donec,False,donec,until,until
+curated:donum_rom,curated:donum,False,donum,gift,gift
+curated:dorsum_rom,curated:dorsum_2sam,False,dorsum,back,back
+curated:ducem_rom,curated:ducem,False,ducem,leader (captain),leader (captain)
+curated:dulces_rom,curated:dulces_ps,False,dulces,pleasant,pleasant
+curated:duritiam_rom,curated:duritiam,False,duritiam,harshness / hardness,harshness / hardness
+curated:ea_rom,curated:ea_it,False,ea,it,it
+curated:eadem_rom,curated:exo_eadem,False,eadem,the same,the same
+curated:eam_rom,curated:eam_it,False,eam,it,it
+curated:ecce_rom,curated:ecce_num,False,Ecce,behold,behold
+curated:ecclesia_rom,curated:ecclesia_1sam,False,ecclesia,assembly,assembly
+curated:ecclesiae_rom,curated:ecclesiae_matt,False,ecclesiæ,Church,Church
+curated:ecclesiam_rom,curated:ecclesiam,False,ecclesiam,assembly (congregation),assembly (congregation)
+curated:effugies_rom,curated:effugies_sir,False,effugies,"flee, escape (baffle, escape notice)","flee, escape (baffle, escape notice)"
+curated:effundendum_rom,curated:effundendum_2chr,False,effundendum,pour out,pour out
+curated:egent_rom,curated:egent_luke,False,egent,needy,needy
+curated:egerunt_rom,curated:egerunt_acted,False,egerunt,acted,acted
+curated:egissent_rom,curated:egissent,False,egissent,they had done,they had done
+curated:ego_rom,curated:ego,False,ego,I,I
+curated:ei_rom,curated:ei_to_him,False,ei,to him,to him
+curated:eis_rom,curated:eis_them,False,eis,them,them
+curated:ejus_rom,curated:ejus_his,False,ejus,his,his
+curated:electos_rom,curated:electos,False,electos,chosen,chosen
+curated:electum_rom,curated:electum_ps,False,electum,picked out,picked out
+curated:elia_rom,curated:elia_3kgs,False,Elia,Elias (proper name: Elijah),Elias (proper name: Elijah)
+curated:eloquia_rom,curated:eloquia_job,False,eloquia,words (speeches),words (speeches)
+curated:emortuum_rom,curated:emortuum_1sam,False,emortuum,dead,dead
+curated:enim_rom,curated:enim,False,enim,for,for
+curated:eo_rom,curated:eo_him,False,eo,him,him
+curated:eorum_rom,curated:eorum_their,False,eorum,their,their
+curated:eos_rom,curated:eos_b1,False,eos,them,them
+curated:epistolam_rom,curated:epistolam_2sam,False,epistolam,letter,letter
+curated:erant_rom,curated:erant_num,False,erant,were,were
+curated:erat_rom,curated:erat_was,False,erat,was,was
+curated:ergo_rom,curated:ergo_so,False,ergo,so,so
+curated:erimus_rom,curated:erimus,False,erimus,we will be,we will be
+curated:eripiat_rom,curated:eripiat_ps,False,eripiat,may snatch away,may snatch away
+curated:eris_rom,curated:eris,False,eris,you will be,you will be
+curated:erit_rom,curated:erit_will_be,False,erit,will be,will be
+curated:erroris_rom,curated:erroris_wis,False,erroris,of error,of error
+curated:erubescitis_rom,curated:erubescitis_job,False,erubescitis,you redden,you redden
+curated:erubesco_rom,curated:erubesco_ezra,False,erubesco,I am ashamed,I am ashamed
+curated:es_rom,curated:es_2sam,False,es,you are,you are
+curated:esau_rom,curated:esau,False,Esau,Esau,Esau
+curated:esca_rom,curated:esca_wis,False,esca,food,food
+curated:escam_rom,curated:escam,False,escam,food,food
+curated:esse_rom,curated:esse,False,esse,to be,to be
+curated:essemus_rom,curated:essemus,False,essemus,we were / would that we had been,we were / would that we had been
+curated:esses_rom,curated:esses_1sam,False,esses,you were,you were
+curated:esset_rom,curated:esset_num,False,esset,was,was
+curated:essetis_rom,curated:essetis,False,essetis,(that) you might be,(that) you might be
+curated:est_rom,curated:est_is,False,est,is,is
+curated:estis_rom,curated:estis,False,estis,you (pl.) are,you (pl.) are
+curated:estote_rom,curated:estote,False,estote,be!,be!
+curated:esurierit_rom,curated:esurierit_isa,False,esurierit,will have hungered,will have hungered
+curated:et_rom,curated:et,False,et,and,and
+curated:etenim_rom,curated:etenim,False,Etenim,for indeed,for indeed
+curated:etiam_rom,curated:etiam,False,etiam,also (even),also (even)
+curated:eum_rom,curated:eum_him,False,eum,him,him
+curated:eumdem_rom,curated:eumdem,False,eumdem,the same,the same
+curated:evacuabit_rom,curated:evacuabit_sir,False,evacuabit,"empty (purge, evacuate)","empty (purge, evacuate)"
+curated:evangelio_rom,curated:evangelio_mark,False,Evangelio,Gospel,Gospel
+curated:evangelium_rom,curated:evangelium_matt,False,Evangelium,"Gospel, good news","Gospel, good news"
+curated:evangelizare_rom,curated:evangelizare_luke,False,evangelizare,"preach, declare","preach, declare"
+curated:ex_rom,curated:ex_from,False,ex,from,from
+curated:exarserunt_rom,curated:exarserunt_ps,False,exarserunt,they kindled,they kindled
+curated:exclusa_rom,curated:exclusa,False,Exclusa,shut out,shut out
+curated:exhortatur_rom,curated:exhortatur_bar,False,exhortatur,encourages (exhorts),encourages (exhorts)
+curated:exinanita_rom,curated:exinanita_ps,False,exinanita,emptied,emptied
+curated:existimas_rom,curated:existimas_jdt,False,Existimas,you think,you think
+curated:exivit_rom,curated:exivit,False,exivit,went out (came),went out (came)
+curated:expandi_rom,curated:expandi_ezra,False,expandi,I spread out,I spread out
+curated:exspectamus_rom,curated:exspectamus_luke,False,exspectamus,we look for,we look for
+curated:exspectatio_rom,curated:exspectatio_ps,False,exspectatio,expectation,expectation
+curated:exsurget_rom,curated:exsurget_mark,False,exsurget,will rise up,will rise up
+curated:fac_rom,curated:fac,False,fac,make (do)!,make (do)!
+curated:facere_rom,curated:facere,False,facere,to make / to do,to make / to do
+curated:faciam_rom,curated:faciam,False,faciam,I will make (do),I will make (do)
+curated:faciamus_rom,curated:faciamus,False,faciamus,let us make,let us make
+curated:faciant_rom,curated:faciant_may_make_do,False,faciant,may make (do),may make (do)
+curated:faciat_rom,curated:faciat_2sam,False,faciat,may (he) do,may (he) do
+curated:faciens_rom,curated:faciens_num,False,faciens,making,making
+curated:facientibus_rom,curated:facientibus_tob,False,facientibus,to those who do,to those who do
+curated:faciet_rom,curated:faciet,False,faciet,will make,will make
+curated:facio_rom,curated:facio_1sam,False,facio,I do,I do
+curated:facis_rom,curated:facis,False,facis,you do,you do
+curated:faciunt_rom,curated:faciunt_1sam,False,faciunt,do,do
+curated:facta_rom,curated:facta_1sam,False,facta,made,made
+curated:factae_rom,curated:factae,False,factæ,came / became,came / became
+curated:facti_rom,curated:facti,False,facti,made / became,made / became
+curated:factis_rom,curated:factis,False,factis,formed (made),formed (made)
+curated:factores_rom,curated:factores_1macc,False,factores,maker,maker
+curated:factum_rom,curated:factum_happened,False,factum,happened,happened
+curated:factus_rom,curated:factus_1sam,False,factus,made,made
+curated:falsum_rom,curated:falsum,False,falsum,false,false
+curated:fames_rom,curated:fames_4kgs,False,fames,famine,famine
+curated:feceritis_rom,curated:feceritis,False,feceritis,you have done,you have done
+curated:fecisti_rom,curated:fecisti_num,False,fecisti,you did,you did
+curated:feminae_rom,curated:feminae,False,feminæ,women,women
+curated:fere_rom,curated:fere_tob,False,fere,almost,almost
+curated:fert_rom,curated:fert_john,False,fert,sacrificial cake,sacrificial cake
+curated:fiat_rom,curated:fiat_4kgs,False,fiat,let it be,let it be
+curated:fide_rom,curated:fide_4kgs,False,fide,faith (good faith),faith (good faith)
+curated:fidei_rom,curated:fidei,False,fidei,of good faith / trust,of good faith / trust
+curated:fidem_rom,curated:fidem_luke,False,fidem,faith,faith
+curated:fides_rom,curated:fides_sir,False,fides,"faith, loyalty (honesty)","faith, loyalty (honesty)"
+curated:fient_rom,curated:fient,False,fient,will be made,will be made
+curated:fieret_rom,curated:fieret_1chr,False,fieret,he should become,he should become
+curated:fieri_rom,curated:fieri,False,fieri,to be (happen),to be (happen)
+curated:figmentum_rom,curated:figmentum_ps,False,figmentum,frame (formation),frame (formation)
+curated:figulus_rom,curated:figulus_wis,False,figulus,potter,potter
+curated:filii_2_rom,curated:filii_son_gen_matt,False,Filii,of the Son,of the Son
+curated:filii_rom,curated:filii_sons,False,filii,sons,sons
+curated:filio_rom,curated:filio_to_the_son_3kgs,False,Filio,to the son,to the son
+curated:filiorum_rom,curated:filiorum,False,filiorum,of the sons (children),of the sons (children)
+curated:filium_rom,curated:filium_2chr,False,Filium,son,son
+curated:filius_rom,curated:filius_2chr,False,Filius,son,son
+curated:finem_rom,curated:finem,False,finem,end,end
+curated:fines_rom,curated:fines,False,fines,borders (territory),borders (territory)
+curated:finis_rom,curated:finis,False,finis,boundary,boundary
+curated:finxit_rom,curated:finxit_3kgs,False,finxit,cast,cast
+curated:firma_rom,curated:firma,False,firma,firm,firm
+curated:fit_rom,curated:fit,False,fit,is done (is made),is done (is made)
+curated:flectetur_rom,curated:flectetur_1sam,False,flectetur,will be moved,will be moved
+curated:flentibus_rom,curated:flentibus_esth,False,flentibus,weeping,weeping
+curated:flere_rom,curated:flere_rut,False,flere,to weep,to weep
+curated:foedere_rom,curated:foedere,False,fœdere,covenant,covenant
+curated:forma_rom,curated:forma_1sam,False,forma,form,form
+curated:formam_rom,curated:formam,False,formam,form (shape),form (shape)
+curated:fornicatione_rom,curated:fornicatione_tob,False,fornicatione,fornication,fornication
+curated:forsitan_rom,curated:forsitan_tob,False,forsitan,perhaps,perhaps
+curated:forte_rom,curated:forte,False,forte,perhaps (by chance),perhaps (by chance)
+curated:fortitudo_rom,curated:fortitudo,False,fortitudo,strength (might),strength (might)
+curated:fracti_rom,curated:fracti,False,fracti,of broken (crushed),of broken (crushed)
+curated:frater_rom,curated:frater_2chr,False,frater,brother,brother
+curated:fraternitatis_rom,curated:fraternitatis_1macc,False,fraternitatis,of brotherhood,of brotherhood
+curated:fratrem_rom,curated:fratrem_2chr,False,fratrem,brother,brother
+curated:fratres_rom,curated:fratres,False,fratres,brothers (brethren),brothers (brethren)
+curated:fratri_rom,curated:fratri_2sam,False,fratri,to brother,to brother
+curated:fratribus_rom,curated:fratribus,False,fratribus,brothers (brethren),brothers (brethren)
+curated:fructum_rom,curated:fructum,False,fructum,fruit,fruit
+curated:fuero_rom,curated:fuero_i_will_have_jdg,False,fuero,I will have been,I will have been
+curated:fuerunt_rom,curated:fuerunt_num,False,fuerunt,were,were
+curated:fuisse_rom,curated:fuisse,False,fuisse,had been (to have been),had been (to have been)
+curated:fuissemus_rom,curated:fuissemus_isa,False,fuissemus,we would have been,we would have been
+curated:fuissent_rom,curated:fuissent_4kgs,False,fuissent,had (been),had (been)
+curated:fuistis_rom,curated:fuistis,False,fuistis,you were,you were
+curated:fuit_rom,curated:fuit_num,False,fuit,was,was
+curated:fundamentum_rom,curated:fundamentum,False,fundamentum,foundation (base),foundation (base)
+curated:futura_rom,curated:futura_eccl,False,futura,future (things to come),future (things to come)
+curated:futuram_rom,curated:futuram_acts,False,futuram,about to be,about to be
+curated:futuri_rom,curated:futuri_eccl,False,futuri,of the future,of the future
+curated:gaudentes_rom,curated:gaudentes_2chr,False,gaudentes,be glad,be glad
+curated:gaudeo_rom,curated:gaudeo_john,False,Gaudeo,"I am glad, rejoice","I am glad, rejoice"
+curated:gaudere_rom,curated:gaudere_sir,False,Gaudere,"to be glad, rejoice","to be glad, rejoice"
+curated:gaudio_rom,curated:gaudio,False,gaudio,joy,joy
+curated:gaudium_rom,curated:gaudium_1chr,False,gaudium,joy,joy
+curated:gemitibus_rom,curated:gemitibus_ps,False,gemitibus,groans,groans
+curated:gentem_rom,curated:gentem_num,False,gentem,nation (people),nation (people)
+curated:gentes_rom,curated:gentes,False,gentes,nations,nations
+curated:gentibus_rom,curated:gentibus,False,gentibus,nations,nations
+curated:gentiles_rom,curated:gentiles_john,False,gentiles,of same gens,of same gens
+curated:gentium_rom,curated:gentium,False,gentium,of the nations,of the nations
+curated:genu_rom,curated:genu,False,genu,knee(s),knee(s)
+curated:genua_rom,curated:genua,False,genua,knee(s),knee(s)
+curated:gladium_rom,curated:gladium_2chr,False,gladium,sword,sword
+curated:gladius_rom,curated:gladius,False,gladius,sword,sword
+curated:gloria_rom,curated:gloria,False,gloria,glory,glory
+curated:gloriae_rom,curated:gloriae,False,gloriæ,of glory,of glory
+curated:gloriam_rom,curated:gloriam,False,gloriam,glory,glory
+curated:gloriari_rom,curated:gloriari_sir,False,gloriari,"boast, brag (glory, pride oneself)","boast, brag (glory, pride oneself)"
+curated:gloriaris_rom,curated:gloriaris_ps,False,gloriaris,you boast,you boast
+curated:gloriatio_rom,curated:gloriatio_sir,False,gloriatio,"exalting, boasting, vaunting, glorying","exalting, boasting, vaunting, glorying"
+curated:glorificaverunt_rom,curated:glorificaverunt_1macc,False,glorificaverunt,glorified,glorified
+curated:glorificavit_rom,curated:glorificavit_sir,False,glorificavit,"glorify (magnify, honor, worship)","glorify (magnify, honor, worship)"
+curated:gomorrha_rom,curated:gomorrha_isa,False,Gomorrha,Gomorrha (proper name: city),Gomorrha (proper name: city)
+curated:graeci_rom,curated:graeci_2macc,False,Græci,the Greeks,the Greeks
+curated:graecis_rom,curated:graecis_luke,False,Græcis,you imitate the Greeks,you imitate the Greeks
+curated:gratia_rom,curated:gratia_2sam,False,Gratia,kindness,kindness
+curated:gratiae_rom,curated:gratiae_sir,False,gratiæ,of grace (favor),of grace (favor)
+curated:gratiam_rom,curated:gratiam_num,False,gratiam,favor,favor
+curated:gratias_rom,curated:gratias_2sam,False,gratias,thanks,thanks
+curated:gratis_rom,curated:gratis,False,gratis,for nothing (freely),for nothing (freely)
+curated:guttur_rom,curated:guttur_job,False,guttur,throat,throat
+curated:habe_rom,curated:habe_prov,False,habe,have!,have!
+curated:habeam_rom,curated:habeam,False,habeam,(that) I may have,(that) I may have
+curated:habeamus_rom,curated:habeamus,False,habeamus,we have,we have
+curated:habebis_rom,curated:habebis,False,habebis,you will have,you will have
+curated:habemus_rom,curated:habemus,False,habemus,we have,we have
+curated:habens_rom,curated:habens,False,habens,having,having
+curated:habent_rom,curated:habent_num,False,habent,have,have
+curated:habentem_rom,curated:habentem,False,habentem,having,having
+curated:habentes_rom,curated:habentes,False,habentes,having (holding),having (holding)
+curated:habeo_rom,curated:habeo,False,Habeo,I have,I have
+curated:habere_rom,curated:habere,False,habere,to have,to have
+curated:habes_rom,curated:habes_2sam,False,habes,you have,you have
+curated:habet_rom,curated:habet,False,habet,has,has
+curated:habetis_rom,curated:habetis,False,habetis,you (pl.) have,you (pl.) have
+curated:habitat_rom,curated:habitat,False,habitat,dwells,dwells
+curated:habui_rom,curated:habui_job,False,habui,I had,I had
+curated:habuistis_rom,curated:habuistis_ezek,False,habuistis,you (pl.) have had,you (pl.) have had
+curated:haec_rom,curated:haec_this,False,hæc,this,this
+curated:haeredes_rom,curated:haeredes_ezra,False,hæredes,as heirs,as heirs
+curated:haeres_rom,curated:haeres,False,hæres,heir,heir
+curated:hi_rom,curated:hi,False,hi,these,these
+curated:hic_rom,curated:hic_here,False,hic,here,here
+curated:hilaritate_rom,curated:hilaritate_2chr,False,hilaritate,cheerfulness,cheerfulness
+curated:his_rom,curated:his_these_those,False,his,these (those),these (those)
+curated:hoc_rom,curated:hoc,False,hoc,this,this
+curated:hodiernum_rom,curated:hodiernum_1sam,False,hodiernum,present,present
+curated:homine_rom,curated:homine,False,homine,man (human being),man (human being)
+curated:hominem_rom,curated:hominem,False,hominem,man (human being),man (human being)
+curated:homines_rom,curated:homines,False,homines,men (people),men (people)
+curated:homini_rom,curated:homini,False,homini,to the man,to the man
+curated:hominibus_rom,curated:hominibus_men,False,hominibus,men,men
+curated:hominis_rom,curated:hominis,False,hominis,of a man (human being),of a man (human being)
+curated:hominum_rom,curated:hominum,False,hominum,of men (people),of men (people)
+curated:homo_rom,curated:homo,False,homo,man (human being),man (human being)
+curated:honor_rom,curated:honor_esth,False,honor,honor,honor
+curated:honorare_rom,curated:honorare,False,honorare,to honor,to honor
+curated:honore_rom,curated:honore,False,honore,honor,honor
+curated:honorem_rom,curated:honorem_2sam,False,honorem,honour,honour
+curated:hora_rom,curated:hora,False,hora,hour,hour
+curated:hos_rom,curated:hos,False,hos,these,these
+curated:hospes_rom,curated:hospes_sir,False,hospes,"host (guest, visitor, stranger)","host (guest, visitor, stranger)"
+curated:huic_rom,curated:huic_to_this_one,False,huic,to this (one),to this (one)
+curated:hujus_rom,curated:hujus_this,False,hujus,this,this
+curated:hujuscemodi_rom,curated:hujuscemodi_num,False,Hujuscemodi,such,such
+curated:humanum_rom,w:human,False,Humanum,human,human
+curated:humilibus_rom,curated:humilibus_sir,False,humilibus,"low, lowly, small, slight, base, mean, humble, obscure, poor, ins","low, lowly, small, slight, base, mean, humble, obscure, poor, ins"
+curated:hunc_rom,curated:hunc,False,hunc,this,this
+curated:ibi_rom,curated:ibi,False,ibi,there,there
+curated:id_rom,curated:id_num,False,id,that,that
+curated:idem_rom,curated:idem,False,idem,the same,the same
+curated:ideo_rom,curated:ideo,False,Ideo,therefore,therefore
+curated:idipsum_rom,curated:idipsum,False,idipsum,that same thing,that same thing
+curated:idola_rom,curated:idola,False,idola,idols,idols
+curated:igitur_rom,curated:igitur_num,False,igitur,so,so
+curated:ignis_rom,curated:ignis_fire,False,ignis,fire,fire
+curated:ignominiae_rom,curated:ignominiae_hab,False,ignominiæ,disgrace,disgrace
+curated:ignorantes_rom,curated:ignorantes,False,Ignorantes,unknowing (in ignorance),unknowing (in ignorance)
+curated:ignoras_rom,curated:ignoras,False,ignoras,you do not know,you do not know
+curated:ignoratis_rom,curated:ignoratis,False,ignoratis,you (pl.) do not know,you (pl.) do not know
+curated:ii_rom,curated:ii_2chr,False,ii,they (those),they (those)
+curated:iis_rom,curated:iis,False,iis,them (those),them (those)
+curated:illa_rom,curated:illa_that,False,illa,that,that
+curated:illi_rom,curated:illi_tohim,False,illi,to him,to him
+curated:illis_rom,curated:illis_those,False,illis,those,those
+curated:illius_rom,curated:illius,False,illius,of that / his / her / its,of that / his / her / its
+curated:illo_rom,curated:illo_that,False,illo,that,that
+curated:illorum_rom,curated:illorum_josh,False,illorum,of those,of those
+curated:illos_rom,curated:illos_num,False,illos,them,them
+curated:illuc_rom,curated:illuc,False,illuc,to that place,to that place
+curated:illud_rom,curated:illud_num,False,illud,it,it
+curated:illum_rom,curated:illum,False,illum,that / him (m. acc.),that / him (m. acc.)
+curated:imaginis_rom,curated:imaginis_wis,False,imaginis,of an image,of an image
+curated:immo_rom,curated:immo_1sam,False,Immo,yes indeed,yes indeed
+curated:immunditiae_rom,curated:immunditiae,False,immunditiæ,of uncleanness,of uncleanness
+curated:immunditiam_rom,curated:immunditiam,False,immunditiam,uncleanness,uncleanness
+curated:immutaverunt_rom,curated:immutaverunt_dan,False,immutaverunt,they changed,they changed
+curated:impietatem_rom,curated:impietatem,False,impietatem,wickedness,wickedness
+curated:impiis_rom,curated:impiis_1sam,False,impiis,the wicked,the wicked
+curated:impium_rom,curated:impium,False,impium,wicked (man),wicked (man)
+curated:impleretur_rom,curated:impleretur_3kgs,False,impleretur,might be fulfilled,might be fulfilled
+curated:implevit_rom,curated:implevit_4kgs,False,implevit,filled,filled
+curated:impossibile_rom,curated:impossibile_wis,False,impossibile,impossible,impossible
+curated:imputavit_rom,curated:imputavit_ps,False,imputavit,charged,charged
+curated:in_rom,curated:in_in,False,in,in,in
+curated:incomprehensibilia_rom,curated:incomprehensibilia_job,False,incomprehensibilia,incomprehensible,incomprehensible
+curated:incredulitatem_rom,curated:incredulitatem_matt,False,incredulitatem,disbelief,disbelief
+curated:incurva_rom,curated:incurva_ps,False,incurva,bow down!,bow down!
+curated:indignatio_rom,curated:indignatio_jdt,False,indignatio,indignation,indignation
+curated:inenarrabilibus_rom,curated:inenarrabilibus_sir,False,inenarrabilibus,indescribable,indescribable
+curated:infantium_rom,curated:infantium_ps,False,infantium,of infants,of infants
+curated:infelicitas_rom,curated:infelicitas_ps,False,infelicitas,unhappiness (misery),unhappiness (misery)
+curated:infelix_rom,curated:infelix_1sam,False,Infelix,unhappy,unhappy
+curated:infert_rom,curated:infert_job,False,infert,brings upon,brings upon
+curated:infirmabatur_rom,curated:infirmabatur_john,False,infirmabatur,he was being weakened,he was being weakened
+curated:infirmatur_rom,curated:infirmatur_john,False,infirmatur,is weakened,is weakened
+curated:infirmatus_rom,curated:infirmatus_nah,False,infirmatus,weakened,weakened
+curated:infirmi_rom,curated:infirmi_1sam,False,infirmi,the weak,the weak
+curated:infirmitatem_rom,curated:infirmitatem,False,infirmitatem,sickness / weakness,sickness / weakness
+curated:infirmum_rom,curated:infirmum_wis,False,Infirmum,weak,weak
+curated:infirmus_rom,curated:infirmus,False,infirmus,weak (feeble),weak (feeble)
+curated:ingemiscit_rom,curated:ingemiscit_sir,False,ingemiscit,"groan, moan at (creak)","groan, moan at (creak)"
+curated:inhabitantem_rom,curated:inhabitantem_jdt,False,inhabitantem,inhabiting,inhabiting
+curated:inimica_rom,curated:inimica_mic,False,inimica,enemy (fem.),enemy (fem.)
+curated:inimici_rom,curated:inimici_levfix,False,inimici,enemies,enemies
+curated:inimicus_rom,curated:inimicus,False,inimicus,enemy,enemy
+curated:iniquitas_rom,curated:iniquitas_1sam,False,iniquitas,iniquity,iniquity
+curated:iniquitate_rom,curated:iniquitate,False,iniquitate,iniquity / wickedness,iniquity / wickedness
+curated:iniquitatem_rom,curated:iniquitatem_lev,False,iniquitatem,iniquity (guilt),iniquity (guilt)
+curated:iniquitates_rom,curated:iniquitates,False,iniquitates,iniquities,iniquities
+curated:iniquitati_rom,curated:iniquitati_ps,False,iniquitati,unfairness,unfairness
+curated:iniquitatis_rom,curated:iniquitatis,False,iniquitatis,of iniquity,of iniquity
+curated:iniquus_rom,curated:iniquus_1sam,False,iniquus,wicked,wicked
+curated:injustitia_rom,curated:injustitia_job,False,injustitia,injustice,injustice
+curated:injustitiam_rom,curated:injustitiam,False,injustitiam,injustice,injustice
+curated:innocentium_rom,curated:innocentium_4kgs,False,innocentium,of the innocent,of the innocent
+curated:insipiens_rom,curated:insipiens,False,insipiens,foolish,foolish
+curated:insipientes_rom,curated:insipientes_ps,False,insipientes,foolish,foolish
+curated:insipientibus_rom,curated:insipientibus_2sam,False,insipientibus,fools,fools
+curated:insipientium_rom,curated:insipientium_prov,False,insipientium,of fools (the foolish),of fools (the foolish)
+curated:instantes_rom,curated:instantes_acts,False,instantes,pursuing,pursuing
+curated:instantia_rom,curated:instantia_jdt,False,instantia,earnestness,earnestness
+curated:intellexerunt_rom,curated:intellexerunt,False,intellexerunt,they understood (perceived),they understood (perceived)
+curated:intelligens_rom,curated:intelligens,False,intelligens,understanding (wise),understanding (wise)
+curated:intelligent_rom,curated:intelligent_wis,False,intelligent,they will understand,they will understand
+curated:inter_rom,curated:inter_between,False,inter,between,between
+curated:interiorem_rom,curated:interiorem_3kgs,False,interiorem,inner,inner
+curated:interitum_rom,curated:interitum_2chr,False,interitum,perish,perish
+curated:intermissione_rom,curated:intermissione_4kgs,False,intermissione,ceasing (interruption),ceasing (interruption)
+curated:interrogabant_rom,curated:interrogabant,False,interrogabant,they asked,they asked
+curated:intra_rom,curated:intra,False,intra,within (inside),within (inside)
+curated:intraret_rom,curated:intraret,False,intraret,went in,went in
+curated:intravit_rom,curated:intravit,False,intravit,entered (went in),entered (went in)
+curated:inutiles_rom,curated:inutiles_ps,False,inutiles,useless,useless
+curated:invenio_rom,curated:invenio,False,invenio,I find,I find
+curated:invenisse_rom,curated:invenisse,False,invenisse,to have found,to have found
+curated:inventum_rom,curated:inventum,False,inventum,found,found
+curated:inventus_rom,curated:inventus,False,Inventus,found,found
+curated:investigabiles_rom,curated:investigabiles_prov,False,investigabiles,searchable,searchable
+curated:invicem_rom,curated:invicem_3kgs,False,invicem,one another,one another
+curated:invidia_rom,curated:invidia_job,False,invidia,hate,hate
+curated:invocabunt_rom,curated:invocabunt_tob,False,invocabunt,they will call upon,they will call upon
+curated:invocant_rom,curated:invocant_tob,False,invocant,call upon,call upon
+curated:invocaverit_rom,curated:invocaverit_3kgs,False,invocaverit,will have called on,will have called on
+curated:ipsa_rom,curated:ipsa_itself,False,ipsa,itself,itself
+curated:ipse_rom,curated:ipse_he_himself,False,ipse,he himself,he himself
+curated:ipsi_rom,curated:ipsi_they_themselves,False,ipsi,they themselves,they themselves
+curated:ipsis_rom,curated:ipsis_them,False,ipsis,them,them
+curated:ipsius_rom,curated:ipsius_num,False,ipsius,his,his
+curated:ipso_rom,curated:ipse,False,ipso,he / she / it; himself / herself / itself; the same / very,he / she / it; himself / herself / itself; the same / very
+curated:ipsorum_rom,curated:ipsorum_num,False,ipsorum,their,their
+curated:ipsum_rom,curated:ipsum,False,ipsum,itself,itself
+curated:ira_rom,curated:ira,False,ira,anger,anger
+curated:irae_rom,curated:irae_2chr,False,iræ,of wrath,of wrath
+curated:iram_rom,curated:iram,False,iram,anger / wrath,anger / wrath
+curated:is_rom,curated:is,False,Is,he (the one),he (the one)
+curated:isaac_rom,curated:isaac,False,Isaac,Isaac,Isaac
+curated:isaias_rom,curated:isaias_4kgs,False,Isaias,Isaias (proper name: Isaiah),Isaias (proper name: Isaiah)
+curated:israel_rom,curated:israel,False,Israël,Israel,Israel
+curated:israelita_rom,curated:israelita,False,Israëlita,Israelite,Israelite
+curated:israelitae_rom,curated:israelitae_1sam,False,Israëlitæ,Israelites,Israelites
+curated:istam_rom,curated:istam_num,False,istam,this,this
+curated:isti_rom,curated:isti_these,False,isti,these,these
+curated:ita_rom,curated:ita_so,False,ita,so,so
+curated:itaque_rom,curated:itaque,False,Itaque,therefore (and so),therefore (and so)
+curated:iter_rom,curated:iter,False,iter,journey (way),journey (way)
+curated:iterum_rom,curated:iterum_2chr,False,iterum,again,again
+curated:jacob_rom,curated:jacob_4kgs,False,Jacob,Jacob (proper name),Jacob (proper name)
+curated:jam_rom,curated:jam_now,False,jam,now,now
+curated:jason_rom,curated:jason_2macc,False,Jason,Jason (proper name),Jason (proper name)
+curated:jerusalem_rom,curated:jerusalem_4kgs,False,Jerusalem,Jerusalem (proper name),Jerusalem (proper name)
+curated:jesse_rom,curated:jesse_jdt,False,Jesse,Jesse (proper name),Jesse (proper name)
+curated:jesu_rom,curated:jesu_matt,False,Jesu,Jesus,Jesus
+curated:jesum_rom,curated:jesum_matt,False,Jesum,Jesus,Jesus
+curated:judaea_rom,curated:judaea_1sam,False,Judæa,Judaea (proper name: Judah),Judaea (proper name: Judah)
+curated:judaei_rom,curated:judaei_ezra,False,Judæi,Jews (proper name),Jews (proper name)
+curated:judaeis_rom,curated:judaeis_neh,False,Judæis,the Jews (proper name),the Jews (proper name)
+curated:judaeo_rom,curated:judaeo_esth,False,Judæo,to the Jew (proper name: Jew),to the Jew (proper name: Jew)
+curated:judaeorum_rom,curated:judaeorum_ezra,False,Judæorum,of the Jews (proper name),of the Jews (proper name)
+curated:judaeos_rom,curated:judaeos_4kgs,False,Judæos,Jews (men of Judah),Jews (men of Judah)
+curated:judaeus_rom,curated:judaeus_esth,False,Judæus,Jew (proper name),Jew (proper name)
+curated:judicabit_rom,curated:judicabit,False,judicabit,shall judge,shall judge
+curated:judicaris_rom,curated:judicaris_ps,False,judicaris,you are judged,you are judged
+curated:judicas_rom,curated:judicas_ps,False,judicas,you judge,you judge
+curated:judicat_rom,curated:judicat_job,False,judicat,judges,judges
+curated:judicate_rom,curated:judicate,False,judicate,judge (pl.),judge (pl.)
+curated:judicet_rom,curated:judicet,False,judicet,may (he) judge,may (he) judge
+curated:judicia_rom,curated:judicia,False,judicia,judgments,judgments
+curated:judicium_rom,curated:judicium_num,False,judicium,judgment,judgment
+curated:judicor_rom,curated:judicor_acts,False,judicor,I am judged,I am judged
+curated:justa_rom,curated:justa,False,justa,just (true),just (true)
+curated:justi_rom,curated:justi_2sam,False,justi,just,just
+curated:justificabitur_rom,curated:justificabitur_job,False,justificabitur,will be justified,will be justified
+curated:justificabuntur_rom,curated:justificabuntur_wis,False,justificabuntur,they will be justified,they will be justified
+curated:justificari_rom,curated:justificari_job,False,justificari,to be justified,to be justified
+curated:justificat_rom,curated:justificat_prov,False,justificat,acts justly towards,acts justly towards
+curated:justificationem_rom,curated:justificationem_job,False,justificationem,justification,justification
+curated:justificatus_rom,curated:justificatus_job,False,justificatus,justified,justified
+curated:justificavit_rom,curated:justificavit_jer,False,justificavit,has acted justly towards,has acted justly towards
+curated:justificeris_rom,curated:justificeris_job,False,justificeris,you may be justified,you may be justified
+curated:justitia_rom,curated:justitia_3kgs,False,justitia,righteousness,righteousness
+curated:justitiae_rom,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:justitiam_rom,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:justitias_rom,curated:justitias_righteous_deeds_righteousness,False,justitias,righteous deeds (righteousness),righteous deeds (righteousness)
+curated:justo_rom,curated:justo,False,justo,just,just
+curated:justum_rom,curated:justum,False,justum,just (right),just (right)
+curated:justus_rom,curated:justus,False,Justus,just,just
+curated:juxta_rom,curated:juxta_according,False,juxta,according to,according to
+curated:labiis_rom,curated:labiis,False,labiis,lips,lips
+curated:laborant_rom,curated:laborant_matt,False,laborant,they work,they work
+curated:laboravit_rom,curated:laboravit_3kgs,False,laboravit,toiled,toiled
+curated:laetamini_rom,curated:laetamini,False,Lætamini,rejoice (pl.),rejoice (pl.)
+curated:lapidem_rom,curated:lapidem_neh,False,lapidem,stone,stone
+curated:laqueum_rom,curated:laqueum,False,laqueum,snare,snare
+curated:laudate_rom,curated:laudate,False,Laudate,praise (pl.),praise (pl.)
+curated:laudem_rom,curated:laudem,False,laudem,praise,praise
+curated:laus_rom,curated:laus,False,laus,praise,praise
+curated:lege_rom,curated:lege,False,lege,law,law
+curated:legem_rom,curated:legem,False,legem,law,law
+curated:legi_rom,curated:legi_2chr,False,legi,to the law,to the law
+curated:legis_rom,curated:legis,False,legis,of the law,of the law
+curated:lex_rom,curated:lex,False,lex,law,law
+curated:liberabitur_rom,curated:liberabitur,False,liberabitur,shall be freed,shall be freed
+curated:liberati_rom,curated:liberati_ps,False,Liberati,freed,freed
+curated:liberi_rom,curated:liberi_free,False,liberi,free,free
+curated:libertatem_rom,curated:libertatem_tob,False,libertatem,freedom,freedom
+curated:lingua_rom,curated:lingua,False,lingua,with the tongue,with the tongue
+curated:linguis_rom,curated:linguis_esth,False,linguis,languages,languages
+curated:littera_rom,curated:littera,False,littera,letter,letter
+curated:litterae_rom,curated:litterae_2chr,False,litteræ,letter,letter
+curated:loco_rom,curated:loco_num,False,loco,place,place
+curated:locum_rom,curated:locum_place,False,locum,place,place
+curated:loqui_rom,curated:loqui,False,loqui,to speak,to speak
+curated:loquitur_rom,curated:loquitur,False,loquitur,speaks,speaks
+curated:loquor_rom,curated:loquor,False,loquor,I say (speak),I say (speak)
+curated:lucis_rom,curated:lucis_2chr,False,lucis,Lucius,Lucius
+curated:lucius_rom,curated:lucius_1macc,False,Lucius,Lucius,Lucius
+curated:lumen_rom,curated:lumen_tob,False,lumen,light,light
+curated:luti_rom,curated:luti,False,luti,of clay / mortar,of clay / mortar
+curated:macedonia_rom,curated:macedonia_acts,False,Macedonia,Macedonia,Macedonia
+curated:magis_rom,curated:magis,False,magis,rather (more),rather (more)
+curated:magistrum_rom,curated:magistrum,False,magistrum,chief / master (of),chief / master (of)
+curated:magna_rom,curated:magna,False,magna,great,great
+curated:magnificate_rom,curated:magnificate_ps,False,magnificate,magnify! (pl.),magnify! (pl.)
+curated:major_rom,curated:major_greater,False,major,greater,greater
+curated:mala_rom,curated:mala_num,False,mala,bad (evil),bad (evil)
+curated:maledicere_rom,curated:maledicere_1sam,False,maledicere,to curse,to curse
+curated:maledictione_rom,curated:maledictione,False,maledictione,curse,curse
+curated:mali_rom,curated:mali,False,mali,evil (anything evil),evil (anything evil)
+curated:malignitate_rom,curated:malignitate_ps,False,malignitate,ill-will,ill-will
+curated:malitia_rom,curated:malitia_1sam,False,malitia,wickedness,wickedness
+curated:malo_rom,curated:malo_1sam,False,malo,evil,evil
+curated:malorum_rom,curated:malorum,False,malorum,of evils,of evils
+curated:malum_rom,curated:malum_num,False,malum,evil,evil
+curated:mandatum_rom,curated:mandatum,False,mandatum,commandment,commandment
+curated:manducare_rom,curated:manducare,False,manducare,to eat,to eat
+curated:manducat_rom,curated:manducat_luke,False,manducat,eats,eats
+curated:manducaverit_rom,curated:manducaverit_john,False,manducaverit,will have eaten,will have eaten
+curated:manducet_rom,curated:manducet_jdt,False,manducet,she may eat,she may eat
+curated:maneret_rom,curated:maneret,False,maneret,it remained,it remained
+curated:manet_rom,curated:manet,False,manet,remains (stays),remains (stays)
+curated:manifestata_rom,curated:manifestata_sir,False,manifestata,made visible,made visible
+curated:manifestavit_rom,curated:manifestavit_ps,False,manifestavit,made visible,made visible
+curated:manifesto_rom,curated:manifesto_tob,False,manifesto,I make known,I make known
+curated:manifestum_rom,curated:manifestum_bar,False,manifestum,manifest (plain),manifest (plain)
+curated:manus_rom,curated:manus_lev,False,manus,hands,hands
+curated:mariam_rom,curated:mariam_matt,False,Mariam,Mary,Mary
+curated:maris_rom,curated:maris,False,maris,of the sea,of the sea
+curated:masculi_rom,curated:masculi,False,masculi,males,males
+curated:masculos_rom,w:mascul,False,masculos,"male/masculine, proper to males","male/masculine, proper to males"
+curated:matrem_rom,curated:matrem,False,matrem,mother,mother
+curated:me_rom,curated:me_me,False,me,me,me
+curated:mea_rom,curated:mea_my,False,mea,my,my
+curated:meae_rom,curated:meae_num,False,meæ,my,my
+curated:meam_rom,curated:meam_b1,False,meam,my,my
+curated:meas_rom,curated:meas_ps,False,meas,my (f. pl. acc.),my (f. pl. acc.)
+curated:mei_rom,curated:mei_my,False,mei,my,my
+curated:meis_rom,curated:meis_num,False,meis,my,my
+curated:membra_rom,curated:membra,False,membra,limbs (parts),limbs (parts)
+curated:membris_rom,curated:membris,False,membris,limbs (parts),limbs (parts)
+curated:memoriam_rom,curated:memoriam,False,memoriam,remembrance / memory,remembrance / memory
+curated:mendacio_rom,curated:mendacio_job,False,mendacio,lie,lie
+curated:mendacium_rom,curated:mendacium,False,mendacium,lie,lie
+curated:mendax_rom,curated:mendax,False,mendax,lying (false),lying (false)
+curated:mensa_rom,curated:mensa,False,mensa,table,table
+curated:mensuram_rom,curated:mensuram_2chr,False,mensuram,measure,measure
+curated:mente_rom,curated:mente_josh,False,mente,mind,mind
+curated:mentis_rom,curated:mentis,False,mentis,of mind,of mind
+curated:meo_rom,curated:meo_num,False,meo,my,my
+curated:meos_rom,curated:meos_ps,False,meos,my (m. pl. acc.),my (m. pl. acc.)
+curated:mercedem_rom,curated:mercedem,False,mercedem,reward (pay),reward (pay)
+curated:merces_rom,curated:merces_2chr,False,merces,pay,pay
+curated:meum_rom,curated:meum_my,False,meum,my,my
+curated:meus_rom,curated:meus_num,False,meus,my,my
+curated:mihi_rom,curated:mihi_to_me,False,mihi,to me,to me
+curated:millia_rom,curated:millia,False,millia,thousands,thousands
+curated:minister_rom,curated:minister,False,minister,attendant / servant,attendant / servant
+curated:ministerio_rom,curated:ministerio,False,ministerio,service (ministry),service (ministry)
+curated:ministerium_rom,curated:ministerium,False,ministerium,service,service
+curated:ministrare_rom,curated:ministrare_3kgs,False,ministrare,to minister,to minister
+curated:ministri_rom,curated:ministri,False,ministri,ministers (attendants),ministers (attendants)
+curated:ministrum_rom,curated:ministrum,False,ministrum,minister (servant),minister (servant)
+curated:minori_rom,curated:minori,False,minori,(to the) younger,(to the) younger
+curated:misereatur_rom,curated:misereatur,False,misereatur,may (God) have mercy,may (God) have mercy
+curated:miserebor_rom,curated:miserebor,False,miserebor,I will have mercy,I will have mercy
+curated:miseretur_rom,curated:miseretur_ps,False,miseretur,shows mercy (pities),shows mercy (pities)
+curated:misericordia_rom,curated:misericordia_ps,False,misericordia,mercy,mercy
+curated:misericordiae_rom,curated:misericordiae,False,misericordiæ,of mercy,of mercy
+curated:misericordiam_rom,curated:misericordiam_2sam,False,misericordiam,mercy,mercy
+curated:mittam_rom,curated:mittam_i_will_send_1sam,False,mittam,I will send,I will send
+curated:mittantur_rom,curated:mittantur,False,mittantur,(that) they may be put through,(that) they may be put through
+curated:mittens_rom,curated:mittens,False,mittens,sending,sending
+curated:modum_rom,curated:modum,False,modum,manner (way),manner (way)
+curated:mori_rom,curated:mori,False,mori,to die,to die
+curated:moriemini_rom,curated:moriemini_4kgs,False,moriemini,you will die,you will die
+curated:morimur_rom,curated:morimur_2sam,False,morimur,we die,we die
+curated:moritur_rom,curated:moritur,False,moritur,dies,dies
+curated:mors_rom,curated:mors,False,mors,death,death
+curated:mortali_rom,curated:mortali_isa,False,mortali,mortal (transient),mortal (transient)
+curated:morte_rom,curated:morte_4kgs,False,morte,death,death
+curated:mortem_rom,curated:mortem_2chr,False,mortem,death,death
+curated:morti_rom,curated:morti,False,morti,to death,to death
+curated:mortificamur_rom,curated:mortificamur_ps,False,mortificamur,we are killed,we are killed
+curated:mortis_rom,curated:mortis,False,mortis,of death,of death
+curated:mortui_rom,curated:mortui_died_dead,False,mortui,died (dead),died (dead)
+curated:mortuis_rom,curated:mortuis,False,mortuis,dead,dead
+curated:mortuorum_rom,curated:mortuorum_4kgs,False,mortuorum,of the dead,of the dead
+curated:mortuos_rom,curated:mortuos,False,mortuos,dead,dead
+curated:mortuum_rom,curated:mortuum,False,mortuum,dead (person),dead (person)
+curated:mortuus_rom,curated:mortuus,False,mortuus,died (dead),died (dead)
+curated:moysen_rom,curated:moysen,False,Moysen,Moses — proper name,Moses — proper name
+curated:moyses_rom,curated:moyses,False,Moyses,Moses — proper name,Moses — proper name
+curated:moysi_rom,curated:moysi,False,Moysi,Moses — proper name,Moses — proper name
+curated:mulier_rom,curated:mulier,False,mulier,woman,woman
+curated:multa_rom,curated:multa,False,multa,many,many
+curated:multarum_rom,curated:multarum_ps,False,multarum,of many,of many
+curated:multi_rom,curated:multi_2sam,False,multi,many,many
+curated:multis_rom,curated:multis,False,multis,many,many
+curated:multo_rom,curated:multo_much,False,multo,much,much
+curated:multum_rom,curated:multum_1chr,False,Multum,numerous,numerous
+curated:munda_rom,curated:munda,False,munda,clean,clean
+curated:mundi_rom,curated:mundi,False,mundi,of the world,of the world
+curated:mundo_rom,curated:mundo_world_matt,False,mundo,world,world
+curated:mundum_rom,curated:mundum_world_matt,False,mundum,the world,the world
+curated:mundus_rom,curated:mundus_world_matt,False,mundus,the world,the world
+curated:mutaverunt_rom,curated:mutaverunt_ps,False,mutaverunt,they changed,they changed
+curated:mysterium_rom,curated:mysterium_jdt,False,mysterium,secret,secret
+curated:nam_rom,curated:nam,False,nam,for,for
+curated:nati_rom,curated:nati,False,nati,born,born
+curated:natura_rom,curated:natura_esth,False,natura,nature,nature
+curated:naturam_rom,curated:naturam,False,naturam,nature,nature
+curated:ne_rom,curated:ne_prov,False,Ne,lest / do not,lest / do not
+curated:nec_rom,curated:nec,False,nec,nor (and not),nor (and not)
+curated:necessitate_rom,curated:necessitate,False,necessitate,need (distress),need (distress)
+curated:necessitatibus_rom,curated:necessitatibus,False,necessitatibus,needs,needs
+curated:negotio_rom,curated:negotio_1sam,False,negotio,matter,matter
+curated:nemini_rom,curated:nemini_sir,False,Nemini,"no one, nobody","no one, nobody"
+curated:nemo_rom,curated:nemo,False,Nemo,no one,no one
+curated:nequaquam_rom,curated:nequaquam_2chr,False,Nequaquam,by no means,by no means
+curated:neque_rom,curated:neque_num,False,neque,nor,nor
+curated:nequitia_rom,curated:nequitia,False,nequitia,wickedness,wickedness
+curated:nesciebam_rom,curated:nesciebam,False,nesciebam,I did not know,I did not know
+curated:nescimus_rom,curated:nescimus,False,nescimus,we do not know,we do not know
+curated:nescitis_rom,curated:nescitis_ezek,False,Nescitis,you (pl.) do not know,you (pl.) do not know
+curated:nihil_rom,curated:nihil_2chr,False,Nihil,nothing,nothing
+curated:nisi_rom,curated:nisi_except,False,nisi,except,except
+curated:nobiles_rom,curated:nobiles,False,nobiles,noble (well-known),noble (well-known)
+curated:nobis_rom,curated:nobis_to_us,False,nobis,to us,to us
+curated:noli_rom,curated:noli,False,noli,do not!,do not!
+curated:nolite_rom,curated:nolite,False,nolite,do not (pl.),do not (pl.)
+curated:nolo_rom,curated:nolo,False,Nolo,I am unwilling,I am unwilling
+curated:nomen_rom,curated:nomen,False,Nomen,name,name
+curated:nominatus_rom,curated:nominatus_2sam,False,nominatus,renowned,renowned
+curated:nomine_rom,curated:nomine_name_deu,False,nomine,name,name
+curated:nomini_rom,curated:nomini,False,nomini,to the name,to the name
+curated:non_rom,curated:non,False,Non,not,not
+curated:nondum_rom,curated:nondum_2chr,False,nondum,not yet,not yet
+curated:nonne_rom,curated:nonne,False,nonne,"not? (expects ""yes"")","not? (expects ""yes"")"
+curated:nos_rom,curated:nos_us,False,nos,us,us
+curated:noster_rom,curated:noster_2chr,False,noster,our,our
+curated:nosti_rom,curated:nosti,False,nosti,you know,you know
+curated:nostra_rom,curated:nostra,False,nostra,our,our
+curated:nostram_rom,curated:nostram,False,nostram,our,our
+curated:nostri_rom,curated:nostri_our_num,False,nostri,our,our
+curated:nostris_rom,curated:nostris,False,nostris,our,our
+curated:nostro_rom,curated:nostro,False,nostro,our,our
+curated:nostrum_rom,curated:nostrum_our_of_us,False,nostrum,our (of us),our (of us)
+curated:notum_rom,curated:notum,False,notum,known,known
+curated:nox_rom,curated:nox,False,Nox,night,night
+curated:nulli_rom,curated:nulli,False,nulli,to no one,to no one
+curated:numerus_rom,curated:numerus,False,numerus,number,number
+curated:numquid_rom,curated:numquid_num,False,numquid,"surely not? (expects ""no"")","surely not? (expects ""no"")"
+curated:nunc_rom,curated:nunc,False,Nunc,now,now
+curated:o_rom,curated:o,False,o,O,O
+curated:obediatis_rom,curated:obediatis_jer,False,obediatis,you (pl.) may obey,you (pl.) may obey
+curated:obedientia_rom,curated:obedientia_1sam,False,obedientia,obedience,obedience
+curated:obedientiam_rom,curated:obedientiam_prov,False,obedientiam,obedience,obedience
+curated:obedistis_rom,curated:obedistis,False,obedistis,you (pl.) obeyed,you (pl.) obeyed
+curated:obeditis_rom,curated:obeditis_4kgs,False,obeditis,you obey,you obey
+curated:obediunt_rom,curated:obediunt_esth,False,obediunt,they obey,they obey
+curated:oblatio_rom,curated:oblatio_offering,False,oblatio,offering,offering
+curated:obscuratum_rom,curated:obscuratum_lam,False,obscuratum,darkened (dimmed),darkened (dimmed)
+curated:obscurentur_rom,curated:obscurentur_ps,False,Obscurentur,they may be darkened,they may be darkened
+curated:obsecrans_rom,curated:obsecrans_2sam,False,obsecrans,begging,begging
+curated:obsecratio_rom,curated:obsecratio_2chr,False,obsecratio,supplication,supplication
+curated:obsecro_rom,curated:obsecro,False,Obsecro,I beseech (pray),I beseech (pray)
+curated:obsequium_rom,curated:obsequium_john,False,obsequium,compliance,compliance
+curated:observetis_rom,curated:observetis,False,observetis,you (pl.) may keep,you (pl.) may keep
+curated:occasione_rom,curated:occasione_sir,False,Occasione,opportunity (chance),opportunity (chance)
+curated:occiderunt_rom,curated:occiderunt,False,occiderunt,killed,killed
+curated:occides_rom,curated:exo_occides_r01,False,occides,you shall (not) murder,you shall (not) murder
+curated:occidit_rom,curated:occidit,False,occidit,killed,killed
+curated:occisionis_rom,curated:occisionis_ps,False,occisionis,murder,murder
+curated:occulta_rom,curated:occulta_ps,False,occulta,hidden,hidden
+curated:oculi_rom,curated:oculi,False,oculi,eyes,eyes
+curated:oculos_rom,curated:oculos,False,oculos,eyes,eyes
+curated:odi_rom,curated:odi_3kgs,False,odi,I hate,I hate
+curated:odientes_rom,curated:odientes_2sam,False,odientes,hating,hating
+curated:odio_rom,curated:odio,False,odio,hatred,hatred
+curated:offenderunt_rom,curated:offenderunt_4kgs,False,offenderunt,offended,offended
+curated:offendicula_rom,curated:offendicula_sir,False,offendicula,"obstacle, stumbling block, hindrance","obstacle, stumbling block, hindrance"
+curated:offendiculum_rom,curated:offendiculum,False,offendiculum,stumbling block,stumbling block
+curated:offensionis_rom,curated:offensionis_sir,False,offensionis,of stumbling (offense),of stumbling (offense)
+curated:olivae_rom,curated:olivae,False,olivæ,of the olive (tree),of the olive (tree)
+curated:olivam_rom,curated:olivam_jer,False,olivam,olive,olive
+curated:olus_rom,curated:olus_luke,False,olus,vegetables,vegetables
+curated:omne_rom,curated:omne_all,False,omne,all,all
+curated:omnem_rom,curated:omnem_all,False,omnem,all,all
+curated:omnes_rom,curated:omnes_num,False,omnes,all,all
+curated:omni_rom,curated:omni_all,False,omni,all,all
+curated:omnia_rom,curated:omnia,False,omnia,all,all
+curated:omnibus_rom,curated:omnibus_num,False,omnibus,all,all
+curated:omnis_rom,curated:omnis,False,omnis,all,all
+curated:omnium_rom,curated:omnium,False,omnium,of all,of all
+curated:opera_rom,curated:opera_1chr,False,opera,works,works
+curated:operabantur_rom,curated:operabantur_4kgs,False,operabantur,were working,were working
+curated:operantes_rom,curated:operantes_ps,False,operantes,working,working
+curated:operanti_rom,curated:operanti_eccl,False,operanti,to one working (laboring),to one working (laboring)
+curated:operatur_rom,curated:operatur_job,False,operatur,labors,labors
+curated:operibus_rom,curated:operibus,False,operibus,works (dat./abl. pl.),works (dat./abl. pl.)
+curated:operis_rom,curated:operis,False,operis,of work (gen.),of work (gen.)
+curated:operor_rom,curated:operor_john,False,operor,I work,I work
+curated:oportet_rom,curated:oportet_tob,False,oportet,it is fitting,it is fitting
+curated:oportuit_rom,curated:oportuit_matt,False,oportuit,required,required
+curated:opus_rom,curated:opus_num,False,opus,work,work
+curated:orationi_rom,curated:orationi_ps,False,orationi,speech,speech
+curated:orationibus_rom,curated:orationibus_2_jdt,False,orationibus,prayers,prayers
+curated:orbis_rom,curated:orbis_2sam,False,orbis,of the world,of the world
+curated:ore_rom,curated:ore,False,ore,mouth,mouth
+curated:os_rom,curated:exo_os,False,os,mouth,mouth
+curated:osculo_rom,curated:osculo_song,False,osculo,kiss,kiss
+curated:osee_rom,curated:osee,False,Osee,Osee (proper name: Hoshea),Osee (proper name: Hoshea)
+curated:ostendam_rom,curated:ostendam_1sam,False,ostendam,I will show,I will show
+curated:ostendere_rom,curated:ostendere,False,ostendere,to show,to show
+curated:ostenderet_rom,curated:ostenderet,False,ostenderet,might show,might show
+curated:ostendunt_rom,curated:ostendunt_bar,False,ostendunt,they show,they show
+curated:ostensionem_rom,curated:ostensionem_1sam,False,ostensionem,showing (a sign),showing (a sign)
+curated:oves_rom,curated:oves,False,oves,sheep,sheep
+curated:pace_rom,curated:pace,False,pace,peace,peace
+curated:pacem_rom,curated:pacem,False,pacem,peace,peace
+curated:pacis_rom,curated:pacis_ps,False,pacis,peace,peace
+curated:palam_rom,curated:palam,False,palam,openly / known,openly / known
+curated:parcat_rom,curated:parcat,False,parcat,should spare,should spare
+curated:parentibus_rom,curated:parentibus_tob,False,parentibus,parents,parents
+curated:parte_rom,curated:parte_side,False,parte,side,side
+curated:participes_rom,curated:participes_prov,False,participes,sharers (partakers),sharers (partakers)
+curated:parturit_rom,curated:parturit_sir,False,parturit,is in travail (labors to bring forth),is in travail (labors to bring forth)
+curated:patens_rom,curated:patens_ps,False,patens,standing open,standing open
+curated:pater_rom,curated:pater_2chr,False,pater,father,father
+curated:patientes_rom,curated:patientes_ps,False,patientes,suffering,suffering
+curated:patientia_rom,curated:patientia_job,False,patientia,patience,patience
+curated:patientiae_rom,curated:patientiae_tob,False,patientiæ,of patience,of patience
+curated:patientiam_rom,curated:patientiam_job,False,patientiam,endurance,endurance
+curated:patre_rom,curated:patre_2chr,False,Patre,father,father
+curated:patrem_rom,curated:patrem_2chr,False,patrem,father,father
+curated:patres_rom,curated:patres,False,patres,fathers,fathers
+curated:patris_rom,curated:patris,False,patris,of the father,of the father
+curated:patrum_rom,curated:patrum,False,patrum,of the fathers,of the fathers
+curated:paulus_rom,curated:paulus_acts,False,Paulus,little,little
+curated:pauperes_rom,curated:pauperes,False,pauperes,poor (people),poor (people)
+curated:pax_rom,curated:pax_2chr,False,pax,peace,peace
+curated:peccans_rom,curated:peccans_amos,False,peccans,sining,sining
+curated:peccata_rom,curated:peccata,False,peccata,sins,sins
+curated:peccati_rom,curated:peccati,False,peccati,of sin (gen.),of sin (gen.)
+curated:peccato_rom,curated:peccato,False,peccato,sin,sin
+curated:peccator_rom,curated:peccator_ps,False,peccator,sinner,sinner
+curated:peccatores_rom,curated:peccatores_3kgs,False,peccatores,sinners,sinners
+curated:peccatorum_rom,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:peccatum_rom,curated:peccatum,False,peccatum,sin,sin
+curated:peccaverunt_rom,curated:peccaverunt,False,peccaverunt,sinned,sinned
+curated:pedes_rom,curated:pedes,False,pedes,feet,feet
+curated:pedibus_rom,curated:pedibus,False,pedibus,feet,feet
+curated:penes_rom,curated:penes_tob,False,penes,with (in the keeping of),with (in the keeping of)
+curated:pepercit_rom,curated:pepercit_1sam,False,pepercit,spared,spared
+curated:per_rom,curated:per_by,False,per,by,by
+curated:perdere_rom,curated:perdere,False,perdere,to destroy,to destroy
+curated:perfecta_rom,curated:perfecta,False,perfecta,completed,completed
+curated:perficere_rom,curated:perficere_luke,False,perficere,to complete,to complete
+curated:perhibente_rom,curated:perhibente_acts,False,perhibente,presenting,presenting
+curated:perhibeo_rom,curated:perhibeo_john,False,perhibeo,I bear (witness),I bear (witness)
+curated:peribunt_rom,curated:peribunt,False,peribunt,shall perish,shall perish
+curated:periculum_rom,curated:periculum,False,periculum,danger,danger
+curated:persecutio_rom,curated:persecutio_acts,False,persecutio,"chase, pursuit","chase, pursuit"
+curated:persequentibus_rom,curated:persequentibus_2sam,False,persequentibus,pursuing,pursuing
+curated:persidem_rom,curated:persidem_1macc,False,Persidem,Persia,Persia
+curated:personarum_rom,curated:personarum,False,personarum,of persons,of persons
+curated:pertransiit_rom,curated:pertransiit,False,pertransiit,passed by (went past),passed by (went past)
+curated:pervenit_rom,curated:pervenit,False,pervenit,reaches,reaches
+curated:petram_rom,curated:petram_rock,False,petram,rock,rock
+curated:pharaoni_rom,curated:pharaoni,False,Pharaoni,to Pharaoh,to Pharaoh
+curated:pigri_rom,curated:pigri_prov,False,pigri,lazy,lazy
+curated:pinguedinis_rom,curated:pinguedinis,False,pinguedinis,of fat,of fat
+curated:placeat_rom,curated:placeat,False,placeat,it may please,it may please
+curated:placere_rom,curated:placere,False,placere,to please,to please
+curated:placet_rom,curated:placet,False,placet,it pleases,it pleases
+curated:placuit_rom,curated:placuit,False,placuit,pleased,pleased
+curated:plebe_rom,curated:plebe_ps,False,plebe,common people,common people
+curated:plebem_rom,curated:plebem_1sam,False,plebem,people,people
+curated:plebs_rom,curated:plebs,False,plebs,the people,the people
+curated:pleni_rom,curated:pleni_ps,False,pleni,full,full
+curated:plenitudo_rom,curated:plenitudo_1chr,False,plenitudo,fullness,fullness
+curated:plenos_rom,curated:plenos_eccl,False,plenos,full,full
+curated:plenum_rom,curated:plenum,False,plenum,full,full
+curated:plures_rom,curated:plures_num,False,plures,more,more
+curated:plurimum_rom,curated:plurimum,False,plurimum,very much,very much
+curated:plus_rom,curated:plus,False,plus,more,more
+curated:poenitentia_rom,curated:poenitentia,False,pœnitentia,regret (repentance),regret (repentance)
+curated:poenitentiam_rom,curated:poenitentiam_3kgs,False,pœnitentiam,repentance (penance),repentance (penance)
+curated:pono_rom,curated:pono_john,False,pono,"put, place","put, place"
+curated:populi_rom,curated:populi_of_the_people,False,populi,of the people,of the people
+curated:populum_rom,curated:populum,False,populum,people,people
+curated:portas_rom,curated:portas,False,portas,gates (acc. pl.),gates (acc. pl.)
+curated:portat_rom,curated:portat_sir,False,portat,"carry, bring","carry, bring"
+curated:possitis_rom,curated:possitis,False,possitis,(that) you may be able,(that) you may be able
+curated:possunt_rom,curated:possunt_num,False,possunt,can,can
+curated:postulat_rom,curated:postulat,False,postulat,asks for,asks for
+curated:posui_rom,curated:posui,False,posui,I put,I put
+curated:potens_rom,curated:potens,False,potens,mighty,mighty
+curated:potentiam_rom,curated:potentiam,False,potentiam,power (force),power (force)
+curated:poterit_rom,curated:poterit,False,poterit,will be able,will be able
+curated:potest_rom,curated:potest_num,False,potest,can,can
+curated:potestas_rom,curated:potestas_esth,False,potestas,power,power
+curated:potestatem_rom,curated:potestatem_2chr,False,potestatem,power,power
+curated:potestati_rom,curated:potestati_ps,False,potestati,power,power
+curated:potestatibus_rom,curated:potestatibus_sir,False,potestatibus,"power, rule, force","power, rule, force"
+curated:potius_rom,curated:potius,False,potius,rather,rather
+curated:potum_rom,curated:potum,False,potum,drink (acc.),drink (acc.)
+curated:potus_rom,curated:potus_2sam,False,potus,drink,drink
+curated:praecedentium_rom,curated:praecedentium,False,præcedentium,of those going before,of those going before
+curated:praecessit_rom,curated:praecessit,False,præcessit,went before,went before
+curated:praedicabunt_rom,curated:praedicabunt_isa,False,prædicabunt,they will proclaim,they will proclaim
+curated:praedicante_rom,curated:praedicante_acts,False,prædicante,proclaiming known formally,proclaiming known formally
+curated:praedicavi_rom,curated:praedicavi_ezra,False,prædicavi,I proclaimed,I proclaimed
+curated:praedixit_rom,curated:praedixit_3kgs,False,prædixit,foretold,foretold
+curated:praeest_rom,curated:praeest_2macc,False,præest,he is over (presides over),he is over (presides over)
+curated:praeparavit_rom,curated:praeparavit,False,præparavit,has prepared,has prepared
+curated:praeputio_rom,curated:praeputio,False,præputio,foreskin (uncircumcision),foreskin (uncircumcision)
+curated:praeputium_rom,curated:praeputium,False,præputium,foreskin,foreskin
+curated:praeter_rom,curated:praeter_besides,False,præter,besides,besides
+curated:praeteriens_rom,curated:praeteriens_hos,False,præteriens,passing away,passing away
+curated:praevaricatio_rom,curated:praevaricatio_dan,False,prævaricatio,transgression,transgression
+curated:praevaricationem_rom,curated:praevaricationem_wis,False,prævaricationem,transgression,transgression
+curated:praevaricationis_rom,curated:praevaricationis,False,prævaricationis,of transgression,of transgression
+curated:primitias_rom,curated:primitias,False,primitias,firstfruits,firstfruits
+curated:primogenitus_rom,curated:primogenitus,False,primogenitus,first-born,first-born
+curated:primum_rom,curated:primum,False,Primum,first,first
+curated:primus_rom,curated:primus,False,Primus,first,first
+curated:principatus_rom,curated:principatus_ps,False,principatus,first place,first place
+curated:principes_rom,curated:principes,False,principes,leaders (chiefs),leaders (chiefs)
+curated:prior_rom,curated:prior,False,prior,first / former,first / former
+curated:pro_rom,curated:pro_4kgs,False,pro,for,for
+curated:probas_rom,curated:probas_job,False,probas,you test (try),you test (try)
+curated:probat_rom,curated:probat_3kgs,False,probat,proves,proves
+curated:probatio_rom,curated:probatio_sir,False,probatio,"approval (criterion, test)","approval (criterion, test)"
+curated:probationem_rom,curated:probationem_sir,False,probationem,"approval (criterion, test)","approval (criterion, test)"
+curated:probatus_rom,curated:probatus_jdt,False,probatus,tested,tested
+curated:probaverunt_rom,curated:probaverunt_ps,False,probaverunt,they tried (tested),they tried (tested)
+curated:prodest_rom,curated:prodest,False,prodest,does it profit,does it profit
+curated:prodigiorum_rom,curated:prodigiorum_ps,False,prodigiorum,of portents,of portents
+curated:proficisci_rom,curated:proficisci,False,proficisci,to set out,to set out
+curated:profundum_rom,curated:profundum,False,profundum,the deep,the deep
+curated:promiserat_rom,curated:promiserat,False,promiserat,had promised,had promised
+curated:promisit_rom,curated:promisit,False,promisit,promised,promised
+curated:promissa_rom,curated:promissa,False,promissa,promises,promises
+curated:promissio_rom,curated:promissio_jdt,False,promissio,promise,promise
+curated:promissiones_rom,curated:promissiones_sir,False,promissiones,promise (act),promise (act)
+curated:promissionis_rom,curated:promissionis,False,promissionis,of the promise,of the promise
+curated:prope_rom,curated:prope_2sam,False,Prope,nearly (almost),nearly (almost)
+curated:prophetas_rom,curated:prophetas_3kgs,False,prophetas,prophets,prophets
+curated:prophetiam_rom,curated:prophetiam_2chr,False,prophetiam,prophecy,prophecy
+curated:prophetis_rom,curated:prophetis_3kgs,False,prophetis,prophets,prophets
+curated:propior_rom,curated:propior_2sam,False,propior,nearer,nearer
+curated:propositum_rom,curated:propositum_dan,False,propositum,intention,intention
+curated:proposui_rom,curated:proposui,False,proposui,I have set before (you),I have set before (you)
+curated:proposuit_rom,curated:proposuit,False,proposuit,set forth,set forth
+curated:proprio_rom,curated:proprio,False,proprio,own,own
+curated:propter_rom,curated:propter_lev,False,Propter,because of (for),because of (for)
+curated:propterea_rom,curated:propterea,False,Propterea,therefore,therefore
+curated:prosperum_rom,curated:prosperum,False,prosperum,successful (prosperous),successful (prosperous)
+curated:proximi_rom,curated:proximi_num,False,proximi,nearest (next of kin),nearest (next of kin)
+curated:proximo_rom,curated:proximo,False,proximo,neighbor,neighbor
+curated:proximum_rom,curated:proximum_neigh,False,proximum,neighbor,neighbor
+curated:prudentes_rom,curated:prudentes,False,prudentes,wise (men),wise (men)
+curated:prudentia_rom,curated:prudentia,False,prudentia,prudence (understanding),prudence (understanding)
+curated:qua_rom,curated:qua_which,False,qua,which,which
+curated:quae_rom,curated:quae_which,False,quæ,which,which
+curated:quaecumque_rom,curated:quaecumque,False,quæcumque,whatever (things),whatever (things)
+curated:quaerebat_rom,curated:quaerebat,False,quærebat,sought,sought
+curated:quaerentes_rom,curated:quaerentes,False,quærentes,seeking,seeking
+curated:quaerentibus_rom,curated:quaerentibus_sir,False,quærentibus,searching for,searching for
+curated:quaerunt_rom,curated:quaerunt_3kgs,False,quærunt,seek,seek
+curated:quam_rom,curated:quam_which_num,False,quam,which,which
+curated:quamdiu_rom,curated:quamdiu,False,Quamdiu,as long as,as long as
+curated:quanto_rom,curated:quanto,False,quanto,how much (by how much),how much (by how much)
+curated:quare_rom,curated:quare,False,Quare,why,why
+curated:quasi_rom,curated:quasi_like,False,quasi,like,like
+curated:quem_rom,curated:quem_whom,False,quem,whom,whom
+curated:quemadmodum_rom,curated:quemadmodum_tob,False,quemadmodum,as,as
+curated:qui_rom,curated:qui_who,False,qui,who,who
+curated:quia_rom,curated:quia,False,quia,because,because
+curated:quibus_rom,curated:quibus_which,False,quibus,which,which
+curated:quicumque_rom,curated:quicumque,False,Quicumque,whoever,whoever
+curated:quid_rom,curated:quid_what,False,Quid,what,what
+curated:quidam_rom,curated:quidam,False,quidam,certain (ones),certain (ones)
+curated:quidem_rom,curated:quidem_indeed,False,quidem,indeed,indeed
+curated:quidquam_rom,curated:quidquam_num,False,quidquam,anything,anything
+curated:quis_rom,curated:quis_who,False,quis,who,who
+curated:quisquam_rom,curated:quisquam,False,quisquam,anyone,anyone
+curated:quo_rom,curated:quo_which_num,False,quo,which,which
+curated:quocumque_rom,curated:quocumque_3kgs,False,quocumque,wherever,wherever
+curated:quod_rom,curated:quod_eo,False,quod,that,that
+curated:quomodo_rom,curated:quomodo_how,False,quomodo,how,how
+curated:quoniam_rom,curated:quoniam_because_since,False,quoniam,because (since),because (since)
+curated:quoque_rom,curated:quoque,False,quoque,also (likewise),also (likewise)
+curated:quorum_rom,curated:quorum_whose,False,quorum,whose,whose
+curated:quos_rom,curated:quos_whom,False,quos,whom,whom
+curated:radicem_rom,curated:radicem,False,radicem,root (foot),root (foot)
+curated:radix_rom,curated:radix,False,radix,root,root
+curated:rami_rom,curated:rami_job,False,rami,branches,branches
+curated:ramis_rom,curated:ramis_wis,False,ramis,branches,branches
+curated:ramos_rom,curated:ramos,False,ramos,branches,branches
+curated:rationem_rom,curated:rationem,False,rationem,account (reckoning),account (reckoning)
+curated:rebecca_rom,curated:rebecca,False,Rebecca,Rebekah,Rebekah
+curated:reconciliatio_rom,curated:reconciliatio_sir,False,reconciliatio,"renewal, re-establishment, reconciliation","renewal, re-establishment, reconciliation"
+curated:reddente_rom,curated:reddente_esth,False,reddente,repaying,repaying
+curated:reddentes_rom,curated:reddentes_esth,False,reddentes,repaying,repaying
+curated:reddet_rom,curated:reddet,False,reddet,will give back / repay,will give back / repay
+curated:reddit_rom,curated:reddit_prov,False,reddit,returns,returns
+curated:reddite_rom,curated:reddite_1sam,False,Reddite,pay (pl.),pay (pl.)
+curated:redemptionem_rom,curated:redemptionem_ps,False,redemptionem,redemption,redemption
+curated:reducens_rom,curated:reducens_2sam,False,reducens,bringing back,bringing back
+curated:refrigerer_rom,curated:refrigerer_ps,False,refrigerer,I may be made cool,I may be made cool
+curated:regere_rom,curated:regere_1chr,False,regere,to rule,to rule
+curated:regionibus_rom,curated:regionibus_1chr,False,regionibus,regions,regions
+curated:regnavit_rom,curated:regnavit,False,regnavit,reigned,reigned
+curated:regnet_rom,curated:regnet,False,regnet,may reign,may reign
+curated:regnum_rom,curated:regnum,False,regnum,kingdom,kingdom
+curated:relicto_rom,curated:relicto,False,relicto,having left,having left
+curated:relictus_rom,curated:relictus_4kgs,False,relictus,left,left
+curated:reliqui_rom,curated:reliqui,False,Reliqui,remaining,remaining
+curated:reliquiae_rom,curated:reliquiae,False,reliquiæ,remains (stores),remains (stores)
+curated:reliquisset_rom,curated:reliquisset,False,reliquisset,had left,had left
+curated:remissae_rom,curated:remissae_ps,False,remissæ,forgiven,forgiven
+curated:remissionem_rom,curated:remissionem_luke,False,remissionem,"remission, forgiveness","remission, forgiveness"
+curated:repleti_rom,curated:repleti_1sam,False,repleti,those who were full,those who were full
+curated:reprobum_rom,curated:reprobum_1sam,False,reprobum,worthless,worthless
+curated:repulit_rom,curated:repulit_ps,False,repulit,drove,drove
+curated:reputabitur_rom,curated:reputabitur,False,reputabitur,shall be reckoned (counted),shall be reckoned (counted)
+curated:reputata_rom,curated:reputata,False,reputata,reckoned (accounted),reckoned (accounted)
+curated:reputatum_rom,curated:reputatum,False,reputatum,reckoned / reputed,reckoned / reputed
+curated:reputetur_rom,curated:reputetur,False,reputetur,may be reckoned (counted),may be reckoned (counted)
+curated:requirens_rom,curated:requirens_3kgs,False,requirens,seeking,seeking
+curated:resistit_rom,curated:resistit_sir,False,resistit,pause (continue),pause (continue)
+curated:resistunt_rom,curated:resistunt_eccl,False,resistunt,they resist (withstand),they resist (withstand)
+curated:respondeas_rom,curated:respondeas_4kgs,False,respondeas,(you) answer,(you) answer
+curated:responsum_rom,curated:responsum_1sam,False,responsum,answered,answered
+curated:resurrectione_rom,curated:resurrectione_2macc,False,resurrectione,resurrection,resurrection
+curated:resurrectionis_rom,curated:resurrectionis_ps,False,resurrectionis,resurrection,resurrection
+curated:resurrexit_rom,curated:resurrexit_mark,False,resurrexit,rose again,rose again
+curated:retribuam_rom,curated:retribuam,False,retribuam,I will repay,I will repay
+curated:retribuetur_rom,curated:retribuetur_prov,False,retribuetur,will be hand back duly,will be hand back duly
+curated:retributionem_rom,curated:retributionem_ps,False,retributionem,retribution,retribution
+curated:revelabitur_rom,curated:revelabitur_prov,False,revelabitur,will be revealed,will be revealed
+curated:revelationem_rom,curated:revelationem_luke,False,revelationem,revelation,revelation
+curated:revixit_rom,curated:revixit,False,revixit,revived,revived
+curated:revocare_rom,curated:revocare_2sam,False,revocare,to bring back,to bring back
+curated:rogo_rom,curated:rogo_tob,False,Rogo,I ask,I ask
+curated:romae_rom,curated:romae_1macc,False,Romæ,of/at Rome,of/at Rome
+curated:rursus_rom,curated:rursus,False,rursus,again,again
+curated:sabaoth_rom,curated:sabaoth_jer,False,Sabaoth,"of hosts (Sabaoth, Hebrew loanword)","of hosts (Sabaoth, Hebrew loanword)"
+curated:saecula_rom,curated:saecula_tob,False,sæcula,ages (in sæcula = for ever),ages (in sæcula = for ever)
+curated:saeculo_rom,curated:saeculo_jdt,False,sæculo,age (world),age (world)
+curated:saepe_rom,curated:saepe_ps,False,sæpe,often,often
+curated:salus_rom,curated:salus_1sam,False,salus,deliverance,deliverance
+curated:salutate_rom,curated:salutate_matt,False,Salutate,greet,greet
+curated:salutem_rom,curated:salutem_1sam,False,salutem,deliverance,deliverance
+curated:salvi_rom,curated:salvi_ps,False,salvi,saved,saved
+curated:salvos_rom,curated:salvos_4kgs,False,salvos,safe,safe
+curated:salvus_rom,curated:salvus_2sam,False,salvus,safe,safe
+curated:sancta_rom,curated:sancta,False,sancta,holy,holy
+curated:sanctam_rom,curated:sanctam,False,sanctam,holy,holy
+curated:sancti_rom,curated:sancti,False,Sancti,holy,holy
+curated:sanctificata_rom,curated:sanctificata,False,sanctificata,made holy,made holy
+curated:sanctificationem_rom,curated:sanctificationem,False,sanctificationem,consecration,consecration
+curated:sanctificationis_rom,curated:sanctificationis,False,sanctificationis,of consecration,of consecration
+curated:sanctis_rom,curated:sanctis,False,sanctis,holy (things),holy (things)
+curated:sancto_rom,curated:sancto_tob,False,Sancto,holy,holy
+curated:sanctorum_rom,curated:sanctorum,False,sanctorum,of holy (things),of holy (things)
+curated:sanctos_rom,curated:sanctos,False,sanctos,holy (ones),holy (ones)
+curated:sanctum_rom,curated:sanctum,False,Sanctum,holy,holy
+curated:sanguine_rom,curated:sanguine,False,sanguine,blood,blood
+curated:sanguinem_rom,curated:sanguinem_2chr,False,sanguinem,blood,blood
+curated:sapere_rom,curated:sapere_neh,False,sapere,to understand,to understand
+curated:sapientes_rom,curated:exo_sapientes,False,sapientes,wise men,wise men
+curated:sapienti_rom,curated:sapienti_prov,False,sapienti,wise man,wise man
+curated:sapientia_rom,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:sapientiae_rom,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:sapientibus_rom,curated:sapientibus,False,sapientibus,wise (people),wise (people)
+curated:sarae_rom,curated:sarae,False,Saræ,Sarah (gen./dat.),Sarah (gen./dat.)
+curated:satanam_rom,curated:satanam_matt,False,Satanam,Satan,Satan
+curated:scandali_rom,curated:scandali_isa,False,scandali,of temptation/inducement to sin,of temptation/inducement to sin
+curated:scandalizatur_rom,curated:scandalizatur_matt,False,scandalizatur,is tempted to evil,is tempted to evil
+curated:scandalum_rom,curated:scandalum,False,scandalum,stumbling-block / snare,stumbling-block / snare
+curated:sciens_rom,curated:sciens,False,sciens,knowing,knowing
+curated:scientes_rom,curated:scientes,False,scientes,knowing,knowing
+curated:scientia_rom,curated:exo_scientia,False,scientia,knowledge / skill,knowledge / skill
+curated:scientiae_rom,curated:scientiae_prov,False,scientiæ,of knowledge,of knowledge
+curated:scientiam_rom,curated:scientiam_2chr,False,scientiam,skill,skill
+curated:scientibus_rom,curated:scientibus_ps,False,scientibus,knowing,knowing
+curated:scimus_rom,curated:scimus,False,Scimus,we know,we know
+curated:scio_rom,curated:scio,False,Scio,I know,I know
+curated:scit_rom,curated:scit_1sam,False,scit,knows,knows
+curated:scripsi_rom,curated:scripsi,False,scripsi,I have written,I have written
+curated:scripsit_rom,curated:scripsit,False,scripsit,wrote,wrote
+curated:scripta_rom,curated:scripta,False,scripta,written,written
+curated:scriptum_rom,curated:scriptum_3kgs,False,scriptum,written,written
+curated:scriptura_rom,curated:scriptura,False,Scriptura,writing,writing
+curated:scripturarum_rom,curated:scripturarum_sir,False,Scripturarum,of the Scriptures,of the Scriptures
+curated:scripturis_rom,curated:scripturis_ps,False,Scripturis,writings,writings
+curated:scrutatur_rom,curated:scrutatur_1chr,False,scrutatur,searches,searches
+curated:se_rom,curated:se_himself,False,se,himself,himself
+curated:sectantur_rom,curated:sectantur_sir,False,sectantur,follow continually,follow continually
+curated:secundum_rom,curated:secundum_ps,False,secundum,according to,according to
+curated:sed_rom,curated:sed,False,sed,but,but
+curated:seducunt_rom,curated:seducunt_mic,False,seducunt,they lead away,they lead away
+curated:seduxit_rom,curated:seduxit_2chr,False,seduxit,lead away,lead away
+curated:semel_rom,curated:semel,False,semel,once,once
+curated:semen_rom,curated:semen_1sam,False,semen,seed (offspring),seed (offspring)
+curated:semetipsis_rom,curated:semetipsis_ps,False,semetipsis,themselves,themselves
+curated:semetipsum_rom,curated:semetipsum,False,semetipsum,himself,himself
+curated:semine_rom,curated:semine_esth,False,semine,seed (offspring),seed (offspring)
+curated:semini_rom,curated:semini,False,semini,to the seed (offspring),to the seed (offspring)
+curated:semper_rom,curated:semper_2chr,False,semper,always,always
+curated:sempiterna_rom,curated:sempiterna,False,sempiterna,everlasting (perpetual),everlasting (perpetual)
+curated:sensu_rom,curated:sensu_tob,False,sensu,mind,mind
+curated:sensum_rom,curated:sensum_1chr,False,sensum,understanding,understanding
+curated:sensus_rom,curated:sensus_2sam,False,sensus,senses,senses
+curated:sentiunt_rom,curated:sentiunt_isa,False,sentiunt,they perceive,they perceive
+curated:separabit_rom,curated:separabit_matt,False,separabit,he will divide,he will divide
+curated:separare_rom,curated:separare_sir,False,separare,"to divide, distinguish","to divide, distinguish"
+curated:septem_rom,curated:septem_2chr,False,septem,seven,seven
+curated:sepulchrum_rom,curated:sepulchrum,False,Sepulchrum,grave (tomb),grave (tomb)
+curated:sermones_rom,curated:sermones,False,sermones,words,words
+curated:sermonibus_rom,curated:sermonibus,False,sermonibus,words,words
+curated:serpentium_rom,curated:serpentium,False,serpentium,of serpents (crawling things),of serpents (crawling things)
+curated:servi_rom,curated:servi_lev,False,servi,servants,servants
+curated:serviamus_rom,curated:serviamus_deu,False,serviamus,let us serve,let us serve
+curated:servientes_rom,curated:servientes,False,servientes,serving,serving
+curated:servierunt_rom,curated:servierunt,False,servierunt,served,served
+curated:serviet_rom,curated:serviet,False,serviet,shall serve,shall serve
+curated:servio_rom,curated:servio_luke,False,servio,I serve,I serve
+curated:servire_rom,curated:servire,False,servire,to serve,to serve
+curated:servit_rom,curated:servit_mal,False,servit,he serves,he serves
+curated:servitute_rom,curated:servitute_ezra,False,servitute,bondage,bondage
+curated:servitutis_rom,curated:servitutis,False,servitutis,of slavery,of slavery
+curated:serviunt_rom,curated:serviunt,False,serviunt,serve,serve
+curated:servos_rom,curated:servos_2sam,False,servos,servants,servants
+curated:servum_rom,curated:servum_b1,False,servum,servant,servant
+curated:servus_rom,curated:servus_num,False,servus,servant,servant
+curated:si_rom,curated:si_if,False,si,if,if
+curated:sibi_rom,curated:sibi_for_himself,False,sibi,for himself,for himself
+curated:sic_rom,curated:sic,False,Sic,thus,thus
+curated:sicut_rom,curated:sicut,False,sicut,as (just as),as (just as)
+curated:signaculum_rom,curated:signaculum_job,False,signaculum,seal,seal
+curated:signorum_rom,curated:signorum_1chr,False,signorum,of signs,of signs
+curated:signum_rom,curated:signum,False,signum,sign,sign
+curated:sim_rom,curated:sim,False,sim,I may be,I may be
+curated:similes_rom,curated:similes,False,similes,like / similar,like / similar
+curated:similiter_rom,curated:similiter,False,Similiter,likewise (similarly),likewise (similarly)
+curated:similitudinem_rom,curated:similitudinem,False,similitudinem,likeness,likeness
+curated:simplices_rom,curated:simplices_esth,False,simplices,simple (guileless),simple (guileless)
+curated:simplicitate_rom,curated:simplicitate_1chr,False,simplicitate,simplicity,simplicity
+curated:simul_rom,curated:simul_together,False,simul,together,together
+curated:sine_rom,curated:sine,False,sine,without,without
+curated:singuli_rom,curated:singuli_num,False,singuli,each,each
+curated:sint_rom,curated:sint,False,sint,they may be,they may be
+curated:sion_rom,curated:sion_4kgs,False,Sion,Sion (proper name: Zion),Sion (proper name: Zion)
+curated:sis_rom,curated:sis_you_should_be,False,sis,you should be,you should be
+curated:sit_rom,curated:sit_may_be,False,sit,may be,may be
+curated:sitis_rom,curated:sitis_levfix,False,sitis,you (pl.) should be,you (pl.) should be
+curated:sitit_rom,curated:sitit_isa,False,sitit,thirsts,thirsts
+curated:sive_rom,curated:sive_or,False,sive,or,or
+curated:sobrietatem_rom,curated:sobrietatem_wis,False,sobrietatem,temperance (sobriety),temperance (sobriety)
+curated:socius_rom,curated:socius_job,False,socius,associate,associate
+curated:sodoma_rom,curated:sodoma_isa,False,Sodoma,Sodom (proper name: city),Sodom (proper name: city)
+curated:soli_rom,curated:soli,False,soli,alone,alone
+curated:sollicitudine_rom,curated:sollicitudine_eccl,False,sollicitudine,anxiety,anxiety
+curated:solum_rom,curated:solum,False,solum,only (alone),only (alone)
+curated:solus_rom,curated:solus,False,solus,alone,alone
+curated:soluta_rom,curated:soluta,False,soluta,loosed,loosed
+curated:soluti_rom,curated:soluti,False,soluti,come apart,come apart
+curated:somno_rom,curated:somno_job,False,somno,sleep,sleep
+curated:sonus_rom,curated:sonus_3kgs,False,sonus,sound,sound
+curated:sororem_rom,curated:sororem_tob,False,sororem,sister,sister
+curated:sosipater_rom,curated:sosipater_2macc,False,Sosipater,Sosipater (proper name),Sosipater (proper name)
+curated:spe_rom,curated:spe_job,False,spe,hope,hope
+curated:spei_rom,curated:spei_ps,False,spei,hope,hope
+curated:spem_rom,curated:spem_tob,False,spem,hope,hope
+curated:sperabunt_rom,curated:sperabunt_ps,False,sperabunt,they will hope for,they will hope for
+curated:speramus_rom,curated:speramus_2macc,False,speramus,hope for,hope for
+curated:sperat_rom,curated:sperat_ps,False,sperat,hopes for,hopes for
+curated:spernis_rom,curated:spernis_isa,False,spernis,you scorn,you scorn
+curated:spero_rom,curated:spero_job,False,spero,I hope for,I hope for
+curated:spes_rom,curated:spes_2chr,False,spes,hope,hope
+curated:spiritu_rom,curated:spiritu_num,False,spiritu,spirit,spirit
+curated:spiritui_rom,curated:spiritui_sir,False,spiritui,"breath, breathing, air, soul, life","breath, breathing, air, soul, life"
+curated:spiritum_rom,curated:spiritum,False,spiritum,spirit,spirit
+curated:spiritus_rom,curated:spiritus_num,False,spiritus,spirit,spirit
+curated:stabimus_rom,curated:stabimus_2chr,False,stabimus,we will stand,we will stand
+curated:stabit_rom,curated:stabit,False,stabit,will stand,will stand
+curated:stas_rom,curated:stas,False,stas,you stand,you stand
+curated:stat_rom,curated:stat_esth,False,stat,he stands,he stands
+curated:statuere_rom,curated:statuere_1macc,False,statuere,to establish (make),to establish (make)
+curated:statuimus_rom,curated:statuimus_1macc,False,statuimus,set up,set up
+curated:stipendia_rom,curated:stipendia_1macc,False,Stipendia,"pay, wages","pay, wages"
+curated:stulti_rom,curated:stulti_job,False,stulti,foolish,foolish
+curated:sua_rom,curated:sua_his_own,False,sua,his (own),his (own)
+curated:suae_rom,curated:suae_his_own,False,suæ,his (own),his (own)
+curated:suam_rom,curated:suam_his_own,False,suam,his (own),his (own)
+curated:suas_rom,curated:suas_num,False,suas,their (own),their (own)
+curated:sub_rom,curated:sub_2chr,False,sub,under,under
+curated:subditi_rom,curated:subditi_jdt,False,subditi,subject,subject
+curated:subditus_rom,curated:subditus_2chr,False,subditus,place under,place under
+curated:subjecit_rom,curated:subjecit_ps,False,subjecit,threw under,threw under
+curated:subjecta_rom,curated:subjecta,False,subjecta,subdued,subdued
+curated:subjecti_rom,curated:subjecti_1chr,False,subjecti,subject,subject
+curated:suffoderunt_rom,curated:suffoderunt,False,suffoderunt,undermined,undermined
+curated:sui_rom,curated:sui_his_own,False,sui,his own,his own
+curated:suis_rom,curated:suis_his_own,False,suis,his (own),his (own)
+curated:sum_rom,curated:sum_i_am,False,sum,I am,I am
+curated:sumus_rom,curated:sumus,False,sumus,we are,we are
+curated:sunt_rom,curated:sunt_were,False,sunt,were,were
+curated:suo_rom,curated:suo_his_own,False,suo,his (own),his (own)
+curated:suos_rom,curated:suos_his_own,False,suos,his (own),his (own)
+curated:super_rom,curated:super_on_upon,False,super,on (upon),on (upon)
+curated:superbos_rom,curated:superbos_job,False,superbos,arrogant,arrogant
+curated:supposuerunt_rom,curated:supposuerunt_neh,False,supposuerunt,put (under),put (under)
+curated:supra_rom,curated:supra_upward,False,supra,upward,upward
+curated:surgere_rom,curated:surgere_ps,False,surgere,to rise,to rise
+curated:surrexit_rom,curated:surrexit_num,False,surrexit,rose,rose
+curated:suscepit_rom,curated:suscepit,False,suscepit,received,received
+curated:suscitavit_rom,curated:suscitavit,False,suscitavit,has kindled (stirred up),has kindled (stirred up)
+curated:sustinere_rom,curated:sustinere,False,sustinere,to bear,to bear
+curated:sustinuit_rom,curated:sustinuit_tob,False,sustinuit,waited (endured),waited (endured)
+curated:suum_rom,curated:suum_his_own,False,suum,his (own),his (own)
+curated:talia_rom,curated:talia,False,talia,such things,such things
+curated:tamen_rom,curated:tamen,False,tamen,yet (nevertheless),yet (nevertheless)
+curated:tamquam_rom,curated:tamquam_job,False,tamquam,as,as
+curated:tandem_rom,curated:tandem_1sam,False,tandem,at last,at last
+curated:tantum_rom,curated:tantum_num,False,tantum,only,only
+curated:te_rom,curated:te_you,False,te,you,you
+curated:tecta_rom,curated:tecta_4kgs,False,tecta,roofs,roofs
+curated:teipsum_rom,curated:teipsum,False,teipsum,you yourself,you yourself
+curated:temetipsum_rom,curated:temetipsum,False,temetipsum,you yourself,you yourself
+curated:tempore_rom,curated:tempore,False,tempore,time,time
+curated:temporibus_rom,curated:temporibus,False,temporibus,times (seasons),times (seasons)
+curated:temporis_rom,curated:temporis,False,temporis,of time,of time
+curated:tempus_rom,curated:tempus,False,tempus,time,time
+curated:tenebrarum_rom,curated:tenebrarum_deut,False,tenebrarum,of darkness,of darkness
+curated:tenebris_rom,curated:tenebris_deu,False,tenebris,darkness,darkness
+curated:terra_rom,curated:terra_land,False,terra,land,land
+curated:terrae_rom,curated:terrae_of_the_land,False,terræ,of the land,of the land
+curated:terram_rom,curated:terram_land,False,terram,land,land
+curated:testimonium_rom,curated:testimonium_2chr,False,testimonium,testimony,testimony
+curated:testis_rom,curated:testis,False,Testis,witness,witness
+curated:thesaurizas_rom,curated:thesaurizas_tob,False,thesaurizas,you treasure up,you treasure up
+curated:tibi_rom,curated:tibi_to_you,False,tibi,to you,to you
+curated:time_rom,curated:time,False,time,fear!,fear!
+curated:timere_rom,curated:timere,False,timere,to fear,to fear
+curated:timor_rom,curated:timor_2chr,False,timor,fear,fear
+curated:timore_rom,curated:timore_2chr,False,timore,fear,fear
+curated:timorem_rom,curated:timorem_neh,False,timorem,fear,fear
+curated:timori_rom,curated:timori_sir,False,timori,fear (dread),fear (dread)
+curated:timotheus_rom,curated:timotheus_1macc,False,Timotheus,Timotheus (proper name),Timotheus (proper name)
+curated:tota_rom,curated:tota,False,tota,whole / all,whole / all
+curated:tradidit_rom,curated:tradidit_handed_over,False,tradidit,handed over,handed over
+curated:traditi_rom,curated:traditi_ezra,False,traditi,handed over,handed over
+curated:traditus_rom,curated:traditus,False,traditus,handed over,handed over
+curated:tribu_rom,curated:tribu,False,tribu,tribe,tribe
+curated:tribuit_rom,curated:tribuit,False,tribuit,gave,gave
+curated:tribulatio_rom,curated:tribulatio_job,False,Tribulatio,tribulation,tribulation
+curated:tribulatione_rom,curated:tribulatione,False,tribulatione,distress (tribulation),distress (tribulation)
+curated:tribulationibus_rom,curated:tribulationibus_1sam,False,tribulationibus,troubles,troubles
+curated:tribunal_rom,curated:tribunal_4kgs,False,tribunal,judgment seat,judgment seat
+curated:tributa_rom,curated:tributa_3kgs,False,tributa,tributes,tributes
+curated:tributum_rom,curated:tributum_ezra,False,tributum,tribute,tribute
+curated:tristitia_rom,curated:tristitia_tob,False,tristitia,sorrow,sorrow
+curated:tu_rom,curated:tu_1sam,False,tu,you,you
+curated:tua_rom,curated:tua_your,False,tua,your,your
+curated:tuam_rom,curated:tuam_b1,False,tuam,your,your
+curated:tuis_rom,curated:tuis_b1,False,tuis,your,your
+curated:tunc_rom,curated:tunc,False,tunc,then,then
+curated:tuo_rom,curated:tuo_b1,False,tuo,your,your
+curated:tuos_rom,curated:tuos_b1,False,tuos,your,your
+curated:turpitudinem_rom,curated:turpitudinem,False,turpitudinem,nakedness (shame),nakedness (shame)
+curated:tuum_rom,curated:tuum_your,False,tuum,your,your
+curated:tuus_rom,curated:tuus,False,tuus,your (sg.),your (sg.)
+curated:ubi_rom,curated:ubi,False,Ubi,where,where
+curated:ultra_rom,curated:ultra_any_more,False,ultra,any more,any more
+curated:unanimes_rom,curated:unanimes_jdt,False,unanimes,with one mind,with one mind
+curated:unicuique_rom,curated:unicuique_1sam,False,unicuique,to everyone,to everyone
+curated:unius_rom,curated:unius,False,unius,of one,of one
+curated:universa_rom,curated:universa_all_things,False,universa,all (things),all (things)
+curated:universo_rom,curated:universo,False,universo,whole (entire),whole (entire)
+curated:uno_rom,curated:uno,False,uno,one,one
+curated:unum_rom,curated:unum_one,False,unum,one,one
+curated:unus_rom,curated:unus_num,False,unus,one,one
+curated:unusquisque_rom,curated:unusquisque,False,unusquisque,each one,each one
+curated:usque_rom,curated:usque_until,False,usque,until,until
+curated:usum_rom,curated:usum,False,usum,use,use
+curated:ut_rom,curated:ut_that_lev,False,ut,that (so that),that (so that)
+curated:utilitas_rom,curated:utilitas_ps,False,utilitas,usefulness,usefulness
+curated:vanitati_rom,curated:vanitati_ps,False,Vanitati,vanity,vanity
+curated:vas_rom,curated:vas,False,vas,vessel / jar,vessel / jar
+curated:vasa_rom,curated:vasa,False,vasa,vessels,vessels
+curated:vectigal_rom,curated:vectigal_2chr,False,vectigal,tax,tax
+curated:vel_rom,curated:vel_jdt,False,vel,or,or
+curated:velle_rom,curated:velle,False,velle,to wish,to wish
+curated:veloces_rom,curated:veloces_1chr,False,veloces,swift,swift
+curated:velociter_rom,curated:velociter,False,velociter,swiftly,swiftly
+curated:venenum_rom,curated:venenum,False,venenum,poison,poison
+curated:veniam_rom,curated:veniam_3kgs,False,veniam,I will come,I will come
+curated:veniant_rom,curated:veniant,False,veniant,should come,should come
+curated:veniens_rom,curated:veniens,False,veniens,coming,coming
+curated:veniet_rom,curated:veniet,False,Veniet,shall come,shall come
+curated:venire_rom,curated:venire,False,venire,to come,to come
+curated:venisset_rom,curated:venisset,False,venisset,had come,had come
+curated:venundatus_rom,curated:venundatus,False,venundatus,sold,sold
+curated:verax_rom,curated:verax,False,verax,truthful,truthful
+curated:verba_rom,curated:verba,False,verba,words,words
+curated:verbo_rom,curated:verbo_deu,False,verbo,word,word
+curated:verbum_rom,curated:verbum_ezra,False,verbum,word,word
+curated:veritas_rom,curated:veritas_4kgs,False,veritas,truth,truth
+curated:veritatem_rom,curated:veritatem,False,veritatem,truth,truth
+curated:veritati_rom,curated:veritati_job,False,veritati,truth,truth
+curated:veritatis_rom,curated:veritatis_neh,False,veritatis,of truth,of truth
+curated:vero_rom,curated:vero_num,False,vero,but,but
+curated:vestigia_rom,curated:vestigia,False,vestigia,footsteps,footsteps
+curated:vestra_rom,curated:vestra,False,vestra,your (pl.),your (pl.)
+curated:vestrae_rom,curated:vestrae,False,vestræ,your (pl.),your (pl.)
+curated:vestram_rom,curated:vestram,False,vestram,your (pl.),your (pl.)
+curated:vestri_rom,curated:vestri_your,False,vestri,your,your
+curated:vestris_rom,curated:vestris_your,False,vestris,your (pl.),your (pl.)
+curated:vestro_rom,curated:vestro,False,vestro,your (pl.),your (pl.)
+curated:vestrum_rom,curated:vestrum,False,vestrum,your,your
+curated:vetus_rom,curated:vetus,False,vetus,old (former),old (former)
+curated:vetustate_rom,curated:vetustate,False,vetustate,with age,with age
+curated:viae_rom,curated:viae,False,viæ,of the way,of the way
+curated:viam_rom,curated:viam_num,False,viam,way,way
+curated:vide_rom,curated:vide,False,Vide,see,see
+curated:videam_rom,curated:videam_2sam,False,videam,I may see,I may see
+curated:videant_rom,curated:videant_4kgs,False,videant,(they) may see,(they) may see
+curated:videbunt_rom,curated:videbunt,False,videbunt,they shall see,they shall see
+curated:videmus_rom,curated:videmus_john,False,videmus,we see,we see
+curated:video_rom,curated:video,False,video,I see,I see
+curated:videre_rom,curated:videre,False,videre,to see,to see
+curated:videt_rom,curated:videt,False,videt,sees,sees
+curated:videtur_rom,curated:videtur,False,videtur,seems,seems
+curated:viis_rom,curated:viis,False,viis,ways,ways
+curated:vincas_rom,curated:vincas_ps,False,vincas,you may conquer,you may conquer
+curated:vindex_rom,curated:vindex_wis,False,vindex,avenger,avenger
+curated:vindicta_rom,curated:vindicta_sir,False,vindicta,ceremonial act claiming as free one contending wrongly enslaved,ceremonial act claiming as free one contending wrongly enslaved
+curated:vinum_rom,curated:vinum_2chr,False,vinum,wine,wine
+curated:vir_rom,curated:vir_man_1sam,False,vir,man,man
+curated:viri_rom,curated:viri_men,False,viri,men,men
+curated:viro_rom,curated:viro_husband,False,viro,husband,husband
+curated:virorum_rom,curated:virorum,False,virorum,of men,of men
+curated:virtus_rom,curated:virtus_1chr,False,Virtus,strength,strength
+curated:virtute_rom,curated:virtute,False,virtute,might (power),might (power)
+curated:virtutem_rom,curated:virtutem_1chr,False,virtutem,strength,strength
+curated:virtutes_rom,curated:virtutes_powers_matt,False,virtutes,"powers, mighty works","powers, mighty works"
+curated:vis_rom,curated:vis,False,Vis,you want (will),you want (will)
+curated:vita_rom,curated:vita_prov,False,vita,life,life
+curated:vitae_rom,curated:vitae,False,vitæ,of life / lives,of life / lives
+curated:vitam_rom,curated:vitam,False,vitam,life,life
+curated:vivamus_rom,curated:vivamus_neh,False,vivamus,let us live,let us live
+curated:vivemus_rom,curated:vivemus_4kgs,False,vivemus,we will live,we will live
+curated:vivente_rom,curated:vivente,False,vivente,living,living
+curated:viventem_rom,curated:viventem,False,viventem,living (acc.),living (acc.)
+curated:viventes_rom,curated:viventes_num,False,viventes,living (alive),living (alive)
+curated:vivet_rom,curated:vivet,False,vivet,shall live,shall live
+curated:vivetis_rom,curated:vivetis,False,vivetis,you shall live,you shall live
+curated:vivi_rom,curated:vivi,False,vivi,alive (living),alive (living)
+curated:vivificabit_rom,curated:vivificabit_ezek,False,vivificabit,will bring back to life,will bring back to life
+curated:vivificat_rom,curated:vivificat_1sam,False,vivificat,makes alive,makes alive
+curated:vivimus_rom,curated:vivimus,False,vivimus,we live (are alive),we live (are alive)
+curated:vivit_rom,curated:vivit,False,vivit,lives,lives
+curated:vivo_rom,curated:vivo_num,False,Vivo,I live,I live
+curated:vivorum_rom,curated:vivorum_ps,False,vivorum,alive,alive
+curated:vix_rom,curated:vix_2chr,False,vix,hardly,hardly
+curated:vixeritis_rom,curated:vixeritis_ezek,False,vixeritis,you (pl.) will have lived,you (pl.) will have lived
+curated:vobis_rom,curated:vobis_to_you_pl,False,vobis,to you (pl.),to you (pl.)
+curated:vobiscum_rom,curated:vobiscum,False,vobiscum,with you (pl.),with you (pl.)
+curated:vocabitur_rom,curated:vocabitur,False,vocabitur,will be called,will be called
+curated:vocabo_rom,curated:vocabo,False,Vocabo,I will call,I will call
+curated:vocabuntur_rom,curated:vocabuntur,False,vocabuntur,shall be called,shall be called
+curated:vocat_rom,curated:vocat_job,False,vocat,calls,calls
+curated:vocati_rom,curated:vocati_1sam,False,vocati,invited,invited
+curated:vocatis_rom,curated:vocatis,False,vocatis,having called / invited,having called / invited
+curated:vocatus_rom,curated:vocatus_jdg,False,vocatus,called,called
+curated:vocavit_rom,curated:vocavit_num,False,vocavit,called,called
+curated:volens_rom,curated:volens,False,volens,wishing,wishing
+curated:volenti_rom,curated:volenti_2macc,False,volenti,wishing,wishing
+curated:volo_rom,curated:volo,False,volo,I want,I want
+curated:volucrum_rom,curated:volucrum,False,volucrum,of birds / fowl,of birds / fowl
+curated:voluntas_rom,curated:voluntas_2sam,False,voluntas,desire,desire
+curated:voluntate_rom,curated:voluntate,False,voluntate,will,will
+curated:voluntatem_rom,curated:voluntatem,False,voluntatem,will (desire),will (desire)
+curated:voluntati_rom,curated:voluntati_4kgs,False,voluntati,to the will,to the will
+curated:vos_rom,curated:vos,False,vos,you (pl.),you (pl.)
+curated:vosmetipsos_rom,curated:vosmetipsos,False,vosmetipsos,yourselves,yourselves
+curated:vult_rom,curated:vult,False,vult,wants,wants
+curated:vulvam_rom,curated:vulvam,False,vulvam,womb,womb
