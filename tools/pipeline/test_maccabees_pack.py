@@ -59,8 +59,8 @@ BOOKS = {
         "curated": 10478,
         "whitaker": 20,
         "reused": 2769,
-        "new": 1328,
-        "rows": 4097,
+        "new": 1329,
+        "rows": 4098,
         "greek_checks": 85,
         "greek_changes": 10,
         "greek_notes": 75,
@@ -89,7 +89,7 @@ class MaccabeesPackTest(unittest.TestCase):
         self.assertEqual(46, len(CATALOG["books"]))
         self.assertEqual(46, CATALOG["totals"]["books"])
         self.assertEqual(27858, CATALOG["totals"]["verses"])
-        self.assertEqual(55058, CATALOG["totals"]["glosses"])
+        self.assertEqual(55059, CATALOG["totals"]["glosses"])
         self.assertEqual(485663, CATALOG["totals"]["glossHits"])
         self.assertEqual(468105, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -237,7 +237,7 @@ class MaccabeesPackTest(unittest.TestCase):
             for w in ws
             if "_1macc" in str(w["glossId"]) or "_2macc" in str(w["glossId"])
         }
-        self.assertEqual(2290, len(own))
+        self.assertEqual(2291, len(own))
         self.assertEqual([], sorted(k for k in own if "/" in (GLOSSES[k].get("note") or "")))
 
     def test_proper_name_fallback_fixes(self):
@@ -339,6 +339,41 @@ class MaccabeesPackTest(unittest.TestCase):
             rows = list(csv.DictReader(fh))
         self.assertEqual(2769, len(rows))
         self.assertEqual([], [r for r in rows if r["older id"] == "curated:necessarios_1macc"])
+
+    def test_r3_control_character_guard_rejects_control_characters(self):
+        clean = {"curated:x": {"id": "curated:x", "primary": "had committed", "senses": ["had committed"], "note": "Gloss \u2260 verse translation."}}
+        self.assertIsNone(B.reject_gloss_control_characters(clean))
+        for bad in ("\x01", "\x7f"):
+            for field in ("primary", "note", "definition", "source"):
+                gloss = {"curated:x": {**clean["curated:x"], field: f"had{bad}committed"}}
+                with self.assertRaises(ValueError, msg=(repr(bad), field)):
+                    B.reject_gloss_control_characters(gloss)
+            gloss = {"curated:x": {**clean["curated:x"], "senses": [f"had{bad}committed"]}}
+            with self.assertRaises(ValueError, msg=repr(bad)):
+                B.reject_gloss_control_characters(gloss)
+            with self.assertRaises(ValueError, msg=repr(bad)):
+                B.reject_gloss_control_characters({f"curated:x{bad}": clean["curated:x"]})
+
+    def test_r3_critic_fixes(self):
+        words = {v["id"]: v["words"] for v in PACKS["2Macc"]["verses"]}
+        w438 = words["2Macc.4.38"][19]
+        w1417 = words["2Macc.14.17"][4]
+        self.assertEqual(("commiserat", "curated:commiserat_2macc"), (w438["la"], str(w438["glossId"])))
+        self.assertEqual(("commiserat", "curated:commiserat_2macc_b"), (w1417["la"], str(w1417["glossId"])))
+        self.assertEqual("had committed", GLOSSES["curated:commiserat_2macc"]["primary"])
+        self.assertEqual("had joined battle", GLOSSES["curated:commiserat_2macc_b"]["primary"])
+        self.assertEqual("committo; verb plupf. ind. act. 3rd sg.", GLOSSES["curated:commiserat_2macc_b"]["definition"])
+        for vid, ws in words.items():
+            for w in ws:
+                if w["la"].lower() == "commiserat":
+                    expected = "curated:commiserat_2macc_b" if vid == "2Macc.14.17" else "curated:commiserat_2macc"
+                    self.assertEqual(expected, str(w["glossId"]), vid)
+        rows = json.loads((DATA / "2maccabees_scriba_final.json").read_text(encoding="utf-8"))["rows"]
+        occ = [r for r in rows if r["glossKey"] == "curated:occursantibus_2macc"]
+        self.assertEqual(1, len(occ))
+        self.assertEqual("occurso", occ[0]["lemma"])
+        self.assertEqual([], [r["glossKey"] for r in rows if r["lemma"] == "ocurso"])
+        self.assertEqual("occurso; verb part. pres. act. dat./abl. pl.", GLOSSES["curated:occursantibus_2macc"]["definition"])
 
 
 if __name__ == "__main__":

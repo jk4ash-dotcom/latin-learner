@@ -13880,7 +13880,7 @@ def build_malachi(gloss_ids: dict[str, dict], meta: dict):
 
 MACCABEES_ROWS = {
     "1 Machabees": ("1maccabees_scriba_final.json", "243fe64bec02882c89f99257e95b3b2cdebb9c7cb07b1edf5e90a206f65b62e2", 3706),
-    "2 Machabees": ("2maccabees_scriba_final.json", "e4d1f3a5c109a58a8949d4a0b714b1b60b5b2a74d828e458e26011eabd7f6cd7", 4097),
+    "2 Machabees": ("2maccabees_scriba_final.json", "2fb620de4d605e610aae1d307e5750989c8af0ee872b2cb750bb0a32a94d8a9d", 4098),
 }
 
 
@@ -14036,6 +14036,28 @@ def build_1macc(gloss_ids: dict[str, dict], meta: dict):
 
 def build_2macc(gloss_ids: dict[str, dict], meta: dict):
     return _build_maccabees(gloss_ids, meta, osis="2Macc", title="2 Machabees", usfx_id="2MA", vulgate_path=VULGATE_SECOND_MACC, douay_path=DOUAY_SECOND_MACC, scriba_path=(Path(__file__).resolve().parent / "data") / "2maccabees_scriba_final.json")
+
+
+def gloss_control_strings(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for k, v in value.items():
+            yield from gloss_control_strings(k)
+            yield from gloss_control_strings(v)
+    elif isinstance(value, (list, tuple)):
+        for v in value:
+            yield from gloss_control_strings(v)
+
+
+def reject_gloss_control_characters(gloss_ids: dict) -> None:
+    for gid, gloss in gloss_ids.items():
+        for text in gloss_control_strings(gid):
+            if any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
+                raise ValueError(f"gloss id carries a control character: {gid!r}")
+        for text in gloss_control_strings(gloss):
+            if any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
+                raise ValueError(f"gloss {gid} carries a control character: {text!r}")
 
 
 def build(out_root: Path = ROOT):
@@ -14802,24 +14824,7 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "Mal.json", mal_pack)
     write_json_gz(ASSETS / "books" / "1Macc.json", m1_pack)
     write_json_gz(ASSETS / "books" / "2Macc.json", m2_pack)
-    def gloss_control_strings(value):
-        if isinstance(value, str):
-            yield value
-        elif isinstance(value, dict):
-            for k, v in value.items():
-                yield from gloss_control_strings(k)
-                yield from gloss_control_strings(v)
-        elif isinstance(value, (list, tuple)):
-            for v in value:
-                yield from gloss_control_strings(v)
-
-    for gid, gloss in gloss_ids.items():
-        for text in gloss_control_strings(gid):
-            if any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
-                raise ValueError(f"gloss id carries a control character: {gid!r}")
-        for text in gloss_control_strings(gloss):
-            if any(ord(c) < 0x20 or ord(c) == 0x7F for c in text):
-                raise ValueError(f"gloss {gid} carries a control character: {text!r}")
+    reject_gloss_control_characters(gloss_ids)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
     (ASSETS / "catalog.json").write_text(
