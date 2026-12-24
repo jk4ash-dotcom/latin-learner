@@ -230,6 +230,9 @@ LOADERS = (
     ("john", "john_rows", "john_scriba_glosses"),
     ("acts", "acts_rows", "acts_scriba_glosses"),
     ("romans", "romans_rows", "romans_scriba_glosses"),
+    ("1corinthians", "first_cor_rows", "first_cor_scriba_glosses"),
+    ("2corinthians", "second_cor_rows", "second_cor_scriba_glosses"),
+    ("galatians", "galatians_rows", "galatians_scriba_glosses"),
 )
 
 

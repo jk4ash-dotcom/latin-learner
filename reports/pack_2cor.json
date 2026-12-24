@@ -1,0 +1,15 @@
+{
+  "book": "2Cor",
+  "chapters": 13,
+  "verses": 255,
+  "tokens": 4299,
+  "distinctWords": 1454,
+  "glossStubTokens": 0,
+  "curatedTokens": 4287,
+  "whitakerTokens": 12,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 1168,
+  "newGlossEntries": 310,
+  "glossCount": 60261
+}

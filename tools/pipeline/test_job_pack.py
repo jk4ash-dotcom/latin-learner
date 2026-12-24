@@ -160,7 +160,7 @@ class JobPackTest(unittest.TestCase):
     def test_drbo_job_pages_are_in_the_single_drbo_pin(self):
         raw = B.DRBO_DOUAY.read_bytes()
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(raw).hexdigest())
-        self.assertEqual("72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851", B.DRBO_DOUAY_SHA256)
+        self.assertEqual("dd77294d75b926c7414319ac521a5e34d8b62bb446872ac4fbbb3c0fc2c5be10", B.DRBO_DOUAY_SHA256)
         pages = [u for u in json.loads(raw)["pages"] if "/chapter/20" in u]
         self.assertEqual([f"https://www.drbo.org/chapter/20{c:03d}.htm" for c in range(1, 43)], pages)
         for url in pages:
@@ -193,11 +193,11 @@ class JobPackTest(unittest.TestCase):
 
     def test_catalog_lists_job_after_esth(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Job")
         self.assertEqual(("Job", 19, 42, 1070, "data/books/Job.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.69-poc", "0.1.69-poc", 52, 33072, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans)"))
+        self.assertEqual(("0.1.70-poc", "0.1.70-poc", 55, 33913, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)"))
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []
@@ -247,8 +247,8 @@ class JobPackTest(unittest.TestCase):
         self.assertEqual(18, len(hebrew_source))
         self.assertEqual(1773, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
         self.assertEqual(2160, sum("Hebrew check" in (g.get("note") or "") for g in GLOSSES.values()))
-        self.assertEqual(2010, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
-        self.assertEqual(690, sum("Greek check" in g["source"] for g in GLOSSES.values()))
+        self.assertEqual(2105, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(785, sum("Greek check" in g["source"] for g in GLOSSES.values()))
         self.assertEqual([], [ref for ref in TOKENS if "Greek check" in json.dumps(gloss_at(ref), ensure_ascii=False)])
 
     def test_learner_text_has_no_agent_or_process_words_and_no_job_exemption(self):

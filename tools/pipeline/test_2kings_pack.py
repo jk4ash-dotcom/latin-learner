@@ -239,8 +239,8 @@ class SecondKingsPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.30-poc", SECOND_KINGS["meta"]["version"])
-        self.assertEqual("0.1.69-poc", B.PACK_VERSION)
-        self.assertEqual(("0.1.69-poc", 52, 33072, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual("0.1.70-poc", B.PACK_VERSION)
+        self.assertEqual(("0.1.70-poc", 55, 33913, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         report = json.loads((ROOT / "reports" / "pack_2kings.json").read_text(encoding="utf-8"))
         self.assertEqual((24, 695, 14723, 3704, 0), (report["chapters"], report["verses"], report["tokens"], report["scribaRows"], report["glossStubTokens"]))
 

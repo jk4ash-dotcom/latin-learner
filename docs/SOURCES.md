@@ -4826,6 +4826,14 @@ Acts (`Acts`, `0.1.69-poc`) ships 28 chapters and 1,004 verses from `vendor/open
 
 Romans (`Rom`, `0.1.69-poc`) ships 16 chapters and 433 verses from `vendor/open-bibles/lat-clementine-romans.usfx.xml` (sha256 a6f9fe9318e08b1e079eeb994ae8a885a4f4c2a14d8e16262b702fff00846ee5, USFX book ROM) and `vendor/open-bibles/eng-dra-romans.zefania.xml` (sha256 eacbeb3eaf594c5a9996c498e86882837ece92bf1052e3446df1c373dc770dcd, eng-dra book 45), checked against drbo.org (`52001.htm` to `52016.htm`).
 
+1 Corinthians (`1Cor`, `0.1.70-poc`), 2 Corinthians (`2Cor`, `0.1.70-poc`), and Galatians (`Gal`, `0.1.70-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`53001.htm` to `55006.htm`, 35 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,242 pages (sha256 dd77294d75b926c7414319ac521a5e34d8b62bb446872ac4fbbb3c0fc2c5be10); the 1,207 earlier pages are unchanged.
+
+1 Corinthians (`1Cor`, `0.1.70-poc`) ships 16 chapters and 437 verses from `vendor/open-bibles/lat-clementine-1corinthians.usfx.xml` (sha256 f1cd603e0afec89376af4f9a64f5b63f3393b7b648375ad481efd15319c4ded3, USFX book 1CO) and `vendor/open-bibles/eng-dra-1corinthians.zefania.xml` (sha256 e50837fcd2e61f0d06aae379cabdbce1d553f5c0a4e80355beabfe32d90daf4d, eng-dra book 46), checked against drbo.org (`53001.htm` to `53016.htm`).
+
+2 Corinthians (`2Cor`, `0.1.70-poc`) ships 13 chapters and 255 verses from `vendor/open-bibles/lat-clementine-2corinthians.usfx.xml` (sha256 dc49e639d4b551305bcc16b7e735d3066f09a9dc4bc1799f3cd6f7cc9e887534, USFX book 2CO) and `vendor/open-bibles/eng-dra-2corinthians.zefania.xml` (sha256 d31816c290ae8ec954cf1340df450f79add905be00e82ec2e68f83eb5c867dc2, eng-dra book 47), checked against drbo.org (`54001.htm` to `54013.htm`).
+
+Galatians (`Gal`, `0.1.70-poc`) ships 6 chapters and 149 verses from `vendor/open-bibles/lat-clementine-galatians.usfx.xml` (sha256 f1e991083e260e64663dde1a9443694e33a4708b78cb5fdef1a39baf34c3fbcb, USFX book GAL) and `vendor/open-bibles/eng-dra-galatians.zefania.xml` (sha256 1d391509d8c515e46cd1c31b4992b24fbd7fbae21bd358b3a698b53a6de0ab3b, eng-dra book 48), checked against drbo.org (`55001.htm` to `55006.htm`).
+
 Matthew (`Matt`, `0.1.67-poc`) ships 28 chapters and 1,070 verses from `vendor/open-bibles/lat-clementine-matthew.usfx.xml` (sha256 a9991192fcada1c5ef9ff6c173c3533900ffa76f095cb94bc6fb459824060856, USFX book MAT) and `vendor/open-bibles/eng-dra-matthew.zefania.xml` (sha256 ab5c57318d47f0a492afb2e37d02891df2eb34e829c3053b9065f4847fec6dae, eng-dra book 40), checked against drbo.org (`47001.htm` to `47028.htm`).
 
 eng-dra Matthew 12:42 runs straight into 12:43 after a "Transfer interrupted!" break, and 12:43 is a dummy verse ("dummy verses inserted by amos"), so both verses ship the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). There are 2 restores. 32 counted exact-string fixes in 31 verses make every Matthew verse match drbo.org byte for byte (0 mismatches).
@@ -4981,6 +4989,100 @@ Romans: 1 verse with OCR fixes, 2 shifts (`9.10` from `eng-dra` `9.1` and `11.10
 | Verse | eng-dra | drbo.org | Count |
 |-------|---------|----------|-------|
 | 2.27 | fulfil | fulfill | 1 |
+
+### Douay OCR fixes, 1 Corinthians, 2 Corinthians, and Galatians
+
+1 Corinthians: 53 verses with OCR fixes, 0 shifts, 0 restores (437/437 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.7 | glory : | glory: | 1 |
+| 2.10 | this Spirit | his Spirit | 1 |
+| 3.1 | in Christ. | in Christ, | 1 |
+| 3.3 | man ? | man? | 1 |
+| 3.4 | men ? | men? | 1 |
+| 3.8 | ate one | are one | 1 |
+| 3.16 | in you ? | in you? | 1 |
+| 3.22 | to some | to come | 1 |
+| 4.7 | thee ? | thee? | 1 |
+| 4.7 | received ? | received? | 1 |
+| 4.7 | received it ? | received it? | 1 |
+| 4.17 | every where | everywhere | 1 |
+| 4.21 | will you ? | will you? | 1 |
+| 4.21 | meekness ? | meekness? | 1 |
+| 5.6 | lump ? | lump? | 1 |
+| 5.12 | without ? | without? | 1 |
+| 5.12 | within ? | within? | 1 |
+| 6.1 | saints ? | saints? | 1 |
+| 6.2 | world ? | world? | 1 |
+| 6.2 | matters ? | matters? | 1 |
+| 6.3 | angels ? | angels? | 1 |
+| 6.3 | world ? | world? | 1 |
+| 6.5 | brethren ? | brethren? | 1 |
+| 6.15 | Christ ? | Christ? | 1 |
+| 6.15 | harlot ? | harlot? | 1 |
+| 6.16 | body ? | body? | 1 |
+| 6.19 | own ? | own? | 1 |
+| 7.16 | husband ? | husband? | 1 |
+| 7.16 | wife ? | wife? | 1 |
+| 7.18 | circumcised ? | circumcised? | 1 |
+| 7.18 | uncircumcision ? | uncircumcision? | 1 |
+| 7.21 | bondman ? | bondman? | 1 |
+| 7.27 | a wife ? | a wife? | 2 |
+| 8.3 | any any | any man | 1 |
+| 8.5 | many); | many). | 1 |
+| 8.10 | idols ? | idols? | 1 |
+| 8.11 | died ? | died? | 1 |
+| 9.24 | prize ? | prize? | 1 |
+| 10.16 | Christ ? | Christ? | 1 |
+| 10.16 | Lord ? | Lord? | 1 |
+| 10.18 | altar ? | altar? | 1 |
+| 10.19 | then ? | then? | 1 |
+| 10.19 | thing ? | thing? | 2 |
+| 10.22 | jealousy ? | jealousy? | 1 |
+| 10.29 | conscience ? | conscience? | 1 |
+| 10.30 | thanks ? | thanks? | 1 |
+| 11.22 | not ? | not? | 1 |
+| 11.30 | inform | infirm | 1 |
+| 12.15 | body ? | body? | 1 |
+| 12.16 | body ? | body? | 1 |
+| 13.12 | know I part | know in part | 1 |
+| 14.7 | harped ? | harped? | 1 |
+| 14.8 | battle ? | battle? | 1 |
+| 14.9 | said ? | said? | 1 |
+| 14.15 | then ? | then? | 1 |
+| 14.16 | blessing ? | blessing? | 1 |
+| 14.23 | mad ? | mad? | 1 |
+| 14.26 | brethren ? | brethren? | 1 |
+| 14.36 | from you ? | from you? | 1 |
+| 14.36 | unto you ? | unto you? | 1 |
+| 15.20 | sleep : | sleep: | 1 |
+| 15.32 | to morrow | tomorrow | 1 |
+| 16.11 | breatheren | brethren | 1 |
+| 16.12 | breatheren | brethren | 1 |
+| 16.13 | faith,do | faith, do | 1 |
+
+2 Corinthians: 8 verses with OCR fixes, 0 shifts, 0 restores (255/255 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.8 | ignorant,brethren | ignorant, brethren | 1 |
+| 5.10 | judgement | judgment | 1 |
+| 7.1 | sactification | sanctification | 1 |
+| 7.12 | that I did the wrong | that did the wrong | 1 |
+| 8.3 | ( I bear | (I bear | 1 |
+| 11.23 | wise): | wise). | 1 |
+| 12.1 | indeed): | indeed), | 1 |
+| 12.3 | knoweth): | knoweth), | 1 |
+
+Galatians: 3 verses with OCR fixes, 0 shifts, 0 restores (149/149 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 5.16 | fulfil | fulfill | 1 |
+| 5.26 | envying on another | envying one another | 1 |
+| 6.2 | fulfil | fulfill | 1 |
+
 
 | drbo.org page | sha256 |
 |---------------|--------|
@@ -5148,3 +5250,38 @@ Romans: 1 verse with OCR fixes, 2 shifts (`9.10` from `eng-dra` `9.1` and `11.10
 | https://www.drbo.org/chapter/52014.htm | ee5254fdb85e9b196cd44b431d23196e21b5745d50a790171e0ce73ba3bb2daf |
 | https://www.drbo.org/chapter/52015.htm | bc2ddccbf839a5bbbbdc33fa0a3c9f0d0e3d2183282214c509c2cb35d4c11b29 |
 | https://www.drbo.org/chapter/52016.htm | 121d6c0f40d25752f6a8cd539717289c3d3167fe9998d74171179926e589e2c7 |
+| https://www.drbo.org/chapter/53001.htm | 897abd5c39efd79a5b6b40f5969a72a77329632550ad9734c36830576e1ddcd9 |
+| https://www.drbo.org/chapter/53002.htm | 5996c9fbd4b449ce7e71d8412af90db993b170d3ca933827b8880301482108ca |
+| https://www.drbo.org/chapter/53003.htm | b6dcd60c4e3d8e09d2cde274f94e9eef0cddac6f66f20c00a899afd0f422dee1 |
+| https://www.drbo.org/chapter/53004.htm | c1986bfbe8c59d7cb6f3834234bc8427ed54812415204517cc2906adbca03552 |
+| https://www.drbo.org/chapter/53005.htm | f6aff58f7651d738a7c940c655e99e94668488f7703cdb3869700d23a77539e3 |
+| https://www.drbo.org/chapter/53006.htm | b79eb3602c94e4e8e41ebd06fc6a37be678e74909571dc1cd27c91ca33320a4b |
+| https://www.drbo.org/chapter/53007.htm | 1c0d7c5531e038ac8686b60e1b98154e5853336786495757622edbe91b2ec01c |
+| https://www.drbo.org/chapter/53008.htm | 1a3fa51fe77b3a3ca3468bb124da3f259703a983e94c52f2b0180325ca5ca282 |
+| https://www.drbo.org/chapter/53009.htm | 73f66c7045a311eb2465d45891664e2a55eda27e25a4ea0dba156881f93eab9c |
+| https://www.drbo.org/chapter/53010.htm | 8a90a1de144242669a6fbf97f9f358c96d09ec959d30d11abd57461363ab95c7 |
+| https://www.drbo.org/chapter/53011.htm | a516a2259a50349c63d68cf0b85a11eddc36767bec237838a7fea4ef47eb33cb |
+| https://www.drbo.org/chapter/53012.htm | caff040a1fb3ee62404738aab8f4e3f6c603a64945d9396f292c5e2cd2ad4495 |
+| https://www.drbo.org/chapter/53013.htm | a966efa7863a3e12c7de005d591bb352f8507f282d25f31385519c7058e6fa21 |
+| https://www.drbo.org/chapter/53014.htm | 8578453ed37c00652ec6086fab020d70f7e34901e3d17320bc3295ca7643ccd5 |
+| https://www.drbo.org/chapter/53015.htm | 4c9d35320c703c23ba1b00feb297ae9a43de497541e65ff9c0ae4323df9ef918 |
+| https://www.drbo.org/chapter/53016.htm | 69326c9c938604b012865a81e769351e2677d1fdc90a01e2da2bee59ea9a4256 |
+| https://www.drbo.org/chapter/54001.htm | 131d78538cf175eb210c7b5d5dbf3777e12e1b89510390920a4046c0ab893b69 |
+| https://www.drbo.org/chapter/54002.htm | 059a319cf14c755c26feed4fa7b0da1c754f007a666837d8c0c2b7f82036e072 |
+| https://www.drbo.org/chapter/54003.htm | e9075bb2724ad42946bc5a7183104621846da87bbc767e74f57be094ef738d80 |
+| https://www.drbo.org/chapter/54004.htm | 328758d94474e125a8b64b1c76926efee5264b01218404f08f4bc1f4ae72aab3 |
+| https://www.drbo.org/chapter/54005.htm | 799101063b17fbc833da8e2e0a533c820cbad633637d10a34cb72f9ffbb0647f |
+| https://www.drbo.org/chapter/54006.htm | 97b8af9354b5405f1fcdd60209df8f81c466db07a7c308099289b465e259fe8f |
+| https://www.drbo.org/chapter/54007.htm | 2a917e2c8596d571b64a7cde087bde65ebcb082bf0a724c08ae196841c18ec1c |
+| https://www.drbo.org/chapter/54008.htm | 90abfad07e003257b5a337272b022def17822fdc55468387827b84348a6041c3 |
+| https://www.drbo.org/chapter/54009.htm | ffff0d1fc8eb219515ef99f9846187eb0f264f7e4101c705fdadb5048b945083 |
+| https://www.drbo.org/chapter/54010.htm | 7e244d1b75e8c55bf1de2d22c5094f9cbdd853fb6966d0e2bfd79e576359518c |
+| https://www.drbo.org/chapter/54011.htm | 038670d0d4f7af53769682d699c15a0b74929574c2217553464f371bd021fcc9 |
+| https://www.drbo.org/chapter/54012.htm | cebafe84d35d7b9b05d3841d22491a907dfcda2f004dfa9d1ec081b78234d135 |
+| https://www.drbo.org/chapter/54013.htm | 3d22a229649c166fd8def265b71b4f7a9d6662c73c5b94e7d7f7500fea10d477 |
+| https://www.drbo.org/chapter/55001.htm | 311a05d575a777a332fc00711e38e3e9b29647ac4f58c983b8697107b97e0044 |
+| https://www.drbo.org/chapter/55002.htm | 32ed721eceb53fa789e171576c5b79c36542e9ab9f4a95074a58d0725dc810fb |
+| https://www.drbo.org/chapter/55003.htm | 31c6a7758f90e75d31e3463b440bea95c6e3e8b5617f9b403753af1dfdc69313 |
+| https://www.drbo.org/chapter/55004.htm | 55ff213c5d0ab71121f713d870a3ad2f2bd2629aa53613f85f147cc6a404fce7 |
+| https://www.drbo.org/chapter/55005.htm | c957736a704c120bc06a47b75f6d76aa10dabf3ef21e345544df48f70fc277dc |
+| https://www.drbo.org/chapter/55006.htm | 95e4a1e50edaeef6ec5ec9b89a598c49fb024c9272185c117d116ff9626b563c |

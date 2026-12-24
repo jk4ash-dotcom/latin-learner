@@ -206,7 +206,7 @@ class LeftoverGuardTest(unittest.TestCase):
                 text = text.replace(EXODUS_STUB_POLICY, b"")
             if path.name.endswith((".json", ".json.gz")):
                 data = json.loads(text)
-                if path.name in ("Matt.json.gz", "Mark.json.gz", "Luke.json.gz", "John.json.gz", "Acts.json.gz", "Rom.json.gz"):
+                if path.name in ("Matt.json.gz", "Mark.json.gz", "Luke.json.gz", "John.json.gz", "Acts.json.gz", "Rom.json.gz", "1Cor.json.gz", "2Cor.json.gz", "Gal.json.gz"):
                     for verse in data["verses"]:
                         verse["english"]["text"] = re.sub(r"\bJames\b", "Jacobus", verse["english"]["text"])
                 if isinstance(data, dict) and "verses" in data:

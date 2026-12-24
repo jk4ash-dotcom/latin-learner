@@ -24,7 +24,7 @@ SCRIBA_SHA = "36c89b07012ab5b5b34b6b195bb83ce5482dabb9639c4982bc98e92e7442d557"
 REUSE_SHA = "b1197289d93818366c46ff69d0ff0a9b941688f5b27521ed641a2d147ca75612"
 DOUAY_SHA = "a7773d87af6fbd47a443f8bfb54c35ba473866d446e4ad0477fb50bb226de874"
 LATIN_SHA = "ed249f0bc285c791173fbe1c3a9c5f88adea023d417b2712be1bb29452cee51d"
-DRBO_SHA = "72d6c5613d3fcbe36539736227381cafa250ad6d47b808b940e3fa0665cf8851"
+DRBO_SHA = "dd77294d75b926c7414319ac521a5e34d8b62bb446872ac4fbbb3c0fc2c5be10"
 SWEEP_SHA = "513c1aa868edb1b10b6f58559d81c08a39b62508f6f16a0837444f6df89da2a9"
 CHAPTER_VERSES = [28, 9, 27, 17, 17, 14, 27, 18, 11, 22, 25, 28, 23, 23, 8, 63, 24, 32, 14, 49, 32, 31, 49, 27,
                   17, 21, 36, 26, 21, 26, 18, 32, 33, 31, 15, 38, 28, 23, 29, 49, 26, 20, 27, 31, 25, 24, 23, 35]
@@ -47,7 +47,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 EZEK = load_gz("books/Ezek.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom")]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in EZEK["verses"] for i, w in enumerate(v["words"])}
 DRAFT = json.loads(B.EZEKIEL_SCRIBA_FINAL.read_text(encoding="utf-8"))
@@ -59,24 +59,24 @@ def words(pack):
 
 class EzekielPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.69-poc", CATALOG["version"])
-        self.assertEqual("0.1.69-poc", B.PACK_VERSION)
+        self.assertEqual("0.1.70-poc", CATALOG["version"])
+        self.assertEqual("0.1.70-poc", B.PACK_VERSION)
         self.assertEqual("0.1.51-poc", B.BOOK_VERSIONS["Ezek"])
-        self.assertEqual(52, CATALOG["totals"]["books"])
-        self.assertEqual(33072, CATALOG["totals"]["verses"])
-        self.assertEqual(59297, CATALOG["totals"]["glosses"])
-        self.assertEqual(568077, CATALOG["totals"]["glossHits"])
-        self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
+        self.assertEqual(55, CATALOG["totals"]["books"])
+        self.assertEqual(33913, CATALOG["totals"]["verses"])
+        self.assertEqual(60238, CATALOG["totals"]["glosses"])
+        self.assertEqual(580951, CATALOG["totals"]["glossHits"])
+        self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(169, CATALOG["totals"]["englishGaps"])
-        self.assertEqual("Rom", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Acts", CATALOG["books"][-2]["osis"])
-        self.assertEqual("Romans", CATALOG["books"][-1]["title"])
-        self.assertEqual(51, CATALOG["books"][-1]["order"])
-        self.assertEqual((16, 433), (CATALOG["books"][-1]["chapters"], CATALOG["books"][-1]["verses"]))
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts and Romans (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans)"))
+        self.assertEqual("Gal", CATALOG["books"][-1]["osis"])
+        self.assertEqual("Acts", CATALOG["books"][-5]["osis"])
+        self.assertEqual("Galatians", CATALOG["books"][-1]["title"])
+        self.assertEqual(54, CATALOG["books"][-1]["order"])
+        self.assertEqual((6, 149), (CATALOG["books"][-1]["chapters"], CATALOG["books"][-1]["verses"]))
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians and Galatians (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)"))
         self.assertEqual("0.1.51-poc", EZEK["meta"]["version"])
         self.assertEqual("Ezek", EZEK["meta"]["book"])
         self.assertEqual("Ezechiel", EZEK["meta"]["title"])
@@ -85,13 +85,13 @@ class EzekielPackTest(unittest.TestCase):
         self.assertEqual(set(load_gz("books/Bar.json.gz")["meta"]), set(EZEK["meta"]))
         self.assertEqual("0.1.50-poc", load_gz("books/Bar.json.gz")["meta"]["version"])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 70", gradle)
-        self.assertIn('versionName = "0.1.69-poc"', gradle)
+        self.assertIn("versionCode = 71", gradle)
+        self.assertIn('versionName = "0.1.70-poc"', gradle)
         titles = (ROOT / "app" / "src" / "main" / "java" / "com" / "latinpoc" / "learner" / "data" / "BookTitles.kt").read_text(encoding="utf-8")
         self.assertIn('"Ezek" to "Ezechiel"', titles)
         pin = (ROOT / "app" / "src" / "test" / "java" / "com" / "latinpoc" / "learner" / "ShippedCatalogPinTest.kt").read_text(encoding="utf-8")
         self.assertIn('it.ensureBook("Ezek")', pin)
-        self.assertIn("assertEquals(70, BuildConfig.VERSION_CODE)", pin)
+        self.assertIn("assertEquals(71, BuildConfig.VERSION_CODE)", pin)
 
     def test_counts_and_zero_stubs_or_pending_phonetics(self):
         self.assertEqual(48, len(EZEK["chapters"]))
@@ -146,7 +146,7 @@ class EzekielPackTest(unittest.TestCase):
             self.assertIn(f"| https://www.drbo.org/chapter/310{ch:02d}.htm |", sources)
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [EZEK, load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] + [load_gz("books/Acts.json.gz")] + [load_gz("books/Rom.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [EZEK, load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] + [load_gz("books/Matt.json.gz")] + [load_gz("books/Mark.json.gz")] + [load_gz("books/Luke.json.gz")] + [load_gz("books/John.json.gz")] + [load_gz("books/Acts.json.gz")] + [load_gz("books/Rom.json.gz")] + [load_gz("books/1Cor.json.gz")] + [load_gz("books/2Cor.json.gz")] + [load_gz("books/Gal.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 

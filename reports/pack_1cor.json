@@ -1,0 +1,15 @@
+{
+  "book": "1Cor",
+  "chapters": 16,
+  "verses": 437,
+  "tokens": 6445,
+  "distinctWords": 1949,
+  "glossStubTokens": 0,
+  "curatedTokens": 6437,
+  "whitakerTokens": 8,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 1536,
+  "newGlossEntries": 471,
+  "glossCount": 60261
+}
