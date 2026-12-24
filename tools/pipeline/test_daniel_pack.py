@@ -88,7 +88,7 @@ class DanielPackTest(unittest.TestCase):
         self.assertEqual("0.1.51-poc", B.BOOK_VERSIONS["Ezek"])
         self.assertEqual(48, CATALOG["totals"]["books"])
         self.assertEqual(29605, CATALOG["totals"]["verses"])
-        self.assertEqual(56395, CATALOG["totals"]["glosses"])
+        self.assertEqual(56403, CATALOG["totals"]["glosses"])
         self.assertEqual(512517, CATALOG["totals"]["glossHits"])
         self.assertEqual(494915, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
