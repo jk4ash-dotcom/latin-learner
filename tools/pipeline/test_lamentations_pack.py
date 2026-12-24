@@ -16,7 +16,7 @@ DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 FP_EXEMPT_PSUBJ = {"5.1#3"}
 SCRIBA_SHA = "fa99908eb90c6c522dc2d82d160857ac4312942919f2b09a09afc1f923f8c503"
 REUSE_SHA = "30adb226efd88ff973caa16b4ab7a2d88e9dfbeaf1b31f8bd80632e84601b0ee"
-DRBO_SHA = "14dccdfea368a557dcca1f47e8cbdf6a078fa219b37824662d950ed6230cfc57"
+DRBO_SHA = "c85c8206d92795a6f4eec73d9f1de2b84288718150437591b13f591ce669b3e7"
 LETTERS = {
     "Aleph": "Aleph (Hebrew letter)", "Beth": "Beth (Hebrew letter)", "Ghimel": "Ghimel (Hebrew letter: Gimel)",
     "Daleth": "Daleth (Hebrew letter)", "He": "He (Hebrew letter)", "Vau": "Vau (Hebrew letter: Waw)",
@@ -42,7 +42,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 LAM = load_gz("books/Lam.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Lam", "Bar")]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Lam", "Bar", "Ezek", "Dan")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in LAM["verses"] for i, w in enumerate(v["words"])}
 
@@ -53,20 +53,20 @@ def words(pack):
 
 class LamentationsPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.50-poc", CATALOG["version"])
-        self.assertEqual(30, CATALOG["totals"]["books"])
-        self.assertEqual(23517, CATALOG["totals"]["verses"])
-        self.assertEqual(50026, CATALOG["totals"]["glosses"])
-        self.assertEqual(400377, CATALOG["totals"]["glossHits"])
-        self.assertEqual(383008, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.52-poc", CATALOG["version"])
+        self.assertEqual(32, CATALOG["totals"]["books"])
+        self.assertEqual(25320, CATALOG["totals"]["verses"])
+        self.assertEqual(51761, CATALOG["totals"]["glosses"])
+        self.assertEqual(438095, CATALOG["totals"]["glossHits"])
+        self.assertEqual(420626, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(139, CATALOG["totals"]["englishGaps"])
-        self.assertEqual("Bar", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Lam", CATALOG["books"][-2]["osis"])
-        self.assertEqual("Baruch", CATALOG["books"][-1]["title"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations and Baruch (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch)"))
+        self.assertEqual("Dan", CATALOG["books"][-1]["osis"])
+        self.assertEqual("Ezek", CATALOG["books"][-2]["osis"])
+        self.assertEqual("Daniel", CATALOG["books"][-1]["title"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel and Daniel (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel)"))
         self.assertEqual("0.1.49-poc", LAM["meta"]["version"])
         self.assertEqual("Lam", LAM["meta"]["book"])
         self.assertEqual("Lamentations", LAM["meta"]["title"])
@@ -74,8 +74,8 @@ class LamentationsPackTest(unittest.TestCase):
         jer = load_gz("books/Jer.json.gz")
         self.assertEqual("0.1.48-poc", jer["meta"]["version"])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 51", gradle)
-        self.assertIn('versionName = "0.1.50-poc"', gradle)
+        self.assertIn("versionCode = 53", gradle)
+        self.assertIn('versionName = "0.1.52-poc"', gradle)
 
     def test_counts_and_zero_stubs_or_pending_phonetics(self):
         self.assertEqual(5, len(LAM["chapters"]))
@@ -125,7 +125,7 @@ class LamentationsPackTest(unittest.TestCase):
         self.assertIn("Prologue and chapter 5 heading", sources)
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [LAM, load_gz("books/Bar.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [LAM, load_gz("books/Bar.json.gz"), load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 
@@ -159,8 +159,8 @@ class LamentationsPackTest(unittest.TestCase):
         self.assertTrue(all("Latin is broader; Hebrew check:" in (g.get("note") or "") for g in applied))
         lam_hebrew = [g for gid, g in GLOSSES.items() if gid.endswith("_lam") and "Hebrew check:" in (g.get("note") or "")]
         self.assertEqual(27, len(lam_hebrew))
-        self.assertEqual(1550, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
-        self.assertEqual(1740, sum("Hebrew check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(1609, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1854, sum("Hebrew check:" in (g.get("note") or "") for g in GLOSSES.values()))
 
     def test_future_perfect_exemptions_lepra_and_agent_hygiene(self):
         fp_tokens = 0

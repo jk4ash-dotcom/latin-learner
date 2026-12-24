@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.50-poc",
+  "version": "0.1.52-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations and Baruch (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel and Daniel (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -305,16 +305,36 @@
       "verses": 213,
       "asset": "data/books/Bar.json",
       "assetGz": "data/books/Bar.json.gz"
+    },
+    {
+      "osis": "Ezek",
+      "title": "Ezechiel",
+      "division": "Prophetic books",
+      "order": 30,
+      "chapters": 48,
+      "verses": 1272,
+      "asset": "data/books/Ezek.json",
+      "assetGz": "data/books/Ezek.json.gz"
+    },
+    {
+      "osis": "Dan",
+      "title": "Daniel",
+      "division": "Prophetic books",
+      "order": 31,
+      "chapters": 14,
+      "verses": 531,
+      "asset": "data/books/Dan.json",
+      "assetGz": "data/books/Dan.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 30,
-    "verses": 23517,
-    "glosses": 50026,
-    "glossHits": 400377,
-    "glossCurated": 383008,
+    "books": 32,
+    "verses": 25320,
+    "glosses": 51761,
+    "glossHits": 438095,
+    "glossCurated": 420626,
     "glossStubs": 0,
     "phoneticPending": 0,
     "englishGaps": 139

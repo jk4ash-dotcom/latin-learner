@@ -1,0 +1,58 @@
+new glossKey,older id,same wording,surface,danPrimary,earlierPrimary
+curated:gratiam_dan,curated:gratiam_num,False,gratiam,"steadfast love, favor",favor
+curated:dominum_dan,curated:dominum_lord_1chr,False,dominum,"my lord, master",lord
+curated:viderim_dan,curated:viderim,False,viderim,I have seen,(as if) I had seen
+curated:aruspices_dan,curated:aruspices_soothsayers_4kgs,False,aruspices,soothsayers,soothsayers
+curated:hostias_dan,curated:hostias_num,False,hostias,grain offerings,victims (sacrifices)
+curated:sacrificarent_dan,curated:sacrificarent_jer,False,sacrificarent,they might sacrifice,they might burn incense (turn into smoke)
+curated:judices_dan,curated:judices,False,judices,judges,judges
+curated:duces_dan,curated:duces_leaders_chiefs,False,duces,governors,leaders (chiefs)
+curated:praefectos_dan,curated:praefectos_3kgs,False,præfectos,officers,officers
+curated:optimates_dan,curated:optimates_3kgs,False,optimates,nobles,nobles
+curated:adoraverit_dan,curated:adoraverit_3kgs,False,adoraverit,will have worshiped,has worshiped
+curated:adoraveritis_dan,curated:adoraveritis_3kgs,False,adoraveritis,you (pl.) will have worshiped,you (pl.) will have worshipped
+curated:colimus_dan,curated:colimus_esth,False,colimus,we worship,we honor (revere)
+curated:noluerit_dan,curated:noluerit_deu,False,noluerit,will have been unwilling,will have been unwilling
+curated:domine_dan,curated:domine_1chr,False,Domine,"Master, sovereign Lord",O Lord
+curated:primitiarum_dan,curated:primitiarum_num,False,primitiarum,of firstfruits,of firstfruits
+curated:azaria_dan,curated:azaria_tob,False,Azaria,Azarias,Azaria (proper name: Azarias)
+curated:gloriosus_dan,curated:gloriosus_1sam,False,gloriosus,honoured,honoured
+curated:domini_dan,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:dei_dan,curated:dei_num,False,Dei,of God,of God
+curated:inferno_dan,curated:inferno_bar,False,inferno,"Hades, realm of the dead","Hades, realm of the dead"
+curated:judices_2_dan,curated:judices,False,judices,governors,judges
+curated:domine_2_dan,curated:domine_1chr,False,Domine,my lord,O Lord
+curated:fecerit_dan,curated:fecerit_3kgs,False,fecerit,will have made,did
+curated:obsecratione_dan,curated:obsecratione_esth,False,obsecratione,entreaty,entreaty
+curated:robur_dan,curated:robur,False,Robur,strength,strength
+curated:peccata_dan,curated:peccata,False,peccata,transgression,sins
+curated:peccatum_dan,curated:peccatum_1chr,False,peccatum,transgression,sin
+curated:iniquitates_dan,curated:iniquitates,False,iniquitates,transgressions,iniquities
+curated:misericordiam_dan,curated:misericordiam_1chr,False,misericordiam,steadfast love,mercy
+curated:iniquitates_2_dan,curated:iniquitates,False,iniquitates,"unfaithfulness, treachery",iniquities
+curated:peccaverunt_dan,curated:peccaverunt,False,peccaverunt,acted unfaithfully,sinned
+curated:sacrificii_dan,curated:sacrificii_1sam,False,sacrificii,of the grain offering,of the sacrifice
+curated:sacrificium_dan,curated:sacrificium,False,sacrificium,grain offering,sacrifice
+curated:templo_dan,curated:templo_1chr,False,templo,temple,temple
+curated:domini_2_dan,curated:domini_of_the_lord_1chr,False,domini,of my lord,of the LORD (YHWH)
+curated:domino_dan,curated:domino_abl,False,domino,with my lord,the LORD (YHWH)
+curated:invaluerit_dan,curated:invaluerit,False,invaluerit,will have grown strong,has grown strong
+curated:polluent_dan,curated:polluent_ezek,False,polluent,they will profane,they will profane (defile)
+curated:interficiat_dan,curated:interficiat_he_will_kill_3kgs,False,interficiat,devote to destruction,(he) will kill
+curated:videant_dan,curated:videant_4kgs,False,videant,(they) may see,(they) may see
+curated:deum_dan,curated:deum_num,False,Deum,God,God
+curated:dominus_dan,curated:dominus_lord,False,Dominus,"Master, sovereign Lord",the LORD (YHWH)
+curated:judicia_dan,curated:judicia,False,judicia,judgments,judgments
+curated:nolueris_dan,curated:nolueris_deu,False,nolueris,you will have been unwilling,you will have been unwilling
+curated:presbyteri_dan,curated:presbyteri_jdt,False,presbyteri,elders,elders
+curated:testes_dan,curated:testes,False,testes,witnesses,witnesses
+curated:dominus_2_dan,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:videris_dan,curated:videris_3kgs,False,videris,you saw,you will have seen
+curated:domini_3_dan,curated:domini_of_the_lord_1chr,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:salvatus_dan,curated:salvatus_1sam,False,salvatus,saved,saved
+curated:deus_dan,curated:deus_num,False,deus,God,God
+curated:dei_2_dan,curated:dei_num,False,Dei,of God,of God
+curated:terra_dan,curated:terra_land,False,terra,land,land
+curated:deum_2_dan,curated:deum_num,False,Deum,God,God
+curated:salvator_dan,curated:salvator_1chr,False,salvator,saviour,saviour
+curated:liberavit_dan,curated:liberavit_1sam,False,liberavit,delivered,delivered

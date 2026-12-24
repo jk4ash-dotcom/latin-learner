@@ -22,7 +22,7 @@ SCRIBA_SHA = "2f97f3cb44c5e8df1529190521d0bd20dbeac0405a3ed9d8e599a5682284a0ad"
 REUSE_SHA = "9527e34c6ffc6d9842ab6b675e58626e153b8b57a0e2c47f66e98167069e9558"
 DOUAY_SHA = "1d70591886976c34989d1cef5e4cc1dbb9f497a92f5a51b80ee2b42d903e3f35"
 LATIN_SHA = "c9a7d450d021d398f7d920060791aad5df913b98a1f571086b9ee672bdda5eee"
-DRBO_SHA = "14dccdfea368a557dcca1f47e8cbdf6a078fa219b37824662d950ed6230cfc57"
+DRBO_SHA = "c85c8206d92795a6f4eec73d9f1de2b84288718150437591b13f591ce669b3e7"
 TRAPS = {
     "5.1#11": "beauty", "1.9#1": "had taken (carried away)", "1.10#15": "meat offering",
     "4.3#1": "give (hand over)", "4.28#10": "as much", "5.8#7": "of sweetness (sweet-smelling)",
@@ -39,7 +39,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 BAR = load_gz("books/Bar.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] != "Bar"]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Bar", "Ezek", "Dan")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in BAR["verses"] for i, w in enumerate(v["words"])}
 
@@ -50,30 +50,30 @@ def words(pack):
 
 class BaruchPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.50-poc", CATALOG["version"])
-        self.assertEqual("0.1.50-poc", B.PACK_VERSION)
-        self.assertEqual(30, CATALOG["totals"]["books"])
-        self.assertEqual(23517, CATALOG["totals"]["verses"])
-        self.assertEqual(50026, CATALOG["totals"]["glosses"])
-        self.assertEqual(400377, CATALOG["totals"]["glossHits"])
-        self.assertEqual(383008, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.52-poc", CATALOG["version"])
+        self.assertEqual("0.1.52-poc", B.PACK_VERSION)
+        self.assertEqual(32, CATALOG["totals"]["books"])
+        self.assertEqual(25320, CATALOG["totals"]["verses"])
+        self.assertEqual(51761, CATALOG["totals"]["glosses"])
+        self.assertEqual(438095, CATALOG["totals"]["glossHits"])
+        self.assertEqual(420626, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(139, CATALOG["totals"]["englishGaps"])
-        self.assertEqual("Bar", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Lam", CATALOG["books"][-2]["osis"])
-        self.assertEqual("Baruch", CATALOG["books"][-1]["title"])
-        self.assertEqual(29, CATALOG["books"][-1]["order"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations and Baruch (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch)"))
+        self.assertEqual("Dan", CATALOG["books"][-1]["osis"])
+        self.assertEqual("Ezek", CATALOG["books"][-2]["osis"])
+        self.assertEqual("Daniel", CATALOG["books"][-1]["title"])
+        self.assertEqual(31, CATALOG["books"][-1]["order"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel and Daniel (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel)"))
         self.assertEqual("0.1.50-poc", BAR["meta"]["version"])
         self.assertEqual("Bar", BAR["meta"]["book"])
         self.assertEqual("Baruch", BAR["meta"]["title"])
         self.assertEqual("Prophetic books", BAR["meta"]["division"])
         self.assertEqual("0.1.49-poc", load_gz("books/Lam.json.gz")["meta"]["version"])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 51", gradle)
-        self.assertIn('versionName = "0.1.50-poc"', gradle)
+        self.assertIn("versionCode = 53", gradle)
+        self.assertIn('versionName = "0.1.52-poc"', gradle)
         titles = (ROOT / "app" / "src" / "main" / "java" / "com" / "latinpoc" / "learner" / "data" / "BookTitles.kt").read_text(encoding="utf-8")
         self.assertIn('"Bar" to "Baruch"', titles)
 
@@ -140,7 +140,7 @@ class BaruchPackTest(unittest.TestCase):
             self.assertIn(f"| https://www.drbo.org/chapter/3000{ch}.htm |", sources)
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [BAR] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [BAR, load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 
@@ -175,10 +175,10 @@ class BaruchPackTest(unittest.TestCase):
         self.assertTrue(all("Latin is broader; Greek check:" in (g.get("note") or "") for g in applied))
         bar_greek = [g for gid, g in GLOSSES.items() if gid.endswith("_bar") and "Greek check:" in (g.get("note") or "")]
         self.assertEqual(40, len(bar_greek))
-        self.assertEqual(71, sum("Greek check" in g["source"] for g in GLOSSES.values()))
-        self.assertEqual(1373, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
-        self.assertEqual(1550, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
-        self.assertEqual(1740, sum("Hebrew check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(74, sum("Greek check" in g["source"] for g in GLOSSES.values()))
+        self.assertEqual(1394, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(1609, sum(g["source"].endswith("Hebrew check") for g in GLOSSES.values()))
+        self.assertEqual(1854, sum("Hebrew check:" in (g.get("note") or "") for g in GLOSSES.values()))
         draft = json.loads(B.BARUCH_SCRIBA_FINAL.read_text(encoding="utf-8"))
         for r in draft["rows"]:
             if r["stubStatus"] == "reused_from_earlier_books":
