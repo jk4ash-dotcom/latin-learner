@@ -96,7 +96,7 @@ class FourthKingsPackTest(unittest.TestCase):
 
     def test_catalog_lists_4kings_after_3kings(self):
         books = CATALOG["books"]
-        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal"], [b["osis"] for b in books])
+        self.assertEqual(["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc"], [b["osis"] for b in books])
         book = books[11]
         self.assertEqual(("4 Kings", 11, 25, 719, "data/books/2Kgs.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
         self.assertEqual(("2Kgs", "4 Kings", "0.1.32-poc"), (FOURTH_KINGS["meta"]["book"], FOURTH_KINGS["meta"]["title"], FOURTH_KINGS["meta"]["version"]))
@@ -160,8 +160,8 @@ class FourthKingsPackTest(unittest.TestCase):
 
     def test_versions(self):
         self.assertEqual("0.1.32-poc", FOURTH_KINGS["meta"]["version"])
-        self.assertEqual("0.1.64-poc", B.PACK_VERSION)
-        self.assertEqual(("0.1.64-poc", 44, 26371, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual("0.1.66-poc", B.PACK_VERSION)
+        self.assertEqual(("0.1.66-poc", 46, 27858, 0), (CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         report = json.loads((ROOT / "reports" / "pack_4kings.json").read_text(encoding="utf-8"))
         self.assertEqual((25, 719, 16061, 3706, 0), (report["chapters"], report["verses"], report["tokens"], report["scribaRows"], report["glossStubTokens"]))
 

@@ -21,7 +21,7 @@ FP_EXEMPT_PSUBJ = {
 }
 SCRIBA_SHA = "a5763939346239c561bbe37c77b01c40b753538f422faf4f68dda5795fd33f42"
 REUSE_SHA = "3393ff39401154f6311b6693bc995f4f8b0b2af138b4f87f8dd383ec4e1592b8"
-DRBO_SHA = "db4d27a8b9620bf942b5a5697afcccd3d306a8d2bb48adb81c279bf05cb2adc5"
+DRBO_SHA = "03abc037f6fdcbd7e44831553fbb047ec72af24981f7c716cf5eacbda7eda1ba"
 
 
 def load_gz(rel):
@@ -31,7 +31,7 @@ def load_gz(rel):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 JER = load_gz("books/Jer.json.gz")
-EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal")]
+EARLIER = [load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"] if b["osis"] not in ("Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc")]
 DRBO = B.load_drbo_douay()
 TOKENS = {f"{v['chapter']}.{v['verse']}#{i}": w for v in JER["verses"] for i, w in enumerate(v["words"])}
 
@@ -42,19 +42,19 @@ def words(pack):
 
 class JeremiahPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.64-poc", CATALOG["version"])
-        self.assertEqual(44, CATALOG["totals"]["books"])
-        self.assertEqual(26371, CATALOG["totals"]["verses"])
-        self.assertEqual(52768, CATALOG["totals"]["glosses"])
-        self.assertEqual(458550, CATALOG["totals"]["glossHits"])
-        self.assertEqual(441033, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.66-poc", CATALOG["version"])
+        self.assertEqual(46, CATALOG["totals"]["books"])
+        self.assertEqual(27858, CATALOG["totals"]["verses"])
+        self.assertEqual(55056, CATALOG["totals"]["glosses"])
+        self.assertEqual(485663, CATALOG["totals"]["glossHits"])
+        self.assertEqual(468105, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(140, CATALOG["totals"]["englishGaps"])
-        self.assertEqual("Mal", CATALOG["books"][-1]["osis"])
-        self.assertEqual("Zech", CATALOG["books"][-2]["osis"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias and Malachias (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias)"))
+        self.assertEqual("2Macc", CATALOG["books"][-1]["osis"])
+        self.assertEqual("1Macc", CATALOG["books"][-2]["osis"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees and 2 Machabees (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees)"))
         self.assertEqual("0.1.48-poc", JER["meta"]["version"])
         self.assertEqual("Jer", JER["meta"]["book"])
         self.assertEqual("Jeremias", JER["meta"]["title"])
@@ -62,8 +62,8 @@ class JeremiahPackTest(unittest.TestCase):
         isa = load_gz("books/Isa.json.gz")
         self.assertEqual("0.1.47-poc", isa["meta"]["version"])
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 65", gradle)
-        self.assertIn('versionName = "0.1.64-poc"', gradle)
+        self.assertIn("versionCode = 67", gradle)
+        self.assertIn('versionName = "0.1.66-poc"', gradle)
 
     def test_counts_and_zero_stubs_or_pending_phonetics(self):
         self.assertEqual(52, len(JER["chapters"]))
@@ -108,7 +108,7 @@ class JeremiahPackTest(unittest.TestCase):
             self.assertEqual(label, v["english"]["source"], (c, n))
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [JER, load_gz("books/Lam.json.gz"), load_gz("books/Bar.json.gz"), load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [JER, load_gz("books/Lam.json.gz"), load_gz("books/Bar.json.gz"), load_gz("books/Ezek.json.gz"), load_gz("books/Dan.json.gz")] + [load_gz("books/Hos.json.gz")] + [load_gz("books/Joel.json.gz")] + [load_gz("books/Amos.json.gz")] + [load_gz("books/Obad.json.gz")] + [load_gz("books/Jonah.json.gz")] + [load_gz("books/Mic.json.gz")] + [load_gz("books/Nah.json.gz")] + [load_gz("books/Hab.json.gz")] + [load_gz("books/Zeph.json.gz")] + [load_gz("books/Hag.json.gz")] + [load_gz("books/Zech.json.gz")] + [load_gz("books/Mal.json.gz")] + [load_gz("books/1Macc.json.gz")] + [load_gz("books/2Macc.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 

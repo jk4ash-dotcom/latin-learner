@@ -4622,3 +4622,223 @@ There is no restore (0 restores). 1 counted exact-string fix in 1 verse makes ev
 | https://www.drbo.org/chapter/44002.htm | 43f9b2939710665f7c9f989916316b9e03eedc56d982b6b3d5e679e3949e36ea |
 | https://www.drbo.org/chapter/44003.htm | 90737ff23bb4a9c43a601c558eedb6dcee1ec9e37f740adab78bcea777a20c8a |
 | https://www.drbo.org/chapter/44004.htm | 7f831baeef8d31996e2c7d42a8c557986ace5470e9bc73369cd29247d7e4600c |
+
+### Douay OCR fixes, 1 and 2 Machabees
+
+1 Machabees (`1Macc`, `0.1.65-poc`) and 2 Machabees (`2Macc`, `0.1.66-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`45001.htm` to `46015.htm`, 31 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,074 pages (sha256 03abc037f6fdcbd7e44831553fbb047ec72af24981f7c716cf5eacbda7eda1ba); the 1,043 earlier pages are unchanged.
+
+1 Machabees (`1Macc`, `0.1.65-poc`) ships 16 chapters and 929 verses from `vendor/open-bibles/lat-clementine-1maccabees.usfx.xml` (sha256 2b3acfd21c16c177d7f5119d35b696f168c09e604a1d1f0df3ef93c12e3e3e7a, USFX book 1MA) and `vendor/open-bibles/eng-dra-1maccabees.zefania.xml` (sha256 df765e71385a40c390a77873fcd2758de3af75684d5d2f6b8c478a510ee73a3e, eng-dra book 73), checked against drbo.org (`45001.htm` to `45016.htm`).
+
+There is no restore (0 restores). 22 counted exact-string fixes in 20 verses make every 1 Machabees verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.28 | set | sat | 1 |
+| 1.40 | habitation to strangers, | habitation of strangers, | 1 |
+| 2.63 | To day | Today | 1 |
+| 2.63 | to morrow | tomorrow | 1 |
+| 4.20 | ad | and | 1 |
+| 5.14 | Galilee | of Galilee | 1 |
+| 5.17 | they | thy | 1 |
+| 5.20 | alloted | allotted | 1 |
+| 5.20 | Gallilee: | Galilee: | 1 |
+| 5.32 | to day | today | 1 |
+| 6.6 | thy | they | 1 |
+| 6.36 | was, the were | was, they were | 1 |
+| 7.42 | to day, | today, | 1 |
+| 9.49 | man: | men: | 1 |
+| 9.71 | that the would | that he would | 1 |
+| 12.54 | mem. | men. | 1 |
+| 13.21 | and sent them | and send them | 1 |
+| 13.50 | form | for | 1 |
+| 14.1 | has | his | 1 |
+| 15.10 | this | his | 1 |
+| 15.20 | received | receive | 1 |
+| 16.22 | make | take | 1 |
+
+2 Machabees (`2Macc`, `0.1.66-poc`) ships 15 chapters and 558 verses from `vendor/open-bibles/lat-clementine-2maccabees.usfx.xml` (sha256 8a2f3739888e5d4ec8955a6546dc0d51a904d4004672e5f84a53df83e3482ed5, USFX book 2MA) and `vendor/open-bibles/eng-dra-2maccabees.zefania.xml` (sha256 c026a7e794b2de222c727eb7f7d498ec617ebeaee3dbb9fb07ba6375bc9f1ce7, eng-dra book 74), checked against drbo.org (`46001.htm` to `46015.htm`).
+
+There is no restore (0 restores). 146 counted exact-string fixes in 120 verses make every 2 Machabees verse match drbo.org byte for byte (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.1 | are I | are | 1 |
+| 1.8 | leaves. | loaves. | 1 |
+| 1.10 | Bone | one | 1 |
+| 1.10 | eighty- eight, | eighty-eight, | 1 |
+| 1.16 | came | come | 1 |
+| 1.19 | led in Persia, | led into Persia, | 1 |
+| 1.19 | safe, | safe, so that the place was unknown to all men. | 1 |
+| 1.24 | 0 | O | 1 |
+| 1.24 | goad | good | 1 |
+| 1.25 | them : | them: | 1 |
+| 1.32 | -was | was | 1 |
+| 1.32 | dame | flame | 1 |
+| 1.35 | end | and | 1 |
+| 2.4 | " where | where | 1 |
+| 2.6 | And | find | 1 |
+| 2.8 | "and | and | 1 |
+| 2.20 | o | of | 1 |
+| 2.21 | Antioch | Antiochus | 1 |
+| 2.22 | that from | that came from | 1 |
+| 2.22 | multitude : | multitude: | 1 |
+| 2.27 | under- taking | undertaking | 1 |
+| 2.29 | pro- posed, | proposed, | 1 |
+| 3.3 | be- longing | belonging | 1 |
+| 3.8 | in- deed | indeed | 1 |
+| 3.8 | fulfil | fulfill | 1 |
+| 3.13 | :all | all | 1 |
+| 3.14 | mat- tar. | matter. | 1 |
+| 3.15 | them- selves | themselves | 1 |
+| 3.18 | hocking | flocking | 1 |
+| 3.22 | al- mighty | almighty | 1 |
+| 3.27 | Arid | And | 1 |
+| 4.2 | wed | was | 1 |
+| 4.8 | four- score | fourscore | 1 |
+| 4.12 | up, U | up, | 1 |
+| 4.19 | de- sired | desired | 1 |
+| 4.22 | end | and | 1 |
+| 4.25 | man- date, | mandate, | 1 |
+| 4.26 | Ammonites | Ammonites. | 1 |
+| 4.27 | called for | called for it. | 1 |
+| 4.33 | him- self | himself | 1 |
+| 4.36 | Creaks | Greeks | 1 |
+| 5.7 | gee | get | 1 |
+| 5.7 | tile | the | 1 |
+| 5.12 | slay. | to slay. | 1 |
+| 5.13 | children, | and children, | 1 |
+| 5.14 | o | of | 1 |
+| 5.17 | habitants | inhabitants | 1 |
+| 5.17 | therefore | therefore this | 1 |
+| 5.18 | treasury, | the treasury, | 1 |
+| 5.18 | as had | as he had | 1 |
+| 6.7 | wore | were | 1 |
+| 6.20 | ii;, | it, | 1 |
+| 6.25 | end | and | 1 |
+| 6.30 | be- cause | because | 1 |
+| 7.1 | To | It | 1 |
+| 7.5 | Are, | fire, | 1 |
+| 7.6 | "as | as | 1 |
+| 7.8 | Ire | he | 1 |
+| 7.11 | These | These I | 1 |
+| 7.13 | manner | manner. | 1 |
+| 7.19 | s | shalt | 1 |
+| 7.20 | ad | admired | 1 |
+| 7.21 | o | one | 1 |
+| 7.23 | re- store | restore | 1 |
+| 7.23 | your- selves | yourselves | 1 |
+| 7.27 | her | in her | 1 |
+| 7.27 | pi | pity | 1 |
+| 7.27 | my | in my | 1 |
+| 7.27 | save | gave | 1 |
+| 7.27 | suck | suck three | 1 |
+| 7.27 | b | brought | 1 |
+| 7.28 | the | them | 1 |
+| 7.30 | stay ? | stay? | 1 |
+| 7.32 | sine. | sins. | 1 |
+| 8.6 | enemies | enemies, | 1 |
+| 8.7 | every where. | everywhere. | 1 |
+| 8.20 | Macedonians | the Macedonians | 1 |
+| 8.22 | cap | captains | 1 |
+| 8.22 | one | each one | 1 |
+| 8.31 | Jerusalem : | Jerusalem: | 1 |
+| 9.5 | in- curable | incurable | 1 |
+| 9.10 | to before | before | 1 |
+| 9.10 | reach | reach to | 1 |
+| 9.11 | moment | moment. | 1 |
+| 9.23 | she | he | 1 |
+| 9.24 | ally | any | 1 |
+| 9.27 | with I | with | 1 |
+| 10.3 | leaves | loaves | 1 |
+| 10.11 | crown. | crown, | 1 |
+| 10.15 | at- tempted | attempted | 1 |
+| 10.20 | For | for | 1 |
+| 10.25 | hair- cloth, | haircloth, | 1 |
+| 10.28 | o | of | 1 |
+| 10.29 | con- ducting | conducting | 1 |
+| 10.36 | Are | fire | 1 |
+| 11.2 | Gentiles : | Gentiles: | 1 |
+| 11.4 | four- score | fourscore | 1 |
+| 11.8 | Jerusatem | Jerusalem | 1 |
+| 11.9 | blessed | blessed the | 1 |
+| 11.9 | walls | and walls | 1 |
+| 11.10 | Peaven, | Heaven, | 1 |
+| 11.10 | the | the Lord | 1 |
+| 11.11 | my, | enemy, | 1 |
+| 11.11 | hundred | six hundred | 1 |
+| 11.15 | Food | good | 1 |
+| 11.17 | re- quested | requested | 1 |
+| 11.31 | Bind | kind | 1 |
+| 11.31 | be- fore, | before, | 1 |
+| 12.1 | Lyslas | Lysias | 1 |
+| 12.4 | peace : | peace: | 1 |
+| 12.9 | end | and | 1 |
+| 12.10 | Ave | five | 1 |
+| 12.18 | hold : | hold: | 1 |
+| 12.20 | Timetheus, | Timotheus, | 1 |
+| 12.28 | thou- sand | thousand | 1 |
+| 12.39 | cam | came | 1 |
+| 12.40 | o | of | 1 |
+| 12.40 | forbiddeth the | forbiddeth to the | 1 |
+| 12.40 | Jews: | Jews: so that all plainly saw, that for this cause they were slain. | 1 |
+| 12.43 | he | he sent | 1 |
+| 12.44 | that the that | that they that | 1 |
+| 12.45 | the | they | 1 |
+| 13.1 | forty- nine, | forty-nine, | 1 |
+| 13.2 | horse- men, | horsemen, | 1 |
+| 13.16 | greet | great | 1 |
+| 13.18 | taken | taken a | 1 |
+| 13.19 | rest | lost | 1 |
+| 13.23 | Jucias: | Judas: | 1 |
+| 13.24 | Cerrenians. | Gerrenians. | 1 |
+| 14.9 | 0 | O | 1 |
+| 14.9 | know- eat | knowest | 1 |
+| 14.14 | docks, | flocks, | 1 |
+| 14.19 | pre- sent | present | 1 |
+| 14.20 | the) | they) | 1 |
+| 14.21 | them- selves: | themselves: | 1 |
+| 14.22 | he | be | 1 |
+| 14.22 | practised | practiced | 1 |
+| 14.31 | pre- vented | prevented | 1 |
+| 14.33 | de- liver | deliver | 1 |
+| 14.36 | 0 | O | 1 |
+| 15.13 | an- other | another | 1 |
+| 15.13 | majesty : | majesty: | 1 |
+| 15.14 | Raid: | said: | 1 |
+| 15.17 | manfully : | manfully: | 1 |
+| 15.23 | 0 | O | 1 |
+| 15.32 | Nicenor, | Nicanor, | 1 |
+
+| drbo.org page | sha256 |
+|---------------|--------|
+| https://www.drbo.org/chapter/45001.htm | 9425f866120c1ce5f0654bd858d08d6618ed42323d31ff6057ee8d79d8c4c954 |
+| https://www.drbo.org/chapter/45002.htm | 7d89ce0ddb26a507e8734de839207cf39dce101d2af6b5fc2c61b5b9e0b04366 |
+| https://www.drbo.org/chapter/45003.htm | 535fa0ce77a8a93159b5977da599d6c5b6a25ab35be6afbff33ce6d5e03d42e5 |
+| https://www.drbo.org/chapter/45004.htm | 5c1280771d41ce5f327e5ea63ed6e72fb6e331a302c67589dd09211b7b967435 |
+| https://www.drbo.org/chapter/45005.htm | ae1d362691fea3371aab0878fe50634ee2bc12f3344fce2395d5678406c6819a |
+| https://www.drbo.org/chapter/45006.htm | fd99c94a8ee50654a810f5791479983a6976598546c37e91c9c035beb35b2c78 |
+| https://www.drbo.org/chapter/45007.htm | 7493058c53edc1d5b3c95476a4e3b00ba94d4f1dee7cc2833211758bf83cdcc4 |
+| https://www.drbo.org/chapter/45008.htm | b91a0578385aae71e6beb9212c6d84724aced05ec86540b74a19b29ce1937720 |
+| https://www.drbo.org/chapter/45009.htm | 6c0aab6101673e6ea65ac673444f0fa5363b5f321868b8b7ea49f9aaf3b63c52 |
+| https://www.drbo.org/chapter/45010.htm | 852218e24fcada53e442e97d2d81f4c88ac50b6d20529652202ccd83ecb4181d |
+| https://www.drbo.org/chapter/45011.htm | 9299ba383cfa29152de45500f77b2501541e8ee6a883931a56e0f0501e856792 |
+| https://www.drbo.org/chapter/45012.htm | 8817de3b0f90018d7e4fa5481bebcab43ded6c22de8c315b9c676f0fff3bd44b |
+| https://www.drbo.org/chapter/45013.htm | 7903dfa392243eb7c2154e4618df0640ba45eb001e6612b702cdad0c0435865e |
+| https://www.drbo.org/chapter/45014.htm | 52226b9dd41291c5b95c055b18addb06ae52b316fbfc2153bd74f287bccbdedc |
+| https://www.drbo.org/chapter/45015.htm | 6bada972a27ebe14208592c81b4616cb62d9a59b141085e9ed854259b9eecada |
+| https://www.drbo.org/chapter/45016.htm | 07dc5eb1c1aded4dfa8ebd8c3d8f1673481d358b804b771dfbf340d54c32e4cb |
+| https://www.drbo.org/chapter/46001.htm | 762faf5ae5cd32b7005b7be4b96d16be298ad93a15442d12b5aafab04e8d8d03 |
+| https://www.drbo.org/chapter/46002.htm | 438538725be4aca5d9ac3e5f2d73ff9c37ccd0f382f138c18e29a2c6128081d9 |
+| https://www.drbo.org/chapter/46003.htm | 1f981e337fb635acf95d316c1caea5d78986cc7ef4c30ca15cd906e2e74d65fc |
+| https://www.drbo.org/chapter/46004.htm | 8349dc43e4f4c9faa18f39c2d8e277ac34b5b838c1d8b6c133b847e602065057 |
+| https://www.drbo.org/chapter/46005.htm | 1ae5f66b78c85abfcb7bf34caec9881490c141f4560efd9085c6d65f880971c3 |
+| https://www.drbo.org/chapter/46006.htm | 8767425e4a84abc423f8c0a8abb1f35643913ecff5c04adbc46bbe0e88276825 |
+| https://www.drbo.org/chapter/46007.htm | 5138f531323972662d0adaf5679d20260c2e92284ffdd649e8b69e026e69140a |
+| https://www.drbo.org/chapter/46008.htm | 94747238bf324a125f5a6bcacc8efce82cea727de31bb55659fbee499ca97cbb |
+| https://www.drbo.org/chapter/46009.htm | 7f651f692d2126ab9cbf49d3c7911a98424ba98b59dc61606511c35f294c4436 |
+| https://www.drbo.org/chapter/46010.htm | 0ab384bac6eb8cf166aeb213496d2154c655b4b4096a4088e6330b3663dbb910 |
+| https://www.drbo.org/chapter/46011.htm | e14bb1e1111337948192e0f9fed06c2b7b0999f30850b090857e44a698bb9f6c |
+| https://www.drbo.org/chapter/46012.htm | 0306be91d07b8f01a8b1c434eb03843d9c256a38d197cca23a44854bd9e2f692 |
+| https://www.drbo.org/chapter/46013.htm | 2de9c515ae7bfbb97955525d2ef28a29bc66a699f8415831d4991e319f6194d7 |
+| https://www.drbo.org/chapter/46014.htm | 1c8d35d9a12efb9e1bbea2f5eb13fd6f5759966b930a038ac65567dd1f2ebaa0 |
+| https://www.drbo.org/chapter/46015.htm | 66394a9596a8162f20716d1ece0f4b7a90686e06cc362f742a7ad208ada51347 |
