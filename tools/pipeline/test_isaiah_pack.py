@@ -31,15 +31,15 @@ def words(pack):
 
 class IsaiahPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.66-poc", CATALOG["version"])
-        self.assertEqual(46, CATALOG["totals"]["books"])
-        self.assertEqual(27858, CATALOG["totals"]["verses"])
-        self.assertEqual(55059, CATALOG["totals"]["glosses"])
+        self.assertEqual("0.1.67-poc", CATALOG["version"])
+        self.assertEqual(48, CATALOG["totals"]["books"])
+        self.assertEqual(29605, CATALOG["totals"]["verses"])
+        self.assertEqual(56379, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(140, CATALOG["totals"]["englishGaps"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees and 2 Machabees (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees)"))
+        self.assertEqual(142, CATALOG["totals"]["englishGaps"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew and Mark (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark)"))
         self.assertEqual("0.1.47-poc", ISA["meta"]["version"])
         self.assertEqual("Isa", ISA["meta"]["book"])
         self.assertEqual("Isaias", ISA["meta"]["title"])

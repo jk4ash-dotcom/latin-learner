@@ -1,0 +1,15 @@
+{
+  "book": "Mark",
+  "chapters": 16,
+  "verses": 677,
+  "tokens": 10311,
+  "distinctWords": 2908,
+  "glossStubTokens": 0,
+  "curatedTokens": 10293,
+  "whitakerTokens": 18,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 2513,
+  "newGlossEntries": 446,
+  "glossCount": 56402
+}

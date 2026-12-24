@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "f8f82ce1aec3b05b683e636e356e9cfeaf451f15009b00aa59e0bc91594f41ef"
-DRBO_SHA = "03abc037f6fdcbd7e44831553fbb047ec72af24981f7c716cf5eacbda7eda1ba"
+DRBO_SHA = "e1b89deddd43d03bd74f889bf3a34a792737ded307279849055a5375e07404f0"
 
 
 def load(rel: str):
@@ -58,16 +58,16 @@ class CanticlePackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(SONG["meta"]["gaps"]))
-        self.assertEqual("0.1.66-poc", CATALOG["version"])
-        self.assertEqual(46, CATALOG["totals"]["books"])
-        self.assertEqual(27858, CATALOG["totals"]["verses"])
-        self.assertEqual(55059, CATALOG["totals"]["glosses"])
-        self.assertEqual(485663, CATALOG["totals"]["glossHits"])
-        self.assertEqual(468105, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.67-poc", CATALOG["version"])
+        self.assertEqual(48, CATALOG["totals"]["books"])
+        self.assertEqual(29605, CATALOG["totals"]["verses"])
+        self.assertEqual(56379, CATALOG["totals"]["glosses"])
+        self.assertEqual(512517, CATALOG["totals"]["glossHits"])
+        self.assertEqual(494915, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertTrue(CATALOG["scope"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees and 2 Machabees (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees)"))
+        self.assertTrue(CATALOG["scope"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew and Mark (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark)"))
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.CANTICLE_SCRIBA_FINAL.read_bytes()).hexdigest())

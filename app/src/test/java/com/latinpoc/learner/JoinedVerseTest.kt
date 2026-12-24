@@ -112,7 +112,7 @@ class JoinedVerseTest {
         assertTrue(merged.text.startsWith("I have sworn by myself,"))
         assertTrue(merged.text.endsWith("and every tongue shall swear."))
         assertNull(merged.joinedWith)
-        assertEquals(140, repo.catalog.totals.englishGaps)
+        assertEquals(142, repo.catalog.totals.englishGaps)
     }
 
     @Test

@@ -17,7 +17,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 PIPE_DATA = ROOT / "tools" / "pipeline" / "data"
-DRBO_SHA = "03abc037f6fdcbd7e44831553fbb047ec72af24981f7c716cf5eacbda7eda1ba"
+DRBO_SHA = "e1b89deddd43d03bd74f889bf3a34a792737ded307279849055a5375e07404f0"
 BOOKS = {
     "Hos": {"file": "hosea", "title": "Osee", "version": "0.1.53-poc", "order": 32, "chapters": [11, 24, 5, 19, 15, 11, 16, 14, 17, 15, 12, 14, 15, 10],
             "verses": 198, "tokens": 3511, "curated": 3499, "whitaker": 12, "rows": 1358, "reused": 1211, "new": 147, "reuseMap": 31, "fp": 10,
@@ -67,7 +67,7 @@ def tokens(pack):
 CATALOG = json.loads((DATA / "catalog.json").read_text(encoding="utf-8"))
 GLOSSES = load_gz("glosses.json.gz")
 PACKS = {b["osis"]: load_gz(f"books/{b['osis']}.json.gz") for b in CATALOG["books"]}
-EARLIER = [PACKS[b["osis"]] for b in CATALOG["books"] if b["osis"] not in BOOKS and b["osis"] not in ("Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc")]
+EARLIER = [PACKS[b["osis"]] for b in CATALOG["books"] if b["osis"] not in BOOKS and b["osis"] not in ("Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark")]
 DRAFTS = {b: json.loads((PIPE_DATA / f"{s['file']}_scriba_final.json").read_text(encoding="utf-8")) for b, s in BOOKS.items()}
 DRBO = B.load_drbo_douay()
 MISEREOR_FUTURE = "will have mercy"
@@ -75,33 +75,33 @@ MISEREOR_FUTURE = "will have mercy"
 
 class MinorProphets1PackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.66-poc", CATALOG["version"])
-        self.assertEqual("0.1.66-poc", B.PACK_VERSION)
-        self.assertEqual(46, CATALOG["totals"]["books"])
-        self.assertEqual(46, len(CATALOG["books"]))
-        self.assertEqual(27858, CATALOG["totals"]["verses"])
-        self.assertEqual(55059, CATALOG["totals"]["glosses"])
+        self.assertEqual("0.1.67-poc", CATALOG["version"])
+        self.assertEqual("0.1.67-poc", B.PACK_VERSION)
+        self.assertEqual(48, CATALOG["totals"]["books"])
+        self.assertEqual(48, len(CATALOG["books"]))
+        self.assertEqual(29605, CATALOG["totals"]["verses"])
+        self.assertEqual(56379, CATALOG["totals"]["glosses"])
         self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
-        self.assertEqual(485663, CATALOG["totals"]["glossHits"])
-        self.assertEqual(468105, CATALOG["totals"]["glossCurated"])
+        self.assertEqual(512517, CATALOG["totals"]["glossHits"])
+        self.assertEqual(494915, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(140, CATALOG["totals"]["englishGaps"])
-        self.assertEqual(ORDER, [b["osis"] for b in CATALOG["books"][-14:-8]])
-        self.assertEqual(list(range(32, 38)), [b["order"] for b in CATALOG["books"][-14:-8]])
-        for entry in CATALOG["books"][-14:-8]:
+        self.assertEqual(142, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(ORDER, [b["osis"] for b in CATALOG["books"][-16:-10]])
+        self.assertEqual(list(range(32, 38)), [b["order"] for b in CATALOG["books"][-16:-10]])
+        for entry in CATALOG["books"][-16:-10]:
             spec = BOOKS[entry["osis"]]
             self.assertEqual(spec["title"], entry["title"], entry["osis"])
             self.assertEqual("Prophetic books", entry["division"], entry["osis"])
             self.assertEqual((len(spec["chapters"]), spec["verses"]), (entry["chapters"], entry["verses"]), entry["osis"])
-        self.assertTrue(CATALOG["scope"].endswith("Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees and 2 Machabees (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees)"))
+        self.assertTrue(CATALOG["scope"].endswith("Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew and Mark (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark)"))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 67", gradle)
-        self.assertIn('versionName = "0.1.66-poc"', gradle)
+        self.assertIn("versionCode = 68", gradle)
+        self.assertIn('versionName = "0.1.67-poc"', gradle)
         titles = (ROOT / "app" / "src" / "main" / "java" / "com" / "latinpoc" / "learner" / "data" / "BookTitles.kt").read_text(encoding="utf-8")
         pin = (ROOT / "app" / "src" / "test" / "java" / "com" / "latinpoc" / "learner" / "ShippedCatalogPinTest.kt").read_text(encoding="utf-8")
-        self.assertIn("assertEquals(67, BuildConfig.VERSION_CODE)", pin)
+        self.assertIn("assertEquals(68, BuildConfig.VERSION_CODE)", pin)
         for b, spec in BOOKS.items():
             pack = PACKS[b]
             self.assertEqual(spec["version"], B.BOOK_VERSIONS[b])

@@ -71,6 +71,8 @@ class ShippedCatalogPinTest {
                     it.ensureBook("Mal")
                     it.ensureBook("1Macc")
                     it.ensureBook("2Macc")
+                    it.ensureBook("Matt")
+                    it.ensureBook("Mark")
                     it.ensureGlosses()
                 }
             }
@@ -82,8 +84,8 @@ class ShippedCatalogPinTest {
 
     @Test
     fun catalogVersionIsPinnedAndMatchesTheApp() {
-        assertEquals("0.1.66-poc", repo.metaVersion)
-        assertEquals(67, BuildConfig.VERSION_CODE)
+        assertEquals("0.1.67-poc", repo.metaVersion)
+        assertEquals(68, BuildConfig.VERSION_CODE)
         assertEquals(BuildConfig.VERSION_NAME, repo.metaVersion)
         assertEquals("0.1.25-poc", runBlocking { repo.ensureBook("Deut") }.meta.version)
         assertEquals("0.1.26-poc", runBlocking { repo.ensureBook("Josh") }.meta.version)
@@ -126,7 +128,9 @@ class ShippedCatalogPinTest {
         assertEquals("0.1.63-poc", runBlocking { repo.ensureBook("Zech") }.meta.version)
         assertEquals("0.1.64-poc", runBlocking { repo.ensureBook("Mal") }.meta.version)
         assertEquals("0.1.65-poc", runBlocking { repo.ensureBook("1Macc") }.meta.version)
-        assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("2Macc") }.meta.version)
+        assertEquals("0.1.66-poc", runBlocking { repo.ensureBook("2Macc") }.meta.version)
+        assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("Matt") }.meta.version)
+        assertEquals(repo.metaVersion, runBlocking { repo.ensureBook("Mark") }.meta.version)
         for (book in listOf("Gen", "Exo", "Lev", "Num")) {
             assertEquals("0.1.24-poc", runBlocking { repo.ensureBook(book) }.meta.version)
         }
@@ -135,9 +139,9 @@ class ShippedCatalogPinTest {
     @Test
     fun catalogTotalsMatchTheShippedData() {
         val totals = repo.catalog.totals
-        assertEquals(listOf("Gen" to 50, "Exo" to 40, "Lev" to 27, "Num" to 36, "Deut" to 34, "Josh" to 24, "Judg" to 21, "Ruth" to 4, "1Sam" to 31, "2Sam" to 24, "1Kgs" to 22, "2Kgs" to 25, "1Chr" to 29, "2Chr" to 36, "Ezra" to 10, "Neh" to 13, "Tob" to 14, "Jdt" to 16, "Esth" to 16, "Job" to 42, "Ps" to 150, "Prov" to 31, "Eccl" to 12, "Song" to 8, "Wis" to 19, "Sir" to 51, "Isa" to 66, "Jer" to 52, "Lam" to 5, "Bar" to 6, "Ezek" to 48, "Dan" to 14, "Hos" to 14, "Joel" to 3, "Amos" to 9, "Obad" to 1, "Jonah" to 4, "Mic" to 7, "Nah" to 3, "Hab" to 3, "Zeph" to 3, "Hag" to 2, "Zech" to 14, "Mal" to 4, "1Macc" to 16, "2Macc" to 15), repo.bookSummaries.map { it.osis to it.chapters })
+        assertEquals(listOf("Gen" to 50, "Exo" to 40, "Lev" to 27, "Num" to 36, "Deut" to 34, "Josh" to 24, "Judg" to 21, "Ruth" to 4, "1Sam" to 31, "2Sam" to 24, "1Kgs" to 22, "2Kgs" to 25, "1Chr" to 29, "2Chr" to 36, "Ezra" to 10, "Neh" to 13, "Tob" to 14, "Jdt" to 16, "Esth" to 16, "Job" to 42, "Ps" to 150, "Prov" to 31, "Eccl" to 12, "Song" to 8, "Wis" to 19, "Sir" to 51, "Isa" to 66, "Jer" to 52, "Lam" to 5, "Bar" to 6, "Ezek" to 48, "Dan" to 14, "Hos" to 14, "Joel" to 3, "Amos" to 9, "Obad" to 1, "Jonah" to 4, "Mic" to 7, "Nah" to 3, "Hab" to 3, "Zeph" to 3, "Hag" to 2, "Zech" to 14, "Mal" to 4, "1Macc" to 16, "2Macc" to 15, "Matt" to 28, "Mark" to 16), repo.bookSummaries.map { it.osis to it.chapters })
         assertEquals(repo.bookSummaries.size, totals.books)
-        assertEquals(1530 + 1211 + 858 + 1288 + 959 + 658 + 618 + 85 + 811 + 695 + 817 + 719 + 940 + 822 + 280 + 404 + 298 + 346 + 275 + 1070 + 2527 + 915 + 222 + 116 + 439 + 1592 + 1292 + 1363 + 154 + 213 + 1272 + 531 + 198 + 73 + 147 + 21 + 48 + 104 + 47 + 56 + 53 + 38 + 211 + 55 + 929 + 558, totals.verses)
+        assertEquals(1530 + 1211 + 858 + 1288 + 959 + 658 + 618 + 85 + 811 + 695 + 817 + 719 + 940 + 822 + 280 + 404 + 298 + 346 + 275 + 1070 + 2527 + 915 + 222 + 116 + 439 + 1592 + 1292 + 1363 + 154 + 213 + 1272 + 531 + 198 + 73 + 147 + 21 + 48 + 104 + 47 + 56 + 53 + 38 + 211 + 55 + 929 + 558 + 1070 + 677, totals.verses)
         assertEquals(totals.verses, repo.bookSummaries.sumOf { it.verses })
         assertEquals(totals.verses, repo.bookSummaries.sumOf { b -> repo.chaptersFor(b.osis).sumOf { it.verseIds.size } })
 
@@ -153,7 +157,7 @@ class ShippedCatalogPinTest {
         assertEquals(stubs, runBlocking { repo.ensureBook("Lev") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         assertEquals(stubs, runBlocking { repo.ensureBook("Num") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         assertEquals(stubs, runBlocking { repo.ensureBook("Deut") }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
-        for (book in listOf("Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc")) {
+        for (book in listOf("Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark")) {
             assertEquals(stubs, runBlocking { repo.ensureBook(book) }.verses.flatMap { it.words }.count { it.glossId!!.startsWith("stub:") })
         }
         assertEquals(totals.glossCurated, curated)
@@ -173,13 +177,13 @@ class ShippedCatalogPinTest {
     @Test
     fun everyShippedBookHasItsCatalogTitleInBookTitles() {
         val books = repo.catalog.books
-        assertEquals(46, books.size)
+        assertEquals(48, books.size)
         assertEquals(books.map { it.title }, books.map { BookTitles.title(it.osis) })
     }
 
     @Test
     fun aboutLineShowsTheShippedTotals() {
         val totals = repo.catalog.totals
-        assertEquals("46 books · 27858 verses · ${totals.glosses} gloss entries", AboutCopy.totalsLine(totals))
+        assertEquals("48 books · 29605 verses · ${totals.glosses} gloss entries", AboutCopy.totalsLine(totals))
     }
 }

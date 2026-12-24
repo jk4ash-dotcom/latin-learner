@@ -1,0 +1,15 @@
+{
+  "book": "Matt",
+  "chapters": 28,
+  "verses": 1070,
+  "tokens": 16543,
+  "distinctWords": 3934,
+  "glossStubTokens": 0,
+  "curatedTokens": 16517,
+  "whitakerTokens": 26,
+  "phoneticPending": 0,
+  "metaGaps": 2,
+  "scribaRowsOnEarlierIds": 3138,
+  "newGlossEntries": 874,
+  "glossCount": 56402
+}

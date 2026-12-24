@@ -1,0 +1,2514 @@
+new glossKey,older id,same wording,surface,markPrimary,earlierPrimary
+curated:a_mark,curated:a_from,False,A,from,from
+curated:ab_mark,curated:ab_from,False,Ab,from,from
+curated:abeuntes_mark,curated:abeuntes,False,abeuntes,going away,going away
+curated:abiathar_mark,curated:abiathar_2sam,False,Abiathar,Abiathar (proper name),Abiathar (proper name)
+curated:abiens_mark,curated:abiens_matt,False,abiens,departing,departing
+curated:abierunt_mark,curated:abierunt,False,abierunt,went away,went away
+curated:abiisset_mark,curated:abiisset,False,abiisset,had gone away,had gone away
+curated:abiit_mark,curated:abiit_num,False,abiit,went (away),went (away)
+curated:abominationem_mark,curated:abominationem,False,abominationem,abomination,abomination
+curated:abraham_mark,curated:abraham,False,Abraham,Abraham,Abraham
+curated:abscide_mark,curated:abscide_matt,False,abscide,cut off,cut off
+curated:absconditum_mark,curated:absconditum_job,False,absconditum,hidden,hidden
+curated:ac_mark,curated:ac,False,ac,and,and
+curated:accedens_mark,curated:accedens,False,accedens,coming near,coming near
+curated:accedentes_mark,curated:accedentes,False,accedentes,approaching,approaching
+curated:accedunt_mark,curated:accedunt,False,accedunt,approach,approach
+curated:acceperunt_mark,curated:acceperunt,False,acceperunt,took,took
+curated:accepit_mark,curated:accepit_1chr,False,accepit,took,took
+curated:acceptis_mark,curated:acceptis_3kgs,False,acceptis,taken,taken
+curated:accepto_mark,curated:accepto,False,accepto,having taken,having taken
+curated:accersito_mark,curated:accersito,False,accersito,having summoned,having summoned
+curated:accesserunt_mark,curated:accesserunt,False,accesserunt,came,came
+curated:accessit_mark,curated:exo_accessit,False,accessit,approached,approached
+curated:accidisset_mark,curated:accidisset,False,accidisset,had befallen,had befallen
+curated:accidit_mark,curated:accidit_1sam,False,accidit,happened,happened
+curated:acciperet_mark,curated:acciperet,False,acciperet,he might take,he might take
+curated:accipiat_mark,curated:accipiat_2sam,False,accipiat,he may take,he may take
+curated:accipiens_mark,curated:accipiens,False,accipiens,receiving (taking),receiving (taking)
+curated:accipient_mark,curated:accipient,False,accipient,will take,will take
+curated:accipietis_mark,curated:accipietis,False,accipietis,you shall take,you shall take
+curated:accipiunt_mark,curated:accipiunt_4kgs,False,accipiunt,receive,receive
+curated:accumbere_mark,curated:accumbere,False,accumbere,to lie down (kneel),to lie down (kneel)
+curated:accusarent_mark,curated:accusarent_matt,False,accusarent,they might accuse,they might accuse
+curated:aceto_mark,curated:aceto,False,aceto,vinegar,vinegar
+curated:acus_mark,curated:acus_isa,False,acus,husks of grain/beans,husks of grain/beans
+curated:ad_mark,curated:ad_to,False,Ad,to,to
+curated:adducite_mark,curated:adducite,False,adducite,bring!,bring!
+curated:adduxerunt_mark,curated:adduxerunt_num,False,adduxerunt,brought,brought
+curated:adest_mark,curated:adest,False,adest,is near (present),is near (present)
+curated:adhuc_mark,curated:adhuc_num,False,Adhuc,still,still
+curated:adhaerebit_mark,curated:adhaerebit,False,adhærebit,will cling / cleave,will cling / cleave
+curated:adjuro_mark,curated:adjuro_3kgs,False,adjuro,I adjure,I adjure
+curated:adjuva_mark,curated:adjuva_2chr,False,adjuva,help!,help!
+curated:admirabantur_mark,curated:admirabantur_matt,False,admirabantur,they were being admired,they were being admired
+curated:adolescens_mark,curated:adolescens_1sam,False,Adolescens,young man,young man
+curated:adorabant_mark,curated:adorabant_neh,False,adorabant,they adored,they adored
+curated:adoravit_mark,curated:adoravit_2sam,False,adoravit,worshipped,worshipped
+curated:adultera_mark,curated:adultera,False,adultera,adulteress,adulteress
+curated:adulteria_mark,curated:adulteria_jer,False,adulteria,adulteries,adulteries
+curated:adulterium_mark,curated:adulterium,False,adulterium,adultery,adultery
+curated:adverso_mark,curated:adverso_deu,False,adverso,opposite (ex adverso: in opposition),opposite (ex adverso: in opposition)
+curated:adversum_mark,curated:adversum,False,adversum,against,against
+curated:adversus_mark,curated:adversus,False,adversus,against,against
+curated:advocans_mark,curated:advocans_matt,False,advocans,calling,calling
+curated:advolvit_mark,curated:advolvit_matt,False,advolvit,rolled to,rolled to
+curated:affecerunt_mark,curated:affecerunt_ezek,False,affecerunt,they have affected,they have affected
+curated:afferebant_mark,curated:afferebant_1chr,False,afferebant,brought,brought
+curated:afferebat_mark,curated:afferebat_1sam,False,afferebat,brought,brought
+curated:afferri_mark,curated:afferri_esth,False,afferri,to be brought,to be brought
+curated:afferte_mark,curated:afferte,False,afferte,bring!,bring!
+curated:afficient_mark,curated:afficient_matt,False,afficient,they affect,they affect
+curated:agens_mark,curated:agens,False,agens,doing,doing
+curated:agerent_mark,curated:agerent_jer,False,agerent,they will take away,they will take away
+curated:agricolas_mark,curated:agricolas_4kgs,False,agricolas,farmers,farmers
+curated:agricolis_mark,curated:agricolis_1chr,False,agricolis,for the farmers,for the farmers
+curated:agro_mark,curated:agro,False,agro,field,field
+curated:agros_mark,curated:agros,False,agros,fields,fields
+curated:aiebat_mark,curated:aiebat,False,aiebat,he said,he said
+curated:ait_mark,curated:ait_said,False,ait,said,said
+curated:alabastrum_mark,curated:alabastrum_matt,False,alabastrum,alabaster box,alabaster box
+curated:alexandri_mark,curated:alexandri_1macc,False,Alexandri,of Alexander,of Alexander
+curated:alia_mark,curated:alia_lev,False,alia,other,other
+curated:aliam_mark,curated:aliam,False,aliam,another,another
+curated:alii_mark,curated:alii,False,Alii,others,others
+curated:aliis_mark,curated:aliis,False,aliis,other(s),other(s)
+curated:alioquin_mark,curated:alioquin,False,alioquin,otherwise,otherwise
+curated:alios_mark,curated:alios,False,Alios,others,others
+curated:aliquem_mark,curated:aliquem,False,aliquem,someone,someone
+curated:aliquid_mark,curated:aliquid_lev,False,aliquid,anything (something),anything (something)
+curated:aliud_mark,curated:aliud,False,Aliud,other / something else,other / something else
+curated:alium_mark,curated:alium,False,alium,another,another
+curated:alius_mark,curated:alius_1sam,False,alius,other,other
+curated:aliae_mark,curated:aliae,False,aliæ,other(s),other(s)
+curated:alphaei_mark,curated:alphaei_matt,False,Alphæi,of Alphaeus,of Alphaeus
+curated:alterutrum_mark,curated:alterutrum_1sam,False,alterutrum,one another,one another
+curated:altissimi_mark,curated:altissimi,False,altissimi,of the Most High,of the Most High
+curated:altitudinem_mark,curated:altitudinem_1sam,False,altitudinem,height,height
+curated:ambula_mark,curated:ambula_eccl,False,ambula,walk!,walk!
+curated:ambulabat_mark,curated:ambulabat,False,ambulabat,was walking,was walking
+curated:ambulans_mark,curated:ambulans,False,ambulans,walking,walking
+curated:ambulant_mark,curated:ambulant_3kgs,False,ambulant,walk,walk
+curated:ambulantem_mark,curated:ambulantem_hab,False,ambulantem,walking,walking
+curated:ambulantes_mark,curated:ambulantes,False,ambulantes,walking,walking
+curated:ambulare_mark,curated:ambulare,False,ambulare,to walk,to walk
+curated:ambularet_mark,curated:ambularet_3kgs,False,ambularet,(he) should walk,(he) should walk
+curated:amen_mark,curated:amen,False,Amen,amen (so be it),amen (so be it)
+curated:amictus_mark,curated:amictus_1sam,False,amictus,covered,covered
+curated:amplius_mark,curated:amplius_num,False,amplius,more,more
+curated:amputa_mark,curated:amputa_ps,False,amputa,lop!,lop!
+curated:amputavit_mark,curated:amputavit_jdt,False,amputavit,she cut off,she cut off
+curated:an_mark,curated:an_num,False,an,or,or
+curated:ancilla_mark,curated:ancilla_1sam,False,ancilla,handmaid,handmaid
+curated:ancillis_mark,curated:ancillis_2sam,False,ancillis,handmaids,handmaids
+curated:andream_mark,curated:andream_matt,False,Andream,Andrew,Andrew
+curated:andreas_mark,curated:andreas_matt,False,Andreas,Andrew,Andrew
+curated:angariaverunt_mark,curated:angariaverunt_matt,False,angariaverunt,they pressed,they pressed
+curated:angeli_mark,curated:angeli_matt,False,angeli,angels,angels
+curated:angelis_mark,curated:angelis_job,False,angelis,angels,angels
+curated:angelos_mark,curated:angelos_ps,False,angelos,angels,angels
+curated:angelum_mark,curated:angelum,False,angelum,angel (messenger),angel (messenger)
+curated:anguli_mark,curated:anguli,False,anguli,corners,corners
+curated:anima_mark,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:animam_mark,curated:animam_num,False,animam,soul (self),soul (self)
+curated:animae_mark,curated:animae_ps,False,animæ,of the soul / living beings,of the soul / living beings
+curated:animaequior_mark,curated:animaequior_bar,False,Animæquior,of good comfort (courage),of good comfort (courage)
+curated:annis_mark,curated:annis_num,False,annis,years,years
+curated:annorum_mark,curated:annorum,False,annorum,years old,years old
+curated:annuntia_mark,curated:annuntia_isa,False,annuntia,announce!,announce!
+curated:ante_mark,curated:ante_before_lev,False,ante,before (in front of),before (in front of)
+curated:apertos_mark,curated:apertos,False,apertos,open(ed),open(ed)
+curated:apertae_mark,curated:apertae_job,False,apertæ,opened,opened
+curated:apparuit_mark,curated:apparuit,False,apparuit,appeared,appeared
+curated:applicuerunt_mark,curated:applicuerunt_2chr,False,applicuerunt,brought forward,brought forward
+curated:apposuerunt_mark,curated:apposuerunt_1sam,False,apposuerunt,they did (again),they did (again)
+curated:apprehendens_mark,curated:apprehendens,False,apprehendens,seizing,seizing
+curated:apprehendentes_mark,curated:apprehendentes_2chr,False,apprehendentes,seize,seize
+curated:apprehenderit_mark,curated:apprehenderit_b1,False,apprehenderit,will have seized,will have seized
+curated:apprehensa_mark,w:apprehens,False,apprehensa,"seize (upon), grasp, cling to, lay hold of","seize (upon), grasp, cling to, lay hold of"
+curated:apprehensum_mark,curated:apprehensum_4kgs,False,apprehensum,seized,seized
+curated:appropinquavit_mark,curated:appropinquavit_job,False,appropinquavit,approached,approached
+curated:apud_mark,curated:apud_with,False,Apud,with,with
+curated:aqua_mark,curated:aqua,False,aqua,water,water
+curated:aquas_mark,curated:aquas_b1,False,aquas,waters,waters
+curated:aquae_mark,curated:aquae,False,aquæ,of water / waters,of water / waters
+curated:arbores_mark,curated:arbores,False,arbores,trees,trees
+curated:arboribus_mark,curated:arboribus_num,False,arboribus,trees,trees
+curated:arescit_mark,curated:arescit_job,False,arescit,becomes dry,becomes dry
+curated:aridam_mark,curated:aridam_ps,False,aridam,dry land,dry land
+curated:arimathaea_mark,curated:arimathaea_matt,False,Arimathæa,Arimathea,Arimathea
+curated:aromata_mark,curated:aromata_3kgs,False,aromata,spices,spices
+curated:aruit_mark,curated:aruit_job,False,aruit,became dry,became dry
+curated:ascendens_mark,curated:ascendens_josh,False,ascendens,going up,going up
+curated:ascendentem_mark,curated:ascendentem,False,ascendentem,going up / rising,going up / rising
+curated:ascendentes_mark,curated:ascendentes,False,ascendentes,going up / ascending,going up / ascending
+curated:ascenderant_mark,curated:ascenderant,False,ascenderant,had gone up,had gone up
+curated:ascendere_mark,curated:ascendere,False,ascendere,to go up / mount,to go up / mount
+curated:ascenderet_mark,curated:ascenderet,False,ascenderet,was going up,was going up
+curated:ascenderunt_mark,curated:ascenderunt,False,ascenderunt,came up,came up
+curated:ascendimus_mark,curated:ascendimus,False,ascendimus,we went up,we went up
+curated:ascendisset_mark,curated:ascendisset,False,ascendisset,had gone up,had gone up
+curated:ascendit_mark,curated:ascendit,False,ascendit,went up,went up
+curated:asinaria_mark,curated:asinaria_matt,False,asinaria,"turned by an ass, millstone","turned by an ass, millstone"
+curated:aspice_mark,curated:aspice,False,aspice,look,look
+curated:aspiciebant_mark,curated:aspiciebant_2macc,False,aspiciebant,were looking out,were looking out
+curated:aspiciebat_mark,curated:aspiciebat_1sam,False,aspiciebat,looked upon,looked upon
+curated:aspiciens_mark,curated:aspiciens,False,aspiciens,looking (at),looking (at)
+curated:aspicientes_mark,curated:aspicientes_1macc,False,aspicientes,seeing,seeing
+curated:assumens_mark,curated:assumens,False,assumens,taking,taking
+curated:assumit_mark,curated:assumit_matt,False,assumit,"takes, takes with him","takes, takes with him"
+curated:assumunt_mark,curated:assumunt_jer,False,assumunt,they take up (use),they take up (use)
+curated:astabant_mark,curated:astabant_2macc,False,astabant,were standing by,were standing by
+curated:at_mark,curated:at,False,At,but,but
+curated:atrio_mark,curated:atrio,False,atrio,court,court
+curated:atrium_mark,curated:atrium_3kgs,False,atrium,court,court
+curated:attulerunt_mark,curated:attulerunt,False,attulerunt,they brought,they brought
+curated:attuli_mark,curated:attuli_2sam,False,attuli,I have brought,I have brought
+curated:attulit_mark,curated:attulit,False,attulit,brought,brought
+curated:audacter_mark,curated:audacter_2sam,False,audacter,boldly,boldly
+curated:audebat_mark,curated:audebat,False,audebat,dared,dared
+curated:audi_mark,curated:audi,False,Audi,hear!,hear!
+curated:audiant_mark,curated:audiant,False,audiant,may hear,may hear
+curated:audiat_mark,curated:audiat_num,False,audiat,may hear (obey),may hear (obey)
+curated:audiatis_mark,curated:audiatis_jer,False,audiatis,you (pl.) may hear,you (pl.) may hear
+curated:audiebant_mark,curated:audiebant_3kgs,False,audiebant,heard,heard
+curated:audiebat_mark,curated:audiebat,False,audiebat,heard (was hearing),heard (was hearing)
+curated:audiendi_mark,curated:audiendi_amos,False,audiendi,to be heard,to be heard
+curated:audientes_mark,curated:audientes,False,audientes,hearing,hearing
+curated:audierat_mark,curated:audierat,False,audierat,had heard,had heard
+curated:audierint_mark,curated:audierint_isa,False,audierint,they will have heard,they will have heard
+curated:audieritis_mark,curated:audieritis_isa,False,audieritis,you (pl.) will have heard,you (pl.) will have heard
+curated:audire_mark,curated:audire_jdg,False,audire,to hear,to hear
+curated:audissent_mark,curated:audissent_1sam,False,audissent,had heard,had heard
+curated:audisset_mark,curated:audisset_3kgs,False,audisset,had heard,had heard
+curated:audistis_mark,curated:audistis,False,Audistis,you (pl.) heard,you (pl.) heard
+curated:audite_mark,curated:audite,False,Audite,hear!,hear!
+curated:auditis_mark,curated:auditis,False,auditis,having been heard,having been heard
+curated:audito_mark,curated:audito,False,audito,having heard,having heard
+curated:auditum_mark,curated:auditum_neh,False,auditum,heard (auditum est: it is reported),heard (auditum est: it is reported)
+curated:audiunt_mark,curated:audiunt,False,audiunt,hear / listen to,hear / listen to
+curated:audivimus_mark,curated:audivimus,False,audivimus,we heard,we heard
+curated:audivit_mark,curated:audivit,False,audivit,heard,heard
+curated:auferetur_mark,curated:auferetur,False,auferetur,shall be taken away,shall be taken away
+curated:aufert_mark,curated:aufert_job,False,aufert,takes away,takes away
+curated:aures_mark,curated:aures,False,aures,ears,ears
+curated:auriculam_mark,curated:auriculam_1chr,False,auriculam,ear,ear
+curated:aut_mark,curated:aut,False,Aut,or,or
+curated:autem_mark,curated:autem_and,False,autem,and,and
+curated:avaritiae_mark,curated:avaritiae_isa,False,avaritiæ,greed (avarice),greed (avarice)
+curated:ave_mark,curated:ave_matt,False,Ave,hail,hail
+curated:aves_mark,curated:aves,False,aves,birds,birds
+curated:azyma_mark,curated:azyma_1chr,False,azyma,unleavened bread,unleavened bread
+curated:azymorum_mark,curated:azymorum,False,azymorum,of unleavened (breads),of unleavened (breads)
+curated:baptismum_mark,curated:baptismum_neh,False,baptismum,washing (baptism),washing (baptism)
+curated:baptismus_mark,curated:baptismus_matt,False,Baptismus,baptism,baptism
+curated:baptista_mark,curated:baptista_matt,False,Baptista,the Baptist,the Baptist
+curated:baptistam_mark,curated:baptistam_matt,False,Baptistam,the Baptist,the Baptist
+curated:baptistae_mark,curated:baptistae_matt,False,Baptistæ,of the Baptist,of the Baptist
+curated:baptizabantur_mark,curated:baptizabantur_matt,False,baptizabantur,they were being baptized,they were being baptized
+curated:baptizabit_mark,curated:baptizabit_matt,False,baptizabit,he will baptize,he will baptize
+curated:baptizari_mark,curated:baptizari_matt,False,baptizari,to be baptized,to be baptized
+curated:baptizatus_mark,curated:baptizatus_matt,False,baptizatus,baptized,baptized
+curated:barabbam_mark,curated:barabbam_matt,False,Barabbam,Barabbas,Barabbas
+curated:beelzebub_mark,curated:beelzebub_4kgs,False,Beelzebub,Beelzebub (proper name: Baal-zebub),Beelzebub (proper name: Baal-zebub)
+curated:bella_mark,curated:bella,False,bella,wars,wars
+curated:bellorum_mark,curated:bellorum,False,bellorum,of the wars,of the wars
+curated:bene_mark,curated:bene,False,Bene,well,well
+curated:benedicens_mark,curated:benedicens,False,benedicens,blessing,blessing
+curated:benedicti_mark,curated:benedicti_1sam,False,benedicti,blessed,blessed
+curated:benedictum_mark,curated:benedictum_1sam,False,benedictum,blessed,blessed
+curated:benedictus_mark,curated:benedictus,False,benedictus,blessed,blessed
+curated:benedixit_mark,curated:benedixit,False,benedixit,he/she blessed,he/she blessed
+curated:benefacere_mark,curated:benefacere_prov,False,benefacere,to do good,to do good
+curated:bestiis_mark,curated:bestiis,False,bestiis,to the beasts,to the beasts
+curated:bethania_mark,curated:bethania_matt,False,Bethania,"Bethania, Bethany","Bethania, Bethany"
+curated:bethaniam_mark,curated:bethaniam_matt,False,Bethaniam,"Bethania, Bethany","Bethania, Bethany"
+curated:bibam_mark,curated:bibam_2sam,False,bibam,I may drink,I may drink
+curated:bibere_mark,curated:bibere,False,bibere,to drink,to drink
+curated:biberint_mark,curated:biberint,False,biberint,will have drunk,will have drunk
+curated:biberunt_mark,curated:biberunt,False,biberunt,drank,drank
+curated:bibetis_mark,curated:bibetis,False,bibetis,you shall drink,you shall drink
+curated:bibit_mark,curated:bibit_3kgs,False,bibit,drank,drank
+curated:biduum_mark,curated:biduum,False,biduum,two days,two days
+curated:bis_mark,curated:bis,False,bis,twice,twice
+curated:bivio_mark,w:bivi,False,bivio,"meet of 2 roads, crossroad","meet of 2 roads, crossroad"
+curated:blasphemabant_mark,curated:blasphemabant_matt,False,blasphemabant,they were blaspheming,they were blaspheming
+curated:blasphemat_mark,curated:blasphemat_matt,False,blasphemat,blasphemes,blasphemes
+curated:blasphemaverint_mark,curated:blasphemaverint_b1,False,blasphemaverint,have blasphemed,have blasphemed
+curated:blasphemaverit_mark,curated:blasphemaverit,False,blasphemaverit,has blasphemed,has blasphemed
+curated:blasphemia_mark,curated:blasphemia_ezek,False,blasphemia,blasphemy,blasphemy
+curated:blasphemiam_mark,curated:blasphemiam_2chr,False,blasphemiam,blasphemy,blasphemy
+curated:blasphemiae_mark,curated:blasphemiae_4kgs,False,blasphemiæ,of blasphemy,of blasphemy
+curated:bonam_mark,curated:bonam,False,bonam,good,good
+curated:bone_mark,curated:bone_tob,False,bone,good,good
+curated:bonum_mark,curated:bonum,False,Bonum,good,good
+curated:bonus_mark,curated:bonus_3kgs,False,bonus,good,good
+curated:calamo_mark,curated:calamo_ezek,False,calamo,with a measuring reed,with a measuring reed
+curated:calice_mark,curated:calice_2sam,False,calice,cup,cup
+curated:calicem_mark,curated:calicem_ps,False,Calicem,cup,cup
+curated:calvariae_mark,curated:calvariae_matt,False,Calvariæ,skull,skull
+curated:cameli_mark,curated:cameli,False,cameli,camels,camels
+curated:camelum_mark,curated:camelum,False,camelum,camel,camel
+curated:candelabrum_mark,curated:candelabrum,False,candelabrum,lampstand,lampstand
+curated:candida_mark,curated:candida_eccl,False,candida,white,white
+curated:canibus_mark,curated:canibus,False,canibus,dogs,dogs
+curated:cantavit_mark,curated:cantavit_jdt,False,cantavit,sang,sang
+curated:cantet_mark,curated:cantet_ps,False,cantet,may sing,may sing
+curated:caperent_mark,curated:caperent_1sam,False,caperent,they might take,they might take
+curated:caperet_mark,curated:caperet_2chr,False,caperet,he-goat,he-goat
+curated:capharnaum_mark,curated:capharnaum_matt,False,Capharnaum,Capharnaum,Capharnaum
+curated:capita_mark,curated:capita,False,capita,heads,heads
+curated:capite_mark,curated:capite_head_job,False,capite,head,head
+curated:caput_mark,curated:caput_1sam,False,Caput,head,head
+curated:carcere_mark,curated:carcere,False,carcere,prison,prison
+curated:carissimum_mark,curated:carissimum_sir,False,carissimum,"dear, beloved (costly, precious, valued)","dear, beloved (costly, precious, valued)"
+curated:carne_mark,curated:carne,False,carne,flesh,flesh
+curated:caro_mark,curated:caro,False,caro,flesh,flesh
+curated:castella_mark,curated:castella,False,castella,fortified places (forts),fortified places (forts)
+curated:castellum_mark,curated:castellum_2macc,False,castellum,redoubt,redoubt
+curated:catelli_mark,curated:catelli_matt,False,catelli,"whelps, little dogs","whelps, little dogs"
+curated:catenas_mark,curated:catenas,False,catenas,chains,chains
+curated:catenis_mark,curated:catenis,False,catenis,with chains,with chains
+curated:cathedras_mark,curated:cathedras_matt,False,cathedras,"chairs, seats","chairs, seats"
+curated:causae_mark,curated:causae_2sam,False,causæ,(what) matter,(what) matter
+curated:caute_mark,curated:caute_tob,False,caute,cautiously,cautiously
+curated:cavete_mark,curated:cavete,False,Cavete,beware! / take care!,beware! / take care!
+curated:ceciderunt_mark,curated:ceciderunt,False,ceciderunt,fell,fell
+curated:cecidit_mark,curated:cecidit,False,cecidit,fell,fell
+curated:centies_mark,curated:centies_eccl,False,centies,a hundred times,a hundred times
+curated:centum_mark,curated:centum_1chr,False,centum,a hundred,a hundred
+curated:centurio_mark,curated:centurio_matt,False,centurio,centurion,centurion
+curated:cessavit_mark,curated:cessavit,False,cessavit,ceased,ceased
+curated:ceteris_mark,curated:ceteris_num,False,ceteris,other (the rest),other (the rest)
+curated:christi_mark,curated:christi_matt,False,Christi,of Christ,of Christ
+curated:christum_mark,curated:christum_2sam,False,Christum,anointed,anointed
+curated:christus_mark,curated:christus_matt,False,Christus,"Christ, Anointed One","Christ, Anointed One"
+curated:cibos_mark,curated:cibos_2chr,False,cibos,food,food
+curated:circa_mark,curated:circa,False,circa,around,around
+curated:circuibat_mark,curated:circuibat_3kgs,False,circuibat,went around,went around
+curated:circuitu_mark,curated:circuitu_4kgs,False,circuitu,surrounding area,surrounding area
+curated:circumdedit_mark,curated:circumdedit,False,circumdedit,put around,put around
+curated:circumspiciebat_mark,curated:circumspiciebat_tob,False,circumspiciebat,looked around,looked around
+curated:circumspicientes_mark,curated:circumspicientes_sir,False,circumspicientes,looking around,looking around
+curated:cito_mark,curated:cito,False,cito,quickly,quickly
+curated:civitas_mark,curated:civitas,False,civitas,city,city
+curated:civitate_mark,curated:civitate,False,civitate,city,city
+curated:civitatem_mark,curated:civitatem,False,civitatem,city,city
+curated:civitates_mark,curated:civitates,False,civitates,cities,cities
+curated:civitatibus_mark,curated:civitatibus_cities,False,civitatibus,cities,cities
+curated:clamabant_mark,curated:clamabant_3kgs,False,clamabant,cried out,cried out
+curated:clamabat_mark,curated:clamabat_4kgs,False,clamabat,cried out,cried out
+curated:clamans_mark,curated:clamans_2sam,False,clamans,crying out,crying out
+curated:clamantis_mark,curated:clamantis_isa,False,clamantis,of proclaiming,of proclaiming
+curated:clamare_mark,curated:clamare,False,clamare,to cry out,to cry out
+curated:clamaverunt_mark,curated:clamaverunt_judg,False,clamaverunt,they cried (out),they cried (out)
+curated:clare_mark,curated:clare,False,clare,clearly,clearly
+curated:claudum_mark,curated:claudum,False,claudum,lame,lame
+curated:cogitabant_mark,curated:cogitabant_neh,False,cogitabant,they were thinking (plotting),they were thinking (plotting)
+curated:cogitantes_mark,curated:cogitantes,False,cogitantes,devising,devising
+curated:cogitarent_mark,curated:cogitarent_wis,False,cogitarent,they were planning (thinking),they were planning (thinking)
+curated:cogitationes_mark,curated:cogitationes,False,cogitationes,thoughts,thoughts
+curated:cogitatis_mark,curated:cogitatis_mic,False,cogitatis,you (pl.) devise,you (pl.) devise
+curated:cognatione_mark,curated:cognatione_num,False,cognatione,kindred (family),kindred (family)
+curated:cognito_mark,curated:cognito_2macc,False,cognito,having learned,having learned
+curated:cognoscens_mark,curated:cognoscens,False,cognoscens,recognising,recognising
+curated:cognoscetis_mark,curated:cognoscetis,False,cognoscetis,you (pl.) will know,you (pl.) will know
+curated:cognoscitis_mark,curated:cognoscitis_jdt,False,cognoscitis,you (pl.) know,you (pl.) know
+curated:cognoverunt_mark,curated:cognoverunt,False,cognoverunt,have known,have known
+curated:cognovissent_mark,curated:cognovissent,False,cognovissent,had realized / perceived,had realized / perceived
+curated:cognovisset_mark,curated:cognovisset_3kgs,False,cognovisset,(he) had recognized,(he) had recognized
+curated:cohortem_mark,curated:cohortem_matt,False,cohortem,"cohort, band of soldiers","cohort, band of soldiers"
+curated:colaphis_mark,curated:colaphis_matt,False,colaphis,blow with fist,blow with fist
+curated:collo_mark,curated:collo,False,collo,neck,neck
+curated:coloni_mark,curated:coloni,False,Coloni,tenants (settlers),tenants (settlers)
+curated:columbam_mark,curated:columbam,False,columbam,dove,dove
+curated:columbas_mark,curated:columbas_matt,False,columbas,doves,doves
+curated:colunt_mark,curated:colunt,False,colunt,worship / revere,worship / revere
+curated:comederunt_mark,curated:comederunt,False,comederunt,ate,ate
+curated:comedunt_mark,curated:comedunt,False,comedunt,eat,eat
+curated:comminatus_mark,curated:comminatus,False,comminatus,threatened,threatened
+curated:compedes_mark,curated:compedes_sir,False,compedes,"shackles , fetters","shackles , fetters"
+curated:compedibus_mark,curated:compedibus_2sam,False,compedibus,fetters,fetters
+curated:complacui_mark,curated:complacui_2sam,False,complacui,I pleased,I pleased
+curated:complexus_mark,curated:complexus_2macc,False,complexus,having embraced,having embraced
+curated:componentes_mark,curated:componentes_ezra,False,componentes,repairing (putting together),repairing (putting together)
+curated:comprehendere_mark,curated:comprehendere_dan,False,comprehendere,to catch,to catch
+curated:concessit_mark,curated:concessit_1sam,False,concessit,allowed,allowed
+curated:concidens_mark,curated:concidens,False,concidens,cutting up,cutting up
+curated:concilio_mark,curated:concilio_ps,False,concilio,council (assembly),council (assembly)
+curated:concilium_mark,curated:concilium,False,concilium,council (company),council (company)
+curated:concitaverunt_mark,curated:concitaverunt,False,concitaverunt,stirred up,stirred up
+curated:concupiscentiae_mark,curated:concupiscentiae,False,concupiscentiæ,of lust (craving),of lust (craving)
+curated:concurrerunt_mark,curated:concurrerunt_jdt,False,concurrerunt,ran together,ran together
+curated:condemnabitur_mark,curated:condemnabitur,False,condemnabitur,shall be condemned,shall be condemned
+curated:condemnaverunt_mark,curated:condemnaverunt_dan,False,condemnaverunt,they condemned,they condemned
+curated:confestim_mark,curated:confestim,False,confestim,immediately,immediately
+curated:confidentes_mark,curated:confidentes,False,confidentes,trusting,trusting
+curated:confitentes_mark,curated:confitentes_3kgs,False,confitentes,confessing,confessing
+curated:confundetur_mark,curated:confundetur_ps,False,confundetur,will be poured,will be poured
+curated:confusus_mark,curated:confusus_ps,False,confusus,put to shame (confounded),put to shame (confounded)
+curated:congregabit_mark,curated:congregabit,False,congregabit,will gather,will gather
+curated:congregata_mark,curated:congregata,False,congregata,gathered,gathered
+curated:conjunxit_mark,curated:conjunxit_matt,False,conjunxit,connected,connected
+curated:conquirentes_mark,curated:conquirentes_sir,False,conquirentes,seeking out,seeking out
+curated:consiliis_mark,curated:consiliis_2chr,False,consiliis,counsels,counsels
+curated:consilium_mark,curated:consilium_2sam,False,consilium,counsel,counsel
+curated:conspuere_mark,curated:conspuere_job,False,conspuere,to spit on,to spit on
+curated:consueverat_mark,curated:consueverat,False,consueverat,had been accustomed,had been accustomed
+curated:consurgent_mark,curated:consurgent_2chr,False,consurgent,rise,rise
+curated:continuerunt_mark,curated:continuerunt_isa,False,continuerunt,they have secured,they have secured
+curated:continuo_mark,curated:continuo_wis,False,continuo,immediately (at once),immediately (at once)
+curated:contra_mark,curated:contra_against,False,contra,against,against
+curated:contrarius_mark,curated:contrarius_wis,False,contrarius,contrary (opposed),contrary (opposed)
+curated:contristare_mark,curated:contristare_2sam,False,contristare,to grieve,to grieve
+curated:contristari_mark,curated:contristari_neh,False,contristari,be sorrowful (grieve),be sorrowful (grieve)
+curated:contristatus_mark,curated:contristatus_2sam,False,contristatus,grieved,grieved
+curated:contumeliis_mark,curated:contumeliis_prov,False,contumeliis,reproaches (indignities),reproaches (indignities)
+curated:conturbati_mark,curated:conturbati,False,conturbati,troubled / dismayed,troubled / dismayed
+curated:conturbavit_mark,curated:conturbavit,False,conturbavit,threw into confusion,threw into confusion
+curated:convenerunt_mark,curated:convenerunt,False,convenerunt,came together,came together
+curated:conveniebant_mark,curated:conveniebant,False,conveniebant,fitted / matched,fitted / matched
+curated:convenientes_mark,curated:convenientes_sir,False,convenientes,being appropriate to,being appropriate to
+curated:convenit_mark,w:conveni,False,convenit,"be appropriate to, fit, be correctly shaped/consistent","be appropriate to, fit, be correctly shaped/consistent"
+curated:conveniunt_mark,curated:conveniunt_sir,False,conveniunt,"be appropriate to, fit, be correctly shaped, consistent","be appropriate to, fit, be correctly shaped, consistent"
+curated:conversus_mark,curated:conversus,False,conversus,turned (toward),turned (toward)
+curated:convertantur_mark,curated:convertantur_ps,False,convertantur,may they be turned back,may they be turned back
+curated:convocans_mark,curated:convocans_2macc,False,convocans,calling together,calling together
+curated:convocata_mark,curated:convocata,False,convocata,having called together,having called together
+curated:convocatis_mark,curated:convocatis,False,convocatis,(having been) called together,(having been) called together
+curated:cophinos_mark,curated:cophinos_matt,False,cophinos,basket,basket
+curated:cor_mark,curated:cor_2chr,False,cor,heart,heart
+curated:coram_mark,curated:coram_num,False,coram,before,before
+curated:corde_mark,curated:corde_2chr,False,corde,heart,heart
+curated:cordibus_mark,curated:cordibus_deu,False,cordibus,hearts,hearts
+curated:cordis_mark,curated:cordis_3kgs,False,cordis,of the heart,of the heart
+curated:coronam_mark,curated:coronam,False,coronam,crown / molding (rim),crown / molding (rim)
+curated:corpore_mark,curated:corpore,False,corpore,body,body
+curated:corpus_mark,curated:corpus,False,corpus,body,body
+curated:coegit_mark,curated:coegit_2sam,False,coëgit,pressed,pressed
+curated:creaturae_mark,curated:creaturae_tob,False,creaturæ,creatures,creatures
+curated:crebro_mark,curated:crebro_eccl,False,crebro,frequently,frequently
+curated:credamus_mark,curated:credamus_jdt,False,credamus,let us believe,let us believe
+curated:crede_mark,curated:crede_sir,False,crede,"trust, entrust (commit)","trust, entrust (commit)"
+curated:credenti_mark,curated:credenti_ezek,False,credenti,believer,believer
+curated:crediderint_mark,curated:crediderint,False,crediderint,(if) they (will not) believe,(if) they (will not) believe
+curated:crediderit_mark,curated:crediderit_sir,False,crediderit,will have believed,will have believed
+curated:credideritis_mark,curated:credideritis_isa,False,credideritis,you (pl.) will have believed,you (pl.) will have believed
+curated:crediderunt_mark,curated:crediderunt,False,crediderunt,believed,believed
+curated:credidistis_mark,curated:credidistis,False,credidistis,you believed,you believed
+curated:credite_mark,curated:credite_2chr,False,credite,trust,trust
+curated:credo_mark,curated:credo_tob,False,Credo,I believe,I believe
+curated:cruce_mark,curated:cruce,False,cruce,gallows / cross,gallows / cross
+curated:crucem_mark,curated:crucem_esth,False,crucem,gallows (cross),gallows (cross)
+curated:crucifigerent_mark,curated:crucifigerent_matt,False,crucifigerent,they might crucify,they might crucify
+curated:crucifigeretur_mark,curated:crucifigeretur_matt,False,crucifigeretur,he was being crucified,he was being crucified
+curated:crucifixerunt_mark,curated:crucifixerunt_2sam,False,crucifixerunt,crucified,crucified
+curated:crucifixi_mark,curated:crucifixi_matt,False,crucifixi,crucified,crucified
+curated:cucurrit_mark,curated:cucurrit,False,cucurrit,ran,ran
+curated:cui_mark,curated:cui_to_him,False,Cui,to him,to him
+curated:cuiquam_mark,curated:cuiquam,False,cuiquam,to anyone,to anyone
+curated:cujus_mark,curated:cujus_num,False,Cujus,whose,whose
+curated:cum_mark,curated:cum_with,False,Cum,with,with
+curated:cumque_mark,curated:cumque,False,Cumque,and when,and when
+curated:curaret_mark,curated:curaret_4kgs,False,curaret,(he) would heal,(he) would heal
+curated:curas_mark,curated:curas_2sam,False,curas,you care,you care
+curated:curavit_mark,curated:curavit_3kgs,False,curavit,repaired,repaired
+curated:currens_mark,curated:currens,False,Currens,running,running
+curated:custodiebat_mark,curated:custodiebat_job,False,custodiebat,was guarding,was guarding
+curated:cyrenaeum_mark,curated:cyrenaeum_matt,False,Cyrenæum,Cyrenean,Cyrenean
+curated:caeci_mark,curated:caeci_isa,False,cæci,blind person,blind person
+curated:caecitate_mark,curated:caecitate,False,cæcitate,blindness,blindness
+curated:caecum_mark,curated:caecum,False,cæcum,blind,blind
+curated:caecus_mark,curated:caecus,False,Cæcus,blind,blind
+curated:caedebant_mark,curated:caedebant_4kgs,False,cædebant,were cutting,were cutting
+curated:caedentes_mark,curated:caedentes,False,cædentes,cutting,cutting
+curated:caedere_mark,curated:caedere_3kgs,False,cædere,to cut,to cut
+curated:caeli_mark,curated:caeli_josh,False,cæli,of heaven,of heaven
+curated:caelis_mark,curated:caelis_1sam,False,cælis,heavens,heavens
+curated:caelo_mark,curated:caelo_deu,False,cælo,heaven,heaven
+curated:caelos_mark,curated:caelos_1chr,False,cælos,heavens,heavens
+curated:caelum_mark,curated:caelum,False,Cælum,heaven / sky,heaven / sky
+curated:caesareae_mark,curated:caesareae_matt,False,Cæsareæ,of Caesarea,of Caesarea
+curated:caesari_mark,curated:caesari_matt,False,Cæsari,Caesar,Caesar
+curated:caesaris_mark,curated:caesaris_matt,False,Cæsaris,Caesar,Caesar
+curated:caesum_mark,curated:caesum_jer,False,cæsum,comma,comma
+curated:coenaculum_mark,curated:coenaculum_3kgs,False,cœnaculum,upper room,upper room
+curated:coenam_mark,curated:coenam_jdt,False,cœnam,supper,supper
+curated:coenis_mark,curated:coenis_matt,False,cœnis,you dine,you dine
+curated:coeperunt_mark,curated:coeperunt,False,cœperunt,began,began
+curated:coepit_mark,curated:coepit,False,cœpit,began,began
+curated:da_mark,curated:da_give_1sam,False,Da,give,give
+curated:dabant_mark,curated:dabant_4kgs,False,dabant,gave,gave
+curated:dabat_mark,curated:dabat,False,dabat,gave,gave
+curated:dabimus_mark,curated:dabimus,False,dabimus,we will give,we will give
+curated:dabit_mark,curated:dabit,False,dabit,will give,will give
+curated:dabitur_mark,curated:dabitur_num,False,dabitur,shall be given,shall be given
+curated:dabo_mark,curated:dabo,False,dabo,I will give,I will give
+curated:dabunt_mark,curated:dabunt,False,dabunt,will give,will give
+curated:dare_mark,curated:dare,False,dare,to give,to give
+curated:daret_mark,curated:daret_deu,False,daret,he might give,he might give
+curated:dari_mark,curated:dari,False,dari,to be given,to be given
+curated:data_mark,curated:data,False,data,given,given
+curated:date_mark,curated:date,False,Date,give!,give!
+curated:datum_mark,curated:datum,False,datum,given,given
+curated:daturos_mark,curated:daturos,False,daturos,(would) give,(would) give
+curated:david_mark,curated:david_1sam,False,David,David (proper name),David (proper name)
+curated:de_mark,curated:de_from,False,De,from,from
+curated:debet_mark,curated:debet,False,debet,ought (must),ought (must)
+curated:debilem_mark,curated:debilem_2macc,False,debilem,weakened,weakened
+curated:decapoli_mark,curated:decapoli_matt,False,Decapoli,Decapolis,Decapolis
+curated:decem_mark,curated:decem_2chr,False,decem,ten,ten
+curated:deceptio_mark,curated:deceptio_wis,False,deceptio,deception (snare),deception (snare)
+curated:decidentes_mark,curated:decidentes_wis,False,decidentes,falling down,falling down
+curated:decollavit_mark,curated:decollavit_matt,False,decollavit,beheaded,beheaded
+curated:dederat_mark,curated:dederat,False,Dederat,had given,had given
+curated:dederit_mark,curated:dederit_num_b1,False,dederit,will have given,will have given
+curated:dedit_mark,curated:dedit,False,dedit,gave,gave
+curated:deest_mark,curated:deest,False,deest,is lacking,is lacking
+curated:deficient_mark,curated:deficient_2sam,False,deficient,will fail,will fail
+curated:defuncta_mark,curated:defuncta_jdt,False,defuncta,dead,dead
+curated:dei_mark,curated:dei_num,False,Dei,of God,of God
+curated:deinde_mark,curated:deinde,False,Deinde,then,then
+curated:delicti_mark,curated:delicti,False,delicti,of the offense (guilt),of the offense (guilt)
+curated:denarium_mark,curated:denarium_matt,False,denarium,denarius,denarius
+curated:dentibus_mark,curated:dentibus,False,dentibus,teeth,teeth
+curated:denuo_mark,curated:denuo,False,denuo,anew (again),anew (again)
+curated:deo_mark,curated:deo_god,False,Deo,God,God
+curated:deorsum_mark,curated:deorsum,False,deorsum,below,below
+curated:deponens_mark,curated:deponens_sir,False,deponens,puting,puting
+curated:deprecabantur_mark,curated:deprecabantur_2macc,False,deprecabantur,were averting by prayer,were averting by prayer
+curated:deprecabatur_mark,curated:deprecabatur_tob,False,deprecabatur,besought,besought
+curated:deprecans_mark,curated:deprecans_2macc,False,deprecans,averting by prayer,averting by prayer
+curated:deprecari_mark,curated:deprecari,False,deprecari,to entreat,to entreat
+curated:dereliquisti_mark,curated:dereliquisti,False,dereliquisti,you forsook,you forsook
+curated:des_mark,curated:des,False,des,may give,may give
+curated:descendat_mark,curated:descendat_4kgs,False,descendat,let (him) come down,let (him) come down
+curated:descendens_mark,curated:descendens,False,descendens,descending,descending
+curated:descendentem_mark,curated:descendentem_2chr,False,descendentem,descendant,descendant
+curated:descendentibus_mark,curated:descendentibus_ps,False,descendentibus,descending,descending
+curated:descenderant_mark,curated:descenderant_1chr,False,descenderant,had gone down,had gone down
+curated:desertis_mark,curated:desertis_job,False,desertis,left,left
+curated:deserto_mark,curated:deserto_lev,False,deserto,desert (wilderness),desert (wilderness)
+curated:desertum_mark,curated:desertum_num,False,desertum,desert,desert
+curated:desertus_mark,curated:desertus_jer,False,Desertus,left,left
+curated:desolationis_mark,curated:desolationis_2chr,False,desolationis,desolation,desolation
+curated:destruatur_mark,curated:destruatur_matt,False,destruatur,is demolished,is demolished
+curated:destruis_mark,curated:destruis_matt,False,destruis,you demolish,you demolish
+curated:detrimentum_mark,curated:detrimentum_sir,False,detrimentum,"diminishment, material reduction","diminishment, material reduction"
+curated:deum_mark,curated:deum_num,False,Deum,God,God
+curated:deus_mark,curated:deus_num,False,Deus,God,God
+curated:devorant_mark,curated:devorant_ps,False,devorant,they devour,they devour
+curated:dexteram_mark,curated:dexteram,False,dexteram,right (hand),right (hand)
+curated:dextris_mark,curated:dextris,False,dextris,right (sides),right (sides)
+curated:dic_mark,curated:dic,False,Dic,say!,say!
+curated:dicam_mark,curated:dicam,False,dicam,I shall say / should I say,I shall say / should I say
+curated:dicas_mark,curated:dicas,False,dicas,should say,should say
+curated:dicebant_mark,curated:dicebant,False,Dicebant,said,said
+curated:dicebat_mark,curated:dicebat,False,Dicebat,was saying,was saying
+curated:dicebatur_mark,curated:dicebatur_2sam,False,dicebatur,was called,was called
+curated:dicens_mark,curated:dicens,False,dicens,saying,saying
+curated:dicentem_mark,curated:dicentem,False,dicentem,saying,saying
+curated:dicentes_mark,curated:dicentes_1sam,False,dicentes,saying,saying
+curated:dicere_mark,curated:dicere,False,dicere,to say,to say
+curated:dicerent_mark,curated:dicerent_deu,False,dicerent,they should say,they should say
+curated:diceret_mark,curated:diceret_josh,False,diceret,might say,might say
+curated:dicet_mark,curated:dicet,False,dicet,shall say,shall say
+curated:dicis_mark,curated:dicis,False,dicis,you say,you say
+curated:dicit_mark,curated:dicit,False,dicit,says,says
+curated:dicite_mark,curated:dicite,False,dicite,tell!,tell!
+curated:dicitis_mark,curated:dicitis,False,dicitis,you say,you say
+curated:dico_mark,curated:dico_4kgs,False,dico,I tell,I tell
+curated:dicto_mark,curated:dicto_matt,False,dicto,said,said
+curated:dicunt_mark,curated:dicunt_ezra,False,Dicunt,say,say
+curated:die_mark,curated:die,False,die,on/in the day (abl.),on/in the day (abl.)
+curated:diebus_mark,curated:diebus_b1,False,diebus,days,days
+curated:diem_mark,curated:diem_b1,False,diem,day,day
+curated:dies_mark,curated:dies_days,False,dies,days,days
+curated:difficile_mark,curated:difficile,False,difficile,difficult / hard,difficult / hard
+curated:digitos_mark,curated:digitos_1chr,False,digitos,fingers (and toes),fingers (and toes)
+curated:dignus_mark,curated:dignus_job,False,dignus,worthy,worthy
+curated:dilectus_mark,curated:dilectus,False,dilectus,the beloved,the beloved
+curated:dilexit_mark,curated:dilexit,False,dilexit,he loved,he loved
+curated:diligere_mark,curated:diligere_tob,False,diligere,to love,to love
+curated:diliges_mark,curated:diliges,False,Diliges,you shall love,you shall love
+curated:diluculo_mark,curated:diluculo_josh,False,diluculo,at daybreak,at daybreak
+curated:dimidium_mark,curated:dimidium,False,dimidium,half,half
+curated:dimiserit_mark,curated:dimiserit_levfix,False,dimiserit,has let go (sent away),has let go (sent away)
+curated:dimiserunt_mark,curated:dimiserunt,False,dimiserunt,let go (sent away),let go (sent away)
+curated:dimisimus_mark,curated:dimisimus,False,dimisimus,we sent away,we sent away
+curated:dimisisset_mark,curated:dimisisset,False,dimisisset,had sent away,had sent away
+curated:dimisit_mark,curated:dimisit,False,dimisit,sent out / let go,sent out / let go
+curated:dimittam_mark,curated:dimittam_1sam,False,dimittam,I will let go,I will let go
+curated:dimittantur_mark,curated:dimittantur_sir,False,dimittantur,"send away, off (allow to go, let go)","send away, off (allow to go, let go)"
+curated:dimittat_mark,curated:dimittat,False,dimittat,(that) he let go,(that) he let go
+curated:dimitte_mark,curated:dimitte_1sam,False,dimitte,let go,let go
+curated:dimittendi_mark,curated:dimittendi_matt,False,dimittendi,to be sent away,to be sent away
+curated:dimittens_mark,curated:dimittens,False,dimittens,leaving (behind),leaving (behind)
+curated:dimittentes_mark,curated:dimittentes,False,dimittentes,forsaking (leaving),forsaking (leaving)
+curated:dimittere_mark,curated:dimittere,False,dimittere,to let go,to let go
+curated:dimitteret_mark,curated:dimitteret,False,dimitteret,(would) let go,(would) let go
+curated:dimittet_mark,curated:dimittet,False,dimittet,will let go,will let go
+curated:dimittite_mark,curated:dimittite,False,dimittite,let go!,let go!
+curated:dimittuntur_mark,curated:dimittuntur_matt,False,Dimittuntur,they are forgiven,they are forgiven
+curated:diripere_mark,curated:diripere_matt,False,diripere,to pull apart pieces,to pull apart pieces
+curated:diripiet_mark,curated:diripiet_ezek,False,diripiet,will pull,will pull
+curated:dirumpet_mark,curated:dirumpet_sir,False,dirumpet,"cause to break apart, shatter","cause to break apart, shatter"
+curated:discerpens_mark,curated:discerpens,False,discerpens,tearing (to pieces),tearing (to pieces)
+curated:discessit_mark,curated:discessit,False,discessit,departed,departed
+curated:discipuli_mark,curated:discipuli_matt,False,Discipuli,disciples,disciples
+curated:discipulis_mark,curated:discipulis_matt,False,discipulis,disciples,disciples
+curated:discipulos_mark,curated:discipulos_matt,False,discipulos,disciples,disciples
+curated:discite_mark,curated:discite,False,discite,learn (pl.),learn (pl.)
+curated:disco_mark,curated:disco_matt,False,disco,I learn,I learn
+curated:discumbebant_mark,curated:discumbebant_1sam,False,discumbebant,were lying about,were lying about
+curated:discumbentes_mark,curated:discumbentes_matt,False,discumbentes,guest,guest
+curated:discumbere_mark,curated:discumbere_tob,False,discumbere,to sit down (at table),to sit down (at table)
+curated:dispergentur_mark,curated:dispergentur_ps,False,dispergentur,they will be scattered,they will be scattered
+curated:dividatur_mark,curated:dividatur_3kgs,False,dividatur,let (it) be divided,let (it) be divided
+curated:diviserunt_mark,curated:diviserunt,False,diviserunt,divided,divided
+curated:divisit_mark,curated:divisit,False,divisit,he divided,he divided
+curated:divitem_mark,curated:divitem_2sam,False,divitem,rich (man),rich (man)
+curated:divites_mark,curated:divites,False,divites,rich,rich
+curated:divitiarum_mark,curated:divitiarum_esth,False,divitiarum,of riches,of riches
+curated:dixerat_mark,curated:dixerat,False,dixerat,had said,had said
+curated:dixerimus_mark,curated:dixerimus_2sam,False,dixerimus,we will have said,we will have said
+curated:dixeris_mark,curated:dixeris_sir,False,dixeris,you have said,you have said
+curated:dixerit_mark,curated:dixerit_num_b1,False,dixerit,will have said,will have said
+curated:dixerunt_mark,curated:dixerunt_1sam,False,dixerunt,said,said
+curated:dixi_mark,curated:dixi,False,dixi,I said,I said
+curated:dixisset_mark,curated:dixisset,False,dixisset,had said,had said
+curated:dixisti_mark,curated:dixisti,False,dixisti,you said,you said
+curated:dixit_mark,curated:dixit_said,False,Dixit,said,said
+curated:docebat_mark,curated:docebat_4kgs,False,Docebat,taught,taught
+curated:docens_mark,curated:docens_2sam,False,docens,teaching,teaching
+curated:docentes_mark,curated:docentes_ps,False,docentes,teaching,teaching
+curated:docere_mark,curated:docere,False,docere,to show (teach),to show (teach)
+curated:doces_mark,curated:doces_matt,False,doces,you teach,you teach
+curated:doctrina_mark,curated:doctrina,False,doctrina,teaching / learning,teaching / learning
+curated:doctrinas_mark,curated:doctrinas_matt,False,doctrinas,"doctrines, teachings","doctrines, teachings"
+curated:dolo_mark,curated:dolo,False,dolo,deceit,deceit
+curated:dolorum_mark,curated:dolorum_ps,False,dolorum,of pains,of pains
+curated:dolus_mark,curated:dolus_ps,False,dolus,deceit,deceit
+curated:domi_mark,curated:domi,False,domi,at home (loc.),at home (loc.)
+curated:domicilium_mark,curated:domicilium_2macc,False,domicilium,residence,residence
+curated:dominantur_mark,curated:dominantur_neh,False,dominantur,they have dominion,they have dominion
+curated:domine_mark,curated:domine_1chr,False,Domine,O Lord,O Lord
+curated:domini_mark,curated:domini_lev,False,Domini,of the LORD (YHWH),of the LORD (YHWH)
+curated:domino_mark,curated:domino_abl,False,Domino,the LORD (YHWH),the LORD (YHWH)
+curated:dominum_mark,curated:dominum_the_lord_yhwh_1sam,False,Dominum,the LORD (YHWH),the LORD (YHWH)
+curated:dominus_mark,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:domo_mark,curated:domo_num,False,domo,house,house
+curated:domos_mark,curated:domos_b1,False,domos,houses,houses
+curated:domum_mark,curated:domum_b1,False,domum,house,house
+curated:domus_mark,curated:domus_num,False,domus,house (household),house (household)
+curated:donavit_mark,curated:donavit,False,donavit,gave (graciously),gave (graciously)
+curated:donec_mark,curated:donec,False,donec,until,until
+curated:donum_mark,curated:donum,False,donum,gift,gift
+curated:dormiat_mark,curated:dormiat,False,dormiat,let (him) sleep,let (him) sleep
+curated:dormiens_mark,curated:dormiens,False,dormiens,sleeping,sleeping
+curated:dormientes_mark,curated:dormientes_1sam,False,dormientes,sleeping,sleeping
+curated:dormis_mark,w:dorm,False,dormis,"sleep, rest","sleep, rest"
+curated:dormit_mark,curated:dormit,False,dormit,sleeps (lies),sleeps (lies)
+curated:dormite_mark,curated:dormite_matt,False,Dormite,sleep,sleep
+curated:duabus_mark,curated:duabus,False,duabus,two,two
+curated:duas_mark,curated:duas,False,duas,two,two
+curated:ducentis_mark,curated:ducentis_2chr,False,ducentis,two hundred,two hundred
+curated:ducit_mark,curated:ducit,False,ducit,leads,leads
+curated:ducite_mark,curated:ducite_3kgs,False,ducite,lead!,lead!
+curated:dum_mark,curated:dum_usque_dum_until_1sam,False,dum,(usque dum: until),(usque dum: until)
+curated:duo_mark,curated:duo,False,duo,two,two
+curated:duobus_mark,curated:duobus,False,duobus,two,two
+curated:duodecim_mark,curated:duodecim_2chr,False,Duodecim,twelve,twelve
+curated:duos_mark,curated:duos,False,duos,two,two
+curated:duritiam_mark,curated:duritiam,False,duritiam,harshness / hardness,harshness / hardness
+curated:duxerat_mark,curated:duxerat_2chr,False,duxerat,had married,had married
+curated:duxerint_mark,curated:duxerint_2chr,False,duxerint,will have led,will have led
+curated:duxerit_mark,curated:duxerit,False,duxerit,has taken (in marriage),has taken (in marriage)
+curated:duxerunt_mark,curated:duxerunt,False,duxerunt,took (as wives),took (as wives)
+curated:daemonia_mark,curated:daemonia_isa,False,dæmonia,devils,devils
+curated:daemonio_mark,curated:daemonio_ps,False,dæmonio,spirit,spirit
+curated:daemoniorum_mark,curated:daemoniorum_2chr,False,dæmoniorum,of spirit,of spirit
+curated:daemonium_mark,curated:daemonium_tob,False,dæmonium,demon,demon
+curated:ea_mark,curated:ea_it,False,ea,it,it
+curated:eam_mark,curated:eam_it,False,eam,it,it
+curated:eamus_mark,curated:eamus,False,Eamus,let us go,let us go
+curated:eas_mark,curated:eas_b1,False,eas,them,them
+curated:ecce_mark,curated:ecce_num,False,Ecce,behold,behold
+curated:edebat_mark,curated:edebat_ps,False,edebat,used to eat,used to eat
+curated:educens_mark,curated:educens_2sam,False,educens,leading out,leading out
+curated:eduxit_mark,curated:eduxit_num,False,eduxit,brought out,brought out
+curated:efficitur_mark,curated:efficitur_jdt,False,efficitur,is made (becomes),is made (becomes)
+curated:effudit_mark,curated:effudit_2sam,False,effudit,poured,poured
+curated:effundetur_mark,curated:effundetur_3kgs,False,effundetur,will be poured out,will be poured out
+curated:egerant_mark,curated:egerant_neh,False,egerant,they had acted,they had acted
+curated:ego_mark,curated:ego,False,Ego,I,I
+curated:egrederetur_mark,curated:egrederetur,False,egrederetur,went out,went out
+curated:egrediebatur_mark,curated:egrediebatur,False,egrediebatur,was going out,was going out
+curated:egredientes_mark,curated:egredientes_1chr,False,egredientes,going out,going out
+curated:egressi_mark,curated:egressi_went_out,False,egressi,went out,went out
+curated:egressus_mark,curated:egressus_went_out,False,egressus,went out,went out
+curated:ei_mark,curated:ei_to_him,False,ei,to him,to him
+curated:eis_mark,curated:eis_them,False,eis,them,them
+curated:ejecerunt_mark,curated:ejecerunt,False,ejecerunt,drove away,drove away
+curated:ejecit_mark,curated:ejecit,False,ejecit,cast out,cast out
+curated:ejectis_mark,curated:ejectis_1macc,False,ejectis,having been cast out,having been cast out
+curated:ejice_mark,curated:ejice_3kgs,False,ejice,put out!,put out!
+curated:ejicere_mark,curated:ejicere,False,ejicere,to bring out (cast out),to bring out (cast out)
+curated:ejicerent_mark,curated:ejicerent_ezra,False,ejicerent,they should put away (cast out),they should put away (cast out)
+curated:ejiceret_mark,curated:ejiceret_1chr,False,ejiceret,(he) might drive out,(he) might drive out
+curated:ejiciebat_mark,curated:ejiciebat_matt,False,ejiciebat,he was casting out,he was casting out
+curated:ejicient_mark,curated:ejicient,False,ejicient,they will cast out,they will cast out
+curated:ejicit_mark,curated:ejicit_matt,False,ejicit,casts out,casts out
+curated:ejus_mark,curated:ejus_his,False,ejus,his,his
+curated:electos_mark,curated:electos,False,electos,chosen,chosen
+curated:elegit_mark,curated:elegit,False,elegit,chose,chose
+curated:elevavit_mark,curated:elevavit_2sam,False,elevavit,lifted up,lifted up
+curated:eliam_mark,curated:eliam_3kgs,False,Eliam,Eliam (proper name),Eliam (proper name)
+curated:elias_mark,curated:elias_3kgs,False,Elias,Elias (proper name: Elijah),Elias (proper name: Elijah)
+curated:eliae_mark,curated:eliae_4kgs,False,Eliæ,of Elias (proper name: Elijah),of Elias (proper name: Elijah)
+curated:emamus_mark,curated:emamus,False,emamus,(that) we may buy,(that) we may buy
+curated:emant_mark,curated:emant_1macc,False,emant,buy,buy
+curated:ementes_mark,curated:ementes_matt,False,ementes,you lie,you lie
+curated:emerunt_mark,curated:emerunt_matt,False,emerunt,they earn,they earn
+curated:emissa_mark,curated:emissa_wis,False,emissa,shot forth (sent),shot forth (sent)
+curated:emundatione_mark,curated:emundatione_ps,False,emundatione,cleansing,cleansing
+curated:enim_mark,curated:enim,False,enim,for,for
+curated:eo_mark,curated:eo_him,False,eo,him,him
+curated:eodem_mark,curated:eodem,False,eodem,(the) same,(the) same
+curated:eorum_mark,curated:eorum_their,False,eorum,their,their
+curated:eos_mark,curated:eos_b1,False,eos,them,them
+curated:eram_mark,curated:eram_josh,False,eram,I was,I was
+curated:erant_mark,curated:erant_num,False,Erant,were,were
+curated:eras_mark,curated:eras_deut,False,eras,you were,you were
+curated:erat_mark,curated:erat_was,False,Erat,was,was
+curated:eratque_mark,curated:eratque,False,eratque,and was,and was
+curated:ergo_mark,curated:ergo_so,False,ergo,so,so
+curated:erit_mark,curated:erit_will_be,False,erit,will be,will be
+curated:eritis_mark,curated:eritis,False,eritis,you (pl.) will be,you (pl.) will be
+curated:ero_mark,curated:ero,False,ero,I will be,I will be
+curated:erratis_mark,curated:erratis_matt,False,erratis,you (pl.) err,you (pl.) err
+curated:erunt_mark,curated:erunt,False,Erunt,they will be,they will be
+curated:es_mark,curated:es_2sam,False,es,you are,you are
+curated:escas_mark,curated:escas,False,escas,food,food
+curated:esse_mark,curated:esse,False,esse,to be,to be
+curated:essent_mark,curated:essent_1sam,False,essent,were,were
+curated:esset_mark,curated:esset_num,False,esset,was,was
+curated:est_mark,curated:est_was,False,est,was,was
+curated:estis_mark,curated:estis,False,estis,you (pl.) are,you (pl.) are
+curated:esto_mark,curated:esto,False,esto,be!,be!
+curated:esuriit_mark,curated:esuriit_matt,False,esuriit,he was hungry,he was hungry
+curated:et_mark,curated:et,False,Et,and,and
+curated:etiam_mark,curated:etiam,False,etiam,also (even),also (even)
+curated:eum_mark,curated:eum_him,False,eum,him,him
+curated:eumdem_mark,curated:eumdem,False,eumdem,the same,the same
+curated:euntes_mark,curated:euntes_ps,False,Euntes,going,going
+curated:euntibus_mark,curated:euntibus_1sam,False,euntibus,for those going,for those going
+curated:evangelium_mark,curated:evangelium_matt,False,Evangelium,"Gospel, good news","Gospel, good news"
+curated:evenient_mark,curated:evenient_2chr,False,evenient,come out,come out
+curated:evertit_mark,curated:evertit_sir,False,evertit,"overturn, turn upside down","overturn, turn upside down"
+curated:ex_mark,curated:ex_from,False,Ex,from,from
+curated:exaruit_mark,curated:exaruit_3kgs,False,exaruit,withered,withered
+curated:excelsis_mark,curated:excelsis_4kgs,False,excelsis,high places,high places
+curated:excelsum_mark,curated:excelsum_1sam,False,excelsum,high place,high place
+curated:exclamans_mark,curated:exclamans_2sam,False,exclamans,crying out,crying out
+curated:exclamaverunt_mark,curated:exclamaverunt_1sam,False,exclamaverunt,cried out,cried out
+curated:exclamavit_mark,curated:exclamavit_3kgs,False,exclamavit,cried out,cried out
+curated:excutite_mark,curated:excutite_dan,False,excutite,shake off!,shake off!
+curated:exeatis_mark,curated:exeatis_tob,False,exeatis,you may go out,you may go out
+curated:exeunt_mark,curated:exeunt_eccl,False,exeunt,they go out,they go out
+curated:exeuntes_mark,curated:exeuntes_matt,False,Exeuntes,going out,going out
+curated:exeunti_mark,curated:exeunti_zech,False,exeunti,to one going out,to one going out
+curated:exi_mark,curated:exi_sir,False,Exi,go out (depart),go out (depart)
+curated:exiens_mark,curated:exiens_matt,False,exiens,coming out,coming out
+curated:exierat_mark,curated:exierat_esth,False,exierat,had gone out,had gone out
+curated:exierunt_mark,curated:exierunt,False,exierunt,went out,went out
+curated:exiit_mark,curated:exiit_1macc,False,exiit,went out,went out
+curated:exiliens_mark,curated:exiliens_tob,False,exiliens,leaping up,leaping up
+curated:exire_mark,curated:exire,False,exire,to go out,to go out
+curated:exirent_mark,curated:exirent_jdt,False,exirent,they went out,they went out
+curated:exisset_mark,curated:exisset_jdt,False,exisset,she had gone out,she had gone out
+curated:existis_mark,curated:existis_isa,False,existis,you step forth,you step forth
+curated:exit_mark,curated:exit_matt,False,exit,goes out,goes out
+curated:exortum_mark,curated:exortum_ps,False,exortum,come out,come out
+curated:exortus_mark,curated:exortus,False,exortus,arisen (appeared),arisen (appeared)
+curated:expaverunt_mark,curated:expaverunt_2sam,False,expaverunt,were terrified,were terrified
+curated:exprobravit_mark,curated:exprobravit_1sam,False,exprobravit,has defied,has defied
+curated:expulit_mark,curated:expulit,False,expulit,drove out,drove out
+curated:exspectans_mark,curated:exspectans_ps,False,exspectans,waiting for,waiting for
+curated:exsurgat_mark,curated:exsurgat_ps,False,exsurgat,may rise up,may rise up
+curated:exsurgens_mark,curated:exsurgens_1sam,False,exsurgens,rising,rising
+curated:exsurgent_mark,curated:exsurgent_ps,False,Exsurgent,they will rise up,they will rise up
+curated:extende_mark,curated:extende,False,Extende,stretch out!,stretch out!
+curated:extendit_mark,curated:extendit_stretched,False,extendit,stretched out,stretched out
+curated:exterriti_mark,curated:exterriti,False,exterriti,terrified,terrified
+curated:extra_mark,curated:extra,False,extra,outside,outside
+curated:extremis_mark,curated:extremis_num,False,extremis,farthest,farthest
+curated:extrinsecus_mark,curated:extrinsecus_3kgs,False,extrinsecus,outside,outside
+curated:exuerunt_mark,curated:exuerunt_matt,False,exuerunt,they pulled off,they pulled off
+curated:faber_mark,curated:faber_1sam,False,faber,smith,smith
+curated:fac_mark,curated:fac,False,fac,make (do)!,make (do)!
+curated:facere_mark,curated:facere,False,facere,to make / to do,to make / to do
+curated:facerent_mark,curated:facerent_should_do_4kgs,False,facerent,should do,should do
+curated:faciam_mark,curated:faciam,False,faciam,I will make (do),I will make (do)
+curated:faciamus_mark,curated:faciamus,False,faciamus,let us make,let us make
+curated:facias_mark,curated:facias,False,facias,should make (do),should make (do)
+curated:faciat_mark,curated:faciat_2sam,False,faciat,may (he) do,may (he) do
+curated:faciebant_mark,curated:faciebant,False,faciebant,were doing (used),were doing (used)
+curated:faciebat_mark,curated:faciebat,False,faciebat,was doing,was doing
+curated:faciem_mark,curated:faciem,False,faciem,face,face
+curated:facientes_mark,curated:facientes,False,facientes,doing,doing
+curated:faciet_mark,curated:faciet,False,faciet,will make,will make
+curated:facilius_mark,curated:facilius_wis,False,Facilius,more easily,more easily
+curated:facis_mark,curated:facis,False,facis,you do,you do
+curated:facit_mark,curated:facit,False,facit,makes / causes,makes / causes
+curated:facite_mark,curated:facite,False,facite,do!,do!
+curated:facitis_mark,curated:facitis,False,facitis,you do,you do
+curated:faciunt_mark,curated:faciunt_1sam,False,faciunt,do,do
+curated:facta_mark,curated:facta_1sam,False,facta,made,made
+curated:factam_mark,curated:factam_wis,False,factam,made,made
+curated:facto_mark,curated:facto,False,facto,done / having come about,done / having come about
+curated:factum_mark,curated:factum_happened,False,factum,happened,happened
+curated:factus_mark,curated:factus_1sam,False,factus,made,made
+curated:factae_mark,curated:factae,False,factæ,came / became,came / became
+curated:falcem_mark,curated:falcem,False,falcem,sickle,sickle
+curated:falsum_mark,curated:falsum,False,falsum,false,false
+curated:fames_mark,curated:fames_4kgs,False,fames,famine,famine
+curated:febris_mark,curated:febris_matt,False,febris,fever,fever
+curated:fecerat_mark,curated:fecerat_num,False,fecerat,had done,had done
+curated:feceris_mark,curated:feceris,False,feceris,you have done,you have done
+curated:fecerit_mark,curated:fecerit,False,fecerit,did,did
+curated:fecerunt_mark,curated:fecerunt_did,False,fecerunt,did,did
+curated:fecisset_mark,curated:fecisset,False,fecisset,had made,had made
+curated:fecistis_mark,curated:fecistis,False,fecistis,you (pl.) made / did,you (pl.) made / did
+curated:fecit_mark,curated:fecit_did,False,fecit,did,did
+curated:feminam_mark,curated:feminam,False,feminam,female,female
+curated:ferebant_mark,curated:ferebant_3kgs,False,ferebant,carried,carried
+curated:ferentes_mark,curated:ferentes_esth,False,ferentes,bearing,bearing
+curated:fermento_mark,curated:fermento,False,fermento,leaven,leaven
+curated:festinatione_mark,curated:festinatione_ps,False,festinatione,haste,haste
+curated:festo_mark,curated:festo_matt,False,festo,"feast, festival","feast, festival"
+curated:festum_mark,curated:festum,False,festum,festal (feast),festal (feast)
+curated:fiant_mark,curated:fiant_num,False,fiant,may become,may become
+curated:fiat_mark,curated:fiat_4kgs,False,fiat,let it be,let it be
+curated:ficorum_mark,curated:ficorum_4kgs,False,ficorum,of figs,of figs
+curated:ficu_mark,curated:ficu_3kgs,False,ficu,fig tree,fig tree
+curated:ficum_mark,curated:ficum,False,ficum,fig(s),fig(s)
+curated:ficus_mark,curated:ficus_neh,False,ficus,figs,figs
+curated:fidem_mark,curated:fidem_1sam,False,fidem,faithfulness,faithfulness
+curated:fides_mark,curated:fides_sir,False,fides,"faith, loyalty (honesty)","faith, loyalty (honesty)"
+curated:fiebant_mark,curated:fiebant_4kgs,False,fiebant,were made,were made
+curated:fient_mark,curated:fient,False,fient,will be made,will be made
+curated:fieret_mark,curated:fieret_1chr,False,fieret,he should become,he should become
+curated:fieri_mark,curated:fieri,False,fieri,to be (happen),to be (happen)
+curated:fiet_mark,curated:fiet,False,fiet,it shall be,it shall be
+curated:fili_mark,curated:fili_2sam,False,Fili,son,son
+curated:filia_mark,curated:filia_num,False,Filia,daughter,daughter
+curated:filii_mark,curated:filii_sons,False,Filii,sons,sons
+curated:filiis_mark,curated:filiis_sons,False,filiis,sons,sons
+curated:filiorum_mark,curated:filiorum,False,filiorum,of the sons (children),of the sons (children)
+curated:filios_mark,curated:filios,False,filios,sons (children),sons (children)
+curated:filium_mark,curated:filium_2chr,False,Filium,son,son
+curated:filius_mark,curated:filius_2chr,False,Filius,son,son
+curated:fimbriam_mark,curated:fimbriam_zech,False,fimbriam,fringe,fringe
+curated:finem_mark,curated:finem,False,finem,end,end
+curated:fines_mark,curated:fines,False,fines,borders (territory),borders (territory)
+curated:finibus_mark,curated:finibus_num,False,finibus,borders,borders
+curated:finis_mark,curated:finis,False,finis,boundary,boundary
+curated:fit_mark,curated:fit,False,fit,is done (is made),is done (is made)
+curated:fiunt_mark,curated:fiunt,False,fiunt,are made,are made
+curated:flagellabunt_mark,curated:flagellabunt_matt,False,flagellabunt,they will flog,they will flog
+curated:flagellis_mark,curated:flagellis,False,flagellis,with whips,with whips
+curated:flentes_mark,curated:flentes_jdt,False,flentes,weeping,weeping
+curated:flentibus_mark,curated:flentibus_esth,False,flentibus,weeping,weeping
+curated:flere_mark,curated:flere_rut,False,flere,to weep,to weep
+curated:flexo_mark,curated:flexo,False,flexo,bent,bent
+curated:fluctus_mark,curated:fluctus_job,False,fluctus,waves,waves
+curated:flumine_mark,curated:flumine,False,flumine,river,river
+curated:fodit_mark,curated:fodit_job,False,fodit,dug,dug
+curated:folia_mark,w:foli,False,folia,leaf,leaf
+curated:fons_mark,curated:fons_judg,False,fons,spring (fountain),spring (fountain)
+curated:foramen_mark,curated:foramen_4kgs,False,foramen,hole,hole
+curated:foras_mark,curated:foras,False,foras,outside (out),outside (out)
+curated:foris_mark,curated:foris,False,foris,outside,outside
+curated:fornicationes_mark,curated:fornicationes_4kgs,False,fornicationes,fornications,fornications
+curated:foro_mark,curated:foro_matt,False,foro,market-place,market-place
+curated:forte_mark,curated:forte,False,forte,perhaps (by chance),perhaps (by chance)
+curated:fortem_mark,curated:fortem_1sam,False,fortem,strong,strong
+curated:fortior_mark,curated:fortior,False,fortior,stronger,stronger
+curated:fortis_mark,curated:fortis,False,fortis,strong,strong
+curated:fortitudine_mark,curated:fortitudine,False,fortitudine,strength,strength
+curated:fracto_mark,curated:fracto,False,fracto,broken,broken
+curated:fragmentis_mark,curated:fragmentis_isa,False,fragmentis,fragments,fragments
+curated:fragmentorum_mark,curated:fragmentorum_matt,False,fragmentorum,fragment,fragment
+curated:frater_mark,curated:frater_2chr,False,frater,brother,brother
+curated:fratrem_mark,curated:fratrem_2chr,False,fratrem,brother,brother
+curated:fratres_mark,curated:fratres,False,fratres,brothers (brethren),brothers (brethren)
+curated:fratri_mark,curated:fratri_2sam,False,fratri,to brother,to brother
+curated:fratris_mark,curated:fratris,False,fratris,of the brother,of the brother
+curated:fraudem_mark,curated:fraudem,False,fraudem,fraud / wrongdoing,fraud / wrongdoing
+curated:fregit_mark,curated:fregit_jdt,False,fregit,he broke,he broke
+curated:frequenter_mark,curated:frequenter_4kgs,False,frequenter,often,often
+curated:fretum_mark,curated:fretum_matt,False,fretum,sea,sea
+curated:frondes_mark,curated:frondes_neh,False,frondes,branches (boughs),branches (boughs)
+curated:fructificat_mark,curated:fructificat_sir,False,fructificat,"sprout, produce new growth","sprout, produce new growth"
+curated:fructu_mark,curated:fructu,False,fructu,fruit (abl.),fruit (abl.)
+curated:fructum_mark,curated:fructum,False,fructum,fruit,fruit
+curated:fructus_mark,curated:fructus,False,fructus,fruits (produce),fruits (produce)
+curated:frumentum_mark,curated:frumentum_2sam,False,frumentum,wheat,wheat
+curated:fuerant_mark,curated:fuerant,False,fuerant,had been,had been
+curated:fuerat_mark,curated:fuerat,False,fuerat,had been,had been
+curated:fuerint_mark,curated:fuerint_3kgs,False,fuerint,will have been,will have been
+curated:fuerit_mark,curated:fuerit,False,fuerit,will have been / may have been,will have been / may have been
+curated:fueritis_mark,curated:fueritis,False,fueritis,you (pl.) will have,you (pl.) will have
+curated:fuero_mark,curated:fuero_i_will_have_jdg,False,fuero,I will have been,I will have been
+curated:fuerunt_mark,curated:fuerunt_num,False,fuerunt,were,were
+curated:fugerunt_mark,curated:fugerunt,False,fugerunt,fled,fled
+curated:fugiant_mark,curated:fugiant,False,fugiant,let them flee,let them flee
+curated:fuisset_mark,curated:fuisset_had_been,False,fuisset,had been,had been
+curated:fuit_mark,curated:fuit_num,False,Fuit,was,was
+curated:furorem_mark,curated:furorem,False,furorem,fury (wrath),fury (wrath)
+curated:furta_mark,curated:furta_matt,False,furta,theft,theft
+curated:futuro_mark,curated:futuro_matt,False,futuro,about to be,about to be
+curated:foenum_mark,curated:foenum_job,False,fœnum,hay,hay
+curated:galilaea_mark,curated:galilaea,False,Galilæa,Galilaea (proper name: Galilee),Galilaea (proper name: Galilee)
+curated:galilaeam_mark,curated:galilaeam_4kgs,False,Galilæam,Galilee (proper name: Galilee),Galilee (proper name: Galilee)
+curated:galilaeae_mark,curated:galilaeae_3kgs,False,Galilææ,of Galilee (proper name),of Galilee (proper name)
+curated:gallus_mark,curated:gallus_prov,False,gallus,cock,cock
+curated:gaudio_mark,curated:gaudio,False,gaudio,joy,joy
+curated:gavisi_mark,curated:gavisi_1sam,False,gavisi,rejoiced,rejoiced
+curated:gazophylacium_mark,curated:gazophylacium_4kgs,False,gazophylacium,chest (treasury box),chest (treasury box)
+curated:gehennam_mark,curated:gehennam_matt,False,gehennam,hell,hell
+curated:generatio_mark,curated:generatio,False,generatio,generation,generation
+curated:generatione_mark,curated:generatione,False,generatione,generation,generation
+curated:generationi_mark,curated:generationi_ps,False,generationi,generation,generation
+curated:genere_mark,curated:genere,False,genere,of/in kind (abl.),of/in kind (abl.)
+curated:genimine_mark,curated:genimine_matt,False,genimine,product,product
+curated:gens_mark,curated:gens_4kgs,False,gens,nation,nation
+curated:gentem_mark,curated:gentem_num,False,gentem,nation (people),nation (people)
+curated:gentes_mark,curated:gentes,False,gentes,nations,nations
+curated:gentibus_mark,curated:gentibus,False,gentibus,nations,nations
+curated:gentilis_mark,curated:gentilis_2macc,False,gentilis,pagan,pagan
+curated:genu_mark,curated:genu,False,genu,knee(s),knee(s)
+curated:genua_mark,curated:genua,False,genua,knee(s),knee(s)
+curated:genus_mark,curated:genus,False,genus,kind / race,kind / race
+curated:gerasenorum_mark,curated:gerasenorum_matt,False,Gerasenorum,of the Gerasenes,of the Gerasenes
+curated:germinet_mark,curated:germinet,False,germinet,let it bring forth / sprout,let it bring forth / sprout
+curated:gethsemani_mark,curated:gethsemani_matt,False,Gethsemani,Gethsemani,Gethsemani
+curated:gladiis_mark,curated:gladiis_1sam,False,gladiis,swords,swords
+curated:gladium_mark,curated:gladium_2chr,False,gladium,sword,sword
+curated:gloria_mark,curated:gloria,False,gloria,glory,glory
+curated:golgotha_mark,curated:golgotha_matt,False,Golgotha,Golgotha,Golgotha
+curated:grabato_mark,curated:grabato_amos,False,grabato,cot,cot
+curated:grande_mark,curated:grande_1sam,False,grande,great,great
+curated:granum_mark,curated:granum_isa,False,granum,grain,grain
+curated:gratias_mark,curated:gratias_2sam,False,gratias,thanks,thanks
+curated:gravati_mark,curated:gravati_matt,False,gravati,loaded down,loaded down
+curated:grex_mark,curated:grex_1chr,False,grex,flock,flock
+curated:gustabunt_mark,curated:gustabunt_matt,False,gustabunt,they will taste,they will taste
+curated:habebant_mark,curated:habebant,False,habebant,they had,they had
+curated:habebat_mark,curated:habebat_num,False,habebat,had,had
+curated:habebis_mark,curated:habebis,False,habebis,you will have,you will have
+curated:habebit_mark,curated:habebit,False,habebit,will have,will have
+curated:habebunt_mark,curated:habebunt,False,habebunt,will have,will have
+curated:habemus_mark,curated:habemus,False,habemus,we have,we have
+curated:habens_mark,curated:habens,False,habens,having,having
+curated:habent_mark,curated:habent_num,False,habent,have,have
+curated:habentem_mark,curated:habentem,False,habentem,having,having
+curated:habentes_mark,curated:habentes,False,habentes,having (holding),having (holding)
+curated:habenti_mark,curated:habenti,False,habenti,having,having
+curated:habere_mark,curated:habere,False,habere,to have,to have
+curated:haberent_mark,curated:haberent_jdg,False,haberent,they might have,they might have
+curated:habes_mark,curated:habes_2sam,False,habes,you have,you have
+curated:habet_mark,curated:habet,False,habet,has,has
+curated:habete_mark,curated:habete_sir,False,Habete,"manage, keep","manage, keep"
+curated:habetis_mark,curated:habetis,False,habetis,you (pl.) have,you (pl.) have
+curated:habitare_mark,curated:habitare,False,habitare,to dwell,to dwell
+curated:habuerat_mark,curated:habuerat,False,habuerat,he had,he had
+curated:habuerunt_mark,curated:habuerunt,False,habuerunt,had,had
+curated:habuit_mark,curated:habuit,False,habuit,had,had
+curated:hac_mark,curated:hac_b1,False,hac,this,this
+curated:hanc_mark,curated:hanc_b1,False,hanc,this,this
+curated:has_mark,curated:has,False,has,these,these
+curated:herbam_mark,curated:herbam,False,herbam,grass,grass
+curated:herodes_mark,curated:herodes_matt,False,Herodes,Herod,Herod
+curated:herodi_mark,curated:herodi_matt,False,Herodi,to Herod,to Herod
+curated:herodiadem_mark,curated:herodiadem_matt,False,Herodiadem,Herodias,Herodias
+curated:herodiadis_mark,curated:herodiadis_matt,False,Herodiadis,of Herodias,of Herodias
+curated:herodianis_mark,curated:herodianis_matt,False,Herodianis,Herodians,Herodians
+curated:herodis_mark,curated:herodis_matt,False,Herodis,Herod,Herod
+curated:hi_mark,curated:hi,False,Hi,these,these
+curated:hic_mark,curated:hic_here,False,Hic,here,here
+curated:hieme_mark,curated:hieme_sir,False,hieme,"winter, winter time","winter, winter time"
+curated:his_mark,curated:his_these_those,False,his,these (those),these (those)
+curated:hoc_mark,curated:hoc,False,Hoc,this,this
+curated:hodie_mark,curated:hodie,False,hodie,today,today
+curated:homicidia_mark,curated:homicidia_2macc,False,homicidia,homicide,homicide
+curated:homicidium_mark,curated:exo_homicidium_r29,False,homicidium,killing of a person,killing of a person
+curated:homine_mark,curated:homine,False,homine,man (human being),man (human being)
+curated:hominem_mark,curated:hominem,False,hominem,man (human being),man (human being)
+curated:homines_mark,curated:homines,False,homines,men (people),men (people)
+curated:homini_mark,curated:homini,False,homini,to the man,to the man
+curated:hominibus_mark,curated:hominibus_men,False,hominibus,men,men
+curated:hominis_mark,curated:hominis,False,hominis,of a man (human being),of a man (human being)
+curated:hominum_mark,curated:hominum,False,hominum,of men (people),of men (people)
+curated:homo_mark,curated:homo,False,homo,man (human being),man (human being)
+curated:honora_mark,curated:honora,False,Honora,honor!,honor!
+curated:honorat_mark,curated:honorat,False,honorat,honours,honours
+curated:honore_mark,curated:honore,False,honore,honor,honor
+curated:hora_mark,curated:hora,False,hora,hour,hour
+curated:horam_mark,curated:horam_tob,False,horam,hour,hour
+curated:horum_mark,curated:horum,False,horum,of these (things),of these (things)
+curated:hosanna_mark,curated:hosanna_matt,False,Hosanna,Hosanna,Hosanna
+curated:huc_mark,curated:huc,False,huc,here (hither),here (hither)
+curated:huic_mark,curated:huic_to_this_one,False,huic,to this (one),to this (one)
+curated:hujusmodi_mark,curated:hujusmodi_sir,False,hujusmodi,of this kind (such),of this kind (such)
+curated:hunc_mark,curated:hunc,False,hunc,this,this
+curated:hymno_mark,curated:hymno_matt,False,hymno,hymn,hymn
+curated:hypocritis_mark,curated:hypocritis_matt,False,hypocritis,hypocrites,hypocrites
+curated:haec_mark,curated:haec_this,False,hæc,this,this
+curated:haereditas_mark,curated:haereditas,False,hæreditas,inheritance,inheritance
+curated:haeres_mark,curated:haeres,False,hæres,heir,heir
+curated:ibi_mark,curated:ibi,False,ibi,there,there
+curated:ibique_mark,curated:ibique,False,ibique,and there,and there
+curated:id_mark,curated:id_num,False,id,that,that
+curated:ideo_mark,curated:ideo,False,ideo,therefore,therefore
+curated:idumaea_mark,curated:idumaea,False,Idumæa,Idumea (Edom),Idumea (Edom)
+curated:igitur_mark,curated:igitur_num,False,igitur,so,so
+curated:igne_mark,curated:igne,False,igne,fire,fire
+curated:ignem_mark,curated:ignem,False,ignem,fire,fire
+curated:ignis_mark,curated:ignis_fire,False,ignis,fire,fire
+curated:ignorabant_mark,curated:ignorabant,False,ignorabant,did not know,did not know
+curated:iis_mark,curated:iis,False,iis,them (those),them (those)
+curated:illa_mark,curated:illa_that,False,Illa,that,that
+curated:illam_mark,curated:illam_it,False,illam,it,it
+curated:ille_mark,curated:ille_he,False,Ille,he,he
+curated:illi_mark,curated:illi_tohim,False,Illi,to him,to him
+curated:illic_mark,curated:illic_jdt,False,illic,there,there
+curated:illis_mark,curated:illis_those,False,illis,those,those
+curated:illius_mark,curated:illius,False,illius,of that / his / her / its,of that / his / her / its
+curated:illo_mark,curated:illo_that,False,illo,that,that
+curated:illorum_mark,curated:illorum_josh,False,illorum,of those,of those
+curated:illos_mark,curated:illos_num,False,illos,them,them
+curated:illuc_mark,curated:illuc,False,illuc,to that place,to that place
+curated:illud_mark,curated:illud_num,False,illud,it,it
+curated:illudentes_mark,curated:illudentes,False,illudentes,mocking,mocking
+curated:illum_mark,curated:illum,False,illum,that / him (m. acc.),that / him (m. acc.)
+curated:illuserunt_mark,curated:illuserunt_obad,False,illuserunt,they mocked,they mocked
+curated:illae_mark,curated:illae_deut,False,illæ,they (those),they (those)
+curated:imago_mark,curated:imago_job,False,imago,likeness,likeness
+curated:immolabant_mark,curated:immolabant_3kgs,False,immolabant,were sacrificing,were sacrificing
+curated:immundi_mark,curated:immundi,False,immundi,unclean,unclean
+curated:immundis_mark,w:immund,False,immundis,"dirty, filthy, foul","dirty, filthy, foul"
+curated:immundo_mark,curated:immundo,False,immundo,unclean,unclean
+curated:immundorum_mark,curated:immundorum_matt,False,immundorum,of unclean,of unclean
+curated:immundum_mark,curated:immundum,False,immundum,unclean,unclean
+curated:immundus_mark,curated:immundus,False,immundus,unclean,unclean
+curated:imperat_mark,curated:imperat_1sam,False,imperat,rules,rules
+curated:impetu_mark,curated:impetu,False,impetu,swiftness (rush),swiftness (rush)
+curated:impleantur_mark,curated:impleantur,False,impleantur,are fulfilled (completed),are fulfilled (completed)
+curated:implens_mark,curated:implens,False,implens,filling,filling
+curated:impleretur_mark,curated:impleretur_3kgs,False,impleretur,might be fulfilled,might be fulfilled
+curated:impleta_mark,curated:impleta_ps,False,impleta,filled up,filled up
+curated:impletum_mark,curated:impletum,False,impletum,fulfilled / filled,fulfilled / filled
+curated:impone_mark,curated:impone_matt,False,impone,lay upon,lay upon
+curated:imponens_mark,curated:imponens,False,imponens,putting on,putting on
+curated:imponent_mark,curated:imponent_ps,False,imponent,they will impose,they will impose
+curated:imponunt_mark,curated:imponunt_matt,False,imponunt,they impose,they impose
+curated:impositis_mark,curated:impositis,False,impositis,placed (laid on),placed (laid on)
+curated:impossibile_mark,curated:impossibile_wis,False,impossibile,impossible,impossible
+curated:imposuit_mark,curated:imposuit_3kgs,False,imposuit,put,put
+curated:imprudentes_mark,curated:imprudentes_prov,False,imprudentes,ignorant,ignorant
+curated:impudicitiae_mark,curated:impudicitiae_wis,False,impudicitiæ,of shamelessness (impurity),of shamelessness (impurity)
+curated:in_mark,curated:in_in,False,In,in,in
+curated:incipient_mark,curated:incipient,False,incipient,shall begin,shall begin
+curated:incredula_mark,curated:incredula_matt,False,incredula,unbelieving,unbelieving
+curated:incredulitatem_mark,curated:incredulitatem_matt,False,incredulitatem,disbelief,disbelief
+curated:increpare_mark,curated:increpare_matt,False,increpare,to rebuke,to rebuke
+curated:increscat_mark,curated:increscat,False,increscat,grows (advances),grows (advances)
+curated:inde_mark,curated:inde,False,inde,from there (thence),from there (thence)
+curated:indignari_mark,curated:indignari_2sam,False,indignari,to be angry,to be angry
+curated:indigne_mark,curated:indigne_1sam,False,indigne,shamefully,shamefully
+curated:induerunt_mark,curated:induerunt_jdt,False,induerunt,put on,put on
+curated:infantia_mark,curated:infantia_tob,False,infantia,infancy,infancy
+curated:infirma_mark,curated:infirma_2chr,False,infirma,fragile,fragile
+curated:infirmitates_mark,curated:infirmitates,False,infirmitates,infirmities (diseases),infirmities (diseases)
+curated:infirmos_mark,curated:infirmos_matt,False,infirmos,"sick, infirm","sick, infirm"
+curated:ingemiscens_mark,curated:ingemiscens_sir,False,ingemiscens,groaning,groaning
+curated:ingemuit_mark,curated:ingemuit_tob,False,ingemuit,groaned,groaned
+curated:ingreditur_mark,curated:ingreditur,False,ingreditur,enters,enters
+curated:ingrediuntur_mark,curated:ingrediuntur,False,ingrediuntur,enter (go in),enter (go in)
+curated:ingressus_mark,curated:ingressus_num,False,ingressus,entered (having gone in),entered (having gone in)
+curated:inimicos_mark,curated:inimicos,False,inimicos,enemies,enemies
+curated:iniquis_mark,curated:iniquis_ps,False,iniquis,unjust,unjust
+curated:initio_mark,curated:initio,False,initio,beginning,beginning
+curated:initium_mark,curated:initium,False,Initium,beginning,beginning
+curated:injecerunt_mark,curated:injecerunt_matt,False,injecerunt,they hurled in,they hurled in
+curated:inquiens_mark,curated:inquiens_1chr,False,inquiens,saying,saying
+curated:inscriptio_mark,curated:inscriptio_ps,False,inscriptio,inscription,inscription
+curated:insulsum_mark,curated:insulsum_job,False,insulsum,unsavory (tasteless),unsavory (tasteless)
+curated:intellectu_mark,curated:intellectu_ps,False,intellectu,comprehension,comprehension
+curated:intellexerunt_mark,curated:intellexerunt,False,intellexerunt,they understood (perceived),they understood (perceived)
+curated:intelligant_mark,curated:intelligant_wis,False,intelligant,let them understand,let them understand
+curated:intelligat_mark,curated:intelligat_isa,False,intelligat,may understand,may understand
+curated:intelligite_mark,curated:intelligite_job,False,intelligite,understand! (pl.),understand! (pl.)
+curated:intelligitis_mark,curated:intelligitis_matt,False,intelligitis,you (pl.) understand,you (pl.) understand
+curated:inter_mark,curated:inter_between,False,inter,between,between
+curated:interficient_mark,curated:interficient,False,interficient,will kill,will kill
+curated:interpretatum_mark,curated:interpretatum_esth,False,interpretatum,translated,translated
+curated:interrogabant_mark,curated:interrogabant,False,interrogabant,they asked,they asked
+curated:interrogabat_mark,curated:interrogabat_1sam,False,interrogabat,asked,asked
+curated:interrogabo_mark,curated:interrogabo_job,False,Interrogabo,I will ask,I will ask
+curated:interrogare_mark,curated:interrogare_3kgs,False,interrogare,to inquire of,to inquire of
+curated:interrogaverunt_mark,curated:interrogaverunt,False,interrogaverunt,asked,asked
+curated:interrogavit_mark,curated:interrogavit,False,interrogavit,asked,asked
+curated:intingit_mark,curated:intingit_matt,False,intingit,dips in,dips in
+curated:intra_mark,curated:intra,False,intra,within (inside),within (inside)
+curated:intrabit_mark,curated:intrabit,False,intrabit,shall enter,shall enter
+curated:intrare_mark,curated:intrare,False,intrare,to go in (enter),to go in (enter)
+curated:intrat_mark,curated:intrat_matt,False,intrat,enters,enters
+curated:intravit_mark,curated:intravit,False,intravit,entered (went in),entered (went in)
+curated:intretis_mark,curated:intretis_matt,False,intretis,you (pl.) enter,you (pl.) enter
+curated:intro_mark,curated:intro,False,intro,inside (within),inside (within)
+curated:introibunt_mark,curated:introibunt_ps,False,introibunt,they will enter,they will enter
+curated:introiens_mark,curated:introiens,False,introiens,going in,going in
+curated:introieris_mark,curated:introieris_tob,False,introieris,you will have entered,you will have entered
+curated:introieritis_mark,curated:introieritis,False,introieritis,(when) you have entered,(when) you have entered
+curated:introierunt_mark,curated:introierunt,False,introierunt,went in,went in
+curated:introire_mark,curated:introire,False,introire,to go in,to go in
+curated:introisset_mark,curated:introisset,False,introisset,had come in,had come in
+curated:introivit_mark,curated:introivit_jdt,False,introivit,entered,entered
+curated:introeas_mark,curated:introeas_deu,False,introëas,you may enter,you may enter
+curated:introeat_mark,curated:introeat_4kgs,False,introëat,let (it) go in,let (it) go in
+curated:introeuntes_mark,curated:introeuntes_matt,False,introëuntes,those entering,those entering
+curated:intuens_mark,curated:intuens_3kgs,False,intuens,looking at,looking at
+curated:intuitus_mark,curated:intuitus,False,intuitus,having looked at,having looked at
+curated:intus_mark,curated:intus,False,intus,inside,inside
+curated:invaserat_mark,curated:invaserat_2chr,False,invaserat,enter,enter
+curated:invenerunt_mark,curated:invenerunt,False,invenerunt,found,found
+curated:inveniat_mark,curated:inveniat_1sam,False,inveniat,may find,may find
+curated:inveniebant_mark,curated:inveniebant,False,inveniebant,were finding,were finding
+curated:invenietis_mark,curated:invenietis_1sam,False,invenietis,you will find,you will find
+curated:inveniret_mark,curated:inveniret_3kgs,False,inveniret,found,found
+curated:invenissent_mark,curated:invenissent,False,invenissent,had found,had found
+curated:invenit_mark,curated:invenit,False,invenit,found,found
+curated:invicem_mark,curated:invicem_3kgs,False,invicem,one another,one another
+curated:invidiam_mark,curated:invidiam_wis,False,invidiam,envy,envy
+curated:involvit_mark,curated:involvit,False,involvit,enveloped / overwhelmed,enveloped / overwhelmed
+curated:ipse_mark,curated:ipse_he_himself,False,Ipse,he himself,he himself
+curated:ipsis_mark,curated:ipsis_them,False,ipsis,them,them
+curated:ipsius_mark,curated:ipsius_num,False,ipsius,his,his
+curated:ipso_mark,curated:ipse,False,ipso,he / she / it; himself / herself / itself; the same / very,he / she / it; himself / herself / itself; the same / very
+curated:ipsorum_mark,curated:ipsorum_num,False,ipsorum,their,their
+curated:ipsos_mark,curated:ipsos,False,ipsos,the very / themselves,the very / themselves
+curated:ira_mark,curated:ira,False,ira,anger,anger
+curated:ire_mark,curated:ire,False,ire,to go,to go
+curated:irridebant_mark,curated:irridebant_tob,False,irridebant,mocked,mocked
+curated:irritum_mark,curated:irritum,False,irritum,void (of no effect),void (of no effect)
+curated:irruerent_mark,curated:irruerent_dan,False,irruerent,they might rush,they might rush
+curated:isaac_mark,curated:isaac,False,Isaac,Isaac,Isaac
+curated:isaia_mark,curated:isaia_neh,False,Isaia,Isaia (proper name),Isaia (proper name)
+curated:isaias_mark,curated:isaias_4kgs,False,Isaias,Isaias (proper name: Isaiah),Isaias (proper name: Isaiah)
+curated:iscariotes_mark,curated:iscariotes_matt,False,Iscariotes,Iscariot,Iscariot
+curated:israel_mark,curated:israel,False,Israël,Israel,Israel
+curated:ista_mark,curated:ista_this,False,ista,this,this
+curated:iste_mark,curated:iste_num,False,iste,this,this
+curated:isti_mark,curated:isti_these,False,isti,these,these
+curated:istud_mark,curated:istud,False,istud,this,this
+curated:istum_mark,curated:istum_num,False,istum,this,this
+curated:ita_mark,curated:ita_so,False,ita,so,so
+curated:itaque_mark,curated:itaque,False,Itaque,therefore (and so),therefore (and so)
+curated:ite_mark,curated:ite,False,Ite,go!,go!
+curated:iterum_mark,curated:iterum_2chr,False,iterum,again,again
+curated:jacebat_mark,curated:jacebat,False,jacebat,was lying,was lying
+curated:jacentem_mark,curated:jacentem,False,jacentem,lying,lying
+curated:jaciat_mark,curated:jaciat,False,jaciat,may he lay,may he lay
+curated:jacob_mark,curated:jacob_4kgs,False,Jacob,Jacob (proper name),Jacob (proper name)
+curated:jacobi_mark,curated:jacobi_matt,False,Jacobi,of James,of James
+curated:jacobum_mark,curated:jacobum_matt,False,Jacobum,James,James
+curated:jacobus_mark,curated:jacobus_matt,False,Jacobus,James,James
+curated:jactabant_mark,curated:jactabant_2macc,False,jactabant,were casting forth,were casting forth
+curated:jam_mark,curated:jam_now,False,Jam,now,now
+curated:januam_mark,curated:januam_esth,False,januam,gate (door),gate (door)
+curated:jejunabunt_mark,curated:jejunabunt_matt,False,jejunabunt,they will fast,they will fast
+curated:jejunant_mark,curated:jejunant_matt,False,jejunant,they fast,they fast
+curated:jejunantes_mark,curated:jejunantes_matt,False,jejunantes,fasting,fasting
+curated:jejunare_mark,curated:jejunare_isa,False,jejunare,to fast,to fast
+curated:jejunos_mark,curated:jejunos_matt,False,jejunos,fasting,fasting
+curated:jericho_mark,curated:jericho,False,Jericho,Jericho (place name),Jericho (place name)
+curated:jerosolymam_mark,curated:jerosolymam_1macc,False,Jerosolymam,Jerosolymam (proper name),Jerosolymam (proper name)
+curated:jerosolymis_mark,curated:jerosolymis_1macc,False,Jerosolymis,Jerosolymis (proper name),Jerosolymis (proper name)
+curated:jesu_mark,curated:jesu_matt,False,Jesu,Jesus,Jesus
+curated:jesum_mark,curated:jesum_matt,False,Jesum,Jesus,Jesus
+curated:jesus_mark,curated:jesus_matt,False,Jesus,Jesus,Jesus
+curated:joanne_mark,curated:joanne_matt,False,Joanne,John,John
+curated:joannem_mark,curated:joannem_1macc,False,Joannem,John,John
+curated:joannes_mark,curated:joannes_1macc,False,Joannes,John,John
+curated:joannis_mark,curated:joannis_1macc,False,Joannis,of John,of John
+curated:jordane_mark,curated:jordane,False,Jordane,Jordane (proper name: Jordan),Jordane (proper name: Jordan)
+curated:jordanem_mark,curated:jordanem_num,False,Jordanem,Jordan,Jordan
+curated:jordanis_mark,curated:jordanis,False,Jordanis,Jordanis (proper name: Jordan),Jordanis (proper name: Jordan)
+curated:joseph_mark,curated:joseph,False,Joseph,Joseph,Joseph
+curated:judam_mark,curated:judam_4kgs,False,Judam,Juda (proper name: Judah),Juda (proper name: Judah)
+curated:judas_mark,curated:judas,False,Judas,Judas (proper name),Judas (proper name)
+curated:judicium_mark,curated:judicium_num,False,judicium,judgment,judgment
+curated:judae_mark,curated:judae,False,Judæ,of Judah,of Judah
+curated:judaea_mark,curated:judaea_1sam,False,Judæa,Judaea (proper name: Judah),Judaea (proper name: Judah)
+curated:judaei_mark,curated:judaei_ezra,False,Judæi,Jews (proper name),Jews (proper name)
+curated:judaeorum_mark,curated:judaeorum_ezra,False,Judæorum,of the Jews (proper name),of the Jews (proper name)
+curated:judaeae_mark,curated:judaeae_esth,False,Judææ,of Judea (proper name: Judea),of Judea (proper name: Judea)
+curated:jurare_mark,curated:jurare_2chr,False,jurare,to swear,to swear
+curated:juravit_mark,curated:juravit,False,juravit,swore,swore
+curated:jusjurandum_mark,curated:jusjurandum,False,jusjurandum,oath,oath
+curated:jussit_mark,curated:jussit,False,jussit,commanded,commanded
+curated:justos_mark,curated:justos_3kgs,False,justos,righteous,righteous
+curated:justum_mark,curated:justum,False,justum,just (right),just (right)
+curated:juvenem_mark,curated:juvenem,False,juvenem,young man,young man
+curated:juventute_mark,curated:juventute_ps,False,juventute,youth,youth
+curated:juxta_mark,curated:juxta_according,False,juxta,according to,according to
+curated:labiis_mark,curated:labiis,False,labiis,lips,lips
+curated:lacrimis_mark,curated:lacrimis_tob,False,lacrimis,tears,tears
+curated:lacum_mark,curated:lacum,False,lacum,pit / dungeon,pit / dungeon
+curated:lagenam_mark,curated:lagenam_1sam,False,lagenam,flask,flask
+curated:lamma_mark,curated:lamma_matt,False,lamma,why,why
+curated:languoribus_mark,curated:languoribus_2chr,False,languoribus,faintness,faintness
+curated:lapidem_mark,curated:lapidem_neh,False,Lapidem,stone,stone
+curated:lapides_mark,curated:lapides,False,lapides,stones,stones
+curated:lapidibus_mark,curated:lapidibus,False,lapidibus,stones,stones
+curated:lapis_mark,curated:lapis_job,False,lapis,stone,stone
+curated:latere_mark,curated:latere_ezek,False,latere,side,side
+curated:latronem_mark,curated:latronem_jer,False,latronem,robber (brigand),robber (brigand)
+curated:latrones_mark,curated:latrones_4kgs,False,latrones,raiders (robbers),raiders (robbers)
+curated:latronum_mark,curated:latronum_2sam,False,latronum,of raiders,of raiders
+curated:laverint_mark,curated:laverint_b1,False,laverint,they will have washed,they will have washed
+curated:lecto_mark,curated:lecto_1sam,False,lecto,bed,bed
+curated:lectum_mark,curated:lectum,False,lectum,bed,bed
+curated:legio_mark,curated:legio_1macc,False,Legio,legion,legion
+curated:legistis_mark,curated:legistis_matt,False,legistis,you (pl.) read,you (pl.) read
+curated:legit_mark,curated:legit,False,legit,read (aloud),read (aloud)
+curated:lepra_mark,curated:lepra_people_lepra_tsaraat,False,lepra,leprosy,leprosy
+curated:leprosi_mark,curated:lepra_people_leprosi_tsaraat,False,leprosi,of the leprous person,of the leprous person
+curated:leprosus_mark,curated:leprosus_4kgs,False,leprosus,leprous,leprous
+curated:levi_mark,curated:levi,False,Levi,Levi,Levi
+curated:libellum_mark,curated:libellum,False,libellum,bill (document),bill (document)
+curated:libenter_mark,curated:libenter_tob,False,libenter,willingly,willingly
+curated:libro_mark,curated:libro,False,libro,book,book
+curated:licebat_mark,curated:licebat_2macc,False,licebat,was lawful,was lawful
+curated:licet_mark,curated:licet,False,Licet,it is permitted,it is permitted
+curated:ligare_mark,curated:ligare,False,ligare,to bind,to bind
+curated:ligatum_mark,curated:ligatum_matt,False,ligatum,bound,bound
+curated:lignis_mark,curated:lignis,False,lignis,wood / timbers,wood / timbers
+curated:linguam_mark,curated:linguam_neh,False,linguam,language,language
+curated:linguis_mark,curated:linguis_esth,False,linguis,languages,languages
+curated:linguae_mark,curated:linguae_job,False,linguæ,tongue,tongue
+curated:loca_mark,curated:loca_num,False,loca,places,places
+curated:locavit_mark,curated:locavit_matt,False,locavit,placed,placed
+curated:locis_mark,curated:locis_b1,False,locis,places,places
+curated:locum_mark,curated:locum_place,False,locum,place,place
+curated:locus_mark,curated:locus,False,locus,place,place
+curated:locustas_mark,curated:locustas,False,locustas,locusts,locusts
+curated:locutus_mark,curated:locutus_spoke,False,locutus,spoke,spoke
+curated:longe_mark,curated:longe,False,longe,far off,far off
+curated:loquamini_mark,curated:loquamini_job,False,loquamini,you may speak (pl.),you may speak (pl.)
+curated:loquebatur_mark,curated:loquebatur,False,loquebatur,was speaking,was speaking
+curated:loquente_mark,curated:loquente,False,loquente,speaking,speaking
+curated:loquentes_mark,curated:loquentes_job,False,loquentes,speaking,speaking
+curated:loquentur_mark,curated:loquentur,False,loquentur,will speak,will speak
+curated:loqui_mark,curated:loqui,False,loqui,to speak,to speak
+curated:loquimini_mark,curated:loquimini,False,loquimini,speak!,speak!
+curated:loquitur_mark,curated:loquitur,False,loquitur,speaks,speaks
+curated:lotis_mark,curated:lotis,False,lotis,washed,washed
+curated:lucerna_mark,curated:lucerna,False,lucerna,lamp,lamp
+curated:lucretur_mark,curated:lucretur_matt,False,lucretur,is gained,is gained
+curated:lugentibus_mark,curated:lugentibus_sir,False,lugentibus,mourning,mourning
+curated:lumbos_mark,curated:lumbos_3kgs,False,lumbos,loins,loins
+curated:luna_mark,curated:luna_o_moon,False,luna,O moon,O moon
+curated:magdalene_mark,curated:magdalene_matt,False,Magdalene,Magdalen,Magdalen
+curated:magis_mark,curated:magis,False,magis,rather (more),rather (more)
+curated:magister_mark,curated:magister,False,Magister,chief / master (of),chief / master (of)
+curated:magistrum_mark,curated:magistrum,False,magistrum,chief / master (of),chief / master (of)
+curated:magna_mark,curated:magna,False,magna,great,great
+curated:magnam_mark,curated:magnam,False,magnam,great,great
+curated:magnas_mark,curated:magnas,False,magnas,great,great
+curated:magno_mark,curated:magno,False,magno,great,great
+curated:magnos_mark,curated:magnos,False,magnos,great,great
+curated:magnus_mark,curated:magnus,False,magnus,great,great
+curated:major_mark,curated:major_greater,False,major,greater,greater
+curated:majus_mark,curated:majus,False,Majus,greater,greater
+curated:mala_mark,curated:mala_num,False,mala,bad (evil),bad (evil)
+curated:male_mark,curated:male,False,male,wrongly (badly),wrongly (badly)
+curated:maledixerit_mark,curated:maledixerit,False,maledixerit,(whoever) curses,(whoever) curses
+curated:maledixisti_mark,curated:maledixisti_eccl,False,maledixisti,you have spoken evil (cursed),you have spoken evil (cursed)
+curated:mali_mark,curated:mali,False,mali,evil (anything evil),evil (anything evil)
+curated:malus_mark,curated:malus_1sam,False,malus,evil,evil
+curated:malae_mark,curated:malae_prov,False,malæ,bad,bad
+curated:mandatum_mark,curated:mandatum,False,mandatum,commandment,commandment
+curated:manducant_mark,curated:manducant_matt,False,manducant,they chew,they chew
+curated:manducare_mark,curated:manducare,False,manducare,to eat,to eat
+curated:manducarent_mark,curated:manducarent_neh,False,manducarent,they should eat,they should eat
+curated:manducaret_mark,curated:manducaret_bar,False,manducaret,should eat,should eat
+curated:manducat_mark,curated:manducat_matt,False,manducat,chews,chews
+curated:manducaverunt_mark,curated:manducaverunt_ps,False,manducaverunt,they chewed,they chewed
+curated:manducavit_mark,curated:manducavit_1sam,False,manducavit,ate,ate
+curated:manducent_mark,curated:manducent_isa,False,manducent,they may chew,they may chew
+curated:manducet_mark,curated:manducet_jdt,False,manducet,she may eat,she may eat
+curated:mane_mark,curated:mane,False,mane,morning / in the morning,morning / in the morning
+curated:manete_mark,curated:manete,False,manete,stay!,stay!
+curated:manibus_mark,curated:manibus_b1,False,manibus,hands,hands
+curated:manifeste_mark,curated:manifeste_ezra,False,manifeste,plainly,plainly
+curated:manifestetur_mark,curated:manifestetur_ps,False,manifestetur,may be made visible,may be made visible
+curated:manifestum_mark,curated:manifestum_bar,False,manifestum,manifest (plain),manifest (plain)
+curated:manu_mark,curated:manu_hand,False,manu,hand,hand
+curated:manum_mark,curated:manum_b1,False,manum,hand,hand
+curated:manus_mark,curated:manus_lev,False,manus,hands,hands
+curated:mare_mark,curated:mare_2chr,False,mare,sea,sea
+curated:mari_mark,curated:mari,False,mari,sea,sea
+curated:maria_mark,curated:maria_matt,False,Maria,Mary,Mary
+curated:maris_mark,curated:maris,False,maris,of the sea,of the sea
+curated:mariae_mark,curated:mariae_matt,False,Mariæ,of Mary,of Mary
+curated:masculum_mark,curated:masculum,False,masculum,male,male
+curated:mater_mark,curated:mater,False,mater,mother,mother
+curated:matrem_mark,curated:matrem,False,matrem,mother,mother
+curated:matres_mark,curated:matres_jer,False,matres,mothers (foster mother),mothers (foster mother)
+curated:matri_mark,curated:matri_jdg,False,matri,to the mother,to the mother
+curated:matthaeum_mark,curated:matthaeum_matt,False,Matthæum,Matthew,Matthew
+curated:me_mark,curated:me_me,False,me,me,me
+curated:mea_mark,curated:mea_my,False,mea,my,my
+curated:meam_mark,curated:meam_b1,False,meam,my,my
+curated:mecum_mark,curated:mecum,False,mecum,with me,with me
+curated:media_mark,curated:media,False,media,middle (of),middle (of)
+curated:medicis_mark,w:medic,False,medicis,"doctor, physician","doctor, physician"
+curated:medico_mark,curated:medico_sir,False,medico,"healing, curative, medical","healing, curative, medical"
+curated:medio_mark,curated:medio_midst,False,medio,midst,midst
+curated:medios_mark,curated:medios,False,medios,in the middle,in the middle
+curated:medium_mark,curated:medium_middle,False,medium,middle,middle
+curated:mei_mark,curated:mei_my,False,mei,my,my
+curated:meis_mark,curated:meis_num,False,meis,my,my
+curated:mel_mark,curated:mel,False,mel,honey,honey
+curated:memoriam_mark,curated:memoriam,False,memoriam,remembrance / memory,remembrance / memory
+curated:mensa_mark,curated:mensa,False,mensa,table,table
+curated:mensas_mark,curated:mensas_1chr,False,mensas,tables,tables
+curated:mensi_mark,curated:mensi,False,mensi,measured,measured
+curated:mensura_mark,curated:mensura,False,mensura,measure / size,measure / size
+curated:mente_mark,curated:mente_josh,False,mente,mind,mind
+curated:mentis_mark,curated:mentis,False,mentis,of mind,of mind
+curated:meo_mark,curated:meo_num,False,meo,my,my
+curated:mercedem_mark,curated:mercedem,False,mercedem,reward (pay),reward (pay)
+curated:messis_mark,curated:messis_2sam,False,messis,harvest,harvest
+curated:metuebat_mark,curated:metuebat_2sam,False,metuebat,he feared,he feared
+curated:meum_mark,curated:meum_my,False,meum,my,my
+curated:meus_mark,curated:meus_num,False,meus,my,my
+curated:micis_mark,curated:micis_matt,False,micis,you vibrate,you vibrate
+curated:mihi_mark,curated:mihi_to_me,False,mihi,to me,to me
+curated:milites_mark,curated:milites_4kgs,False,Milites,soldiers,soldiers
+curated:millia_mark,curated:millia,False,millia,thousands,thousands
+curated:minister_mark,curated:minister,False,minister,attendant / servant,attendant / servant
+curated:ministrabant_mark,curated:ministrabant_1chr,False,ministrabant,they ministered,they ministered
+curated:ministrabat_mark,curated:ministrabat,False,ministrabat,served (waited on),served (waited on)
+curated:ministraret_mark,curated:ministraret_1sam,False,ministraret,should minister,should minister
+curated:ministri_mark,curated:ministri,False,ministri,ministers (attendants),ministers (attendants)
+curated:ministris_mark,curated:ministris_ezra,False,ministris,ministers,ministers
+curated:minoris_mark,curated:minoris,False,minoris,(of the) younger,(of the) younger
+curated:minus_mark,curated:minus_3kgs,False,minus,too small,too small
+curated:mirabantur_mark,curated:mirabantur,False,mirabantur,were amazed,were amazed
+curated:mirabile_mark,curated:mirabile,False,mirabile,a wonder / marvel,a wonder / marvel
+curated:mirarentur_mark,curated:mirarentur_2macc,False,mirarentur,wondered,wondered
+curated:miraretur_mark,curated:miraretur_matt,False,miraretur,he was being been amazed,he was being been amazed
+curated:mirati_mark,curated:mirati_jdt,False,mirati,marveled,marveled
+curated:miserere_mark,curated:miserere_jdt,False,miserere,have mercy!,have mercy!
+curated:misertus_mark,curated:misertus,False,misertus,having pitied,having pitied
+curated:miserunt_mark,curated:miserunt,False,miserunt,sent,sent
+curated:misit_mark,curated:misit,False,misit,sent,sent
+curated:misso_mark,curated:misso_2macc,False,misso,having been sent,having been sent
+curated:mitte_mark,curated:mitte,False,Mitte,send!,send!
+curated:mittebat_mark,curated:mittebat_1sam,False,mittebat,thrust,thrust
+curated:mittentes_mark,curated:mittentes,False,mittentes,sending,sending
+curated:mittere_mark,curated:mittere,False,mittere,to send,to send
+curated:mitteret_mark,curated:mitteret,False,mitteret,was sending,was sending
+curated:mitteretur_mark,curated:mitteretur_dan,False,mitteretur,might be sent,might be sent
+curated:mittet_mark,curated:mittet,False,mittet,will send,will send
+curated:mitti_mark,curated:mitti_2chr,False,mitti,send,send
+curated:mittit_mark,curated:mittit_ps,False,mittit,sends,sends
+curated:mitto_mark,curated:mitto_ezek,False,mitto,I send,I send
+curated:mittunt_mark,curated:mittunt_matt,False,mittunt,they send,they send
+curated:modio_mark,curated:modio,False,modio,measure (bushel),measure (bushel)
+curated:mola_mark,curated:mola,False,mola,mill (millstone),mill (millstone)
+curated:molesti_mark,curated:molesti_1sam,False,molesti,troublesome,troublesome
+curated:monte_mark,curated:monte_2chr,False,monte,mountain,mountain
+curated:montem_mark,curated:montem_2chr,False,montem,mountain,mountain
+curated:montes_mark,curated:montes,False,montes,mountains,mountains
+curated:monti_mark,curated:monti_matt,False,monti,mountain,mountain
+curated:montibus_mark,curated:montibus,False,montibus,mountains,mountains
+curated:monumenti_mark,curated:monumenti,False,monumenti,of a tomb / monument,of a tomb / monument
+curated:monumentis_mark,curated:monumentis_matt,False,monumentis,"tombs, sepulchres","tombs, sepulchres"
+curated:monumento_mark,curated:monumento,False,monumento,tomb,tomb
+curated:moriatur_mark,curated:moriatur_should_die,False,moriatur,should die,should die
+curated:moritur_mark,curated:moritur,False,moritur,dies,dies
+curated:morte_mark,curated:morte_4kgs,False,morte,death,death
+curated:mortem_mark,curated:mortem_2chr,False,mortem,death,death
+curated:morti_mark,curated:morti,False,morti,to death,to death
+curated:mortiferum_mark,curated:mortiferum,False,mortiferum,deadly (mortal),deadly (mortal)
+curated:mortis_mark,curated:mortis,False,mortis,of death,of death
+curated:mortua_mark,curated:mortua,False,mortua,dead,dead
+curated:mortuis_mark,curated:mortuis,False,mortuis,dead,dead
+curated:mortuorum_mark,curated:mortuorum_4kgs,False,mortuorum,of the dead,of the dead
+curated:mortuus_mark,curated:mortuus,False,mortuus,died (dead),died (dead)
+curated:movebuntur_mark,curated:movebuntur,False,movebuntur,will move (be moved),will move (be moved)
+curated:moventes_mark,curated:moventes,False,moventes,moving (setting out),moving (setting out)
+curated:moyse_mark,curated:moyse,False,Moyse,Moses — proper name,Moses — proper name
+curated:moyses_mark,curated:moyses,False,Moyses,Moses — proper name,Moses — proper name
+curated:moysi_mark,curated:moysi,False,Moysi,Moses — proper name,Moses — proper name
+curated:mulier_mark,curated:mulier,False,Mulier,woman,woman
+curated:mulieres_mark,curated:mulieres,False,mulieres,women,women
+curated:multa_mark,curated:multa,False,multa,many,many
+curated:multam_mark,curated:multam_2sam,False,multam,much,much
+curated:multas_mark,curated:multas,False,multas,many,many
+curated:multi_mark,curated:multi_2sam,False,Multi,many,many
+curated:multis_mark,curated:multis,False,multis,many,many
+curated:multitudine_mark,curated:multitudine_multitude,False,multitudine,multitude,multitude
+curated:multitudo_mark,curated:multitudo_deu,False,multitudo,multitude,multitude
+curated:multo_mark,curated:multo_much,False,multo,much,much
+curated:multos_mark,curated:multos_1chr,False,multos,many,many
+curated:multum_mark,curated:multum_1chr,False,multum,numerous,numerous
+curated:multae_mark,curated:multae_2sam,False,multæ,great (many),great (many)
+curated:mundare_mark,curated:mundare_2chr,False,mundare,clean,clean
+curated:mundatus_mark,curated:mundatus,False,mundatus,cleansed,cleansed
+curated:mundo_mark,curated:mundo_tob,False,mundo,clean,clean
+curated:mundum_mark,curated:mundum,False,mundum,clean,clean
+curated:mutos_mark,curated:mutos_wis,False,mutos,mute (dumb),mute (dumb)
+curated:mutum_mark,curated:mutum,False,mutum,mute / dumb,mute / dumb
+curated:moechatur_mark,curated:moechatur_matt,False,mœchatur,is committed adultery,is committed adultery
+curated:moerens_mark,curated:moerens_ezra,False,mœrens,mourning,mourning
+curated:nam_mark,curated:nam,False,Nam,for,for
+curated:narrabitur_mark,curated:narrabitur_hab,False,narrabitur,will be told,will be told
+curated:narraverunt_mark,curated:narraverunt,False,narraverunt,told,told
+curated:nata_mark,curated:nata,False,nata,born,born
+curated:natalis_mark,curated:natalis_2macc,False,natalis,birthday,birthday
+curated:natus_mark,curated:natus,False,natus,born,born
+curated:naves_mark,curated:naves_2chr,False,naves,ships,ships
+curated:navi_mark,curated:navi_jonah,False,navi,ship,ship
+curated:navicula_mark,curated:navicula_matt,False,navicula,small ship,small ship
+curated:navis_mark,curated:navis_prov,False,navis,ship,ship
+curated:nazareno_mark,curated:nazareno_matt,False,Nazareno,"of Nazareth, Nazarene","of Nazareth, Nazarene"
+curated:nazareth_mark,curated:nazareth_matt,False,Nazareth,Nazareth,Nazareth
+curated:ne_mark,curated:ne_prov,False,ne,lest / do not,lest / do not
+curated:nec_mark,curated:nec,False,Nec,nor (and not),nor (and not)
+curated:necdum_mark,curated:necdum,False,necdum,not yet,not yet
+curated:necessarius_mark,curated:necessarius_sir,False,necessarius,"necessary, needed (vital)","necessary, needed (vital)"
+curated:necesse_mark,curated:necesse_1sam,False,necesse,need of,need of
+curated:necessitatem_mark,curated:necessitatem_esth,False,necessitatem,necessity (distress),necessity (distress)
+curated:negabis_mark,curated:negabis,False,negabis,you will deny (withhold),you will deny (withhold)
+curated:negabo_mark,curated:negabo_matt,False,negabo,I will deny,I will deny
+curated:negaturus_mark,curated:negaturus_dan,False,negaturus,deny,deny
+curated:negavit_mark,curated:negavit,False,negavit,denied,denied
+curated:neminem_mark,curated:neminem_eccl,False,neminem,no one,no one
+curated:nemini_mark,curated:nemini_sir,False,nemini,"no one, nobody","no one, nobody"
+curated:nemo_mark,curated:nemo,False,Nemo,no one,no one
+curated:nequando_mark,curated:nequando,False,nequando,lest ever,lest ever
+curated:neque_mark,curated:neque_num,False,Neque,nor,nor
+curated:nequitiae_mark,curated:nequitiae_ps,False,nequitiæ,wickedness,wickedness
+curated:nescimus_mark,curated:nescimus,False,Nescimus,we do not know,we do not know
+curated:nescio_mark,curated:nescio,False,nescio,I do not know,I do not know
+curated:nescit_mark,curated:nescit_tob,False,nescit,does not know,does not know
+curated:nescitis_mark,curated:nescitis_ezek,False,Nescitis,you (pl.) do not know,you (pl.) do not know
+curated:nihil_mark,curated:nihil_2chr,False,Nihil,nothing,nothing
+curated:nimis_mark,curated:nimis_very_much_1sam,False,nimis,very much,very much
+curated:nisi_mark,curated:nisi_except,False,nisi,except,except
+curated:nix_mark,curated:nix,False,nix,snow,snow
+curated:nobilis_mark,curated:nobilis_1sam,False,nobilis,renowned,renowned
+curated:nobis_mark,curated:nobis_to_us,False,nobis,to us,to us
+curated:nobiscum_mark,curated:nobiscum,False,nobiscum,with us,with us
+curated:nocebit_mark,curated:nocebit_job,False,nocebit,will harm,will harm
+curated:nocte_mark,curated:nocte,False,nocte,night,night
+curated:noctibus_mark,curated:noctibus_josh,False,noctibus,nights,nights
+curated:noctis_mark,curated:noctis,False,noctis,night,night
+curated:noli_mark,curated:noli,False,Noli,do not!,do not!
+curated:nolite_mark,curated:nolite,False,Nolite,do not (pl.),do not (pl.)
+curated:noluit_mark,curated:noluit,False,noluit,would not,would not
+curated:nomen_mark,curated:nomen,False,nomen,name,name
+curated:nomina_mark,curated:nomina_b1,False,nomina,names,names
+curated:nomine_mark,curated:nomine_name_deu,False,nomine,name,name
+curated:non_mark,curated:non,False,Non,not,not
+curated:nona_mark,curated:nona_1chr,False,nona,ninth,ninth
+curated:nonam_mark,curated:nonam_matt,False,nonam,ninth,ninth
+curated:nondum_mark,curated:nondum_2chr,False,nondum,not yet,not yet
+curated:nonne_mark,curated:nonne,False,Nonne,"not? (expects ""yes"")","not? (expects ""yes"")"
+curated:nos_mark,curated:nos_us,False,nos,us,us
+curated:nosse_mark,curated:nosse,False,nosse,to know,to know
+curated:nosti_mark,curated:nosti,False,nosti,you know,you know
+curated:nostra_mark,curated:nostra,False,nostra,our,our
+curated:nostri_mark,curated:nostri_our_num,False,nostri,our,our
+curated:nostris_mark,curated:nostris,False,nostris,our,our
+curated:nova_mark,curated:nova,False,nova,new (things),new (things)
+curated:novi_mark,curated:novi,False,novi,I know,I know
+curated:novis_mark,curated:novis_jdg,False,novis,new,new
+curated:novissima_mark,curated:novissima_1chr,False,Novissima,last,last
+curated:novissime_mark,curated:novissime_wis,False,Novissime,at last (finally),at last (finally)
+curated:novissimi_mark,curated:novissimi,False,novissimi,last,last
+curated:novissimum_mark,curated:novissimum_3kgs,False,novissimum,last,last
+curated:novissimus_mark,curated:novissimus_1chr,False,novissimus,least (last),least (last)
+curated:novos_mark,curated:novos,False,novos,new,new
+curated:novum_mark,curated:novum,False,novum,new,new
+curated:nube_mark,curated:nube,False,nube,cloud,cloud
+curated:nubent_mark,curated:nubent_matt,False,nubent,they marry,they marry
+curated:nubentur_mark,curated:nubentur_matt,False,nubentur,they are married,they are married
+curated:nubes_mark,curated:nubes,False,nubes,cloud,cloud
+curated:nubibus_mark,curated:nubibus,False,nubibus,clouds,clouds
+curated:nudaverunt_mark,curated:nudaverunt,False,nudaverunt,stripped,stripped
+curated:nudus_mark,curated:nudus_1sam,False,nudus,naked,naked
+curated:nullo_mark,curated:nullo_num,False,nullo,no,no
+curated:numquam_mark,curated:numquam_2chr,False,Numquam,never,never
+curated:numquid_mark,curated:numquid_num,False,Numquid,"surely not? (expects ""no"")","surely not? (expects ""no"")"
+curated:numulariorum_mark,curated:numulariorum_matt,False,numulariorum,of the money-changers,of the money-changers
+curated:nunc_mark,curated:nunc,False,nunc,now,now
+curated:nuntiaverunt_mark,curated:nuntiaverunt_1sam,False,nuntiaverunt,told,told
+curated:nuntiavit_mark,curated:nuntiavit_2sam,False,nuntiavit,told,told
+curated:nuptiarum_mark,curated:nuptiarum_tob,False,nuptiarum,of the wedding,of the wedding
+curated:nutrientibus_mark,curated:nutrientibus_matt,False,nutrientibus,suckle. breast feed,suckle. breast feed
+curated:o_mark,curated:o,False,O,O,O
+curated:obediunt_mark,curated:obediunt_esth,False,obediunt,they obey,they obey
+curated:obiisset_mark,curated:obiisset,False,obiisset,had died,had died
+curated:obliti_mark,curated:obliti_1sam,False,obliti,forgot,forgot
+curated:observabant_mark,curated:observabant_1sam,False,observabant,waited,waited
+curated:obstupuerunt_mark,curated:obstupuerunt_isa,False,obstupuerunt,they have been stupefied,they have been stupefied
+curated:occidamus_mark,curated:occidamus,False,occidamus,let us kill,let us kill
+curated:occidas_mark,curated:occidas_1sam,False,occidas,you will not kill,you will not kill
+curated:occident_mark,curated:occident,False,occident,they shall kill,they shall kill
+curated:occidere_mark,curated:occidere,False,occidere,to kill,to kill
+curated:occiderent_mark,curated:occiderent,False,occiderent,they might kill,they might kill
+curated:occiderunt_mark,curated:occiderunt,False,occiderunt,killed,killed
+curated:occidi_mark,curated:occidi_tob,False,occidi,to be killed,to be killed
+curated:occidisset_mark,curated:occidisset,False,occidisset,had killed (slaughtered),had killed (slaughtered)
+curated:occisus_mark,curated:occisus,False,occisus,slain / killed,slain / killed
+curated:occultum_mark,curated:occultum_tob,False,occultum,hidden,hidden
+curated:occurret_mark,curated:occurret_sir,False,occurret,"run to meet (oppose, resist)","run to meet (oppose, resist)"
+curated:occurrit_mark,curated:occurrit,False,occurrit,met,met
+curated:oculi_mark,curated:oculi,False,oculi,eyes,eyes
+curated:oculis_mark,curated:oculis,False,oculis,eyes,eyes
+curated:oculos_mark,curated:oculos,False,oculos,eyes,eyes
+curated:oculus_mark,curated:oculus,False,oculus,eye,eye
+curated:odio_mark,curated:odio,False,odio,hatred,hatred
+curated:offer_mark,curated:offer,False,offer,offer!,offer!
+curated:offerebant_mark,curated:offerebant,False,offerebant,were offering,were offering
+curated:offerentibus_mark,curated:offerentibus_2macc,False,offerentibus,offering,offering
+curated:offerre_mark,curated:offerre_hc1,False,offerre,to offer,to offer
+curated:oleo_mark,curated:oleo_with_oil,False,oleo,with oil,with oil
+curated:oleribus_mark,curated:oleribus_matt,False,oleribus,vegetables,vegetables
+curated:olivarum_mark,curated:olivarum,False,Olivarum,of olives,of olives
+curated:omne_mark,curated:omne_all,False,omne,all,all
+curated:omnem_mark,curated:omnem_all,False,omnem,all,all
+curated:omnes_mark,curated:omnes_num,False,Omnes,all,all
+curated:omni_mark,curated:omni_all,False,omni,all,all
+curated:omnia_mark,curated:omnia,False,Omnia,all,all
+curated:omnibus_mark,curated:omnibus_num,False,omnibus,all,all
+curated:omnis_mark,curated:omnis,False,Omnis,all,all
+curated:omnisque_mark,curated:omnisque,False,omnisque,and all,and all
+curated:omnium_mark,curated:omnium,False,omnium,of all,of all
+curated:operantur_mark,curated:operantur_4kgs,False,operantur,work,work
+curated:operata_mark,curated:operata,False,operata,worked,worked
+curated:operis_mark,curated:operis,False,operis,of work (gen.),of work (gen.)
+curated:opiniones_mark,curated:opiniones_matt,False,opiniones,"rumours, reports","rumours, reports"
+curated:oportet_mark,curated:oportet_tob,False,oportet,it is fitting,it is fitting
+curated:oportuerit_mark,curated:oportuerit_matt,False,oportuerit,it will have been necessary,it will have been necessary
+curated:opportunus_mark,curated:opportunus_prov,False,opportunus,suitable,suitable
+curated:opus_mark,curated:opus_num,False,opus,work,work
+curated:orabat_mark,curated:orabat,False,orabat,was praying,was praying
+curated:orantes_mark,curated:orantes_3kgs,False,orantes,praying,praying
+curated:orare_mark,curated:orare_1sam,False,orare,to pray,to pray
+curated:orate_mark,curated:orate,False,Orate,pray! / entreat!,pray! / entreat!
+curated:oratione_mark,curated:oratione_2sam,False,oratione,prayer,prayer
+curated:orationis_mark,curated:orationis_ps,False,orationis,prayer,prayer
+curated:oravit_mark,curated:oravit,False,oravit,prayed (to),prayed (to)
+curated:orem_mark,curated:orem_1sam,False,orem,I may pray,I may pray
+curated:orta_mark,curated:orta_jdg,False,orta,arisen,arisen
+curated:orto_mark,curated:orto,False,orto,having risen,having risen
+curated:osculatus_mark,curated:osculatus,False,osculatus,having kissed,having kissed
+curated:ostende_mark,curated:ostende,False,ostende,show!,show!
+curated:ostiis_mark,curated:ostiis,False,ostiis,doors,doors
+curated:ostio_mark,curated:ostio,False,ostio,door,door
+curated:ostium_mark,curated:ostium_4kgs,False,ostium,door,door
+curated:oves_mark,curated:oves,False,oves,sheep,sheep
+curated:pace_mark,curated:pace,False,pace,peace,peace
+curated:pacem_mark,curated:pacem,False,pacem,peace,peace
+curated:palam_mark,curated:palam,False,palam,openly / known,openly / known
+curated:panem_mark,curated:panem_ezra,False,panem,bread,bread
+curated:panes_mark,curated:panes_loaves_1sam,False,panes,loaves,loaves
+curated:panibus_mark,curated:panibus,False,panibus,loaves / bread,loaves / bread
+curated:panni_mark,curated:panni_matt,False,panni,cloth,cloth
+curated:parabola_mark,curated:parabola,False,parabola,parable (oracle),parable (oracle)
+curated:parabolam_mark,curated:parabolam,False,parabolam,parable (oracle),parable (oracle)
+curated:parabolas_mark,curated:parabolas_3kgs,False,parabolas,proverbs,proverbs
+curated:parabolis_mark,curated:parabolis_ps,False,parabolis,comparisons,comparisons
+curated:parabolae_mark,curated:parabolae_prov,False,parabolæ,parables (proverbs),parables (proverbs)
+curated:paralytico_mark,curated:paralytico_matt,False,paralytico,paralytic,paralytic
+curated:paralyticum_mark,curated:paralyticum_matt,False,paralyticum,paralytic,paralytic
+curated:paralyticus_mark,curated:paralyticus_matt,False,paralyticus,paralytic,paralytic
+curated:parate_mark,curated:parate,False,Parate,prepare (pl.),prepare (pl.)
+curated:paratum_mark,curated:paratum,False,paratum,ready (prepared),ready (prepared)
+curated:paraverunt_mark,curated:paraverunt,False,paraverunt,prepared,prepared
+curated:paremus_mark,curated:paremus_matt,False,paremus,we bear,we bear
+curated:parentes_mark,curated:parentes,False,parentes,parents,parents
+curated:partes_mark,curated:partes_josh,False,partes,parts,parts
+curated:parvulos_mark,curated:parvulos_num,False,parvulos,little ones (children),little ones (children)
+curated:parvulus_mark,curated:parvulus_1sam,False,parvulus,little,little
+curated:pascebant_mark,curated:pascebant_ezek,False,pascebant,they were feeding,they were feeding
+curated:pascens_mark,curated:pascens_matt,False,pascens,feeding,feeding
+curated:pascha_mark,curated:pascha_ezra,False,Pascha,phase,phase
+curated:pastorem_mark,curated:pastorem_3kgs,False,pastorem,shepherd,shepherd
+curated:pater_mark,curated:pater_2chr,False,Pater,father,father
+curated:pati_mark,curated:pati_3kgs,False,pati,to allow,to allow
+curated:patiar_mark,curated:patiar,False,patiar,I will allow,I will allow
+curated:patiatur_mark,curated:patiatur,False,patiatur,(lest) he suffer,(lest) he suffer
+curated:patre_mark,curated:patre_2chr,False,patre,father,father
+curated:patrem_mark,curated:patrem_2chr,False,patrem,father,father
+curated:patri_mark,curated:patri_num,False,patri,to the father,to the father
+curated:patria_mark,curated:patria_sir,False,patria,native land (country),native land (country)
+curated:patriam_mark,curated:patriam_rut,False,patriam,homeland,homeland
+curated:patris_mark,curated:patris,False,Patris,of the father,of the father
+curated:paucos_mark,curated:paucos_1sam,False,paucos,few,few
+curated:paululum_mark,curated:paululum,False,paululum,a little,a little
+curated:pauper_mark,curated:pauper,False,pauper,poor (man),poor (man)
+curated:pauperes_mark,curated:pauperes,False,pauperes,poor (people),poor (people)
+curated:pauperibus_mark,curated:pauperibus,False,pauperibus,to the poor,to the poor
+curated:pavere_mark,curated:pavere,False,pavere,to fear,to fear
+curated:pavor_mark,curated:pavor,False,pavor,dread,dread
+curated:peccata_mark,curated:peccata,False,peccata,sins,sins
+curated:peccatores_mark,curated:peccatores_3kgs,False,peccatores,sinners,sinners
+curated:peccatoribus_mark,curated:peccatoribus_ps,False,peccatoribus,sinners,sinners
+curated:peccatorum_mark,curated:peccatorum,False,peccatorum,of the sinners,of the sinners
+curated:pecuniam_mark,curated:pecuniam_2chr,False,pecuniam,money,money
+curated:pecunias_mark,curated:pecunias_ezra,False,pecunias,money,money
+curated:pecuniis_mark,curated:pecuniis_2macc,False,pecuniis,of money,of money
+curated:pedes_mark,curated:pedes,False,pedes,feet,feet
+curated:pedestres_mark,curated:pedestres_matt,False,pedestres,on foot,on foot
+curated:pedibus_mark,curated:pedibus,False,pedibus,feet,feet
+curated:pedum_mark,curated:pedum,False,pedum,of the feet,of the feet
+curated:pellicea_mark,curated:pellicea_4kgs,False,pellicea,of skin (leather),of skin (leather)
+curated:penuria_mark,curated:penuria,False,penuria,lack / scarcity,lack / scarcity
+curated:per_mark,curated:per_by,False,Per,by,by
+curated:peram_mark,curated:peram_1sam,False,peram,bag,bag
+curated:percussit_mark,curated:percussit,False,percussit,struck,struck
+curated:percutiam_mark,curated:percutiam,False,Percutiam,I will strike,I will strike
+curated:percutiebant_mark,curated:percutiebant_ezek,False,percutiebant,they were beating,they were beating
+curated:perdere_mark,curated:perdere,False,perdere,to destroy,to destroy
+curated:perderent_mark,curated:perderent_ps,False,perderent,they might ruin,they might ruin
+curated:perderet_mark,curated:perderet_dan,False,perderet,might ruin,might ruin
+curated:perdet_mark,curated:perdet_prov,False,perdet,will ruin,will ruin
+curated:perdiderit_mark,curated:perdiderit_sir,False,perdiderit,will have lost (ruined),will have lost (ruined)
+curated:perditio_mark,curated:perditio_tob,False,perditio,destruction,destruction
+curated:peregre_mark,curated:peregre_sir,False,peregre,"to, from abroad","to, from abroad"
+curated:peribunt_mark,curated:peribunt,False,peribunt,shall perish,shall perish
+curated:perimus_mark,curated:perimus_matt,False,perimus,we perish,we perish
+curated:permisit_mark,curated:permisit_1sam,False,permisit,allowed,allowed
+curated:perpessa_mark,curated:perpessa,False,perpessa,suffered,suffered
+curated:persecutione_mark,curated:persecutione_matt,False,persecutione,persecution,persecution
+curated:pertinet_mark,curated:pertinet_num,False,pertinet,pertains,pertains
+curated:pes_mark,curated:pes_job,False,pes,foot,foot
+curated:petam_mark,curated:petam_isa,False,petam,I will attack,I will attack
+curated:petatis_mark,curated:petatis_matt,False,petatis,you (pl.) attack,you (pl.) attack
+curated:pete_mark,curated:pete_3kgs,False,Pete,ask!,ask!
+curated:petieris_mark,curated:petieris_2sam,False,petieris,you will have asked,you will have asked
+curated:petiit_mark,curated:petiit_jdt,False,petiit,she asked,she asked
+curated:petitis_mark,curated:petitis,False,petitis,you ask,you ask
+curated:petivit_mark,curated:petivit_3kgs,False,petivit,asked,asked
+curated:petra_mark,curated:petra,False,petra,rock,rock
+curated:petro_mark,curated:petro_matt,False,Petro,Peter,Peter
+curated:petrosa_mark,curated:petrosa_matt,False,petrosa,"rocky, stony places","rocky, stony places"
+curated:petrum_mark,curated:petrum_matt,False,Petrum,Peter,Peter
+curated:petrus_mark,curated:petrus_matt,False,Petrus,Peter,Peter
+curated:phantasma_mark,curated:phantasma_matt,False,phantasma,ghost,ghost
+curated:pharisaei_mark,curated:pharisaei_matt,False,Pharisæi,Pharisees,Pharisees
+curated:pharisaeis_mark,curated:pharisaeis_matt,False,pharisæis,Pharisees,Pharisees
+curated:pharisaeorum_mark,curated:pharisaeorum_matt,False,pharisæorum,of the Pharisees,of the Pharisees
+curated:philippi_mark,curated:philippi_1macc,False,Philippi,of Philip,of Philip
+curated:philippum_mark,curated:philippum_1macc,False,Philippum,Philip,Philip
+curated:pilato_mark,curated:pilato_matt,False,Pilato,Pilate,Pilate
+curated:pilatum_mark,curated:pilatum_matt,False,Pilatum,Pilate,Pilate
+curated:pilatus_mark,curated:pilatus_matt,False,Pilatus,Pilate,Pilate
+curated:pilis_mark,curated:pilis,False,pilis,hairs,hairs
+curated:piscatores_mark,curated:piscatores_isa,False,piscatores,fishermans,fishermans
+curated:pisces_mark,curated:pisces_neh,False,pisces,fish,fish
+curated:piscibus_mark,w:pisc,False,piscibus,fish,fish
+curated:pisciculos_mark,curated:pisciculos_matt,False,pisciculos,little fish,little fish
+curated:placuisset_mark,curated:placuisset,False,placuisset,had pleased,had pleased
+curated:plaga_mark,curated:plaga_slaughter_blow_1sam,False,plaga,slaughter (blow),slaughter (blow)
+curated:plagas_mark,curated:plagas,False,plagas,plagues / blows,plagues / blows
+curated:plateis_mark,curated:plateis_job,False,plateis,streets (broad ways),streets (broad ways)
+curated:plectentes_mark,curated:plectentes_matt,False,plectentes,plaiting,plaiting
+curated:plenos_mark,curated:plenos_eccl,False,plenos,full,full
+curated:plenum_mark,curated:plenum,False,plenum,full,full
+curated:plures_mark,curated:plures_num,False,plures,more,more
+curated:plurima_mark,curated:plurima_1sam,False,plurima,very great,very great
+curated:plus_mark,curated:plus,False,plus,more,more
+curated:ponam_mark,curated:ponam_i_will_set,False,ponam,I will set,I will set
+curated:ponatur_mark,curated:ponatur_zech,False,ponatur,may be put,may be put
+curated:ponebant_mark,curated:ponebant_4kgs,False,ponebant,placed,placed
+curated:ponentes_mark,curated:ponentes,False,ponentes,putting,putting
+curated:ponerent_mark,curated:ponerent,False,ponerent,put (back),put (back)
+curated:poneretur_mark,curated:poneretur_ezek,False,poneretur,might be put,might be put
+curated:populo_mark,curated:populo_people,False,populo,people,people
+curated:populum_mark,curated:populum,False,populum,people,people
+curated:populus_mark,curated:populus,False,Populus,people,people
+curated:porcorum_mark,curated:porcorum_matt,False,porcorum,of swine,of swine
+curated:porcos_mark,curated:porcos_matt,False,porcos,swine,swine
+curated:portabatur_mark,curated:portabatur,False,portabatur,was carried,was carried
+curated:portenta_mark,curated:portenta,False,portenta,wonders (portents),wonders (portents)
+curated:possent_mark,curated:possent,False,possent,could,could
+curated:possessiones_mark,curated:possessiones,False,possessiones,possessions,possessions
+curated:posset_mark,curated:posset,False,posset,could,could
+curated:possibilia_mark,curated:possibilia_matt,False,possibilia,possible,possible
+curated:possint_mark,curated:possint,False,possint,(that) they may be able,(that) they may be able
+curated:possit_mark,curated:possit,False,possit,can,can
+curated:possumus_mark,curated:possumus,False,Possumus,we can,we can
+curated:possunt_mark,curated:possunt_num,False,possunt,can,can
+curated:post_mark,curated:post_after,False,Post,after,after
+curated:postquam_mark,curated:postquam_2chr,False,Postquam,after,after
+curated:posuerunt_mark,curated:posuerunt,False,posuerunt,set (put),set (put)
+curated:posuit_mark,curated:posuit_num,False,posuit,put,put
+curated:poterant_mark,curated:poterant_num,False,poterant,were able,were able
+curated:poterat_mark,curated:poterat_num,False,poterat,could,could
+curated:poterit_mark,curated:poterit,False,poterit,will be able,will be able
+curated:potes_mark,curated:potes_1sam,False,potes,can you,can you
+curated:potest_mark,curated:potest_num,False,potest,can,can
+curated:potestate_mark,curated:potestate_4kgs,False,potestate,dominion (power),dominion (power)
+curated:potestatem_mark,curated:potestatem_2chr,False,potestatem,power,power
+curated:potestis_mark,curated:potestis_4kgs,False,potestis,can you,can you
+curated:potuerunt_mark,curated:potuerunt,False,potuerunt,could,could
+curated:potuimus_mark,curated:potuimus,False,potuimus,we could (were able),we could (were able)
+curated:potuisti_mark,curated:potuisti,False,potuisti,could you,could you
+curated:potuit_mark,curated:potuit,False,potuit,might (could),might (could)
+curated:potum_mark,curated:potum,False,potum,drink (acc.),drink (acc.)
+curated:pretiosi_mark,curated:pretiosi_3kgs,False,pretiosi,costly,costly
+curated:prima_mark,curated:prima,False,prima,first,first
+curated:primi_mark,curated:primi,False,primi,first,first
+curated:primis_mark,curated:primis_2sam,False,primis,first,first
+curated:primo_mark,curated:primo,False,primo,first,first
+curated:primos_mark,curated:primos_3kgs,False,primos,first,first
+curated:primum_mark,curated:primum,False,primum,first,first
+curated:primus_mark,curated:primus,False,primus,first,first
+curated:principe_mark,curated:principe_num,False,principe,chief (leader),chief (leader)
+curated:principes_mark,curated:principes,False,principes,leaders (chiefs),leaders (chiefs)
+curated:principi_mark,curated:principi_4kgs,False,principi,to the captain,to the captain
+curated:principibus_mark,curated:principibus_princes_leaders,False,principibus,princes (leaders),princes (leaders)
+curated:prius_mark,curated:prius,False,prius,first,first
+curated:priusquam_mark,curated:priusquam_tob,False,Priusquam,before,before
+curated:pro_mark,curated:pro_4kgs,False,pro,for,for
+curated:procedunt_mark,curated:procedunt_job,False,procedunt,they proceed,they proceed
+curated:procella_mark,curated:procella_wis,False,procella,storm (tempest),storm (tempest)
+curated:processit_mark,curated:processit_1sam,False,processit,went forth,went forth
+curated:procidit_mark,curated:procidit_1sam,False,procidit,fell down,fell down
+curated:proderit_mark,curated:proderit,False,proderit,shall benefit (profit),shall benefit (profit)
+curated:profecti_mark,curated:profecti_num,False,profecti,set out (departed),set out (departed)
+curated:profectus_mark,curated:profectus_2sam,False,profectus,set out,set out
+curated:profluvio_mark,curated:profluvio,False,profluvio,flow (flux),flow (flux)
+curated:progressus_mark,curated:progressus_matt,False,progressus,gone,gone
+curated:prohibere_mark,curated:prohibere,False,prohibere,to hinder,to hinder
+curated:projecto_mark,curated:projecto_bar,False,projecto,cast forth,cast forth
+curated:prolixius_mark,curated:prolixius,False,prolixius,more extended / longer,more extended / longer
+curated:promptus_mark,curated:promptus_matt,False,promptus,"willing, ready","willing, ready"
+curated:prope_mark,curated:prope_2sam,False,prope,nearly (almost),nearly (almost)
+curated:propheta_mark,curated:propheta_2chr,False,propheta,prophet,prophet
+curated:prophetavit_mark,curated:prophetavit_1sam,False,prophetavit,prophesied,prophesied
+curated:prophetis_mark,curated:prophetis_3kgs,False,prophetis,prophets,prophets
+curated:prophetiza_mark,curated:prophetiza_matt,False,Prophetiza,prophesy,prophesy
+curated:propositionis_mark,curated:propositionis,False,propositionis,of the setting out (presentation),of the setting out (presentation)
+curated:propter_mark,curated:propter_lev,False,Propter,because of (for),because of (for)
+curated:propterea_mark,curated:propterea,False,Propterea,therefore,therefore
+curated:prosecutus_mark,curated:prosecutus,False,prosecutus,escorted (accompanied),escorted (accompanied)
+curated:protinus_mark,curated:protinus,False,protinus,at once (straightway),at once (straightway)
+curated:prout_mark,curated:prout_tob,False,prout,as,as
+curated:proximas_mark,curated:proximas_2macc,False,proximas,neighbouring,neighbouring
+curated:proximo_mark,curated:proximo,False,proximo,neighbor,neighbor
+curated:proximos_mark,curated:proximos,False,proximos,neighbors,neighbors
+curated:proximum_mark,curated:proximum_neigh,False,proximum,neighbor,neighbor
+curated:prae_mark,curated:prae_3kgs,False,præ,because of,because of
+curated:praecedam_mark,w:praeced,False,præcedam,"go before, precede","go before, precede"
+curated:praecedebat_mark,curated:praecedebat,False,præcedebat,was going before,was going before
+curated:praecederent_mark,curated:praecederent_2sam,False,præcederent,might go before,might go before
+curated:praecedit_mark,curated:praecedit_job,False,præcedit,goes before,goes before
+curated:praeceperat_mark,curated:praeceperat,False,præceperat,had commanded,had commanded
+curated:praecepit_mark,curated:praecepit_num,False,præcepit,commanded,commanded
+curated:praecepta_mark,curated:praecepta_num,False,Præcepta,precepts (commandments),precepts (commandments)
+curated:praeceptum_mark,curated:praeceptum,False,præceptum,command,command
+curated:praecipiebat_mark,curated:praecipiebat_esth,False,præcipiebat,he was commanding,he was commanding
+curated:praecipio_mark,curated:praecipio,False,præcipio,I command,I command
+curated:praedicabat_mark,curated:praedicabat_2macc,False,prædicabat,was proclaiming,was proclaiming
+curated:praedicans_mark,curated:praedicans_ps,False,prædicans,proclaiming,proclaiming
+curated:praedicare_mark,curated:praedicare_dan,False,prædicare,to proclaim,to proclaim
+curated:praedicari_mark,curated:praedicari_2chr,False,prædicari,proclaim,proclaim
+curated:praedicate_mark,curated:praedicate_3kgs,False,prædicate,proclaim!,proclaim!
+curated:praedicatum_mark,curated:praedicatum_2chr,False,prædicatum,proclaim,proclaim
+curated:praedicaverunt_mark,curated:praedicaverunt_3kgs,False,prædicaverunt,proclaimed,proclaimed
+curated:praedixi_mark,curated:praedixi_1sam,False,prædixi,I foretold,I foretold
+curated:praegnantibus_mark,curated:praegnantibus_matt,False,prægnantibus,to those with child,to those with child
+curated:praeibant_mark,curated:praeibant_1macc,False,præibant,they went before,they went before
+curated:praeparabit_mark,curated:praeparabit,False,præparabit,will prepare,will prepare
+curated:praesides_mark,curated:praesides_ezra,False,præsides,magistrates (governors),magistrates (governors)
+curated:praeter_mark,curated:praeter_besides,False,præter,besides,besides
+curated:praetereuntes_mark,curated:praetereuntes_4kgs,False,prætereuntes,passers-by,passers-by
+curated:praeteriens_mark,curated:praeteriens_hos,False,præteriens,passing away,passing away
+curated:praeteriit_mark,curated:praeteriit_passed_over,False,præteriit,passed over,passed over
+curated:praeterire_mark,curated:praeterire_rut,False,præterire,passing by,passing by
+curated:praevenerunt_mark,curated:praevenerunt_2sam,False,prævenerunt,came upon (me),came upon (me)
+curated:praevenit_mark,curated:praevenit_2sam,False,prævenit,came upon,came upon
+curated:pseudochristi_mark,curated:pseudochristi_matt,False,pseudochristi,false-Christ,false-Christ
+curated:pseudoprophetae_mark,curated:pseudoprophetae_matt,False,pseudoprophetæ,false prophet,false prophet
+curated:publicani_mark,curated:publicani_matt,False,publicani,"publicans, tax collectors","publicans, tax collectors"
+curated:publicanis_mark,curated:publicanis_matt,False,publicanis,"publicans, tax collectors","publicans, tax collectors"
+curated:puella_mark,curated:puella,False,Puella,girl / maiden,girl / maiden
+curated:puellam_mark,curated:puellam,False,puellam,girl / maiden,girl / maiden
+curated:puellae_mark,curated:puellae_deu,False,puellæ,of the girl,of the girl
+curated:pueri_mark,curated:pueri_young_men_1sam,False,pueri,young men,young men
+curated:pueris_mark,curated:pueris_2sam,False,pueris,young men,young men
+curated:puerorum_mark,curated:puerorum_1sam,False,puerorum,of the young men,of the young men
+curated:puerum_mark,curated:puerum_boy_1sam,False,puerum,boy,boy
+curated:pullum_mark,curated:pullum_levfix,False,pullum,young (bird),young (bird)
+curated:pulverem_mark,curated:pulverem,False,pulverem,dust,dust
+curated:purgans_mark,curated:purgans_2sam,False,purgans,cleaning,cleaning
+curated:purpura_mark,curated:purpura,False,purpura,purple (dye / cloth),purple (dye / cloth)
+curated:pusillis_mark,curated:pusillis_ps,False,pusillis,small,small
+curated:pusillum_mark,curated:pusillum_1sam,False,pusillum,little,little
+curated:putas_mark,curated:putas_2sam,False,putas,do you think,do you think
+curated:putaverunt_mark,curated:putaverunt,False,putaverunt,they thought,they thought
+curated:poenitentiam_mark,curated:poenitentiam_3kgs,False,pœnitentiam,repentance (penance),repentance (penance)
+curated:poenitentiae_mark,curated:poenitentiae_wis,False,pœnitentiæ,of repentance,of repentance
+curated:qua_mark,curated:qua_which,False,qua,which,which
+curated:quadraginta_mark,curated:quadraginta_2chr,False,quadraginta,forty,forty
+curated:quales_mark,curated:quales,False,quales,such as,such as
+curated:qualia_mark,curated:qualia_sir,False,qualia,"what kind, sort (what is like)","what kind, sort (what is like)"
+curated:qualiter_mark,curated:qualiter_jdt,False,qualiter,how,how
+curated:quam_mark,curated:quam_which_num,False,Quam,which,which
+curated:quamdiu_mark,curated:quamdiu,False,quamdiu,as long as,as long as
+curated:quando_mark,curated:quando,False,Quando,when,when
+curated:quanta_mark,curated:quanta_1sam,False,quanta,how great (things),how great (things)
+curated:quanto_mark,curated:quanto,False,Quanto,how much (by how much),how much (by how much)
+curated:quantum_mark,curated:quantum,False,Quantum,as much as (as far as),as much as (as far as)
+curated:quare_mark,curated:quare,False,Quare,why,why
+curated:quartam_mark,curated:quartam,False,quartam,fourth,fourth
+curated:quas_mark,curated:quas_b1,False,quas,which,which
+curated:quasi_mark,curated:quasi_like,False,quasi,like,like
+curated:quatuor_mark,curated:quatuor_ezra,False,quatuor,four,four
+curated:quem_mark,curated:quem_whom,False,Quem,whom,whom
+curated:quemadmodum_mark,curated:quemadmodum_tob,False,quemadmodum,as,as
+curated:quemcumque_mark,curated:quemcumque,False,Quemcumque,whomever,whomever
+curated:quemdam_mark,curated:quemdam,False,quemdam,a certain,a certain
+curated:quempiam_mark,curated:quempiam,False,quempiam,anyone,anyone
+curated:quemquam_mark,curated:quemquam,False,quemquam,anyone,anyone
+curated:qui_mark,curated:qui_who,False,Qui,who,who
+curated:quia_mark,curated:quia,False,Quia,because,because
+curated:quibus_mark,curated:quibus_which,False,Quibus,which,which
+curated:quicumque_mark,curated:quicumque,False,Quicumque,whoever,whoever
+curated:quid_mark,curated:quid_what,False,Quid,what,what
+curated:quidam_mark,curated:quidam,False,quidam,certain (ones),certain (ones)
+curated:quidem_mark,curated:quidem_indeed,False,quidem,indeed,indeed
+curated:quidnam_mark,w:quidnam,False,Quidnam,what? how?,what? how?
+curated:quidquam_mark,curated:quidquam_num,False,quidquam,anything,anything
+curated:quidquid_mark,curated:quidquid,False,quidquid,whatever,whatever
+curated:quinquagenos_mark,curated:quinquagenos_3kgs,False,quinquagenos,fifty at a time,fifty at a time
+curated:quinque_mark,curated:quinque_2chr,False,Quinque,five,five
+curated:quippe_mark,curated:quippe_1chr,False,quippe,for,for
+curated:quis_mark,curated:quis_who,False,Quis,who,who
+curated:quisquam_mark,curated:quisquam,False,quisquam,anyone,anyone
+curated:quisquis_mark,curated:quisquis,False,Quisquis,whoever,whoever
+curated:quo_mark,curated:quo_which_num,False,Quo,which,which
+curated:quocumque_mark,curated:quocumque_3kgs,False,Quocumque,wherever,wherever
+curated:quod_mark,curated:quod_eo,False,Quod,that,that
+curated:quodcumque_mark,curated:quodcumque,False,quodcumque,whatever,whatever
+curated:quomodo_mark,curated:quomodo_how,False,Quomodo,how,how
+curated:quoniam_mark,curated:quoniam_because_since,False,Quoniam,because (since),because (since)
+curated:quos_mark,curated:quos_whom,False,Quos,whom,whom
+curated:quosdam_mark,curated:quosdam_2chr,False,quosdam,certain (some),certain (some)
+curated:quot_mark,curated:quot_2chr,False,Quot,how many,how many
+curated:quotidie_mark,curated:quotidie,False,quotidie,daily,daily
+curated:quotquot_mark,curated:quotquot_jer,False,quotquot,however many,however many
+curated:quae_mark,curated:quae_which,False,Quæ,which,which
+curated:quaecumque_mark,curated:quaecumque,False,quæcumque,whatever (things),whatever (things)
+curated:quaenam_mark,curated:quaenam,False,quænam,what?,what?
+curated:quaerebant_mark,curated:quaerebant,False,quærebant,were seeking,were seeking
+curated:quaerebat_mark,curated:quaerebat,False,quærebat,sought,sought
+curated:quaerentes_mark,curated:quaerentes,False,quærentes,seeking,seeking
+curated:quaerit_mark,curated:quaerit_1sam,False,quærit,seeks,seeks
+curated:quaeritis_mark,curated:quaeritis_4kgs,False,quæritis,you seek,you seek
+curated:quaerunt_mark,curated:quaerunt_3kgs,False,quærunt,seek,seek
+curated:rabbi_mark,curated:rabbi_matt,False,Rabbi,rabbi,rabbi
+curated:radicem_mark,curated:radicem,False,radicem,root (foot),root (foot)
+curated:radicibus_mark,curated:radicibus_job,False,radicibus,roots,roots
+curated:ramos_mark,curated:ramos,False,ramos,branches,branches
+curated:ramus_mark,curated:ramus_matt,False,ramus,branch,branch
+curated:receperint_mark,curated:receperint_bar,False,receperint,they will have received,they will have received
+curated:receperit_mark,curated:receperit,False,receperit,will have accepted,will have accepted
+curated:recipit_mark,curated:recipit_prov,False,recipit,receives,receives
+curated:recordamini_mark,curated:recordamini_1chr,False,recordamini,remember!,remember!
+curated:recordatus_mark,curated:recordatus,False,recordatus,remembered,remembered
+curated:rectas_mark,curated:rectas_wis,False,rectas,straight (right),straight (right)
+curated:recte_mark,curated:recte,False,recte,rightly,rightly
+curated:reddite_mark,curated:reddite_1sam,False,Reddite,pay (pl.),pay (pl.)
+curated:redemptionem_mark,curated:redemptionem_ps,False,redemptionem,redemption,redemption
+curated:regem_mark,curated:regem_2chr,False,regem,king,king
+curated:reges_mark,curated:reges,False,reges,kings,kings
+curated:regi_mark,curated:exo_regi,False,regi,to the king,to the king
+curated:regio_mark,curated:regio_royal_3kgs,False,regio,royal,royal
+curated:regionem_mark,curated:regionem,False,regionem,region,region
+curated:regni_mark,curated:regni,False,regni,of the kingdom,of the kingdom
+curated:regno_mark,curated:regno_1chr,False,regno,kingdom,kingdom
+curated:regnum_mark,curated:regnum,False,regnum,kingdom,kingdom
+curated:relictis_mark,curated:relictis_3kgs,False,relictis,left,left
+curated:relicto_mark,curated:relicto,False,relicto,having left,having left
+curated:relinquentes_mark,curated:relinquentes,False,Relinquentes,leaving,leaving
+curated:relinquet_mark,curated:relinquet,False,relinquet,will leave,will leave
+curated:relinquetur_mark,curated:relinquetur_isa,False,relinquetur,will be left behind,will be left behind
+curated:reliqua_mark,curated:reliqua,False,reliqua,the rest,the rest
+curated:reliquerit_mark,curated:reliquerit_prov,False,reliquerit,will have forsaken (left),will have forsaken (left)
+curated:reliquerunt_mark,curated:reliquerunt_1sam,False,reliquerunt,left,left
+curated:reliquias_mark,curated:reliquias_josh,False,reliquias,remnants,remnants
+curated:reliquit_mark,curated:reliquit,False,reliquit,left (behind),left (behind)
+curated:remetietur_mark,curated:remetietur_matt,False,remetietur,is gone back over,is gone back over
+curated:remissionem_mark,curated:remissionem_deu,False,remissionem,release (liberty),release (liberty)
+curated:renuntiaverunt_mark,curated:renuntiaverunt_4kgs,False,renuntiaverunt,reported,reported
+curated:repente_mark,curated:repente,False,repente,suddenly,suddenly
+curated:reprobaverunt_mark,curated:reprobaverunt_ps,False,reprobaverunt,they condemned,they condemned
+curated:repudii_mark,curated:repudii,False,repudii,of divorce,of divorce
+curated:reputatus_mark,curated:reputatus_1chr,False,reputatus,reckoned,reckoned
+curated:requiescite_mark,curated:requiescite,False,requiescite,rest!,rest!
+curated:respicientes_mark,curated:respicientes,False,respicientes,looking toward,looking toward
+curated:respondens_mark,curated:respondens,False,Respondens,answering,answering
+curated:respondentes_mark,curated:respondentes_1sam,False,respondentes,answering,answering
+curated:responderent_mark,curated:responderent_4kgs,False,responderent,(they) should answer,(they) should answer
+curated:responderit_mark,curated:responderit_psubj_job,False,responderit,has answered,has answered
+curated:responderunt_mark,curated:responderunt,False,responderunt,they answered,they answered
+curated:respondes_mark,curated:respondes_matt,False,respondes,you answer,you answer
+curated:respondete_mark,curated:respondete_job,False,Respondete,answer! (pl.),answer! (pl.)
+curated:respondit_mark,curated:respondit_num,False,Respondit,answered,answered
+curated:restituet_mark,curated:restituet,False,restituet,will restore,will restore
+curated:restituta_mark,curated:restituta_4kgs,False,restituta,restored,restored
+curated:restitutus_mark,curated:restitutus_dan,False,restitutus,restored,restored
+curated:resurgant_mark,curated:resurgant_isa,False,resurgant,they may rise,they may rise
+curated:resurgere_mark,curated:resurgere_matt,False,resurgere,to rise again,to rise again
+curated:resurget_mark,curated:resurget_job,False,resurget,will rise,will rise
+curated:resurrectione_mark,curated:resurrectione_2macc,False,resurrectione,resurrection,resurrection
+curated:resurrectionem_mark,curated:resurrectionem_lam,False,resurrectionem,rising up,rising up
+curated:resurrexero_mark,curated:resurrexero_matt,False,resurrexero,I will have risen again,I will have risen again
+curated:retia_mark,curated:retia_matt,False,retia,nets,nets
+curated:retibus_mark,curated:retibus_matt,False,retibus,net,net
+curated:retro_mark,curated:retro,False,retro,back (behind),back (behind)
+curated:reum_mark,curated:reum_ezra,False,reum,Reum (proper name),Reum (proper name)
+curated:reus_mark,curated:reus,False,reus,guilty,guilty
+curated:reversus_mark,curated:reversus,False,reversus,returned,returned
+curated:revertatur_mark,curated:revertatur,False,revertatur,let him return,let him return
+curated:rex_mark,curated:rex_2chr,False,Rex,king,king
+curated:reaedificas_mark,curated:reaedificas_matt,False,reædificas,you rebuild,you rebuild
+curated:rogabant_mark,curated:rogabant_2macc,False,rogabant,were asking,were asking
+curated:rogabat_mark,curated:rogabat_2macc,False,rogabat,was asking,was asking
+curated:rogare_mark,curated:rogare_2sam,False,rogare,to ask,to ask
+curated:rudis_mark,curated:rudis_2chr,False,rudis,stick,stick
+curated:rufi_mark,curated:rufi_zech,False,Rufi,"red, bay","red, bay"
+curated:rumor_mark,curated:rumor_3kgs,False,rumor,report,report
+curated:rursum_mark,curated:rursum,False,Rursum,again,again
+curated:rursus_mark,curated:rursus,False,Rursus,again,again
+curated:sabacthani_mark,curated:sabacthani_matt,False,sabacthani,have you forsaken me (Aramaic),have you forsaken me (Aramaic)
+curated:sabbati_mark,curated:sabbati,False,sabbati,of the sabbath,of the sabbath
+curated:sabbatis_mark,curated:sabbatis,False,sabbatis,sabbaths,sabbaths
+curated:sabbato_mark,curated:sabbato_4kgs,False,sabbato,on the sabbath,on the sabbath
+curated:sabbatorum_mark,curated:sabbatorum_ezek,False,sabbatorum,of Sabbaths,of Sabbaths
+curated:sabbatum_mark,curated:sabbatum,False,Sabbatum,sabbath,sabbath
+curated:sacerdos_mark,curated:sacerdos_levfix,False,sacerdos,priest,priest
+curated:sacerdotem_mark,curated:sacerdotem,False,sacerdotem,priest,priest
+curated:sacerdotes_mark,curated:sacerdotes,False,sacerdotes,priests,priests
+curated:sacerdotibus_mark,curated:sacerdotibus_priests,False,sacerdotibus,priests,priests
+curated:sacerdotis_mark,curated:sacerdotis_levfix,False,sacerdotis,of the priest,of the priest
+curated:sacerdotum_mark,curated:sacerdotum_levfix,False,sacerdotum,of the priests,of the priests
+curated:sacrificiis_mark,curated:sacrificiis_ps,False,sacrificiis,sacrifices,sacrifices
+curated:sadducaei_mark,curated:sadducaei_matt,False,sadducæi,Sadducees,Sadducees
+curated:sal_mark,curated:sal,False,sal,salt,salt
+curated:sale_mark,curated:sale,False,sale,Sale (proper name),Sale (proper name)
+curated:salietur_mark,curated:salietur_matt,False,salietur,is leaped,is leaped
+curated:salutare_mark,curated:salutare_ps,False,salutare,salvation,salvation
+curated:salutari_mark,curated:salutari_1sam,False,salutari,salvation,salvation
+curated:salva_mark,curated:salva_1chr,False,salva,save!,save!
+curated:salvam_mark,curated:salvam_2sam,False,salvam,safe,safe
+curated:salvi_mark,curated:salvi_ps,False,salvi,saved,saved
+curated:salvos_mark,curated:salvos_4kgs,False,salvos,safe,safe
+curated:salvum_mark,curated:salvum,False,salvum,safe (saved),safe (saved)
+curated:salvus_mark,curated:salvus_2sam,False,salvus,safe,safe
+curated:sana_mark,curated:sana,False,sana,heal!,heal!
+curated:sanabant_mark,curated:sanabant_jer,False,sanabant,they were curing,they were curing
+curated:sanabat_mark,curated:sanabat_wis,False,sanabat,healed,healed
+curated:sanata_mark,curated:sanata,False,sanata,healed,healed
+curated:sanctis_mark,curated:sanctis,False,sanctis,holy (things),holy (things)
+curated:sancto_mark,curated:sancto,False,Sancto,holy (place),holy (place)
+curated:sanctum_mark,curated:sanctum,False,Sanctum,holy,holy
+curated:sanctus_mark,curated:sanctus,False,Sanctus,holy,holy
+curated:sanguinis_mark,curated:sanguinis,False,sanguinis,of blood,of blood
+curated:sanguis_mark,w:sanguis,False,sanguis,blood,blood
+curated:sani_mark,curated:sani,False,sani,safe,safe
+curated:sapienter_mark,curated:sapienter,False,sapienter,wisely (shrewdly),wisely (shrewdly)
+curated:sapientia_mark,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:sapis_mark,curated:sapis_matt,False,sapis,you taste of,you taste of
+curated:sata_mark,curated:sata_1sam,False,sata,measures,measures
+curated:satana_mark,curated:satana_matt,False,Satana,Satan,Satan
+curated:satanam_mark,curated:satanam_matt,False,Satanam,Satan,Satan
+curated:satanas_mark,curated:satanas_matt,False,Satanas,Satan,Satan
+curated:saturare_mark,curated:saturare_prov,False,saturare,to fill to repletion,to fill to repletion
+curated:saturati_mark,curated:saturati,False,saturati,filled (satisfied),filled (satisfied)
+curated:scabellum_mark,curated:scabellum_1chr,False,scabellum,footstool,footstool
+curated:scandalizabantur_mark,curated:scandalizabantur_matt,False,scandalizabantur,they were being tempted to evil,they were being tempted to evil
+curated:scandalizat_mark,curated:scandalizat_matt,False,scandalizat,tempts to evil,tempts to evil
+curated:scandalizati_mark,curated:scandalizati_matt,False,scandalizati,tempted to evil,tempted to evil
+curated:sciatis_mark,curated:sciatis,False,sciatis,(that) you may know,(that) you may know
+curated:sciebant_mark,curated:sciebant_tob,False,sciebant,knew,knew
+curated:sciebat_mark,curated:sciebat,False,Sciebat,knew,knew
+curated:sciens_mark,curated:sciens,False,sciens,knowing,knowing
+curated:scientes_mark,curated:scientes,False,scientes,knowing,knowing
+curated:scimus_mark,curated:scimus,False,scimus,we know,we know
+curated:scindens_mark,curated:scindens_wis,False,scindens,cleaving (cutting through),cleaving (cutting through)
+curated:scio_mark,curated:scio,False,scio,I know,I know
+curated:scire_mark,curated:scire,False,scire,to know,to know
+curated:sciret_mark,curated:sciret_2sam,False,sciret,he might know,he might know
+curated:scissum_mark,curated:scissum_3kgs,False,scissum,split,split
+curated:scissura_mark,curated:scissura_matt,False,scissura,about to tear,about to tear
+curated:scit_mark,curated:scit_1sam,False,scit,knows,knows
+curated:scitis_mark,curated:scitis,False,Scitis,you (pl.) know,you (pl.) know
+curated:scitote_mark,curated:scitote,False,scitote,know!,know!
+curated:scriba_mark,curated:scriba_4kgs,False,scriba,scribe,scribe
+curated:scribas_mark,curated:scribas_1macc,False,scribas,scribes,scribes
+curated:scribere_mark,curated:scribere,False,scribere,to write,to write
+curated:scribis_mark,curated:scribis_esth,False,scribis,scribes,scribes
+curated:scribae_mark,curated:scribae_3kgs,False,scribæ,scribes,scribes
+curated:scripsit_mark,curated:scripsit,False,scripsit,wrote,wrote
+curated:scriptum_mark,curated:scriptum_3kgs,False,scriptum,written,written
+curated:scripturam_mark,curated:scripturam_2chr,False,scripturam,writing,writing
+curated:scripturas_mark,curated:scripturas_matt,False,Scripturas,Scriptures,Scriptures
+curated:scripturae_mark,curated:scripturae_1macc,False,Scripturæ,writing,writing
+curated:se_mark,curated:se_himself,False,se,himself,himself
+curated:secessit_mark,curated:secessit_1macc,False,secessit,withdrew,withdrew
+curated:secessum_mark,curated:secessum_matt,False,secessum,withdrawn,withdrawn
+curated:secreto_mark,curated:secreto_2sam,False,secreto,secret,secret
+curated:secum_mark,curated:secum,False,secum,with himself,with himself
+curated:secundum_mark,curated:secundum_ps,False,Secundum,according to,according to
+curated:secundus_mark,curated:secundus,False,secundus,second,second
+curated:secus_mark,curated:secus_tob,False,secus,beside,beside
+curated:secuta_mark,curated:secuta,False,secuta,followed,followed
+curated:secuti_mark,curated:secuti,False,secuti,followed,followed
+curated:secutus_mark,curated:secutus,False,secutus,followed,followed
+curated:sed_mark,curated:sed,False,Sed,but,but
+curated:sede_mark,curated:sede_4kgs,False,Sede,sit!,sit!
+curated:sedebant_mark,curated:sedebant_4kgs,False,sedebant,they sat (were sitting),they sat (were sitting)
+curated:sedebat_mark,curated:sedebat,False,sedebat,sat,sat
+curated:sedens_mark,curated:sedens,False,sedens,sitting,sitting
+curated:sedentem_mark,curated:sedentem_3kgs,False,sedentem,sitting,sitting
+curated:sedentes_mark,curated:sedentes,False,sedentes,sitting,sitting
+curated:sedere_mark,curated:sedere_3kgs,False,sedere,to sit,to sit
+curated:sederet_mark,curated:sederet_1chr,False,sederet,was sitting,was sitting
+curated:sedet_mark,curated:sedet,False,sedet,sits,sits
+curated:sedete_mark,curated:sedete,False,Sedete,sit!,sit!
+curated:sedit_mark,curated:sedit,False,sedit,sat,sat
+curated:seditione_mark,curated:seditione,False,seditione,sedition (uprising),sedition (uprising)
+curated:seducat_mark,curated:seducat_4kgs,False,seducat,let (him) deceive,let (him) deceive
+curated:seducent_mark,curated:seducent_matt,False,seducent,they lead away,they lead away
+curated:seipsum_mark,curated:seipsum_sir,False,seipsum,himself,himself
+curated:semen_mark,curated:semen_1sam,False,semen,seed (offspring),seed (offspring)
+curated:sementem_mark,curated:sementem,False,sementem,seed / sowing,seed / sowing
+curated:semetipsam_mark,curated:semetipsam_ezek,False,semetipsam,herself,herself
+curated:semetipso_mark,curated:semetipso_job,False,semetipso,himself,himself
+curated:semetipsos_mark,curated:semetipsos_2chr,False,semetipsos,he himself,he himself
+curated:semetipsum_mark,curated:semetipsum,False,semetipsum,himself,himself
+curated:seminat_mark,curated:seminat_prov,False,seminat,plants,plants
+curated:seminatum_mark,curated:seminatum_matt,False,seminatum,planted,planted
+curated:seminatur_mark,curated:seminatur_jer,False,seminatur,is planted,is planted
+curated:semine_mark,curated:semine_esth,False,semine,seed (offspring),seed (offspring)
+curated:seminibus_mark,curated:seminibus_matt,False,seminibus,seed,seed
+curated:semitas_mark,curated:semitas,False,semitas,paths,paths
+curated:semper_mark,curated:semper_2chr,False,semper,always,always
+curated:seniores_mark,curated:seniores,False,seniores,elders,elders
+curated:senioribus_mark,curated:senioribus,False,senioribus,elders (old men),elders (old men)
+curated:seniorum_mark,curated:seniorum,False,seniorum,of the elders,of the elders
+curated:sensit_mark,curated:sensit,False,sensit,perceived (noticed),perceived (noticed)
+curated:seorsum_mark,curated:seorsum,False,seorsum,apart (separately),apart (separately)
+curated:separatim_mark,curated:separatim,False,separatim,separately,separately
+curated:separet_mark,curated:separet_matt,False,separet,"surround, envelop","surround, envelop"
+curated:sepem_mark,curated:sepem_ezra,False,sepem,fence (hedge),fence (hedge)
+curated:septem_mark,curated:septem_2chr,False,Septem,seven,seven
+curated:sepulturam_mark,curated:sepulturam_tob,False,sepulturam,burial,burial
+curated:sequatur_mark,curated:sequatur,False,sequatur,he should follow,he should follow
+curated:sequebantur_mark,curated:sequebantur,False,sequebantur,were following,were following
+curated:sequebatur_mark,curated:sequebatur_2sam,False,sequebatur,followed,followed
+curated:sequentes_mark,curated:sequentes,False,sequentes,following,following
+curated:sequentibus_mark,curated:sequentibus,False,sequentibus,following,following
+curated:sequentur_mark,curated:sequentur,False,sequentur,will follow,will follow
+curated:sequere_mark,curated:sequere_4kgs,False,Sequere,follow!,follow!
+curated:sequi_mark,curated:sequi,False,sequi,to follow,to follow
+curated:sequimini_mark,curated:sequimini,False,sequimini,follow (pl.),follow (pl.)
+curated:sequitur_mark,curated:sequitur_3kgs,False,sequitur,follows,follows
+curated:sermonem_mark,curated:sermonem_num,False,sermonem,word,word
+curated:sero_mark,curated:sero_jdt,False,sero,late (evening),late (evening)
+curated:serpentes_mark,curated:serpentes,False,serpentes,serpents,serpents
+curated:servare_mark,curated:servare,False,servare,to preserve,to preserve
+curated:servis_mark,curated:servis_2sam,False,servis,servants,servants
+curated:servum_mark,curated:servum_b1,False,servum,servant,servant
+curated:servus_mark,curated:servus_num,False,servus,servant,servant
+curated:sex_mark,curated:sex,False,sex,six,six
+curated:sexaginta_mark,curated:sexaginta_2chr,False,sexaginta,sixty,sixty
+curated:sexta_mark,curated:sexta,False,sexta,sixth,sixth
+curated:si_mark,curated:si_if,False,Si,if,if
+curated:sibi_mark,curated:sibi_for_himself,False,sibi,for himself,for himself
+curated:sic_mark,curated:sic,False,Sic,thus,thus
+curated:siccatus_mark,curated:siccatus_3kgs,False,siccatus,dried up,dried up
+curated:sicut_mark,curated:sicut,False,Sicut,as (just as),as (just as)
+curated:sidonem_mark,curated:sidonem,False,Sidonem,Sidon (proper name),Sidon (proper name)
+curated:signa_mark,curated:signa,False,Signa,signs,signs
+curated:signis_mark,curated:signis,False,signis,signs,signs
+curated:signum_mark,curated:signum,False,signum,sign,sign
+curated:silvestre_mark,curated:silvestre_matt,False,silvestre,wooded,wooded
+curated:simile_mark,curated:simile_num,False,simile,like (similar),like (similar)
+curated:similia_mark,curated:similia,False,similia,like (similar),like (similar)
+curated:similiter_mark,curated:similiter,False,Similiter,likewise (similarly),likewise (similarly)
+curated:simon_mark,curated:simon_matt,False,Simon,Simon,Simon
+curated:simonem_mark,curated:simonem_matt,False,Simonem,Simon,Simon
+curated:simoni_mark,curated:simoni_1macc,False,Simoni,to Simon,to Simon
+curated:simonis_mark,curated:simonis_matt,False,Simonis,of Simon,of Simon
+curated:simul_mark,curated:simul_together,False,simul,together,together
+curated:simulque_mark,curated:simulque,False,simulque,and at the same time (also),and at the same time (also)
+curated:sinapis_mark,curated:sinapis_matt,False,sinapis,mustard,mustard
+curated:sindone_mark,curated:sindone_matt,False,sindone,fine linen,fine linen
+curated:sindonem_mark,curated:sindonem_prov,False,sindonem,muslin,muslin
+curated:sine_mark,curated:sine,False,Sine,without,without
+curated:singularis_mark,curated:singularis_ps,False,singularis,alone,alone
+curated:sinistram_mark,curated:sinistram,False,sinistram,left (hand),left (hand)
+curated:sinistris_mark,curated:sinistris,False,sinistris,left (sides),left (sides)
+curated:sinite_mark,curated:sinite_dan,False,Sinite,allow!,allow!
+curated:siquidem_mark,curated:siquidem,False,siquidem,for indeed,for indeed
+curated:sis_mark,curated:sis_you_should_be,False,sis,you should be,you should be
+curated:sit_mark,curated:sit_may_be,False,sit,may be,may be
+curated:socrus_mark,curated:socrus,False,socrus,mother-in-law,mother-in-law
+curated:sol_mark,curated:sol,False,sol,sun,sun
+curated:sole_mark,curated:sole,False,sole,sun,sun
+curated:solitudine_mark,curated:solitudine_num,False,solitudine,wilderness (desert),wilderness (desert)
+curated:solos_mark,curated:solos_mic,False,solos,only,only
+curated:solus_mark,curated:solus,False,solus,alone,alone
+curated:solutum_mark,curated:solutum_matt,False,solutum,loosened,loosened
+curated:solventes_mark,curated:solventes,False,solventes,paying (fulfilling),paying (fulfilling)
+curated:solvere_mark,curated:solvere,False,solvere,to solve,to solve
+curated:solvite_mark,curated:solvite_matt,False,solvite,loosen,loosen
+curated:soror_mark,curated:soror_2chr,False,soror,sister,sister
+curated:sorores_mark,curated:sorores_1chr,False,sorores,sisters,sisters
+curated:sortem_mark,curated:sortem,False,sortem,lot,lot
+curated:spatium_mark,curated:spatium,False,spatium,space (time),space (time)
+curated:speluncam_mark,curated:speluncam_ps,False,speluncam,cave,cave
+curated:spica_mark,curated:spica,False,spica,ear (of grain),ear (of grain)
+curated:spicam_mark,curated:spicam,False,spicam,ear (of grain),ear (of grain)
+curated:spicas_mark,curated:spicas,False,spicas,ears (of grain),ears (of grain)
+curated:spinas_mark,curated:spinas,False,spinas,thorns,thorns
+curated:spinae_mark,curated:spinae_2sam,False,spinæ,thorns,thorns
+curated:spiritu_mark,curated:spiritu_num,False,Spiritu,spirit,spirit
+curated:spiritui_mark,curated:spiritui_sir,False,spiritui,"breath, breathing, air, soul, life","breath, breathing, air, soul, life"
+curated:spiritum_mark,curated:spiritum,False,Spiritum,spirit,spirit
+curated:spiritus_mark,curated:spiritus_num,False,Spiritus,spirit,spirit
+curated:spirituum_mark,curated:spirituum,False,spirituum,of the spirits,of the spirits
+curated:splendorem_mark,curated:splendorem_jdt,False,splendorem,splendor,splendor
+curated:spongiam_mark,curated:spongiam_matt,False,spongiam,sponge,sponge
+curated:sponsum_mark,curated:sponsum,False,sponsum,husband (betrothed),husband (betrothed)
+curated:sponsus_mark,curated:sponsus,False,sponsus,bridegroom / spouse,bridegroom / spouse
+curated:sportas_mark,curated:sportas_matt,False,sportas,basket,basket
+curated:stabat_mark,curated:stabat,False,stabat,was standing,was standing
+curated:stabitis_mark,curated:stabitis_jdt,False,stabitis,you (pl.) shall stand,you (pl.) shall stand
+curated:stans_mark,curated:stans,False,stans,standing,standing
+curated:stantem_mark,curated:stantem,False,stantem,standing,standing
+curated:stantes_mark,curated:stantes,False,stantes,standing,standing
+curated:stantibus_mark,curated:stantibus,False,stantibus,standing,standing
+curated:stare_mark,curated:stare,False,stare,to stand,to stand
+curated:statim_mark,curated:statim,False,statim,immediately,immediately
+curated:statimque_mark,curated:statimque,False,statimque,and immediately,and immediately
+curated:statuit_mark,curated:statuit,False,statuit,set (placed),set (placed)
+curated:stellae_mark,curated:stellae_deut,False,stellæ,stars,stars
+curated:sternebant_mark,curated:sternebant_matt,False,sternebant,they were spreading,they were spreading
+curated:stola_mark,curated:stola,False,stola,robe,robe
+curated:stolis_mark,curated:stolis,False,stolis,robes / garments,robes / garments
+curated:stratum_mark,curated:stratum_lev,False,stratum,bed (couch),bed (couch)
+curated:straverunt_mark,curated:straverunt_matt,False,straverunt,they spread,they spread
+curated:stridet_mark,curated:stridet_amos,False,stridet,creaks,creaks
+curated:stultitia_mark,curated:stultitia_1sam,False,stultitia,folly,folly
+curated:stupebant_mark,curated:stupebant_1sam,False,stupebant,were dismayed,were dismayed
+curated:stupore_mark,curated:stupore_2chr,False,stupore,numbness,numbness
+curated:sua_mark,curated:sua_his_own,False,sua,his (own),his (own)
+curated:suam_mark,curated:suam_his_own,False,suam,his (own),his (own)
+curated:sub_mark,curated:sub_2chr,False,sub,under,under
+curated:sublato_mark,curated:sublato_prov,False,sublato,having been taken away,having been taken away
+curated:submiserunt_mark,curated:submiserunt_jer,False,submiserunt,they have allowed to grow long,they have allowed to grow long
+curated:sufficit_mark,curated:sufficit,False,Sufficit,it is enough,it is enough
+curated:suffocaverunt_mark,curated:suffocaverunt_matt,False,suffocaverunt,they strangled,they strangled
+curated:sui_mark,curated:sui_his_own,False,sui,his own,his own
+curated:suis_mark,curated:suis_his_own,False,suis,his (own),his (own)
+curated:sum_mark,curated:sum_i_am,False,sum,I am,I am
+curated:sumere_mark,curated:sumere,False,sumere,to take,to take
+curated:sumite_mark,curated:sumite,False,Sumite,take!,take!
+curated:summi_mark,curated:summi_1macc,False,Summi,of the highest (supreme),of the highest (supreme)
+curated:summis_mark,curated:summis,False,summis,highest (tops of),highest (tops of)
+curated:summo_mark,curated:summo,False,summo,the top,the top
+curated:summum_mark,curated:summum,False,summum,the top,the top
+curated:summus_mark,curated:summus_jdt,False,Summus,highest,highest
+curated:sumus_mark,curated:sumus,False,sumus,we are,we are
+curated:sunt_mark,curated:sunt_were,False,sunt,were,were
+curated:suo_mark,curated:suo_his_own,False,suo,his (own),his (own)
+curated:suos_mark,curated:suos_his_own,False,suos,his (own),his (own)
+curated:super_mark,curated:super_on_upon,False,super,on (upon),on (upon)
+curated:superbia_mark,curated:superbia,False,superbia,with pride,with pride
+curated:supra_mark,curated:supra_upward,False,supra,upward,upward
+curated:surdum_mark,curated:surdum,False,surdum,deaf,deaf
+curated:surge_mark,curated:surge,False,Surge,rise (arise)!,rise (arise)!
+curated:surgens_mark,curated:surgens,False,Surgens,rising,rising
+curated:surgentes_mark,curated:surgentes,False,surgentes,rising,rising
+curated:surgite_mark,curated:surgite,False,Surgite,arise!,arise!
+curated:surrexit_mark,curated:surrexit_num,False,surrexit,rose,rose
+curated:susceperit_mark,curated:susceperit,False,susceperit,will have received,will have received
+curated:suscipiens_mark,curated:suscipiens,False,suscipiens,accepting,accepting
+curated:suscipit_mark,curated:suscipit_prov,False,suscipit,receives,receives
+curated:suscipiunt_mark,curated:suscipiunt_tob,False,suscipiunt,undertake,undertake
+curated:sustinent_mark,curated:sustinent_ps,False,sustinent,they support,they support
+curated:sustinete_mark,curated:sustinete_job,False,sustinete,support! (pl.),support! (pl.)
+curated:sustulistis_mark,curated:sustulistis_mic,False,sustulistis,you (pl.) have taken away,you (pl.) have taken away
+curated:suum_mark,curated:suum_his_own,False,suum,his (own),his (own)
+curated:suae_mark,curated:suae_his_own,False,suæ,his (own),his (own)
+curated:synagoga_mark,curated:synagoga,False,synagoga,assembly (congregation),assembly (congregation)
+curated:synagogam_mark,curated:synagogam_matt,False,synagogam,synagogue,synagogue
+curated:synagogis_mark,curated:synagogis_matt,False,synagogis,synagogues,synagogues
+curated:saeculi_mark,curated:saeculi_ps,False,sæculi,age,age
+curated:saeculo_mark,curated:saeculo_jdt,False,sæculo,age (world),age (world)
+curated:saepe_mark,curated:saepe_ps,False,sæpe,often,often
+curated:tabernacula_mark,curated:tabernacula_tents_tabernacles,False,tabernacula,tents (tabernacles),tents (tabernacles)
+curated:tace_mark,curated:tace,False,Tace,be quiet,be quiet
+curated:tacebant_mark,curated:tacebant_job,False,tacebant,they were being silent,they were being silent
+curated:tacebat_mark,curated:tacebat_matt,False,tacebat,he was being silent,he was being silent
+curated:tales_mark,curated:tales_bar,False,tales,such,such
+curated:talibus_mark,curated:talibus_wis,False,talibus,such things,such things
+curated:talium_mark,curated:talium_matt,False,talium,of such,of such
+curated:tamquam_mark,curated:tamquam_job,False,Tamquam,as,as
+curated:tangens_mark,curated:tangens,False,tangens,touching,touching
+curated:tangerent_mark,curated:tangerent,False,tangerent,(until) they reached,(until) they reached
+curated:tangeret_mark,curated:tangeret_4kgs,False,tangeret,(he) would touch,(he) would touch
+curated:tanto_mark,curated:tanto,False,tanto,(by) so much,(by) so much
+curated:tantum_mark,curated:tantum_num,False,tantum,only,only
+curated:tantummodo_mark,curated:tantummodo,False,tantummodo,only,only
+curated:te_mark,curated:te_you,False,te,you,you
+curated:tectum_mark,curated:exo_tectum,False,tectum,roof / covering,roof / covering
+curated:teipsum_mark,curated:teipsum,False,teipsum,you yourself,you yourself
+curated:temetipsum_mark,curated:temetipsum,False,temetipsum,you yourself,you yourself
+curated:templi_mark,curated:templi_of_the_temple_4kgs,False,templi,of the temple,of the temple
+curated:templo_mark,curated:templo_temple_4kgs,False,templo,temple,temple
+curated:templum_mark,curated:templum_4kgs,False,templum,temple,temple
+curated:tempore_mark,curated:tempore,False,tempore,time,time
+curated:temporis_mark,curated:temporis,False,temporis,of time,of time
+curated:tempus_mark,curated:tempus,False,tempus,time,time
+curated:tenebrae_mark,curated:tenebrae_job,False,tenebræ,darkness,darkness
+curated:tenens_mark,curated:tenens,False,tenens,holding,holding
+curated:tenentes_mark,curated:tenentes,False,tenentes,holding,holding
+curated:tener_mark,curated:tener_matt,False,tener,tender,tender
+curated:tenere_mark,curated:tenere,False,tenere,tenderly,tenderly
+curated:tenerent_mark,curated:tenerent_2chr,False,tenerent,tender,tender
+curated:tenete_mark,curated:tenete_matt,False,tenete,hold,hold
+curated:tenetis_mark,curated:tenetis_jer,False,tenetis,you (pl.) hold,you (pl.) hold
+curated:tentantes_mark,curated:tentantes_matt,False,tentantes,handling,handling
+curated:tentationem_mark,curated:tentationem_wis,False,tentationem,snare (temptation),snare (temptation)
+curated:tentatis_mark,curated:tentatis,False,tentatis,you test,you test
+curated:tenuerunt_mark,curated:tenuerunt,False,tenuerunt,they held,they held
+curated:tenuistis_mark,curated:tenuistis_matt,False,tenuistis,you (pl.) held,you (pl.) held
+curated:tenuit_mark,curated:tenuit,False,tenuit,held (it),held (it)
+curated:ter_mark,curated:ter,False,ter,three times,three times
+curated:terra_mark,curated:terra_land,False,terra,land,land
+curated:terram_mark,curated:terram_land,False,terram,land,land
+curated:terrae_mark,curated:terrae_of_the_land,False,terræ,of the land,of the land
+curated:terraemotus_mark,curated:terraemotus_esth,False,terræmotus,earthquake,earthquake
+curated:tertia_mark,curated:tertia,False,tertia,third,third
+curated:tertio_mark,curated:tertio_third,False,tertio,third,third
+curated:tertius_mark,curated:tertius,False,tertius,third,third
+curated:testamenti_mark,curated:testamenti,False,testamenti,of the covenant (testament),of the covenant (testament)
+curated:testes_mark,curated:testes,False,testes,witnesses,witnesses
+curated:testimonia_mark,curated:testimonia,False,testimonia,testimonies,testimonies
+curated:testimonium_mark,curated:testimonium_2chr,False,testimonium,testimony,testimony
+curated:tetigero_mark,curated:tetigero_matt,False,tetigero,I will have touched,I will have touched
+curated:tetigit_mark,curated:tetigit,False,tetigit,touched,touched
+curated:thesaurum_mark,curated:thesaurum,False,thesaurum,treasure (storehouse),treasure (storehouse)
+curated:tibi_mark,curated:tibi_to_you,False,tibi,to you,to you
+curated:timebant_mark,curated:timebant_4kgs,False,timebant,feared,feared
+curated:timemus_mark,curated:timemus_1sam,False,timemus,we are afraid,we are afraid
+curated:timens_mark,curated:timens_3kgs,False,timens,fearing,fearing
+curated:timere_mark,curated:timere,False,timere,to fear,to fear
+curated:timidi_mark,curated:timidi_wis,False,timidi,fearful (terrified),fearful (terrified)
+curated:timore_mark,curated:timore_2chr,False,timore,fear,fear
+curated:timueritis_mark,curated:timueritis_bar,False,timueritis,fear (prohibitive),fear (prohibitive)
+curated:timuerunt_mark,curated:timuerunt,False,timuerunt,feared,feared
+curated:titulus_mark,curated:titulus,False,titulus,pillar / monument,pillar / monument
+curated:tollat_mark,curated:tollat_let_him_take,False,tollat,let him take,let him take
+curated:tolle_mark,curated:tolle_levfix,False,tolle,take!,take!
+curated:tollent_mark,curated:tollent,False,tollent,they shall take,they shall take
+curated:tollere_mark,curated:tollere,False,Tollere,to take away,to take away
+curated:tollerent_mark,curated:tollerent,False,tollerent,they might take (bring),they might take (bring)
+curated:tolleret_mark,curated:tolleret,False,tolleret,might take,might take
+curated:tonitrui_mark,curated:tonitrui_job,False,tonitrui,of thunder,of thunder
+curated:tota_mark,curated:tota,False,tota,whole / all,whole / all
+curated:totam_mark,curated:totam,False,totam,whole / all,whole / all
+curated:toto_mark,curated:toto,False,toto,whole,whole
+curated:totum_mark,curated:totum,False,totum,whole,whole
+curated:tradent_mark,curated:tradent_1sam,False,Tradent,will deliver up,will deliver up
+curated:tradentes_mark,curated:tradentes,False,tradentes,handing over,handing over
+curated:traderent_mark,curated:traderent,False,traderent,they might give,they might give
+curated:traderet_mark,curated:traderet,False,traderet,might hand over,might hand over
+curated:tradet_mark,curated:tradet_num,False,Tradet,will give,will give
+curated:tradetur_mark,curated:tradetur,False,tradetur,shall be given (handed over),shall be given (handed over)
+curated:tradiderunt_mark,curated:tradiderunt,False,tradiderunt,they gave (handed over),they gave (handed over)
+curated:tradidissent_mark,curated:tradidissent_matt,False,tradidissent,they had handed over,they had handed over
+curated:tradidit_mark,curated:tradidit_handed_over,False,tradidit,handed over,handed over
+curated:tradita_mark,curated:tradita_tob,False,tradita,handed over,handed over
+curated:traditionem_mark,curated:traditionem_matt,False,traditionem,tradition,tradition
+curated:traditus_mark,curated:traditus,False,traditus,handed over,handed over
+curated:tranquillitas_mark,curated:tranquillitas_matt,False,tranquillitas,stillness,stillness
+curated:trans_mark,curated:trans,False,trans,across (beyond),across (beyond)
+curated:transeamus_mark,curated:transeamus_let_us_pass,False,Transeamus,let us pass through,let us pass through
+curated:transfer_mark,curated:transfer_esth,False,transfer,transfer (turn),transfer (turn)
+curated:transferret_mark,curated:transferret_esth,False,transferret,he might transfer,he might transfer
+curated:transfiguratus_mark,curated:transfiguratus_matt,False,transfiguratus,transformed,transformed
+curated:transfretassent_mark,curated:transfretassent_matt,False,transfretassent,they had crossed over,they had crossed over
+curated:transibit_mark,curated:transibit,False,transibit,will pass over,will pass over
+curated:transibunt_mark,curated:transibunt_job,False,transibunt,they will pass,they will pass
+curated:transire_mark,curated:transire,False,transire,to cross over,to cross over
+curated:transirent_mark,curated:transirent_2chr,False,transirent,they passed over,they passed over
+curated:transiret_mark,curated:transiret,False,transiret,might pass,might pass
+curated:transisset_mark,curated:transisset_2sam,False,transisset,had passed on,had passed on
+curated:trecentis_mark,curated:trecentis_2chr,False,trecentis,three hundred,three hundred
+curated:tremens_mark,curated:tremens_1sam,False,tremens,trembling,trembling
+curated:tremor_mark,curated:tremor_jdt,False,tremor,trembling,trembling
+curated:tres_mark,curated:tres,False,tres,three,three
+curated:tria_mark,curated:tria,False,tria,three,three
+curated:tribulatione_mark,curated:tribulatione,False,tribulatione,distress (tribulation),distress (tribulation)
+curated:tribulationem_mark,curated:tribulationem_jdt,False,tribulationem,tribulation,tribulation
+curated:tribulationes_mark,curated:tribulationes_jdt,False,tribulationes,tribulations,tribulations
+curated:tribunis_mark,curated:tribunis_1chr,False,tribunis,tribunes (captains of thousands),tribunes (captains of thousands)
+curated:tribus_mark,curated:tribus_three,False,tribus,three,three
+curated:tributum_mark,curated:tributum_ezra,False,tributum,tribute,tribute
+curated:triduo_mark,curated:triduo_2macc,False,triduo,three days,three days
+curated:triduum_mark,curated:triduum_jdt,False,triduum,three days,three days
+curated:triginta_mark,curated:triginta_2chr,False,triginta,thirty,thirty
+curated:tristis_mark,curated:tristis_1sam,False,Tristis,sad,sad
+curated:tu_mark,curated:tu_1sam,False,Tu,you,you
+curated:tua_mark,curated:tua_your,False,tua,your,your
+curated:tuam_mark,curated:tuam_b1,False,tuam,your,your
+curated:tui_mark,curated:tui_your,False,tui,your,your
+curated:tuis_mark,curated:tuis_b1,False,tuis,your,your
+curated:tulerunt_mark,curated:tulerunt,False,tulerunt,took,took
+curated:tulistis_mark,curated:tulistis,False,tulistis,you (pl.) have taken,you (pl.) have taken
+curated:tulit_mark,curated:tulit_num,False,tulit,took,took
+curated:tumultum_mark,curated:tumultum,False,tumultum,uproar,uproar
+curated:tumultus_mark,curated:tumultus,False,tumultus,tumult (uproar),tumult (uproar)
+curated:tunc_mark,curated:tunc,False,Tunc,then,then
+curated:tunicis_mark,curated:tunicis,False,tunicis,tunics,tunics
+curated:tuo_mark,curated:tuo_b1,False,tuo,your,your
+curated:tuorum_mark,curated:tuorum_ps,False,tuorum,of your (gen. pl.),of your (gen. pl.)
+curated:tuos_mark,curated:tuos_b1,False,tuos,your,your
+curated:turba_mark,curated:turba_lev,False,turba,crowd (multitude),crowd (multitude)
+curated:turbam_mark,curated:turbam,False,turbam,crowd,crowd
+curated:turbae_mark,curated:turbae_4kgs,False,turbæ,for the crowd,for the crowd
+curated:turrim_mark,curated:turrim,False,turrim,tower,tower
+curated:tuum_mark,curated:tuum_your,False,tuum,your,your
+curated:tuus_mark,curated:tuus,False,tuus,your (sg.),your (sg.)
+curated:tyri_mark,curated:tyri_2sam,False,Tyri,of Tyre (proper name),of Tyre (proper name)
+curated:tyrum_mark,curated:tyrum,False,Tyrum,Tyrus (proper name: Tyre),Tyrus (proper name: Tyre)
+curated:taedere_mark,curated:taedere,False,tædere,to be weary,to be weary
+curated:ubi_mark,curated:ubi,False,Ubi,where,where
+curated:ubicumque_mark,curated:ubicumque,False,Ubicumque,wherever,wherever
+curated:ubique_mark,curated:ubique_3kgs,False,ubique,everywhere,everywhere
+curated:ullam_mark,curated:ullam,False,ullam,any,any
+curated:ultra_mark,curated:ultra_any_more,False,ultra,any more,any more
+curated:ultro_mark,curated:ultro_1sam,False,Ultro,of her own accord,of her own accord
+curated:umbra_mark,curated:umbra_1chr,False,umbra,shadow,shadow
+curated:una_mark,curated:una,False,una,one,one
+curated:unde_mark,curated:unde_from_there,False,Unde,from there,from there
+curated:undecim_mark,curated:undecim_2chr,False,undecim,eleven,eleven
+curated:undique_mark,curated:undique_2sam,False,undique,on every side,on every side
+curated:ungere_mark,curated:ungere,False,ungere,anoint yourself,anoint yourself
+curated:ungerent_mark,curated:ungerent,False,ungerent,they might anoint,they might anoint
+curated:unguenti_mark,curated:unguenti_eccl,False,unguenti,of ointment,of ointment
+curated:unguentum_mark,curated:unguentum,False,unguentum,ointment / perfume,ointment / perfume
+curated:universa_mark,curated:universa_all_things,False,universa,all (things),all (things)
+curated:universam_mark,curated:universam,False,universam,whole / all,whole / all
+curated:universi_mark,curated:universi_all,False,universi,all,all
+curated:universo_mark,curated:universo,False,universo,whole (entire),whole (entire)
+curated:universum_mark,curated:universum_1chr,False,universum,all,all
+curated:unum_mark,curated:unum_one,False,Unum,one,one
+curated:unus_mark,curated:unus_num,False,Unus,one,one
+curated:usque_mark,curated:usque_until,False,usque,until,until
+curated:ut_mark,curated:ut_that_lev,False,Ut,that (so that),that (so that)
+curated:utique_mark,curated:utique_job,False,Utique,certainly,certainly
+curated:utres_mark,curated:utres,False,utres,wineskins,wineskins
+curated:uxor_mark,curated:uxor_2chr,False,uxor,wife,wife
+curated:uxorem_mark,curated:uxorem_2chr,False,uxorem,wife,wife
+curated:vacuum_mark,curated:vacuum,False,vacuum,empty (hollow),empty (hollow)
+curated:vade_mark,curated:vade,False,Vade,go!,go!
+curated:vadens_mark,curated:vadens,False,vadens,going,going
+curated:vadit_mark,curated:vadit,False,vadit,goes / flows,goes / flows
+curated:vah_mark,curated:vah_job,False,Vah,Ha!,Ha!
+curated:valde_mark,curated:valde,False,valde,very (greatly),very (greatly)
+curated:vanum_mark,curated:vanum,False,vanum,(in vanum) in vain,(in vanum) in vain
+curated:variis_mark,curated:variis_3kgs,False,variis,various,various
+curated:vas_mark,curated:vas,False,vas,vessel / jar,vessel / jar
+curated:vasa_mark,curated:vasa,False,vasa,vessels,vessels
+curated:vehementer_mark,curated:vehementer,False,vehementer,vehemently,vehemently
+curated:vel_mark,curated:vel_jdt,False,vel,or,or
+curated:vellere_mark,w:veller,False,vellere,fleece,fleece
+curated:velum_mark,curated:velum,False,velum,veil / hanging,veil / hanging
+curated:velut_mark,curated:velut,False,velut,just as,just as
+curated:vende_mark,curated:vende_4kgs,False,vende,sell!,sell!
+curated:vendentes_mark,curated:vendentes_3kgs,False,vendentes,selling,selling
+curated:vendentium_mark,curated:vendentium_neh,False,vendentium,of those selling,of those selling
+curated:venerit_mark,curated:venerit_3kgs,False,venerit,will have come,will have come
+curated:venerunt_mark,curated:venerunt,False,venerunt,they came,they came
+curated:veni_mark,curated:veni_come,False,veni,come!,come!
+curated:veniat_mark,curated:veniat_deu,False,veniat,may come,may come
+curated:veniebant_mark,curated:veniebant,False,veniebant,were coming,were coming
+curated:veniebat_mark,curated:veniebat,False,veniebat,was coming,was coming
+curated:veniens_mark,curated:veniens,False,veniens,coming,coming
+curated:venient_mark,curated:venient,False,Venient,will come,will come
+curated:venientem_mark,curated:venientem,False,venientem,coming,coming
+curated:venientes_mark,curated:venientes,False,venientes,coming,coming
+curated:veniet_mark,curated:veniet,False,Veniet,shall come,shall come
+curated:venire_mark,curated:venire,False,venire,to come,to come
+curated:venisset_mark,curated:venisset,False,venisset,had come,had come
+curated:venisti_mark,curated:venisti,False,venisti,you came,you came
+curated:venit_mark,curated:venit_num,False,Venit,came,came
+curated:venite_mark,curated:venite,False,Venite,come! (pl.),come! (pl.)
+curated:veniunt_mark,curated:veniunt,False,veniunt,come,come
+curated:venti_mark,curated:venti_2sam,False,venti,of the wind,of the wind
+curated:ventis_mark,curated:ventis_job,False,ventis,for the winds,for the winds
+curated:vento_mark,curated:exo_vento,False,vento,wind,wind
+curated:ventus_mark,curated:ventus,False,ventus,wind,wind
+curated:venundari_mark,curated:venundari_matt,False,venundari,to be sold,to be sold
+curated:verax_mark,curated:verax,False,verax,truthful,truthful
+curated:verba_mark,curated:verba,False,verba,words,words
+curated:verbi_mark,curated:verbi_neh,False,verbi,of the word,of the word
+curated:verbis_mark,curated:verbis,False,verbis,words,words
+curated:verbo_mark,curated:verbo_deu,False,verbo,word,word
+curated:verbum_mark,curated:verbum_ezra,False,verbum,word,word
+curated:vere_mark,curated:vere,False,Vere,truly,truly
+curated:veritate_mark,curated:veritate_3kgs,False,veritate,truth,truth
+curated:veritatem_mark,curated:veritatem,False,veritatem,truth,truth
+curated:vermis_mark,curated:vermis,False,vermis,worm,worm
+curated:vero_mark,curated:vero_num,False,vero,but,but
+curated:versus_mark,curated:versus,False,versus,turned (into),turned (into)
+curated:vespera_mark,curated:vespera,False,vespera,evening,evening
+curated:vespere_mark,curated:vespere_2chr,False,Vespere,evening,evening
+curated:vester_mark,curated:vester,False,vester,your (pl.),your (pl.)
+curated:vestimenta_mark,curated:vestimenta,False,vestimenta,garments (clothes),garments (clothes)
+curated:vestimenti_mark,curated:vestimenti_ps,False,vestimenti,garment,garment
+curated:vestimentis_mark,curated:vestimentis,False,vestimentis,garments,garments
+curated:vestimento_mark,curated:vestimento_num,False,vestimento,cloth,cloth
+curated:vestimentum_mark,curated:vestimentum,False,vestimentum,garment,garment
+curated:vestitum_mark,curated:vestitum,False,vestitum,clothing,clothing
+curated:vestitus_mark,curated:vestitus_2sam,False,vestitus,clothed,clothed
+curated:vestra_mark,curated:vestra,False,vestra,your (pl.),your (pl.)
+curated:vestram_mark,curated:vestram,False,vestram,your (pl.),your (pl.)
+curated:vestri_mark,curated:vestri_your,False,vestri,your,your
+curated:vestris_mark,curated:vestris_your,False,vestris,your (pl.),your (pl.)
+curated:vestrum_mark,curated:vestrum,False,vestrum,your,your
+curated:veteres_mark,curated:veteres,False,veteres,old,old
+curated:veteri_mark,curated:veteri_2sam,False,veteri,old,old
+curated:vexatus_mark,curated:vexatus_ps,False,vexatus,shaken,shaken
+curated:via_mark,curated:via_way,False,via,way,way
+curated:viam_mark,curated:viam_num,False,viam,way,way
+curated:vicos_mark,curated:vicos,False,vicos,villages,villages
+curated:victum_mark,curated:victum,False,victum,food (living),food (living)
+curated:vide_mark,curated:vide,False,Vide,see,see
+curated:videam_mark,curated:videam_2sam,False,videam,I may see,I may see
+curated:videamus_mark,curated:videamus_4kgs,False,videamus,let us see,let us see
+curated:videant_mark,curated:videant_4kgs,False,videant,(they) may see,(they) may see
+curated:videbant_mark,curated:videbant,False,videbant,saw,saw
+curated:videbitis_mark,curated:videbitis,False,videbitis,you (pl.) will see,you (pl.) will see
+curated:videbunt_mark,curated:videbunt,False,videbunt,they shall see,they shall see
+curated:videns_mark,curated:videns,False,Videns,seeing,seeing
+curated:vident_mark,curated:vident,False,vident,see,see
+curated:videntes_mark,curated:videntes,False,videntes,seeing,seeing
+curated:videntur_mark,curated:videntur_2sam,False,videntur,seem,seem
+curated:video_mark,curated:video,False,Video,I see,I see
+curated:viderant_mark,curated:viderant_ezra,False,viderant,had seen,had seen
+curated:videre_mark,curated:videre,False,videre,to see,to see
+curated:videret_mark,curated:videret_jdg,False,videret,(to) see,(to) see
+curated:videritis_mark,curated:videritis_ezek,False,videritis,you (pl.) will have seen,you (pl.) will have seen
+curated:viderunt_mark,curated:viderunt,False,viderunt,saw,saw
+curated:vides_mark,curated:vides,False,Vides,you see,you see
+curated:videt_mark,curated:videt,False,videt,sees,sees
+curated:videte_mark,curated:videte,False,Videte,see!,see!
+curated:videtis_mark,curated:videtis,False,videtis,you see,you see
+curated:videtur_mark,curated:videtur,False,videtur,seems,seems
+curated:vidimus_mark,curated:vidimus_num,False,vidimus,we saw,we saw
+curated:vidissent_mark,curated:vidissent_1sam,False,vidissent,had seen,had seen
+curated:vidisset_mark,curated:vidisset_num,False,vidisset,had seen,had seen
+curated:vidit_mark,curated:vidit_saw,False,vidit,saw,saw
+curated:vidua_mark,curated:vidua_2_jdt,False,vidua,widow,widow
+curated:viduarum_mark,curated:viduarum_ps,False,viduarum,of widows,of widows
+curated:vigilare_mark,curated:vigilare_1macc,False,vigilare,to remain awake,to remain awake
+curated:vigilate_mark,curated:vigilate_ezra,False,Vigilate,watch!,watch!
+curated:villa_mark,curated:villa,False,villa,village (country house),village (country house)
+curated:villam_mark,curated:villam,False,villam,village (town),village (town)
+curated:villas_mark,curated:villas,False,villas,villages (towns),villages (towns)
+curated:vinctis_mark,curated:vinctis_isa,False,vinctis,bound,bound
+curated:vinctus_mark,curated:vinctus,False,vinctus,bound,bound
+curated:vinculum_mark,curated:vinculum_sir,False,vinculum,"chain, bond, fetter","chain, bond, fetter"
+curated:vineam_mark,curated:vineam,False,Vineam,vineyard,vineyard
+curated:vineae_mark,curated:vineae,False,vineæ,vineyards,vineyards
+curated:vinum_mark,curated:vinum_2chr,False,vinum,wine,wine
+curated:vinxit_mark,curated:vinxit,False,vinxit,bound,bound
+curated:virgam_mark,curated:virgam,False,virgam,rod / staff,rod / staff
+curated:viride_mark,curated:viride_sir,False,viride,"fresh, green (blooming,youthful)","fresh, green (blooming,youthful)"
+curated:viro_mark,curated:viro_husband,False,viro,husband,husband
+curated:virorum_mark,curated:virorum,False,virorum,of men,of men
+curated:virtute_mark,curated:virtute,False,virtute,might (power),might (power)
+curated:virtutem_mark,curated:virtutem_1chr,False,virtutem,strength,strength
+curated:virtutes_mark,curated:virtutes_ps,False,virtutes,strengths,strengths
+curated:virtutis_mark,curated:virtutis_ofvirtue,False,virtutis,of virtue,of virtue
+curated:virum_mark,curated:virum_1sam,False,virum,man,man
+curated:vis_mark,curated:vis,False,vis,you want (will),you want (will)
+curated:visus_mark,curated:visus,False,visus,seemed,seemed
+curated:vitam_mark,curated:vitam,False,vitam,life,life
+curated:vitis_mark,curated:vitis_ps,False,vitis,vine,vine
+curated:vivat_mark,curated:vivat,False,vivat,may live,may live
+curated:viveret_mark,curated:viveret,False,viveret,was living,was living
+curated:vivorum_mark,curated:vivorum_ps,False,vivorum,alive,alive
+curated:vobis_mark,curated:vobis_to_you_pl,False,Vobis,to you (pl.),to you (pl.)
+curated:vobiscum_mark,curated:vobiscum,False,vobiscum,with you (pl.),with you (pl.)
+curated:vocabitur_mark,curated:vocabitur,False,vocabitur,will be called,will be called
+curated:vocans_mark,curated:vocans,False,vocans,calling,calling
+curated:vocant_mark,curated:vocant,False,vocant,they call,they call
+curated:vocantes_mark,curated:vocantes,False,vocantes,calling,calling
+curated:vocare_mark,curated:vocare,False,vocare,to call,to call
+curated:vocari_mark,curated:vocari_esth,False,vocari,to be called,to be called
+curated:vocat_mark,curated:vocat_job,False,vocat,calls,calls
+curated:vocavit_mark,curated:vocavit_num,False,vocavit,called,called
+curated:voce_mark,curated:voce_deu,False,voce,voice,voice
+curated:vocem_mark,curated:vocem_b1,False,vocem,voice,voice
+curated:volebat_mark,curated:volebat_3kgs,False,volebat,wanted,wanted
+curated:volens_mark,curated:volens,False,volens,wishing,wishing
+curated:volo_mark,curated:volo,False,Volo,I want,I want
+curated:volucres_mark,curated:volucres,False,volucres,birds / fowl,birds / fowl
+curated:voluerit_mark,curated:voluerit,False,voluerit,(if) he is willing,(if) he is willing
+curated:volueritis_mark,curated:volueritis,False,volueritis,(if) you will,(if) you will
+curated:voluerunt_mark,curated:voluerunt,False,voluerunt,they would (were willing),they would (were willing)
+curated:voluit_mark,curated:voluit,False,voluit,wished (wanted),wished (wanted)
+curated:volumus_mark,curated:volumus_4kgs,False,volumus,we wish,we wish
+curated:volunt_mark,curated:volunt,False,volunt,they wish (want),they wish (want)
+curated:voluntatem_mark,curated:voluntatem,False,voluntatem,will (desire),will (desire)
+curated:vos_mark,curated:vos,False,Vos,you (pl.),you (pl.)
+curated:vosmetipsos_mark,curated:vosmetipsos,False,vosmetipsos,yourselves,yourselves
+curated:vox_mark,curated:vox,False,Vox,voice,voice
+curated:vulneraverunt_mark,curated:vulneraverunt_1chr,False,vulneraverunt,wounded,wounded
+curated:vult_mark,curated:vult,False,vult,wants,wants
+curated:vultis_mark,curated:vultis,False,Vultis,you want,you want
+curated:vae_mark,curated:vae,False,Væ,woe,woe
+curated:zebedaei_mark,curated:zebedaei_matt,False,Zebedæi,of Zebedee,of Zebedee
+curated:zebedaeo_mark,curated:zebedaeo_matt,False,Zebedæo,Zebedee,Zebedee
+curated:zona_mark,curated:zona_4kgs,False,zona,with a belt (girdle),with a belt (girdle)
+curated:aedificabo_mark,curated:aedificabo_1sam,False,ædificabo,I will build,I will build
+curated:aedificantes_mark,curated:aedificantes,False,ædificantes,building,building
+curated:aedificationes_mark,curated:aedificationes_matt,False,ædificationes,buildings,buildings
+curated:aedificavit_mark,curated:aedificavit,False,ædificavit,built,built
+curated:aes_mark,curated:aes,False,æs,bronze / copper,bronze / copper
+curated:aestas_mark,w:aestas,False,æstas,summer,summer
+curated:aeternam_mark,curated:aeternam_tob,False,æternam,eternal,eternal
+curated:aeterni_mark,curated:aeterni_bar,False,æterni,everlasting,everlasting
+curated:aeternum_mark,curated:aeternum,False,æternum,eternity,eternity

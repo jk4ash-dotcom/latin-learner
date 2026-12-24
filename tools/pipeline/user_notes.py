@@ -116,6 +116,11 @@ AGENT_EXEMPT_FIELDS = {
     ("curated:scribis_esth", "definition"): "scriba; noun m. abl. pl.",
     ("curated:scribae_ps", "definition"): "scriba; noun m. gen. sg.",
     ("curated:scribas_1macc", "definition"): "scriba; noun m. acc. pl.",
+    ("curated:scribae_c23v14_matt", "definition"): "scriba; noun m. nom. pl.",
+    ("curated:jacobus_matt", "primary"): "James",
+    ("curated:jacobi_matt", "primary"): "of James",
+    ("curated:jacobum_matt", "primary"): "James",
+    ("curated:jacobo_mark", "primary"): "James",
 }
 
 
@@ -128,7 +133,7 @@ def agent_text_in(gloss: dict) -> list[str]:
         gloss.get(field)
         for field in ("primary", "definition", "note", "source")
         if (gid, field) not in AGENT_EXEMPT_FIELDS or gloss.get(field) != AGENT_EXEMPT_FIELDS[(gid, field)]
-    ] + list(gloss.get("senses", []))
+    ] + [s for s in gloss.get("senses", []) if (gid, "primary") not in AGENT_EXEMPT_FIELDS or s != AGENT_EXEMPT_FIELDS[(gid, "primary")]]
     named = [t for t in learner_text if t and AGENT_NAMES.search(t)]
     process = [t for t in learner_text if t and PROCESS_WORDING.search(t)]
     return named + process
