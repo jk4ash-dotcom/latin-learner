@@ -1,0 +1,80 @@
+new glossKey,older id,same wording,surface,lamPrimary,earlierPrimary
+curated:aleph_lam,curated:aleph_ps,False,Aleph,Aleph (Hebrew letter),Aleph (Hebrew letter)
+curated:maxillis_lam,curated:maxillis_isa,False,maxillis,cheeks,jaws (lower part of the face)
+curated:spreverunt_lam,curated:spreverunt_isa,False,spreverunt,despised,have rebelled (transgressed)
+curated:migravit_lam,curated:migravit_isa,False,Migravit,has gone away (departed),has transported
+curated:judas_lam,w:jud,False,Judas,Juda (proper name: Judah),Judah
+curated:destructae_lam,curated:destructae_jer,False,destructæ,broken down,of the demolished
+curated:iniquitatum_lam,curated:iniquitatum_job,False,iniquitatum,of transgressions (rebellions),of iniquities
+curated:recordata_lam,curated:recordata_isa,False,Recordata,remembered,thought over
+curated:praevaricationis_lam,curated:praevaricationis,False,prævaricationis,of transgression,of transgression
+curated:sabbata_lam,curated:sabbata,False,sabbata,sabbaths,sabbaths
+curated:glorificabant_lam,curated:glorificabant_tob,False,glorificabant,honoured,glorified
+curated:finis_lam,curated:finis,False,finis,end,boundary
+curated:desiderabilia_lam,curated:desiderabilia_ps,False,desiderabilia,desirable things,wanted
+curated:ecclesiam_lam,curated:ecclesiam,False,ecclesiam,assembly,assembly (congregation)
+curated:erudivit_lam,curated:erudivit,False,erudivit,taught,taught
+curated:contereret_lam,curated:contereret_isa,False,contereret,might crush (destroy),might frighten thoroughly
+curated:torcular_lam,curated:torcular_sir,False,Torcular,winepress,"wine, oil press (pressing room, room housing a wine)"
+curated:deducens_lam,curated:deducens,False,deducens,running down (pouring down),bringing (them) on the way
+curated:convertens_lam,curated:convertens_ps,False,convertens,restoring,converting
+curated:perditi_lam,curated:perditi_isa,False,perditi,ruined,of the ruined
+curated:invaluit_lam,curated:invaluit_2chr,False,invaluit,has prevailed,strengthen
+curated:menstruis_lam,curated:menstruis_jer,False,menstruis,menstrual uncleanness,menstrual (monthly courses)
+curated:populi_lam,curated:populi_of_the_people,False,populi,peoples,of the people
+curated:interfecit_lam,curated:interfecit,False,interfecit,bereaved,killed
+curated:consolationis_lam,curated:consolationis_isa,False,consolationis,of consolation,of consolation
+curated:vindemia_lam,curated:vindemia,False,vindemia,gather (as a vintage)!,vintage
+curated:iniquitates_lam,curated:iniquitates,False,iniquitates,transgressions (rebellions),iniquities
+curated:munitiones_lam,curated:munitiones_4kgs,False,munitiones,strongholds (fortifications),siege-works
+curated:flammae_lam,curated:flammae,False,flammæ,of flame,to the flame
+curated:tabernaculo_lam,curated:tabernaculo_tabernacle_1chr,False,tabernaculo,tent,tabernacle
+curated:tentorium_lam,curated:exo_tentorium_hanging,False,tentorium,tent,hanging / screen (tent-cloth)
+curated:tabernaculum_lam,curated:tabernaculum_tent_1chr,False,tabernaculum,tent,tent
+curated:turrium_lam,curated:turrium_2chr,False,turrium,of the towers,of tower
+curated:tetendit_lam,curated:tetendit_1chr,False,tetendit,stretched,drew
+curated:perditione_lam,curated:perditione_jdt,False,perditione,with destruction,with destruction
+curated:perdidit_lam,curated:perdidit_sir,False,perdidit,destroyed,"ruin, destroy (lose)"
+curated:abjecerunt_lam,curated:abjecerunt_1sam,False,abjecerunt,cast down,have rejected
+curated:contritione_lam,curated:contritione_isa,False,contritione,destruction (breaking),grief (dismay)
+curated:parvulus_lam,curated:parvulus_1chr,False,parvulus,little child,little
+curated:consolabor_lam,curated:consolabor_isa,False,consolabor,I shall comfort,I will be consoled
+curated:contritio_lam,curated:contritio_ps,False,contritio,destruction (breaking),grief
+curated:poenitentiam_lam,curated:poenitentiam_3kgs,False,pœnitentiam,repentance (penance),repentance (penance)
+curated:provocarent_lam,curated:provocarent_2chr,False,provocarent,they might provoke,call forth
+curated:laetificavit_lam,curated:laetificavit_jer,False,lætificavit,made glad,has fertilized
+curated:exaltavit_lam,curated:exaltavit_2chr,False,exaltavit,exalted (lifted up),exalt
+curated:deduc_lam,curated:deduc_ps,False,Deduc,let run down,lead!
+curated:oculi_lam,curated:oculi,False,oculi,of the eye,eyes
+curated:vindemiaveris_lam,curated:vindemiaveris,False,vindemiaveris,will have gathered grapes (made a vintage),you will have gathered grapes
+curated:palmae_lam,curated:palmae_1sam,False,palmæ,of a span (palm of the hand),palms
+curated:percussisti_lam,curated:percussisti,False,percussisti,you slaughtered,you struck
+curated:clamavero_lam,curated:clamavero_ps,False,clamavero,I will have cried out,I will have cried out
+curated:quadris_lam,curated:quadris_isa,False,quadris,squared (hewn square),square tables
+curated:insidians_lam,curated:insidians_prov,False,insidians,lying in wait,lie in wait
+curated:misericordiae_lam,curated:misericordiae_2chr,False,Misericordiæ,of mercy,of mercy
+curated:dei_lam,curated:dei_num,False,Dei,of God,of God
+curated:portaverit_lam,curated:portaverit,False,portaverit,will have carried (borne),has carried (borne)
+curated:percutienti_lam,curated:percutienti_2sam,False,percutienti,one striking,striking
+curated:saturabitur_lam,curated:saturabitur_sir,False,saturabitur,will be filled,"fill to repletion, sate, satisfy"
+curated:misericordiarum_lam,curated:misericordiarum_2chr,False,misericordiarum,of pity,of pity
+curated:ignoravit_lam,curated:ignoravit_job,False,ignoravit,did not know (approve),notted know
+curated:dominum_lam,curated:dominum_lord_1chr,False,Dominum,the LORD (YHWH),lord
+curated:inique_lam,curated:inique,False,inique,transgressingly (in rebellion),unjustly
+curated:divisiones_lam,curated:divisiones_1chr,False,Divisiones,streams (divisions),divisions
+curated:depraedatus_lam,curated:depraedatus_isa,False,deprædatus,has plundered (ravaged),exhausted by plundering
+curated:venatione_lam,curated:venatione_3kgs,False,Venatione,by hunting,game (hunted animals)
+curated:redemptor_lam,curated:redemptor_ps,False,redemptor,you redeemed (as kinsman),kinsman-redeemer
+curated:resurrectionem_lam,curated:resurrectionem_ps,False,resurrectionem,rising up,resurrection
+curated:scutum_lam,curated:scutum,False,scutum,shield,shield
+curated:mutatus_lam,curated:mutatus_job,False,mutatus,changed,moved
+curated:figuli_lam,curated:figuli_1chr,False,figuli,of the potter,potters
+curated:catulos_lam,curated:catulos_isa,False,catulos,young ones (whelps),young dogs (puppy)
+curated:nazaraei_lam,curated:nazaraei,False,Nazaræi,Nazarites,of the Nazirite
+curated:caeci_lam,curated:caeci_isa,False,cæci,blind,blind person
+curated:polluti_lam,curated:polluti_jer,False,polluti,defiled,of the soiled
+curated:erubuerunt_lam,curated:erubuerunt_isa,False,erubuerunt,had regard for,they have reddened
+curated:peccatis_lam,curated:peccatis,False,peccatis,sins,sins
+curated:acciderit_lam,curated:acciderit_3kgs,False,acciderit,has happened,will have befallen
+curated:corona_lam,curated:corona,False,corona,crown,crown / molding (rim)
+curated:innova_lam,curated:innova_ps,False,innova,renew!,alter!

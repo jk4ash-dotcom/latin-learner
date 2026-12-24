@@ -2446,7 +2446,7 @@ Esther follows drbo.org word for word, style included. With both tables every dr
   - The Clementine Vulgate Job (`JOB`) has 42 chapters and 1,070 verses and is Hebrew throughout. Hebrew-check notes follow the Hebrew sweep (23 applied "Latin is broader" primaries, 3 chesed tokens kept as "mercy"/"of mercy" with a note, 14 UNCERTAIN, 4 translated names, and other noted rows); the base Vulgate Latin text is never changed. 1:11 `benedixerit` is a future perfect and keeps the note "Future perfect.".
   - drbo.org prints Job as book 20, chapters 1–42 (`20001.htm`–`20042.htm`, titles "Douay-Rheims Bible, Job Chapter 1".."42"); `20043.htm` is "Webpage Not Found". drbo.org has 1,070 verses, one for one with the Vulgate.
   - Douay English: eng-dra has 1,069 verses. In chapter 32 eng-dra 32:18 holds the text of Vulgate 32:19 and eng-dra 32:19 is the dummy "dummy verses inserted by amos"; in chapter 39 eng-dra 39:34 holds the text of Vulgate 39:35 and eng-dra has no 39:35. `JOB_DOUAY_SOURCE` remaps Vulgate (32,19) to eng-dra (32,18) and Vulgate (39,35) to eng-dra (39,34). Vulgate 32:18 and 39:34 have no eng-dra text and are restored from drbo.org (`DRBO_RESTORES`).
-  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `5c22947f704705981768a3ec85cd259fad58fb6b63fecdf24580847217974214`, 903 pages, 18,902 verses).
+  - Douay English: 163 counted error fixes in 145 verses and 1 counted style fix, so all 1,070 verses match drbo.org word for word. The drbo.org text of Job is in the single pin `vendor/drbo/drbo_douay.json` (sha256 `14dccdfea368a557dcca1f47e8cbdf6a078fa219b37824662d950ed6230cfc57`, 914 pages, 18,902 verses).
 ### drbo.org chapter pages (Job)
 | Page | sha256 |
 |------|--------|
@@ -2881,6 +2881,17 @@ Esther follows drbo.org word for word, style included. With both tables every dr
 | https://www.drbo.org/chapter/28050.htm | 0196d5e904db9ec77a68102f6298a8de90d07053dec3fcec158dae48ed723616 |
 | https://www.drbo.org/chapter/28051.htm | 8af20eb19851e1a932f4399e75fc05a3751cd23691f70c96c9bc8044fed7213a |
 | https://www.drbo.org/chapter/28052.htm | 4ed87340d9210787573fb1c1047c6f411ed4846db6f513fde9650cf2b2ae8633 |
+| https://www.drbo.org/chapter/29001.htm | 8a08ef4097e069ec1b61342afb650f40b578e3904c08ece4a5d783857046e70b |
+| https://www.drbo.org/chapter/29002.htm | 0dd8a3a68c6372bac3ad22b17a59c8f7c2fbab364c33faddb5f6754b98b33f18 |
+| https://www.drbo.org/chapter/29003.htm | bdba69f3595fccfde59d70635713912517cf94ffa3be2bce510363ccd5a666e0 |
+| https://www.drbo.org/chapter/29004.htm | 6ce60fc2fd3a13c31a51a4459e5cd83057b838b20c55c7210290cdb2643570e8 |
+| https://www.drbo.org/chapter/29005.htm | 6803807cacefe3b6b63552bd93a4aec6811de71562a58326f9569bd7f3040dfc |
+| https://www.drbo.org/chapter/30001.htm | 8088c5a3a7b754c44ca5343b96fd0ca7423591aeeebf677b6a30b6d8e39c37c8 |
+| https://www.drbo.org/chapter/30002.htm | b290c0c9c06dda6b96f6d10625cf9dca76db3e14ce4633521c5e71b2a8250717 |
+| https://www.drbo.org/chapter/30003.htm | 9fafa80aab848cf4f4d4650276877c78ba9322b8b9833bbd66d3de0cf26388ae |
+| https://www.drbo.org/chapter/30004.htm | 1302920eeb75c52ea3512a494961c3b4bf029943b02235019071a757da1a3fee |
+| https://www.drbo.org/chapter/30005.htm | a33f393a15e584543aea3f4ca479f9e78949fcc0e7107a927a42c1c7992ac309 |
+| https://www.drbo.org/chapter/30006.htm | f61e05fa44ff8d44f945c5363397bc6990cf32bb9b7ecdb738d915c69976a05c |
 ### Douay numbering, Job
 | Vulgate | eng-dra |
 |---------|---------|
@@ -4064,3 +4075,45 @@ Jeremias (`Jer`, `0.1.48-poc`) ships 52 chapters and 1,363 verses from `vendor/o
 | 31.38 | 31.40 |
 | 31.39 | 31.41 |
 | 31.40 | 31.42 |
+
+### Douay OCR fixes, Lamentations
+Lamentations (`Lam`, `0.1.49-poc`) ships 5 chapters and 154 verses from `vendor/open-bibles/eng-dra-lamentations.zefania.xml` (eng-dra book 25, extracted from the pinned `eng-dra.zefania.xml`), verified word for word against drbo.org (`29001.htm`–`29005.htm`). `LAMENTATIONS_DOUAY_FIXES` applies 3 counted fixes in 3 verses. There is no numbering shift and no restore, so all 154 verses match drbo.org exactly (0 mismatches).
+
+Prologue and chapter 5 heading: drbo.org prints the Lamentations prologue before chapter 1 verse 1 as an unnumbered paragraph (`<p class=desc>`), "And it came to pass, after Israel was carried into captivity, and Jerusalem was desolate, that Jeremias the prophet sat weeping, and mourned with this lamentation over Jerusalem, and with a sorrowful mind, sighing and moaning, he said:". eng-dra omits this prologue, and it is not shipped as verse text. Shipped `Lam.1.1` is the drbo.org verse 1 verbatim: "Aleph. How doth the city sit solitary that was full of people! how is the mistress of the Gentiles become as a widow: the princes of provinces made tributary!" The Clementine Latin of 1:1 keeps the prologue ("Prologus ...") before "Aleph". Likewise drbo.org prints the chapter 5 heading "The prayer of Jeremias the prophet." as an unnumbered paragraph; eng-dra appends it to the end of 4:22, and the fix on 4:22 removes it.
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.20 | Lord ? | Lord? | 1 |
+| 4.22 | sins. The Prayer of Jeremias the Prophet. | sins. | 1 |
+| 5.16 | head | head: | 1 |
+
+### Douay OCR fixes, Baruch
+Baruch (`Bar`, `0.1.50-poc`) ships 6 chapters and 213 verses from `vendor/open-bibles/eng-dra-baruch.zefania.xml` (sha256 1d70591886976c34989d1cef5e4cc1dbb9f497a92f5a51b80ee2b42d903e3f35), extracted from the pinned `eng-dra.zefania.xml`, and verified word for word against drbo.org (`30001.htm`–`30006.htm`).
+
+Upstream mislabeling: in the pinned eng-dra Zefania file, book number 67 is labeled Judith but holds only Baruch 1:1; book number 68 is labeled Wisdom and holds Baruch 1:2 through 6:72; book number 71 is labeled Baruch but holds Judith. Inside eng-dra book 68, Baruch 1 and Baruch 2 are interleaved in chapter 1, and Baruch 3, 4, 5 and 6 are eng-dra chapters 2, 3, 4 and 5 (eng-dra chapter 6 is the prologue of Sirach). The extracted composite copies book 67 and book 68 unchanged except that the book 67 chapter attribute `cnumber="1"` is written as `cnumber="7"`, so its one verse does not collide with book 68 chapter 1; no verse text is changed. `BARUCH_DOUAY_SOURCE` maps each Baruch verse to its eng-dra source, because the Douay parser keys verses only by chapter and verse:
+
+| Baruch verse | eng-dra source (chapter, verse) |
+|--------------|----------------------------------|
+| 1.1 | (7, 1) |
+| 1.v, v = 2..22 | (1, 3v − 4) |
+| 2.v, v = 1..22 | (1, 3v − 2) |
+| 2.v, v = 23..35 | (1, v + 42) |
+| 3.v | (2, v) |
+| 4.v | (3, v) |
+| 5.v | (4, v) |
+| 6.v | (5, v) |
+
+`BARUCH_DOUAY_FIXES` applies 10 counted fixes in 10 verses. There is no restore, so all 213 verses match drbo.org exactly (0 mismatches).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.7 | Jerusulem | Jerusalem | 1 |
+| 1.18 | harkened | hearkened | 1 |
+| 1.22 |  Chapter2 |  | 1 |
+| 3.12 | wisdom : | wisdom: | 1 |
+| 3.31 | paths : | paths: | 1 |
+| 3.35 | cheerfuIness | cheerfulness | 1 |
+| 6.51 | Whence therefore | Whence, therefore, | 1 |
+| 6.56 | than them | than them, | 1 |
+| 6.64 | Knowing therefore | Knowing, therefore, | 1 |
+| 6.72 | Better therefore | Better, therefore, | 1 |

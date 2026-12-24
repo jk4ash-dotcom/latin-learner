@@ -1,0 +1,101 @@
+new glossKey,older id,same wording,surface,barPrimary,earlierPrimary
+curated:cepisset_bar,curated:cepisset,False,cepisset,had taken (carried away),had taken
+curated:manna_bar,curated:manna,False,manna,meat offering,manna
+curated:peccato_bar,curated:peccato,False,peccato,sin,sin
+curated:deum_bar,curated:deum_num,False,Deum,God,God
+curated:incredibiles_bar,curated:incredibiles_sir,False,incredibiles,unbelieving (disobedient),incredible (extraordinary)
+curated:sensum_bar,curated:sensum_1chr,False,sensum,inclination (mind),understanding
+curated:deus_bar,curated:deus_num,False,Deus,God,God
+curated:dominus_bar,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:dei_bar,curated:dei_num,False,Dei,of God,of God
+curated:vigilavit_bar,curated:vigilavit_lam,False,vigilavit,has watched,has watched (kept watch)
+curated:genus_bar,curated:genus,False,genus,race (posterity),kind / race
+curated:inferno_bar,curated:inferno_ps,False,inferno,"Hades, realm of the dead",Sheol (realm of the dead)
+curated:acceptus_bar,curated:acceptus_1sam,False,acceptus,taken (away),accepted
+curated:preces_bar,curated:preces_3kgs,False,preces,prayers,prayers
+curated:puerorum_bar,curated:puerorum_1sam,False,puerorum,of the servants,of the young men
+curated:audieritis_bar,curated:audieritis_1sam,False,audieritis,you (pl.) will have heard (hearkened),you will have heard
+curated:dei_2_bar,curated:dei_num,False,Dei,of God,of God
+curated:vestigio_bar,curated:vestigio_3kgs,False,vestigio,footstep (trace),sole (footprint)
+curated:ipso_bar,curated:ipso,False,ipso,it (itself),the very
+curated:pueri_bar,curated:pueri_of_the_boy_3kgs,False,pueri,of the servant,of the boy
+curated:intelligent_bar,curated:intelligent_wis,False,intelligent,they will understand,they will understand
+curated:dominabuntur_bar,curated:dominabuntur_ps,False,dominabuntur,they will rule (be masters),they will be mastered
+curated:testamentum_bar,curated:testamentum_ps,False,testamentum,"covenant, pact",testament (covenant)
+curated:angustiis_bar,curated:angustiis,False,angustiis,anguish (distress),narrow place
+curated:deus_2_bar,curated:deus_num,False,Deus,God,God
+curated:miserere_bar,curated:miserere_jdt,False,miserere,have mercy!,have mercy!
+curated:peccatum_bar,curated:peccatum_1chr,False,peccatum,sin,sin
+curated:infernum_bar,curated:infernum,False,infernum,"Hades, realm of the dead",the netherworld (Sheol)
+curated:victus_bar,curated:victus_sir,False,victus,of livelihood (sustenance),conquered
+curated:inferos_bar,curated:inferos_3kgs,False,inferos,"Hades, realm of the dead",the dead (the netherworld)
+curated:ignoraverunt_bar,curated:ignoraverunt_job,False,ignoraverunt,they did not know,they notted know
+curated:prudentiam_bar,curated:prudentiam_1chr,False,prudentiam,understanding,understanding
+curated:illi_bar,curated:illi_tohim,False,illi,those,to him
+curated:dominus_2_bar,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:sapientiam_bar,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:prudentia_bar,curated:prudentia,False,prudentia,prudence (understanding),prudence (understanding)
+curated:luxerunt_bar,curated:luxerunt_2chr,False,luxerunt,they shone,mourned
+curated:puero_bar,curated:puero_3kgs,False,puero,his servant,boy
+curated:viam_bar,curated:viam_num,False,viam,way,way
+curated:tradas_bar,curated:tradas_1sam,False,tradas,give (hand over),you will not deliver
+curated:dei_3_bar,curated:dei_num,False,Dei,of God,of God
+curated:venundati_bar,curated:venundati_isa,False,venundati,sold,of the sold
+curated:aeternum_bar,curated:aeternum,False,æternum,eternal,eternity
+curated:confines_bar,curated:confines_2chr,False,confines,neighbours (those dwelling near),boundary
+curated:populi_bar,curated:populi_of_the_people,False,populi,of the people,of the people
+curated:veritatis_bar,curated:veritatis_neh,False,veritatis,of truth,of truth
+curated:reveriti_bar,curated:reveriti_ps,False,reveriti,having reverenced,ashamed (put to reverence)
+curated:puerorum_2_bar,curated:puerorum_1sam,False,puerorum,of children,of the young men
+curated:indui_bar,curated:indui_esth,False,indui,I have put on,to be clothed
+curated:altissimum_bar,curated:altissimum,False,Altissimum,the Most High,very high (highest)
+curated:dominum_bar,curated:dominum_lord_1chr,False,Dominum,the LORD (YHWH),lord
+curated:aeternum_2_bar,curated:aeternum,False,æternum,the Eternal,eternity
+curated:sancto_bar,curated:sancto,False,Sancto,the Holy One,holy (place)
+curated:misericordia_bar,curated:misericordia_1chr,False,misericordia,mercy,mercy
+curated:dominus_3_bar,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:sustinete_bar,curated:sustinete_job,False,sustinete,bear! (endure),support! (pl.)
+curated:direptus_bar,curated:direptus_isa,False,direptus,plundered (made a prey),pulled
+curated:dominum_2_bar,curated:dominum_lord_1chr,False,Dominum,the LORD (YHWH),lord
+curated:sensus_bar,curated:sensus_4kgs,False,sensus,mind (purpose),sense (hearing)
+curated:tantum_bar,curated:tantum_so_much_3kgs,False,tantum,as much,so much
+curated:vexaverunt_bar,curated:vexaverunt_ps,False,vexaverunt,have afflicted (harassed),they shook
+curated:ruina_bar,curated:ruina_1sam,False,ruina,ruin,slaughter
+curated:daemoniis_bar,curated:daemoniis,False,dæmoniis,by demons (devils),to demons
+curated:dispersos_bar,curated:dispersos_isa,False,dispersos,scattered,scattered
+curated:sancti_bar,curated:sancti_1chr,False,Sancti,of the Holy One,of the Holy (place)
+curated:decore_bar,curated:decore_1chr,False,decore,beauty,beauty
+curated:aeterni_bar,w:aeterni,False,æterni,everlasting,eternal/everlasting/imperishable
+curated:pietatis_bar,curated:pietatis_isa,False,pietatis,of piety (godliness),of responsibility (sense of duty)
+curated:dominus_4_bar,curated:dominus_lord,False,Dominus,the LORD (YHWH),the LORD (YHWH)
+curated:humiliare_bar,curated:humiliare,False,humiliare,to bring low (humble),humble yourself!
+curated:rupes_bar,curated:rupes_job,False,rupes,rocks,cliff
+curated:silvae_bar,curated:silvae_1sam,False,silvæ,woods (forests),of the wood
+curated:suavitatis_bar,w:suavitat,False,suavitatis,of sweetness (sweet-smelling),"charm, attractiveness"
+curated:educam_bar,curated:educam,False,educam,I will bring out,bring out
+curated:lapideos_bar,curated:lapideos,False,lapideos,stone,stone
+curated:metus_bar,curated:metus_jdt,False,metus,fear,fear
+curated:capiat_bar,curated:capiat_wis,False,capiat,may seize,comprehends (contains)
+curated:unde_bar,curated:unde_1chr,False,unde,whence (whereby),whence
+curated:timueritis_bar,curated:timueritis_1sam,False,timueritis,fear (prohibitive),you will have feared
+curated:tales_bar,w:tal,False,tales,such,such
+curated:mortuum_bar,curated:mortuum_1chr,False,mortuum,dead (person),dead
+curated:speciem_bar,curated:speciem_2chr,False,speciem,show (appearance),kind
+curated:statuerit_bar,curated:statuerit,False,statuerit,will have set (up),has set (placed)
+curated:nuda_bar,w:nud,False,nuda,bare,nude
+curated:aliquo_bar,curated:aliquo,False,aliquo,anyone,anything
+curated:voverit_bar,curated:voverit,False,voverit,will have vowed,has vowed
+curated:dii_bar,curated:dii_1chr,False,dii,gods,gods
+curated:motum_bar,curated:motum_1sam,False,motum,motion (movement),stirred up
+curated:sensum_2_bar,curated:sensum_1chr,False,sensum,sense (perception),understanding
+curated:dii_2_bar,curated:dii_1chr,False,dii,gods,gods
+curated:aliquo_2_bar,curated:aliquo,False,aliquo,someone,anything
+curated:dormierit_bar,curated:dormierit_3kgs,False,dormierit,will have lain (slept),will have slept
+curated:habita_bar,curated:habita,False,habita,"held (thought, deemed)",dwell
+curated:sacerdotes_bar,curated:sacerdotes,False,sacerdotes,priests,priests
+curated:nullum_bar,curated:nullum_4kgs,False,nullum,no,no one
+curated:nubes_bar,curated:nubes,False,nubes,clouds,cloud
+curated:fuerit_bar,curated:fuerit_1chr,False,fuerit,will have been commanded,will have been
+curated:formido_bar,curated:formido_esth,False,formido,scarecrow,dread (terror)
+curated:argentei_bar,curated:argentei_ezra,False,argentei,of silver,of silver
+curated:alba_bar,w:alb,False,alba,white,"white, pale, fair, hoary, gray"

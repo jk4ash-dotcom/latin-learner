@@ -12,8 +12,8 @@ import build_genesis_pack as B
 import scriba_v0119
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
-BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"), ("Tob", "tobit"), ("Jdt", "judith"), ("Esth", "esther"), ("Job", "job"), ("Ps", "psalms"), ("Prov", "proverbs"), ("Eccl", "ecclesiastes"), ("Song", "canticle"), ("Wis", "wisdom"), ("Sir", "sirach"), ("Isa", "isaiah"), ("Jer", "jeremiah"))
-STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)", "(Tobias)", "(Judith)", "(Esther)", "(Job)", "(Psalms)", "(Proverbs)", "(Ecclesiastes)", "(Canticle of Canticles)", "(Wisdom)", "(Ecclesiasticus)", "(Isaias)", "(Jeremias)")
+BOOKS = (("Josh", "joshua"), ("Judg", "judges"), ("Ruth", "ruth"), ("1Sam", "1kings"), ("2Sam", "2kings"), ("1Kgs", "3kings"), ("2Kgs", "4kings"), ("1Chr", "1paralipomenon"), ("2Chr", "2paralipomenon"), ("Ezra", "1esdras"), ("Neh", "2esdras"), ("Tob", "tobit"), ("Jdt", "judith"), ("Esth", "esther"), ("Job", "job"), ("Ps", "psalms"), ("Prov", "proverbs"), ("Eccl", "ecclesiastes"), ("Song", "canticle"), ("Wis", "wisdom"), ("Sir", "sirach"), ("Isa", "isaiah"), ("Jer", "jeremiah"), ("Lam", "lamentations"), ("Bar", "baruch"))
+STACKED_SOURCES = ("(Joshua)", "(Judges)", "(Ruth)", "(1 Kings)", "(2 Kings)", "(3 Kings)", "(4 Kings)", "(1 Paralipomenon)", "(2 Paralipomenon)", "(1 Esdras)", "(2 Esdras)", "(Tobias)", "(Judith)", "(Esther)", "(Job)", "(Psalms)", "(Proverbs)", "(Ecclesiastes)", "(Canticle of Canticles)", "(Wisdom)", "(Ecclesiasticus)", "(Isaias)", "(Jeremias)", "(Lamentations)", "(Baruch)")
 OWN_BOOK_NOTES = {"curated:calcaverit_josh", "curated:confugerit_josh", "curated:reliqueris_rut"}
 
 
@@ -206,6 +206,8 @@ LOADERS = (
     ("sirach", "sirach_rows", "sirach_scriba_glosses"),
     ("isaiah", "isaiah_rows", "isaiah_scriba_glosses"),
     ("jeremiah", "jeremiah_rows", "jeremiah_scriba_glosses"),
+    ("lamentations", "lamentations_rows", "lamentations_scriba_glosses"),
+    ("baruch", "baruch_rows", "baruch_scriba_glosses"),
 )
 
 
