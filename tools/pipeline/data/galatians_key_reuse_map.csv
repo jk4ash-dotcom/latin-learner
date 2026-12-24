@@ -138,7 +138,6 @@ curated:credentibus_gal,curated:credentibus_mark,False,credentibus,trusting,trus
 curated:credidit_gal,curated:credidit,False,credidit,believed,believed
 curated:credimus_gal,curated:credimus_matt,False,credimus,we trust,we trust
 curated:creditum_gal,curated:creditum,False,creditum,entrusted,entrusted
-curated:cruce_gal,curated:cruce,False,cruce,gallows / cross,gallows / cross
 curated:crucifixerunt_gal,curated:crucifixerunt_2sam,False,crucifixerunt,crucified,crucified
 curated:crucifixus_gal,curated:crucifixus_matt,False,crucifixus,crucified,crucified
 curated:crucis_gal,curated:crucis_1cor,False,crucis,cross,cross
@@ -343,7 +342,6 @@ curated:jacobum_gal,curated:jacobum_matt,False,Jacobum,James,James
 curated:jacobus_gal,curated:jacobus_matt,False,Jacobus,James,James
 curated:jam_gal,curated:jam_now,False,jam,now,now
 curated:jampridem_gal,curated:jampridem_1macc,False,jampridem,long ago,long ago
-curated:jerosolymam_gal,curated:jerosolymam_1macc,False,Jerosolymam,Jerosolymam (proper name),Jerosolymam (proper name)
 curated:jerusalem_gal,curated:jerusalem_4kgs,False,Jerusalem,Jerusalem (proper name),Jerusalem (proper name)
 curated:jesu_gal,curated:jesu_matt,False,Jesu,Jesus,Jesus
 curated:jesum_gal,curated:jesum_matt,False,Jesum,Jesus,Jesus
@@ -352,7 +350,6 @@ curated:joannes_gal,curated:joannes_1macc,False,Joannes,John,John
 curated:judaeae_gal,curated:judaeae_esth,False,Judææ,of Judea (proper name: Judea),of Judea (proper name: Judea)
 curated:judaei_gal,curated:judaei_ezra,False,Judæi,Jews (proper name),Jews (proper name)
 curated:judaeus_gal,curated:judaeus_esth,False,Judæus,Jew (proper name),Jew (proper name)
-curated:judaice_gal,curated:judaice_4kgs,False,judaice,in the Jews' language,in the Jews' language
 curated:judaismo_gal,curated:judaismo_2macc,False,Judaismo,Judaism,Judaism
 curated:judicium_gal,curated:judicium_num,False,judicium,judgment,judgment
 curated:jugo_gal,curated:jugo_3kgs,False,jugo,yoke,yoke
@@ -592,7 +589,6 @@ curated:segregavit_gal,curated:segregavit_acts,False,segregavit,removed,removed
 curated:semen_gal,curated:semen_1sam,False,semen,seed (offspring),seed (offspring)
 curated:semetipso_gal,curated:semetipso_job,False,semetipso,himself,himself
 curated:semetipsum_gal,curated:semetipsum,False,semetipsum,himself,himself
-curated:seminat_gal,curated:seminat_prov,False,seminat,plants,plants
 curated:semini_gal,curated:semini,False,semini,to the seed (offspring),to the seed (offspring)
 curated:seminibus_gal,curated:seminibus_matt,False,seminibus,seed,seed
 curated:semper_gal,curated:semper_2chr,False,semper,always,always
@@ -686,7 +682,6 @@ curated:vacuum_gal,curated:vacuum,False,vacuum,empty (hollow),empty (hollow)
 curated:valet_gal,curated:valet,False,valet,is able,is able
 curated:vellem_gal,curated:vellem_hos,False,vellem,I wished,I wished
 curated:veneficia_gal,curated:veneficia_4kgs,False,veneficia,sorceries,sorceries
-curated:veni_gal,curated:veni_come,False,veni,come!,come!
 curated:venirent_gal,curated:venirent_they_should_come_1sam,False,venirent,they should come,they should come
 curated:veniret_gal,curated:veniret_4kgs,False,veniret,came,came
 curated:venissent_gal,curated:venissent,False,venissent,had come,had come
@@ -707,7 +702,6 @@ curated:videbantur_gal,curated:videbantur,False,videbantur,seemed,seemed
 curated:videre_gal,curated:videre,False,videre,to see,to see
 curated:videte_gal,curated:videte,False,videte,see!,see!
 curated:vidi_gal,curated:vidi_1sam,False,vidi,I saw,I saw
-curated:vidissem_gal,curated:vidissem_prov,False,vidissem,I had see,I had see
 curated:vidissent_gal,curated:vidissent_1sam,False,vidissent,had seen,had seen
 curated:virtutes_gal,curated:virtutes_powers_matt,False,virtutes,"powers, mighty works","powers, mighty works"
 curated:virum_gal,curated:virum_1sam,False,virum,man,man
@@ -717,7 +711,6 @@ curated:vivam_gal,curated:vivam_job,False,vivam,I will be alive,I will be alive
 curated:vivet_gal,curated:vivet,False,vivet,shall live,shall live
 curated:vivificare_gal,curated:vivificare_4kgs,False,vivificare,to give life,to give life
 curated:vivimus_gal,curated:vivimus,False,vivimus,we live (are alive),we live (are alive)
-curated:vivis_gal,curated:vivis,False,vivis,to the living,to the living
 curated:vivit_gal,curated:vivit,False,vivit,lives,lives
 curated:vivo_gal,curated:vivo_num,False,Vivo,I live,I live
 curated:vobis_gal,curated:vobis_to_you_pl,False,vobis,to you (pl.),to you (pl.)

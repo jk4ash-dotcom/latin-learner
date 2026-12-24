@@ -18,7 +18,6 @@ curated:abundetis_2cor,curated:abundetis_rom,False,abundetis,you (pl.) abound,yo
 curated:accepi_2cor,curated:accepi,False,accepi,I have taken (received),I have taken (received)
 curated:accepistis_2cor,curated:accepistis_mal,False,accepistis,you (pl.) taken,you (pl.) taken
 curated:accepta_2cor,curated:accepta_3kgs,False,accepta,received,received
-curated:acceptabile_2cor,curated:acceptabile,False,acceptabile,acceptable,acceptable
 curated:accepto_2cor,curated:accepto,False,accepto,having taken,having taken
 curated:accipiens_2cor,curated:accipiens,False,accipiens,receiving (taking),receiving (taking)
 curated:accipit_2cor,curated:accipit,False,accipit,accepts (takes),accepts (takes)
@@ -26,7 +25,6 @@ curated:accipite_2cor,curated:accipite,False,accipite,take!,take!
 curated:accipitis_2cor,curated:accipitis,False,accipitis,you receive,you receive
 curated:achaia_2cor,curated:achaia_acts,False,Achaia,Achaia,Achaia
 curated:achaiae_2cor,curated:achaiae_acts,False,Achaiæ,of Achaia,of Achaia
-curated:actione_2cor,curated:actione,False,actione,giving (gratiarum actione: thanksgiving),giving (gratiarum actione: thanksgiving)
 curated:actionem_2cor,curated:actionem_1macc,False,actionem,act,act
 curated:ad_2cor,curated:ad_to,False,ad,to,to
 curated:adhuc_2cor,curated:adhuc_num,False,adhuc,still,still
@@ -82,7 +80,6 @@ curated:anno_2cor,curated:annis,False,anno,year,year
 curated:annos_2cor,curated:annos,False,annos,years,years
 curated:ante_2cor,curated:ante_before_lev,False,ante,before (in front of),before (in front of)
 curated:apertum_2cor,curated:apertum_job,False,apertum,opened (exposed),opened (exposed)
-curated:apostolatus_2cor,curated:apostolatus_acts,False,apostolatus,apostlate,apostlate
 curated:apostoli_2cor,curated:apostoli_mark,False,Apostoli,apostles,apostles
 curated:apostolos_2cor,curated:apostolos_luke,False,apostolos,apostles,apostles
 curated:apostolus_2cor,curated:apostolus_john,False,Apostolus,apostle,apostle
@@ -274,9 +271,7 @@ curated:dominus_2_2cor,curated:dominus_yhwh_1cor,False,Dominus,the LORD (YHWH),t
 curated:dominus_2cor,curated:dominus_matt,False,Dominus,the Lord,the Lord
 curated:domum_2cor,curated:domum_b1,False,domum,house,house
 curated:domus_2cor,curated:domus_num,False,domus,house (household),house (household)
-curated:donate_2cor,curated:donate_job,False,donate,present! (pl.),present! (pl.)
 curated:donationis_2cor,curated:donationis_rom,False,donationis,donation,donation
-curated:donavi_2cor,curated:donavi_2macc,False,donavi,presented,presented
 curated:dono_2cor,curated:dono,False,dono,as a gift,as a gift
 curated:ducere_2cor,curated:ducere_1sam,False,ducere,to lead,to lead
 curated:dum_2cor,curated:dum_usque_dum_until_1sam,False,dum,(usque dum: until),(usque dum: until)
@@ -501,7 +496,6 @@ curated:in_2cor,curated:in_in,False,in,in,in
 curated:incrementa_2cor,curated:incrementa,False,incrementa,offspring (increase),offspring (increase)
 curated:indignationem_2cor,curated:indignationem,False,indignationem,indignation,indignation
 curated:infideli_2cor,curated:infideli_prov,False,infideli,treacherous,treacherous
-curated:infidelium_2cor,curated:infidelium_sir,False,infidelium,"treacherous, disloyal","treacherous, disloyal"
 curated:infirma_2cor,curated:infirma_2chr,False,infirma,fragile,fragile
 curated:infirmatur_2cor,curated:infirmatur_john,False,infirmatur,is weakened,is weakened
 curated:infirmi_2cor,curated:infirmi_1sam,False,infirmi,the weak,the weak
@@ -584,7 +578,6 @@ curated:locupletati_2cor,curated:locupletati_lam,False,locupletati,enriched,enri
 curated:locuti_2cor,curated:locuti_num,False,locuti,spoke,spoke
 curated:locutus_2cor,curated:locutus_spoke,False,locutus,spoke,spoke
 curated:loqui_2cor,curated:loqui,False,loqui,to speak,to speak
-curated:loquimur_2cor,curated:loquimur_john,False,loquimur,we are spoken,we are spoken
 curated:loquitur_2cor,curated:loquitur,False,loquitur,speaks,speaks
 curated:loquor_2cor,curated:loquor,False,loquor,I say (speak),I say (speak)
 curated:lucem_2cor,curated:lucem_job,False,lucem,light (acc.),light (acc.)
@@ -949,8 +942,6 @@ curated:seipsum_2cor,curated:seipsum_sir,False,seipsum,himself,himself
 curated:semel_2cor,curated:semel,False,semel,once,once
 curated:semen_2cor,curated:semen_1sam,False,semen,seed (offspring),seed (offspring)
 curated:semetipsos_2cor,curated:semetipsos_2chr,False,semetipsos,he himself,he himself
-curated:seminanti_2cor,curated:seminanti_prov,False,seminanti,plant,plant
-curated:seminat_2cor,curated:seminat_prov,False,seminat,plants,plants
 curated:semper_2cor,curated:semper_2chr,False,semper,always,always
 curated:sensus_2cor,curated:sensus_2sam,False,sensus,senses,senses
 curated:separamini_2cor,curated:separamini,False,separamini,separate yourselves!,separate yourselves!
@@ -1024,7 +1015,6 @@ curated:suscitat_2cor,curated:suscitat_1sam,False,suscitat,raises up,raises up
 curated:suscitavit_2cor,curated:suscitavit,False,suscitavit,has kindled (stirred up),has kindled (stirred up)
 curated:sustinetis_2cor,curated:sustinetis_2macc,False,Sustinetis,support,support
 curated:tabernaculo_2cor,curated:tabernaculo_tent_of_meeting,False,tabernaculo,tent (of meeting),tent (of meeting)
-curated:tabulis_2cor,curated:tabulis,False,tabulis,boards / planks,boards / planks
 curated:talem_2cor,w:tal,False,talem,such,such
 curated:tales_2cor,curated:tales_bar,False,tales,such,such
 curated:tam_2cor,curated:tam_1chr,False,tam,so,so
@@ -1096,7 +1086,6 @@ curated:velut_2cor,curated:velut,False,velut,just as,just as
 curated:venerint_2cor,curated:venerint,False,venerint,will have come,will have come
 curated:venero_2cor,curated:venero_neh,False,venero,I will have come,I will have come
 curated:venerunt_2cor,curated:venerunt,False,venerunt,they came,they came
-curated:veni_2cor,curated:veni_come,False,veni,come!,come!
 curated:veniam_2cor,curated:veniam_3kgs,False,veniam,I will come,I will come
 curated:venio_2cor,curated:venio,False,venio,I come,I come
 curated:venire_2cor,curated:venire,False,venire,to come,to come
@@ -1137,7 +1126,6 @@ curated:virtus_2cor,curated:virtus_1chr,False,virtus,strength,strength
 curated:virtute_2cor,curated:virtute,False,virtute,might (power),might (power)
 curated:virtutem_2cor,curated:virtutem_1chr,False,virtutem,strength,strength
 curated:virtutibus_2cor,curated:virtutibus_2chr,False,virtutibus,mighty deeds (virtues),mighty deeds (virtues)
-curated:virtutis_2cor,curated:virtutis_ofvirtue,False,virtutis,of virtue,of virtue
 curated:viscera_2cor,curated:viscera_3kgs,False,viscera,inner parts (heart),inner parts (heart)
 curated:visceribus_2cor,curated:visceribus_ps,False,visceribus,entrails,entrails
 curated:visiones_2cor,curated:visiones,False,visiones,visions,visions

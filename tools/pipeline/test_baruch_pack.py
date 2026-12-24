@@ -54,7 +54,7 @@ class BaruchPackTest(unittest.TestCase):
         self.assertEqual("0.1.70-poc", B.PACK_VERSION)
         self.assertEqual(55, CATALOG["totals"]["books"])
         self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60238, CATALOG["totals"]["glosses"])
+        self.assertEqual(60268, CATALOG["totals"]["glosses"])
         self.assertEqual(580951, CATALOG["totals"]["glossHits"])
         self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])

@@ -88,7 +88,6 @@ curated:annuntiant_1cor,curated:annuntiant_2chr,False,annuntiant,announce,announ
 curated:ante_1cor,curated:ante_before_lev,False,ante,before (in front of),before (in front of)
 curated:apertum_1cor,curated:apertum_job,False,apertum,opened (exposed),opened (exposed)
 curated:apollo_1cor,curated:apollo_acts,False,Apollo,Apollo,Apollo
-curated:apostolatus_1cor,curated:apostolatus_acts,False,apostolatus,apostlate,apostlate
 curated:apostoli_1cor,curated:apostoli_mark,False,Apostoli,apostles,apostles
 curated:apostolorum_1cor,curated:apostolorum_matt,False,Apostolorum,of the apostles,of the apostles
 curated:apostolos_1cor,curated:apostolos_luke,False,Apostolos,apostles,apostles
@@ -117,7 +116,6 @@ curated:autem_1cor,curated:autem_and,False,autem,and,and
 curated:avari_1cor,curated:avari_prov,False,avari,avaricious,avaricious
 curated:avarus_1cor,curated:avarus_prov,False,avarus,avaricious,avaricious
 curated:azymis_1cor,curated:azymis,False,azymis,unleavened (bread),unleavened (bread)
-curated:baptizare_1cor,curated:baptizare_c22v16_acts,False,baptizare,be baptized,be baptized
 curated:baptizati_1cor,curated:baptizati_luke,False,baptizati,baptized,baptized
 curated:baptizavi_1cor,curated:baptizavi_mark,False,baptizavi,I baptized,I baptized
 curated:barnabas_1cor,curated:barnabas_acts,False,Barnabas,Barnabas,Barnabas
@@ -292,7 +290,6 @@ curated:deinde_1cor,curated:deinde,False,deinde,then,then
 curated:demus_1cor,curated:demus,False,demus,let us give,let us give
 curated:deo_1cor,curated:deo_god,False,Deo,God,God
 curated:deserto_1cor,curated:deserto_lev,False,deserto,desert (wilderness),desert (wilderness)
-curated:desit_1cor,curated:desit_ps,False,desit,sown,sown
 curated:destruet_1cor,curated:destruet_ps,False,destruet,will demolish,will demolish
 curated:destruetur_1cor,curated:destruetur_jer,False,destruetur,will be demolished,will be demolished
 curated:det_1cor,curated:det_may_give,False,det,may give,may give
@@ -629,7 +626,6 @@ curated:induere_1cor,curated:induere,False,induere,clothe yourself,clothe yourse
 curated:indulgentiam_1cor,curated:indulgentiam_jdt,False,indulgentiam,mercy (pardon),mercy (pardon)
 curated:infideles_1cor,curated:infideles,False,infideles,unfaithful,unfaithful
 curated:infidelis_1cor,curated:infidelis_eccl,False,infidelis,unfaithful,unfaithful
-curated:infidelium_1cor,curated:infidelium_sir,False,infidelium,"treacherous, disloyal","treacherous, disloyal"
 curated:infirma_1cor,curated:infirma_2chr,False,infirma,fragile,fragile
 curated:infirmi_1cor,curated:infirmi_1sam,False,infirmi,the weak,the weak
 curated:infirmiora_1cor,curated:infirmiora,False,infirmiora,weaker (parts),weaker (parts)
@@ -736,7 +732,6 @@ curated:loquebar_1cor,curated:loquebar_ps,False,loquebar,I spoke,I spoke
 curated:loquens_1cor,curated:loquens,False,loquens,speaking,speaking
 curated:loquentes_1cor,curated:loquentes_job,False,loquentes,speaking,speaking
 curated:loqui_1cor,curated:loqui,False,loqui,to speak,to speak
-curated:loquimur_1cor,curated:loquimur_john,False,loquimur,we are spoken,we are spoken
 curated:loquitur_1cor,curated:loquitur,False,loquitur,speaks,speaks
 curated:loquor_1cor,curated:loquor,False,loquor,I say (speak),I say (speak)
 curated:loquuntur_1cor,curated:loquuntur_1sam,False,loquuntur,they say,they say
@@ -933,7 +928,6 @@ curated:orabo_1cor,curated:orabo,False,Orabo,I will pray (to),I will pray (to)
 curated:orans_1cor,curated:orans,False,orans,praying,praying
 curated:orare_1cor,curated:orare_1sam,False,orare,to pray,to pray
 curated:orat_1cor,curated:orat_3kgs,False,orat,prays,prays
-curated:orationi_1cor,curated:orationi_ps,False,orationi,speech,speech
 curated:ordinavit_1cor,curated:ordinavit_song,False,ordinavit,set in order,set in order
 curated:ordine_1cor,curated:ordine,False,ordine,order,order
 curated:ordinem_1cor,curated:ordinem,False,ordinem,order (rank),order (rank)
@@ -1232,7 +1226,6 @@ curated:seducat_1cor,curated:seducat_4kgs,False,seducat,let (him) deceive,let (h
 curated:seipsos_1cor,curated:seipsos_jdt,False,seipsos,themselves,themselves
 curated:seipsum_1cor,curated:seipsum_sir,False,seipsum,himself,himself
 curated:semetipsum_1cor,curated:semetipsum,False,semetipsum,himself,himself
-curated:seminatur_1cor,curated:seminatur_jer,False,Seminatur,is planted,is planted
 curated:semper_1cor,curated:semper_2chr,False,semper,always,always
 curated:sensu_1cor,curated:sensu_tob,False,sensu,mind,mind
 curated:sensum_1cor,curated:sensum_1chr,False,sensum,understanding,understanding
@@ -1365,7 +1358,6 @@ curated:tentatio_1cor,curated:tentatio,False,Tentatio,testing / trial,testing / 
 curated:tentatione_1cor,curated:tentatione_ps,False,tentatione,temptation,temptation
 curated:tentaverunt_1cor,curated:tentaverunt,False,tentaverunt,tested,tested
 curated:tentemus_1cor,curated:tentemus_wis,False,tentemus,let us test (try),let us test (try)
-curated:tentet_1cor,curated:tentet_sir,False,tentet,"handle, feel (attempt, try)","handle, feel (attempt, try)"
 curated:terra_1cor,curated:terra_land,False,terra,land,land
 curated:terreni_1cor,curated:terreni_wis,False,terreni,of the earth-born (first man),of the earth-born (first man)
 curated:tertia_1cor,curated:tertia,False,tertia,third,third
@@ -1440,7 +1432,6 @@ curated:velare_1cor,curated:velare_mark,False,velare,to veil,to veil
 curated:velut_1cor,curated:velut,False,velut,just as,just as
 curated:venerit_1cor,curated:venerit_3kgs,False,venerit,will have come,will have come
 curated:venero_1cor,curated:venero_neh,False,venero,I will have come,I will have come
-curated:veni_1cor,curated:veni_come,False,veni,come!,come!
 curated:veniam_1cor,curated:veniam_3kgs,False,Veniam,I will come,I will come
 curated:veniat_1cor,curated:veniat_deu,False,veniat,may come,may come
 curated:venient_1cor,curated:venient,False,venient,will come,will come
@@ -1505,7 +1496,6 @@ curated:virtus_1cor,curated:virtus_1chr,False,virtus,strength,strength
 curated:virtute_1cor,curated:virtute,False,virtute,might (power),might (power)
 curated:virtutem_1cor,curated:virtutem_1chr,False,virtutem,strength,strength
 curated:virtutes_1cor,curated:virtutes_powers_matt,False,virtutes,"powers, mighty works","powers, mighty works"
-curated:virtutis_1cor,curated:virtutis_ofvirtue,False,virtutis,of virtue,of virtue
 curated:virum_1cor,curated:virum_1sam,False,virum,man,man
 curated:visus_1cor,curated:visus,False,visus,seemed,seemed
 curated:vita_1cor,curated:vita_prov,False,vita,life,life

@@ -89,7 +89,7 @@ class NtActsRomPackTest(unittest.TestCase):
         self.assertEqual(55, len(CATALOG["books"]))
         self.assertEqual(55, CATALOG["totals"]["books"])
         self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60238, CATALOG["totals"]["glosses"])
+        self.assertEqual(60268, CATALOG["totals"]["glosses"])
         self.assertEqual(580951, CATALOG["totals"]["glossHits"])
         self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -299,7 +299,9 @@ class NtActsRomPackTest(unittest.TestCase):
             for ref, primary in refs.items():
                 self.assertEqual(primary, shipped(osis, ref)["primary"], (osis, ref))
         pat_num = re.compile(r"\d+:\d+")
-        pat_ot = re.compile(r"(Hebrew|Aramaic|Greek check|Septuagint|LXX|MT|Urim|Thummim|lepra|2 Macc|1 Macc|Tobit|Judith|Sirach|Wisdom|Psalms?|Jeremiah|Isaiah|Ezekiel|Daniel|Leviticus|Exodus|Numbers|Deuteronomy|Kings|Samuel|Chronicles|Malachi|Ecclesiastes|Proverbs|Job|SBLGNT|MorphGNT|Vulgate|Masoretic|Douay|KJV|thank offering)", re.I)
+        pat_ot = re.compile(r"(Hebrew|Aramaic|Greek check|Septuagint|\bLXX\b|\bMT\b|Urim|Thummim|lepra|2 Macc|1 Macc|Tobit|Judith|Sirach|Wisdom|Psalms?|Jeremiah|Isaiah|Ezekiel|Daniel|Leviticus|Exodus|Numbers|Deuteronomy|Kings|Samuel|Chronicles|Malachi|Ecclesiastes|Proverbs|Job\b|SBLGNT|MorphGNT|Vulgate|Masoretic|Douay|KJV|thank offering)", re.I)
+        self.assertNotIn("\x08", pat_ot.pattern)
+        self.assertIsNotNone(pat_ot.search("see LXX here"))
         for osis in BOOKS:
             for v in PACKS[osis]["verses"]:
                 for w in v["words"]:

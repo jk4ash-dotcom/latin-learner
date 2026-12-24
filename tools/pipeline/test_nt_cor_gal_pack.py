@@ -44,12 +44,12 @@ BOOKS = {
         "distinct": 1949,
         "curated": 6437,
         "whitaker": 8,
-        "reused": 1536,
-        "new": 471,
-        "rows": 2007,
+        "reused": 1526,
+        "new": 482,
+        "rows": 2008,
         "greek_checks": 60,
         "meta_gaps": 0,
-        "sha": "d43a81ce31569d3f98d5f2b340e126827d7f4b5466db3192b10ffc2116265aa2",
+        "sha": "28be1d58d3ea8cc1d40fb9dcdb61b909dfde005446551d730ce7496900b04ecf",
     },
     "2Cor": {
         "name": "2corinthians",
@@ -63,12 +63,12 @@ BOOKS = {
         "distinct": 1454,
         "curated": 4287,
         "whitaker": 12,
-        "reused": 1168,
-        "new": 310,
+        "reused": 1156,
+        "new": 322,
         "rows": 1478,
         "greek_checks": 21,
         "meta_gaps": 0,
-        "sha": "157a05eb86ce42ded7ef8b6d2ea6959c9a1a63521e82394edc80f90e9e3afc80",
+        "sha": "a33af2a7752874cc305492a9f5a3eb73bf1339f8cba32afcfeeeedbf70975d6c",
     },
     "Gal": {
         "name": "galatians",
@@ -82,12 +82,12 @@ BOOKS = {
         "distinct": 877,
         "curated": 2127,
         "whitaker": 3,
-        "reused": 731,
-        "new": 160,
+        "reused": 724,
+        "new": 167,
         "rows": 891,
         "greek_checks": 14,
         "meta_gaps": 0,
-        "sha": "7dc77acf3349480590761382fdac78ae259042b8fa259eb7c77b3cd5d1e090dc",
+        "sha": "29fad21ea1bfd21e936210d80b045b425048072f0ae4fc39f86708457ea1e4c9",
     },
 }
 
@@ -112,7 +112,7 @@ class NtCorGalPackTest(unittest.TestCase):
         self.assertEqual(55, len(CATALOG["books"]))
         self.assertEqual(55, CATALOG["totals"]["books"])
         self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60238, CATALOG["totals"]["glosses"])
+        self.assertEqual(60268, CATALOG["totals"]["glosses"])
         self.assertEqual(580951, CATALOG["totals"]["glossHits"])
         self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -191,11 +191,17 @@ class NtCorGalPackTest(unittest.TestCase):
             for gid in used_ids:
                 g = GLOSSES[gid]
                 note = g.get("note") or ""
+                source = g.get("source") or ""
                 self.assertNotIn("is Absent", note, gid)
+                self.assertNotIn("Hebrew", source, (osis, gid, source))
+                self.assertNotIn("Aramaic", source, (osis, gid, source))
                 if gid in old_glosses:
                     self.assertNotIn("Hebrew", note, (osis, gid, note))
                     self.assertNotIn("Aramaic", note, (osis, gid, note))
                     self.assertNotIn("Greek check", note, (osis, gid, note))
+                    self.assertNotIn("Greek check", source, (osis, gid, source))
+                    self.assertNotIn("Septuagint", source, (osis, gid, source))
+                    self.assertNotIn("LXX", source, (osis, gid, source))
                     self.assertIsNone(OT_FOREIGN_BOOK_RE.search(note), (osis, gid, note))
                     self.assertIsNone(VERSE_REF_RE.search(note), (osis, gid, note))
 
@@ -245,6 +251,134 @@ class NtCorGalPackTest(unittest.TestCase):
                 txt = g.get(field) or ""
                 self.assertIsNone(user_notes.DRAFT_OR_AGENT_WORDS.search(txt), (gid, field, txt))
 
+
+    def test_r2_critic_fixes(self):
+        expected = {
+            "1Cor": {
+                "7.11#4": "unmarried",
+                "7.34#2": "unmarried",
+                "1.7#4": "is lacking",
+                "13.3#16": "I may burn",
+                "6.13#15": "for fornication",
+                "9.7#13": "eats",
+                "11.28#9": "let him eat",
+                "12.23#2": "we think",
+                "14.10#3": "for example",
+                "15.37#13": "for example",
+                "9.11#11": "we may reap",
+                "9.6#9": "of working",
+                "7.5#18": "may tempt",
+                "10.13#14": "to be tempted",
+                "2.13#15": "comparing",
+                "16.16#8": "working together",
+                "2.16#6": "may instruct",
+                "1.22#4": "they ask for",
+                "4.14#2": "I may shame",
+                "7.9#4": "they contain (themselves)",
+                "6.12#2": "are lawful",
+                "10.23#2": "are lawful",
+                "4.3#8": "I be judged",
+                "6.16#5": "to a harlot",
+                "5.7#6": "lump, paste",
+                "12.10#6": "discerning",
+                "1.17#5": "to baptize",
+                "2.4#17": "of power",
+                "10.27#4": "of unbelievers",
+                "7.5#11": "to prayer",
+                "2.6#2": "we speak",
+                "2.7#1": "we speak",
+                "2.13#2": "we speak",
+                "2.1#7": "I came",
+                "5.13#11": "yourselves",
+                "1.24#0": "them",
+                "15.42#4": "is sown",
+                "15.44#0": "is sown",
+                "9.11#4": "we sowed",
+                "15.36#3": "you sow",
+                "14.35#9": "shameful",
+                "11.6#8": "shameful",
+                "2.14#19": "spiritually",
+                "4.15#4": "of pedagogues, tutors",
+                "6.9#11": "fornicators",
+                "9.2#12": "apostolate",
+            },
+            "2Cor": {
+                "1.23#19": "your",
+                "10.2#11": "to be bold, dare",
+                "6.11#2": "is open",
+                "7.3#13": "to die together",
+                "13.5#1": "try! (test)",
+                "2.7#5": "you (pl.) may forgive",
+                "2.10#10": "I forgave, pardoned",
+                "2.10#13": "I forgave, pardoned",
+                "12.13#16": "forgive! pardon! (pl.)",
+                "5.18#6": "reconciled",
+                "5.19#7": "reconciling",
+                "5.19#19": "of reconciliation",
+                "1.11#20": "may be given (thanks)",
+                "6.1#8": "you (pl.) may receive",
+                "11.4#23": "you (pl.) received",
+                "12.11#5": "you (pl.) compelled",
+                "10.12#18": "comparing",
+                "10.12#5": "to compare",
+                "2.11#2": "we be overreached, cheated",
+                "7.2#7": "we overreached, cheated",
+                "12.17#8": "I overreached, cheated",
+                "5.4#12": "to be unclothed",
+                "10.14#13": "we came, reached",
+                "4.8#10": "we are destitute, forsaken",
+                "12.20#25": "detractions, slander",
+                "6.6#14": "feigned",
+                "4.7#10": "of power",
+                "4.4#7": "of unbelievers",
+                "2.17#19": "we speak",
+                "4.13#19": "we speak",
+                "12.19#11": "we speak",
+                "1.23#12": "I came",
+                "9.6#5": "sows",
+                "9.10#4": "to the sower, to one sowing",
+                "3.3#18": "tables",
+                "3.3#22": "tables",
+                "4.15#11": "giving (gratiarum actione: thanksgiving)",
+                "6.2#15": "acceptable",
+                "12.21#28": "they bore",
+                "12.12#2": "apostolate",
+                "7.13#17": "refreshed",
+                "12.2#17": "caught up",
+            },
+            "Gal": {
+                "6.9#8": "we shall reap",
+                "2.14#20": "you live",
+                "2.5#4": "we yielded",
+                "1.16#13": "I consulted, conferred with",
+                "6.12#7": "they compel",
+                "5.4#10": "you (pl.) have fallen",
+                "1.10#13": "I pleased",
+                "2.14#23": "in Jewish fashion",
+                "1.14#16": "of traditions",
+                "3.19#4": "transgressions",
+                "1.17#1": "I came",
+                "1.18#4": "I came",
+                "1.21#1": "I came",
+                "1.17#2": "Jerusalem",
+                "1.18#5": "Jerusalem",
+                "2.1#6": "Jerusalem",
+                "6.8#9": "sows",
+                "2.19#13": "to the cross",
+                "6.14#6": "cross",
+                "3.25#8": "pedagogue, tutor",
+                "4.24#17": "begetting",
+                "2.14#2": "I had seen",
+            },
+        }
+        for osis, refs in expected.items():
+            for ref, primary in refs.items():
+                gid = TOKENS[osis][ref]["glossId"]
+                self.assertEqual(primary, GLOSSES[gid]["primary"], (osis, ref, gid))
+        self.assertEqual("curated:actione_2cor", TOKENS["2Cor"]["4.15#11"]["glossId"])
+        self.assertEqual("curated:acceptabile_2cor", TOKENS["2Cor"]["6.2#15"]["glossId"])
+        self.assertEqual("curated Biblical Latin (2 Corinthians); reviewed", GLOSSES["curated:actione_2cor"]["source"])
+        self.assertEqual("curated Biblical Latin (2 Corinthians); reviewed", GLOSSES["curated:acceptabile_2cor"]["source"])
 
 if __name__ == "__main__":
     unittest.main()
