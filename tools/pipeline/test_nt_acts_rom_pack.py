@@ -2,6 +2,7 @@ import csv
 import gzip
 import hashlib
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -41,12 +42,12 @@ BOOKS = {
         "distinct": 4505,
         "curated": 16752,
         "whitaker": 27,
-        "reused": 3419,
-        "new": 1169,
-        "rows": 4588,
+        "reused": 3370,
+        "new": 1222,
+        "rows": 4592,
         "greek_checks": 80,
         "meta_gaps": 0,
-        "sha": "25149998fbccc366671b8a38a92b5d98d4b32bb0d3f4c2ba5507f210532ad514",
+        "sha": "976a51d2250dd92c9680944e2494d6c485403e5dda1b74922e8943aa9643957f",
     },
     "Rom": {
         "name": "romans",
@@ -59,12 +60,12 @@ BOOKS = {
         "distinct": 1969,
         "curated": 6604,
         "whitaker": 3,
-        "reused": 1590,
-        "new": 458,
+        "reused": 1568,
+        "new": 480,
         "rows": 2048,
         "greek_checks": 97,
         "meta_gaps": 18,
-        "sha": "ea92f1b8c6ecb7401da6d9560ce5b087b63691fbc04be57374ab6c4ee49f5013",
+        "sha": "6ed5cd64f8821122ab05d3e023e26384ed9e8f917ddef7ba8e19242e0f3a20af",
     },
 }
 
@@ -88,7 +89,7 @@ class NtActsRomPackTest(unittest.TestCase):
         self.assertEqual(52, len(CATALOG["books"]))
         self.assertEqual(52, CATALOG["totals"]["books"])
         self.assertEqual(33072, CATALOG["totals"]["verses"])
-        self.assertEqual(59222, CATALOG["totals"]["glosses"])
+        self.assertEqual(59297, CATALOG["totals"]["glosses"])
         self.assertEqual(568077, CATALOG["totals"]["glossHits"])
         self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -207,6 +208,111 @@ class NtActsRomPackTest(unittest.TestCase):
             for ref, w in surface_tokens(osis, lambda s: s.lower() == "est"):
                 self.assertNotEqual("curated:est_was", w["glossId"], (osis, ref))
 
+
+    def test_r2_critic_fixes_and_no_ot_note_leakage(self):
+        r2_expect = {
+            "Acts": {
+                "9.33#6": "Aeneas",
+                "14.24#5": "Perge",
+                "1.23#10": "Justus",
+                "10.22#5": "just",
+                "9.11#16": "of Judas",
+                "1.16#13": "Judas",
+                "15.22#19": "Judas",
+                "15.27#2": "Judas",
+                "16.1#18": "Gentile",
+                "16.3#23": "Gentile",
+                "17.4#14": "and Gentiles",
+                "19.10#18": "Gentiles",
+                "19.17#8": "Gentiles",
+                "20.21#3": "Gentiles",
+                "21.28#19": "Gentiles",
+                "13.39#5": "is justified",
+                "13.38#10": "remission, forgiveness",
+                "8.22#12": "may be forgiven",
+                "2.38#17": "of sins",
+                "5.31#14": "of sins",
+                "10.43#6": "of sins",
+                "13.38#11": "of sins",
+                "26.18#18": "of sins",
+                "5.3#11": "to the Spirit",
+                "6.10#6": "to the Spirit",
+                "7.51#9": "to the Spirit",
+                "15.28#3": "to the Spirit",
+                "16.18#10": "to the spirit",
+                "4.33#12": "grace",
+                "6.8#3": "grace",
+                "10.45#13": "grace",
+                "13.43#21": "grace",
+                "7.46#2": "grace",
+                "11.17#3": "grace",
+                "11.23#5": "grace",
+                "15.11#2": "grace",
+                "2.47#4": "favor",
+                "7.10#10": "favor",
+                "24.27#10": "favor",
+                "25.3#1": "favor",
+                "25.9#3": "favor",
+                "9.11#11": "Strait",
+                "14.9#7": "upright (right)",
+                "6.7#16": "of faith",
+                "3.16#2": "faith",
+                "28.15#13": "Three Taverns",
+                "6.9#7": "Libertines",
+                "1.13#24": "Zelotes (the Zealot)",
+            },
+            "Rom": {
+                "15.27#14": "Gentiles",
+                "3.26#15": "justifying",
+                "3.30#6": "justifies",
+                "4.5#10": "justifies",
+                "8.33#7": "justifies",
+                "8.30#11": "has justified",
+                "8.30#14": "has justified",
+                "7.5#6": "of sins",
+                "8.16#5": "to the spirit",
+                "1.7#8": "grace",
+                "5.15#16": "grace",
+                "6.1#7": "grace",
+                "11.6#2": "grace",
+                "16.20#9": "grace",
+                "16.24#0": "grace",
+                "1.5#3": "grace",
+                "3.24#3": "grace",
+                "4.4#8": "grace",
+                "4.16#5": "grace",
+                "5.2#8": "grace",
+                "12.3#3": "grace",
+                "12.6#4": "grace",
+                "15.15#13": "grace",
+                "3.27#15": "of faith",
+                "16.26#13": "of faith",
+                "1.17#7": "faith",
+                "5.1#3": "faith",
+                "7.14#8": "carnal",
+                "16.25#16": "of the mystery",
+                "7.13#24": "sinning",
+                "5.15#10": "offence, transgression",
+            },
+        }
+        for osis, refs in r2_expect.items():
+            for ref, primary in refs.items():
+                self.assertEqual(primary, shipped(osis, ref)["primary"], (osis, ref))
+        pat_num = re.compile(r"\d+:\d+")
+        pat_ot = re.compile(r"(Hebrew|Aramaic|Greek check|Septuagint|LXX|MT|Urim|Thummim|lepra|2 Macc|1 Macc|Tobit|Judith|Sirach|Wisdom|Psalms?|Jeremiah|Isaiah|Ezekiel|Daniel|Leviticus|Exodus|Numbers|Deuteronomy|Kings|Samuel|Chronicles|Malachi|Ecclesiastes|Proverbs|Job|SBLGNT|MorphGNT|Vulgate|Masoretic|Douay|KJV|thank offering)", re.I)
+        for osis in BOOKS:
+            for v in PACKS[osis]["verses"]:
+                for w in v["words"]:
+                    g = GLOSSES[w["glossId"]]
+                    note = (g.get("note") or "").strip()
+                    self.assertNotIn("is Absent", note, (osis, w["glossId"]))
+                    src = g.get("source", "")
+                    if "(Acts)" in src or "(Romans)" in src:
+                        continue
+                    self.assertFalse(
+                        bool(pat_num.search(note) or pat_ot.search(note) or re.search(r"(Hebrew check|Aramaic check|Greek check)", src, re.I)),
+                        (osis, w["glossId"], src, note),
+                    )
 
 if __name__ == "__main__":
     unittest.main()

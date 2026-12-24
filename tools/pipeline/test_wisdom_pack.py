@@ -76,7 +76,7 @@ class WisdomPackTest(unittest.TestCase):
         self.assertEqual("0.1.69-poc", CATALOG["version"])
         self.assertEqual(52, CATALOG["totals"]["books"])
         self.assertEqual(33072, CATALOG["totals"]["verses"])
-        self.assertEqual(59222, CATALOG["totals"]["glosses"])
+        self.assertEqual(59297, CATALOG["totals"]["glosses"])
         self.assertEqual(568077, CATALOG["totals"]["glossHits"])
         self.assertEqual(550389, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])

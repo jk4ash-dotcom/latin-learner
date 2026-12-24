@@ -148,7 +148,7 @@ class PsalmsPackTest(unittest.TestCase):
             self.assertIn("senses", GLOSSES[gid], gid)
         self.assertEqual(3435, len(ids & earlier))
         self.assertEqual(5813, len(ids))
-        self.assertEqual(59222, len(GLOSSES))
+        self.assertEqual(59297, len(GLOSSES))
 
     def test_every_token_has_a_reviewed_gloss_and_a_phonetic(self):
         for w in words(PS):

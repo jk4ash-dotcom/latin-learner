@@ -14067,8 +14067,8 @@ MACCABEES_ROWS = {
     "2 Machabees": ("2maccabees_scriba_final.json", "2fb620de4d605e610aae1d307e5750989c8af0ee872b2cb750bb0a32a94d8a9d", 4098),
     "Luke": ("luke_scriba_final.json", "f2fe64ab03f857fbfaaf3954fe3a9c1845a45a045ea219eac1a5d632c4b77b95", 4495),
     "John": ("john_scriba_final.json", "270c8edc4251756e38580a9df3a5e3292eb899f3f1d94fe0b134ff786ce53edc", 2622),
-    "Acts": ("acts_scriba_final.json", "25149998fbccc366671b8a38a92b5d98d4b32bb0d3f4c2ba5507f210532ad514", 4588),
-    "Romans": ("romans_scriba_final.json", "ea92f1b8c6ecb7401da6d9560ce5b087b63691fbc04be57374ab6c4ee49f5013", 2048),
+    "Acts": ("acts_scriba_final.json", "976a51d2250dd92c9680944e2494d6c485403e5dda1b74922e8943aa9643957f", 4592),
+    "Romans": ("romans_scriba_final.json", "6ed5cd64f8821122ab05d3e023e26384ed9e8f917ddef7ba8e19242e0f3a20af", 2048),
 }
 
 
