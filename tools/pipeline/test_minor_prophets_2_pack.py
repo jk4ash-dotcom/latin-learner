@@ -77,7 +77,7 @@ class MinorProphets2PackTest(unittest.TestCase):
         self.assertEqual(50, CATALOG["totals"]["books"])
         self.assertEqual(50, len(CATALOG["books"]))
         self.assertEqual(31635, CATALOG["totals"]["verses"])
-        self.assertEqual(57562, CATALOG["totals"]["glosses"])
+        self.assertEqual(57595, CATALOG["totals"]["glosses"])
         self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
         self.assertEqual(544691, CATALOG["totals"]["glossHits"])
         self.assertEqual(527033, CATALOG["totals"]["glossCurated"])

@@ -4816,6 +4816,10 @@ Matthew (`Matt`, `0.1.67-poc`) and Mark (`Mark`, `0.1.67-poc`) are extracted fro
 
 Luke (`Luke`, `0.1.68-poc`) and John (`John`, `0.1.68-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`49001.htm` to `50021.htm`, 45 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,163 pages (sha256 a01a2a68660881284bc7e441ae896bdd00f2bc3f6a033f390a94785a8f535b4f); the 1,118 earlier pages are unchanged.
 
+Luke (`Luke`, `0.1.68-poc`) ships 24 chapters and 1,151 verses from `vendor/open-bibles/lat-clementine-luke.usfx.xml` (sha256 58a1870f95ca28432f946bdac542852369f32897c8c14c7d362b774987166bb8, USFX book LUK) and `vendor/open-bibles/eng-dra-luke.zefania.xml` (sha256 b68cc1089d109a74ca74708ea8738da257e96249cb3648a89035bc09e85f0ef1, eng-dra book 42), checked against drbo.org (`49001.htm` to `49024.htm`).
+
+John (`John`, `0.1.68-poc`) ships 21 chapters and 879 verses from `vendor/open-bibles/lat-clementine-john.usfx.xml` (sha256 6cbfc8a5463d6534245a4c398d304b069fb903b4fd165e1b258201f6b7051a19, USFX book JHN) and `vendor/open-bibles/eng-dra-john.zefania.xml` (sha256 2f330d2f60f3cc6d83d5b9f786709dc234aaec3f755ac97b5df490dd0c2f175b, eng-dra book 43), checked against drbo.org (`50001.htm` to `50021.htm`).
+
 Matthew (`Matt`, `0.1.67-poc`) ships 28 chapters and 1,070 verses from `vendor/open-bibles/lat-clementine-matthew.usfx.xml` (sha256 a9991192fcada1c5ef9ff6c173c3533900ffa76f095cb94bc6fb459824060856, USFX book MAT) and `vendor/open-bibles/eng-dra-matthew.zefania.xml` (sha256 ab5c57318d47f0a492afb2e37d02891df2eb34e829c3053b9065f4847fec6dae, eng-dra book 40), checked against drbo.org (`47001.htm` to `47028.htm`).
 
 eng-dra Matthew 12:42 runs straight into 12:43 after a "Transfer interrupted!" break, and 12:43 is a dummy verse ("dummy verses inserted by amos"), so both verses ship the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). There are 2 restores. 32 counted exact-string fixes in 31 verses make every Matthew verse match drbo.org byte for byte (0 mismatches).

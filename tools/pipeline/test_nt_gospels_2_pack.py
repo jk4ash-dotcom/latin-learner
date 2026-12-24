@@ -21,7 +21,7 @@ GLOSSES = json.loads(gzip.decompress((ASSETS / "glosses.json.gz").read_bytes()))
 DRBO_FILE = json.loads(B.DRBO_DOUAY.read_text(encoding="utf-8"))
 DRBO = DRBO_FILE["verses"]
 SOURCES_MD = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
-BASE = "nt2_base"
+BASE = "831fd1361c1b79c9392478c85d965601b196b0e2"
 EARLIER = ["Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam", "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark"]
 
 BOOKS = {
@@ -35,14 +35,14 @@ BOOKS = {
         "distinct": 4426,
         "curated": 18057,
         "whitaker": 25,
-        "reused": 3760,
-        "new": 731,
-        "rows": 4491,
+        "reused": 3736,
+        "new": 759,
+        "rows": 4495,
         "greek_checks": 64,
         "fp_rows": 66,
         "fp_tokens": 106,
         "meta_gaps": 0,
-        "sha": "10ed4aac0ff8eabacb1d1d391bc02712e0cfe347b1bb201ce20ca524fa780238",
+        "sha": "f2fe64ab03f857fbfaaf3954fe3a9c1845a45a045ea219eac1a5d632c4b77b95",
     },
     "John": {
         "name": "john",
@@ -54,14 +54,14 @@ BOOKS = {
         "distinct": 2549,
         "curated": 14061,
         "whitaker": 31,
-        "reused": 2194,
-        "new": 428,
+        "reused": 2189,
+        "new": 433,
         "rows": 2622,
         "greek_checks": 59,
         "fp_rows": 45,
         "fp_tokens": 79,
         "meta_gaps": 9,
-        "sha": "e5764d10cca1f33c3704ec436d1b3a0db481f67965a1369565395257ef970b6b",
+        "sha": "270c8edc4251756e38580a9df3a5e3292eb899f3f1d94fe0b134ff786ce53edc",
     },
 }
 
@@ -85,7 +85,7 @@ class NtGospels2PackTest(unittest.TestCase):
         self.assertEqual(50, len(CATALOG["books"]))
         self.assertEqual(50, CATALOG["totals"]["books"])
         self.assertEqual(31635, CATALOG["totals"]["verses"])
-        self.assertEqual(57562, CATALOG["totals"]["glosses"])
+        self.assertEqual(57595, CATALOG["totals"]["glosses"])
         self.assertEqual(544691, CATALOG["totals"]["glossHits"])
         self.assertEqual(527033, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -240,9 +240,14 @@ class NtGospels2PackTest(unittest.TestCase):
                 self.assertNotRegex(DRBO[verse], r"\bSir\b", ref)
         domine_luke = surface_tokens("Luke", lambda s: s.lower() == "domine")
         self.assertEqual(29, len(domine_luke))
+        sir_luke = {"13.8#5", "14.22#3"}
         for ref, w in domine_luke:
-            self.assertNotEqual("curated:domine_sir_matt", w["glossId"], ref)
-            self.assertNotRegex(DRBO["Luke." + ref.split("#")[0]], r"\bSir\b", ref)
+            if ref in sir_luke:
+                self.assertEqual("curated:domine_sir_matt", w["glossId"], ref)
+                self.assertEqual("sir", GLOSSES[w["glossId"]]["primary"], ref)
+            else:
+                self.assertNotEqual("curated:domine_sir_matt", w["glossId"], ref)
+                self.assertNotRegex(DRBO["Luke." + ref.split("#")[0]], r"\bSir\b", ref)
         self.assertEqual("curated:dominis_masters_matt", TOKENS["Luke"]["16.13#4"]["glossId"])
         self.assertEqual("curated:domino_master_matt", TOKENS["Luke"]["14.21#5"]["glossId"])
         self.assertEqual("curated:domino_master_matt", TOKENS["Luke"]["16.5#10"]["glossId"])
@@ -290,10 +295,63 @@ class NtGospels2PackTest(unittest.TestCase):
                 if "proper name" in g["primary"].lower():
                     self.assertTrue(w["la"][0].isupper(), (osis, ref, w["la"], g["primary"]))
 
+    def test_r2_critic_fixes_and_reuse_trap_scan(self):
+        expect = {
+            "Luke": {
+                "3.33#5": "Aram", "3.24#8": "Janne", "3.27#14": "Neri", "3.27#5": "Resa", "3.27#2": "Joanna", "8.3#1": "Joanna", "24.10#5": "Joanna", "8.3#3": "of Chusa", "12.48#25": "they will ask (require)",
+                "22.1#7": "Passover", "22.7#9": "Passover", "22.8#9": "Passover", "22.11#11": "Passover", "22.13#8": "Passover", "22.15#6": "Passover",
+                "5.20#6": "are forgiven", "7.47#4": "are forgiven", "7.48#4": "are forgiven", "11.9#4": "ask! (pl.)",
+                "16.3#14": "to dig", "4.23#8": "physician", "22.34#5": "Peter", "2.1#10": "Augustus",
+                "1.15#13": "Holy", "1.41#17": "Holy", "1.67#7": "Holy", "2.26#5": "Holy", "3.16#26": "Holy", "4.1#4": "Holy", "10.21#5": "Holy",
+                "3.2#3": "Annas", "2.36#2": "Anna (proper name: Hannah)", "9.19#9": "Elias", "13.8#5": "sir", "14.22#3": "sir",
+                "5.20#1": "faith", "7.9#18": "faith", "17.5#6": "faith", "17.6#5": "faith", "18.8#13": "faith",
+                "13.26#3": "we ate", "6.1#16": "they were eating", "15.16#9": "they were eating", "10.8#8": "eat! (pl.)", "15.23#7": "let us eat", "22.8#11": "let us eat", "24.41#14": "may be eaten",
+                "17.8#21": "you will eat", "14.15#11": "will eat", "7.33#5": "eating", "7.34#3": "eating", "15.2#11": "eats", "9.17#1": "they ate", "17.8#14": "I may eat", "22.11#15": "I may eat", "12.22#13": "you (pl.) may eat", "12.29#5": "you (pl.) may eat",
+                "12.10#8": "will be forgiven", "12.10#18": "will be forgiven", "10.12#7": "more tolerable", "10.14#4": "more tolerable",
+                "1.77#7": "remission, forgiveness", "3.3#10": "remission, forgiveness", "24.47#7": "remission, forgiveness", "4.19#2": "release (liberty)", "4.19#9": "release (liberty)",
+                "2.38#13": "they were waiting for", "23.51#12": "he was waiting for", "7.19#19": "we look for", "7.20#21": "we look for", "8.40#12": "waiting for", "12.36#4": "waiting for",
+                "3.25#2": "of Mathathias", "3.26#5": "of Mathathias", "22.48#4": "Judas", "1.39#13": "Juda (proper name: Judah)",
+                "3.33#2": "Aminadab", "3.25#5": "Amos", "2.36#5": "Phanuel",
+            },
+            "John": {
+                "1.42#17": "Cephas", "18.24#3": "Annas",
+                "2.13#3": "Passover", "2.23#5": "Passover", "6.4#3": "Passover", "11.55#3": "Passover", "11.55#12": "Passover", "18.28#22": "Passover", "18.39#9": "Passover",
+                "5.17#7": "now", "8.4#6": "now", "9.25#14": "now", "13.7#10": "now", "13.33#21": "now", "13.36#15": "now", "13.37#8": "now", "16.12#9": "now", "16.24#1": "now", "16.31#3": "now",
+                "20.23#3": "are forgiven", "16.24#8": "ask! (pl.)", "1.33#29": "Holy", "3.5#14": "Holy", "18.13#4": "Annas",
+                "9.6#8": "clay", "9.6#13": "clay", "9.11#6": "clay", "9.14#4": "clay", "9.15#11": "clay",
+                "6.13#15": "they had eaten", "6.53#14": "to eat", "6.57#1": "eats", "6.58#12": "eats", "6.59#17": "eats", "13.18#14": "eats", "6.23#9": "they ate", "6.31#2": "they ate", "6.49#2": "they ate", "6.59#9": "they ate", "6.5#20": "they may eat",
+                "15.7#12": "you (pl.) will ask", "16.26#6": "you (pl.) will ask", "5.3#9": "waiting for", "3.23#8": "Salim",
+            },
+        }
+        for osis, refs in expect.items():
+            for ref, primary in refs.items():
+                self.assertEqual(primary, shipped(osis, ref)["primary"], (osis, ref))
+        for ref in ("1.5#22", "1.7#8", "1.13#16", "1.24#5", "1.36#2", "1.40#7", "1.41#7", "1.41#18", "1.57#0"):
+            self.assertEqual("curated:elisabeth_luke", TOKENS["Luke"][ref]["glossId"], ref)
+            self.assertEqual("Elizabeth", shipped("Luke", ref)["primary"], ref)
+        self.assertIn("Aramaic", GLOSSES["curated:cephas_john"]["definition"])
+        self.assertTrue(GLOSSES["curated:aram_c3v33_luke"]["note"].startswith("Greek check:"))
+        self.assertTrue(GLOSSES["curated:sancto_c3v5_john"]["note"].startswith("Greek check:"))
+        self.assertEqual("curated:pascha_luke", TOKENS["John"]["2.13#3"]["glossId"])
+        self.assertEqual("curated:modo", TOKENS["John"]["5.17#7"]["glossId"])
+        bad = re.compile(r"chew|gnaw|masticat|lookout|attack|holy \(place\)|\bphase\b|\bmire\b", re.I)
+        absent = 0
+        for osis in BOOKS:
+            for ref, w in TOKENS[osis].items():
+                g = GLOSSES[w["glossId"]]
+                self.assertIsNone(bad.search(g["primary"]), (osis, ref, w["la"], g["primary"]))
+                note = g.get("note") or ""
+                self.assertNotIn("is Absent", note, (osis, ref))
+                self.assertNotIn("boy and child", note, (osis, ref))
+                absent += note.count("is absent")
+                if w["la"] in ("Aram", "Janne", "Neri", "Resa", "Joanna", "Chusæ", "Cephas", "Annas", "Augusto", "Petre", "Medice"):
+                    self.assertNotIn(g["primary"].lower(), {"altar", "arcade", "to be spun", "res", "liquid measure", "bowl", "year", "august", "rock", "healing"}, (osis, ref, w["la"]))
+        self.assertGreaterEqual(absent, 19)
+        self.assertIn("his boy (son) lives", GLOSSES["curated:filius_c4v51_john"]["note"])
+
     def test_earlier_48_books_are_byte_identical_to_the_base(self):
         probe = subprocess.run(["git", "rev-parse", "--verify", BASE], cwd=ROOT, capture_output=True, text=True)
-        if probe.returncode != 0:
-            self.skipTest("base tag not present")
+        self.assertEqual(0, probe.returncode, probe.stderr)
         self.assertEqual(48, len(EARLIER))
         for osis in EARLIER:
             rel = f"app/src/main/assets/data/books/{osis}.json.gz"

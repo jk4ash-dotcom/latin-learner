@@ -154,8 +154,6 @@ curated:amicis,amicis,Luke.12.4,3,False,friends,friends,Gloss ≠ verse translat
 curated:amicos_3kgs,amicos,Luke.7.6,4,False,friends,friends,Gloss ≠ verse translation.
 curated:amicum,amicum,Luke.11.5,1,False,friend,friend,Gloss ≠ verse translation.
 curated:amicus,amicus,Luke.7.34,3,False,friend,friend,Gloss ≠ verse translation.
-curated:aminadab,Aminadab,Luke.3.33,1,False,"Aminadab — proper name (Amminadab, father of Elisabeth)","Aminadab — proper name (Amminadab, father of Elisabeth)",Gloss ≠ verse translation.
-curated:amos_4kgs,Amos,Luke.3.25,1,False,Amos (proper name: Amoz),Amos (proper name: Amoz),Gloss ≠ verse translation.
 curated:amotus_2macc,amotus,Luke.16.4,1,False,removed,removed,Gloss ≠ verse translation.
 curated:amphoram_zech,amphoram,Luke.22.10,1,False,amphora,amphora,Gloss ≠ verse translation.
 curated:amplius_num,amplius,Luke.3.13,3,False,more,more,Gloss ≠ verse translation.
@@ -177,7 +175,7 @@ curated:anima_soul_person,anima,Luke.1.46,4,False,soul (person),soul (person),Gl
 curated:animae_ps,animæ,Luke.12.19,2,False,of the soul / living beings,of the soul / living beings,anima declined.
 curated:animam_num,animam,Luke.2.35,7,False,soul (self),soul (self),Gloss ≠ verse translation.
 curated:animas_num,animas,Luke.21.19,1,False,souls (selves),souls (selves),Gloss ≠ verse translation.
-curated:anna_1sam,Anna,Luke.2.36,2,False,Anna (proper name: Hannah),Anna (proper name: Hannah),Gloss ≠ verse translation.
+curated:anna_1sam,Anna,Luke.2.36,1,False,Anna (proper name: Hannah),Anna (proper name: Hannah),Gloss ≠ verse translation.
 curated:anni,anni,Luke.13.7,1,False,of the year / years,of the year / years,Gloss ≠ verse translation.
 curated:annis,Anno,Luke.3.1,2,False,year,year,Gloss ≠ verse translation.
 curated:annis_num,annis,Luke.2.36,6,False,years,years,Gloss ≠ verse translation.
@@ -298,7 +296,6 @@ curated:auferetur,auferetur,Luke.8.18,3,False,shall be taken away,shall be taken
 curated:auferre,auferre,Luke.1.25,1,False,to take away,to take away,Gloss ≠ verse translation.
 curated:aufert_job,aufert,Luke.6.29,3,False,takes away,takes away,Gloss ≠ verse translation.
 curated:auferte,Auferte,Luke.19.24,1,False,take away (pl.),take away (pl.),Gloss ≠ verse translation.
-curated:augusto_2chr,Augusto,Luke.2.1,1,False,August,August,Gloss ≠ verse translation.
 curated:aurem,aurem,Luke.12.3,1,False,ear,ear,Gloss ≠ verse translation.
 curated:aures,aures,Luke.7.1,3,False,ears,ears,Gloss ≠ verse translation.
 curated:auribus,auribus,Luke.1.44,2,False,ears,ears,Gloss ≠ verse translation.
@@ -904,7 +901,8 @@ curated:dolum_ps,dolum,Luke.20.23,1,False,trick,trick,Gloss ≠ verse translatio
 curated:domi,domi,Luke.9.61,1,False,at home (loc.),at home (loc.),"domus, locative: at home."
 curated:domibus,domibus,Luke.7.25,1,False,houses (dat./abl. pl.),houses (dat./abl. pl.),domus dat. and abl. pl.
 curated:dominantur_neh,dominantur,Luke.22.25,1,False,they have dominion,they have dominion,Gloss ≠ verse translation.
-curated:domine_1chr,Domine,Luke.5.8,27,False,O Lord,O Lord,Gloss ≠ verse translation.
+curated:domine_1chr,Domine,Luke.5.8,25,False,O Lord,O Lord,Gloss ≠ verse translation.
+curated:domine_sir_matt,Domine,Luke.13.8,2,False,sir,sir,Gloss ≠ verse translation.
 curated:domini_2chr,domini,Luke.12.47,2,False,of lord (master),of lord (master),Gloss ≠ verse translation.
 curated:domini_of_the_lord,Domini,Luke.3.4,5,False,of the LORD (YHWH),of the LORD (YHWH),Gloss ≠ verse translation.
 curated:dominis_masters_matt,dominis,Luke.16.13,1,False,masters,masters,Gloss ≠ verse translation.
@@ -985,10 +983,8 @@ curated:elevans,Elevans,Luke.16.23,1,False,lifting up,lifting up,Gloss ≠ verse
 curated:elevatis,elevatis,Luke.6.20,2,False,lifted up,lifted up,Gloss ≠ verse translation.
 curated:eliae_4kgs,Eliæ,Luke.1.17,3,False,of Elias (proper name: Elijah),of Elias (proper name: Elijah),Gloss ≠ verse translation.
 curated:eliakim_2chr,Eliakim,Luke.3.30,1,False,Eliakim (proper name),Eliakim (proper name),Gloss ≠ verse translation.
-curated:eliam_3kgs,Eliam,Luke.9.19,1,False,Eliam (proper name),Eliam (proper name),Gloss ≠ verse translation.
 curated:elias_3kgs,Elias,Luke.4.26,3,False,Elias (proper name: Elijah),Elias (proper name: Elijah),Gloss ≠ verse translation.
 curated:eliezer,Eliezer,Luke.3.29,1,False,Eliezer (proper name),Eliezer (proper name),Gloss ≠ verse translation.
-curated:elisabeth,Elisabeth,Luke.1.5,9,False,"Elisabeth — proper name (Elisheba, wife of Aaron)","Elisabeth — proper name (Elisheba, wife of Aaron)",Gloss ≠ verse translation.
 curated:eliseo_4kgs,Eliseo,Luke.4.27,1,False,Eliseus (proper name: Elisha),Eliseus (proper name: Elisha),Gloss ≠ verse translation.
 curated:elisit_2macc,elisit,Luke.9.42,1,False,threw down,threw down,Gloss ≠ verse translation.
 curated:emamus,emamus,Luke.9.13,1,False,(that) we may buy,(that) we may buy,Gloss ≠ verse translation.
@@ -1091,10 +1087,7 @@ curated:exo_tertium,tertium,Luke.20.12,1,False,third,third,Gloss ≠ verse trans
 curated:exo_vento,vento,Luke.7.24,1,False,wind,wind,Gloss ≠ verse translation.
 curated:expetivit_esth,expetivit,Luke.22.31,1,False,he sought,he sought,Gloss ≠ verse translation.
 curated:expiravit_mark,expiravit,Luke.23.46,1,False,breathed out,breathed out,Gloss ≠ verse translation.
-curated:exspectamus_matt,exspectamus,Luke.7.19,2,False,we lookout for,we lookout for,Gloss ≠ verse translation.
 curated:exspectans_ps,exspectans,Luke.1.21,2,False,waiting for,waiting for,Gloss ≠ verse translation.
-curated:exspectantes_2macc,exspectantes,Luke.8.40,1,False,lookouting for,lookouting for,Gloss ≠ verse translation.
-curated:exspectantibus_isa,exspectantibus,Luke.12.36,1,False,lookouting for,lookouting for,Gloss ≠ verse translation.
 curated:exspectatione_ps,exspectatione,Luke.21.26,1,False,expectation,expectation,Gloss ≠ verse translation.
 curated:exsultate_ps,exsultate,Luke.6.23,1,False,rejoice! (pl.),rejoice! (pl.),Gloss ≠ verse translation.
 curated:exsultatio_ps,exsultatio,Luke.1.14,1,False,exultation,exultation,Gloss ≠ verse translation.
@@ -1176,7 +1169,6 @@ curated:ficus_neh,ficus,Luke.6.44,1,False,figs,figs,Gloss ≠ verse translation.
 curated:fidei,fidei,Luke.12.28,1,False,of good faith / trust,of good faith / trust,Gloss ≠ verse translation.
 curated:fideles_neh,fideles,Luke.16.11,2,False,faithful,faithful,Gloss ≠ verse translation.
 curated:fidelis,fidelis,Luke.12.42,4,False,faithful,faithful,Gloss ≠ verse translation.
-curated:fidem_1sam,fidem,Luke.5.20,5,False,faithfulness,faithfulness,Gloss ≠ verse translation.
 curated:fides_sir,fides,Luke.7.50,6,False,"faith, loyalty (honesty)","faith, loyalty (honesty)",Gloss ≠ verse translation.
 curated:fiebant_4kgs,fiebant,Luke.9.7,3,False,were made,were made,Gloss ≠ verse translation.
 curated:fieret_1chr,fieret,Luke.9.36,1,False,he should become,he should become,Gloss ≠ verse translation.
@@ -1660,7 +1652,7 @@ curated:jonas_jonah,Jonas,Luke.11.30,2,False,Jonah,Jonah,Gloss ≠ verse transla
 curated:jordane,Jordane,Luke.4.1,1,False,Jordane (proper name: Jordan),Jordane (proper name: Jordan),Gloss ≠ verse translation.
 curated:jordanis,Jordanis,Luke.3.3,1,False,Jordanis (proper name: Jordan),Jordanis (proper name: Jordan),Gloss ≠ verse translation.
 curated:joseph_matt,Joseph,Luke.1.27,9,False,Joseph,Joseph,Gloss ≠ verse translation.
-curated:juda_4kgs,Juda,Luke.1.39,4,False,Juda (proper name: Judah),Juda (proper name: Judah),Gloss ≠ verse translation.
+curated:juda_4kgs,Juda,Luke.1.39,3,False,Juda (proper name: Judah),Juda (proper name: Judah),Gloss ≠ verse translation.
 curated:judae,Judæ,Luke.3.33,1,False,of Judah,of Judah,Gloss ≠ verse translation.
 curated:judaea_1sam,Judæa,Luke.6.17,2,False,Judaea (proper name: Judah),Judaea (proper name: Judah),Gloss ≠ verse translation.
 curated:judaeae_esth,Judææ,Luke.1.5,3,False,of Judea (proper name: Judea),of Judea (proper name: Judea),Gloss ≠ verse translation.
@@ -1826,18 +1818,11 @@ curated:mandata_lev,Mandata,Luke.18.20,1,False,commandments,commandments,Gloss �
 curated:mandatis_lev,mandatis,Luke.1.6,1,False,commandments,commandments,Gloss ≠ verse translation.
 curated:mandatum,mandatum,Luke.15.29,2,False,commandment,commandment,Gloss ≠ verse translation.
 curated:mandavit_num,mandavit,Luke.4.10,1,False,commanded,commanded,Gloss ≠ verse translation.
-curated:manducabis_ps,manducabis,Luke.17.8,1,False,you will chew,you will chew,Gloss ≠ verse translation.
-curated:manducabit_sir,manducabit,Luke.14.15,1,False,"chew, masticate, gnaw","chew, masticate, gnaw",Gloss ≠ verse translation.
 curated:manducabo_tob,manducabo,Luke.22.16,1,False,I will eat,I will eat,Gloss ≠ verse translation.
-curated:manducans_matt,manducans,Luke.7.33,2,False,chewing,chewing,Gloss ≠ verse translation.
 curated:manducare,manducare,Luke.6.4,5,False,to eat,to eat,Gloss ≠ verse translation.
 curated:manducaret_bar,manducaret,Luke.7.36,1,False,should eat,should eat,Gloss ≠ verse translation.
-curated:manducat_matt,manducat,Luke.15.2,1,False,chews,chews,Gloss ≠ verse translation.
 curated:manducatis_ps,manducatis,Luke.5.30,1,False,you eat (pl.),you eat (pl.),Gloss ≠ verse translation.
-curated:manducaverunt_ps,manducaverunt,Luke.9.17,1,False,they chewed,they chewed,Gloss ≠ verse translation.
 curated:manducavit_1sam,manducavit,Luke.4.2,2,False,ate,ate,Gloss ≠ verse translation.
-curated:manducem_mark,manducem,Luke.17.8,2,False,I chew,I chew,Gloss ≠ verse translation.
-curated:manducetis_matt,manducetis,Luke.12.22,2,False,you (pl.) chew,you (pl.) chew,Gloss ≠ verse translation.
 curated:mane,Mane,Luke.24.29,1,False,morning / in the morning,morning / in the morning,Gloss ≠ verse translation.
 curated:manebat,manebat,Luke.8.27,1,False,was staying,was staying,Gloss ≠ verse translation.
 curated:manere,manere,Luke.19.5,1,False,to stay,to stay,Gloss ≠ verse translation.
@@ -1858,7 +1843,6 @@ curated:maritima_matt,maritima,Luke.6.17,1,False,maritime,maritime,Gloss ≠ ver
 curated:masculinum,masculinum,Luke.2.23,1,False,male,male,Gloss ≠ verse translation.
 curated:mater,mater,Luke.1.60,8,False,mother,mother,Gloss ≠ verse translation.
 curated:mathatha_ezra,Mathatha,Luke.3.31,1,False,Mathatha (proper name),Mathatha (proper name),Gloss ≠ verse translation.
-curated:mathathiae_1chr,Mathathiæ,Luke.3.25,2,False,to Mathathias (proper name: Mattithiah),to Mathathias (proper name: Mattithiah),Gloss ≠ verse translation.
 curated:matrem,matrem,Luke.2.34,5,False,mother,mother,Gloss ≠ verse translation.
 curated:matri_jdg,matri,Luke.7.15,1,False,to the mother,to the mother,Gloss ≠ verse translation.
 curated:matris,matris,Luke.1.15,2,False,of the mother,of the mother,Gloss ≠ verse translation.
@@ -2072,7 +2056,6 @@ curated:nequam_1sam,nequam,Luke.11.29,4,False,evil,evil,Gloss ≠ verse translat
 curated:nequaquam_2chr,Nequaquam,Luke.1.60,1,False,by no means,by no means,Gloss ≠ verse translation.
 curated:neque_num,neque,Luke.3.14,38,False,nor,nor,Gloss ≠ verse translation.
 curated:nequiores_matt,nequiores,Luke.11.26,1,False,more wicked,more wicked,Gloss ≠ verse translation.
-curated:neri_jer,Neri,Luke.3.27,1,False,to be spun,to be spun,Gloss ≠ verse translation.
 curated:nesciens,nesciens,Luke.9.33,1,False,not knowing (unaware),not knowing (unaware),Gloss ≠ verse translation.
 curated:nescio,Nescio,Luke.13.25,3,False,I do not know,I do not know,Gloss ≠ verse translation.
 curated:nescire_2macc,nescire,Luke.20.7,1,False,to not know,to not know,Gloss ≠ verse translation.
@@ -2316,7 +2299,6 @@ curated:partemque_matt,partemque,Luke.12.46,1,False,"and a part, portion","and a
 curated:parvulis_num,parvulis,Luke.10.21,1,False,little ones (children),little ones (children),Gloss ≠ verse translation.
 curated:pascebant_ezek,pascebant,Luke.8.34,1,False,they were feeding,they were feeding,Gloss ≠ verse translation.
 curated:pasceret,pasceret,Luke.15.15,1,False,was feeding,was feeding,Gloss ≠ verse translation.
-curated:pascha_ezra,pascha,Luke.22.1,6,False,phase,phase,Gloss ≠ verse translation.
 curated:paschae_ezek,Paschæ,Luke.2.41,1,False,of the Passover,of the Passover,Gloss ≠ verse translation.
 curated:pascit,pascit,Luke.12.24,1,False,feeds (shepherds),feeds (shepherds),Gloss ≠ verse translation.
 curated:passeres,passeres,Luke.12.6,1,False,sparrows (birds),sparrows (birds),Gloss ≠ verse translation.
@@ -2417,13 +2399,11 @@ curated:petentibus_2macc,petentibus,Luke.11.13,1,False,asking,asking,Gloss ≠ v
 curated:petierit_ezra,petierit,Luke.11.12,1,False,will have asked,will have asked,Future perfect.
 curated:petiit_jdt,petiit,Luke.23.52,1,False,she asked,she asked,Gloss ≠ verse translation.
 curated:petit,petit,Luke.11.10,2,False,asks (requires),asks (requires),Gloss ≠ verse translation.
-curated:petite_zech,Petite,Luke.11.9,1,False,attack!,attack!,Gloss ≠ verse translation.
 curated:petitionem_1sam,petitionem,Luke.23.24,1,False,request,request,Gloss ≠ verse translation.
 curated:petram_rock,petram,Luke.6.48,4,False,rock,rock,Gloss ≠ verse translation.
 curated:petrum_matt,Petrum,Luke.6.14,5,False,Peter,Peter,Gloss ≠ verse translation.
 curated:petrus_matt,Petrus,Luke.5.8,13,False,Peter,Peter,Gloss ≠ verse translation.
 curated:phaleg,Phaleg,Luke.3.35,1,False,Phaleg (proper name: Peleg),Phaleg (proper name: Peleg),Gloss ≠ verse translation.
-curated:phanuel,Phanuel,Luke.2.36,1,False,Phanuel (proper name: Peniel),Phanuel (proper name: Peniel),Gloss ≠ verse translation.
 curated:phares,Phares,Luke.3.33,1,False,Phares (proper name: Perez),Phares (proper name: Perez),Gloss ≠ verse translation.
 curated:pharisaei_matt,pharisæi,Luke.5.17,11,False,Pharisees,Pharisees,Gloss ≠ verse translation.
 curated:pharisaeis_matt,pharisæis,Luke.7.36,4,False,Pharisees,Pharisees,Gloss ≠ verse translation.
@@ -2794,10 +2774,7 @@ curated:reliquit,reliquit,Luke.10.40,2,False,left (behind),left (behind),Gloss �
 curated:remansit,remansit,Luke.2.43,1,False,remained,remained,Gloss ≠ verse translation.
 curated:remetietur_matt,remetietur,Luke.6.38,1,False,is gone back over,is gone back over,Gloss ≠ verse translation.
 curated:remisit_1sam,remisit,Luke.23.7,2,False,sent back,sent back,Gloss ≠ verse translation.
-curated:remissionem_deu,remissionem,Luke.1.77,5,False,release (liberty),release (liberty),Gloss ≠ verse translation.
-curated:remissius_2macc,remissius,Luke.10.12,2,False,loosely,loosely,Gloss ≠ verse translation.
-curated:remittetur_matt,remittetur,Luke.12.10,2,False,is sent back,is sent back,Gloss ≠ verse translation.
-curated:remittuntur_1macc,remittuntur,Luke.5.20,3,False,are sent back,are sent back,Gloss ≠ verse translation.
+curated:remissionem_deu,remissionem,Luke.4.19,2,False,release (liberty),release (liberty),Gloss ≠ verse translation.
 curated:renuntiate_matt,renuntiate,Luke.7.22,1,False,report,report,Gloss ≠ verse translation.
 curated:repentina_prov,repentina,Luke.21.34,1,False,sudden,sudden,Gloss ≠ verse translation.
 curated:replebitur_4kgs,replebitur,Luke.1.15,1,False,will be filled,will be filled,Gloss ≠ verse translation.
@@ -2934,7 +2911,6 @@ curated:sanavit,sanavit,Luke.9.43,3,False,healed,healed,Gloss ≠ verse translat
 curated:sancti,sancti,Luke.1.72,1,False,holy,holy,Gloss ≠ verse translation.
 curated:sanctificetur_ezek,sanctificetur,Luke.11.2,1,False,may be sanctified,may be sanctified,Gloss ≠ verse translation.
 curated:sanctitate,sanctitate,Luke.1.75,1,False,holiness,holiness,Gloss ≠ verse translation.
-curated:sancto,Sancto,Luke.1.15,7,False,holy (place),holy (place),Gloss ≠ verse translation.
 curated:sanctorum,sanctorum,Luke.1.70,2,False,of holy (things),of holy (things),Gloss ≠ verse translation.
 curated:sanctum,sanctum,Luke.1.35,4,False,holy,holy,Gloss ≠ verse translation.
 curated:sanctus,Sanctus,Luke.1.35,5,False,holy,holy,Gloss ≠ verse translation.

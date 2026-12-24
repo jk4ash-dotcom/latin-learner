@@ -121,7 +121,6 @@ curated:angelos_ps,angelos,John.1.51,2,False,angels,angels,Gloss ≠ verse trans
 curated:angelus,Angelus,John.12.29,1,False,angel (messenger),angel (messenger),Gloss ≠ verse translation.
 curated:anima_soul_person,anima,John.12.27,1,False,soul (person),soul (person),Gloss ≠ verse translation.
 curated:animam_num,animam,John.10.11,9,False,soul (self),soul (self),Gloss ≠ verse translation.
-curated:annam_1sam,Annam,John.18.13,1,False,Anna (proper name: Hannah),Anna (proper name: Hannah),Gloss ≠ verse translation.
 curated:anni,anni,John.11.49,3,False,of the year / years,of the year / years,Gloss ≠ verse translation.
 curated:annis_num,annis,John.2.20,1,False,years,years,Gloss ≠ verse translation.
 curated:annos,annos,John.5.5,2,False,years,years,annos — years (acc.pl. of annus).
@@ -1078,7 +1077,6 @@ curated:lucis_2chr,lucis,John.12.36,1,False,Lucius,Lucius,Gloss ≠ verse transl
 curated:lumen_tob,lumen,John.8.12,2,False,light,light,Gloss ≠ verse translation.
 curated:lumine_job,lumine,John.1.7,2,False,light,light,Gloss ≠ verse translation.
 curated:lupus,lupus,John.10.12,1,False,wolf,wolf,Gloss ≠ verse translation.
-curated:lutum_2sam,lutum,John.9.6,5,False,mire,mire,Gloss ≠ verse translation.
 curated:lux_job,lux,John.1.4,9,False,light,light,Fiat lux — noun lux and lucis.
 curated:magdalene_matt,Magdalene,John.19.25,3,False,Magdalen,Magdalen,Gloss ≠ verse translation.
 curated:magis,magis,John.3.19,4,False,rather (more),rather (more),Gloss ≠ verse translation.
@@ -1099,12 +1097,10 @@ curated:mandata_lev,mandata,John.14.15,2,False,commandments,commandments,Gloss �
 curated:mandatum,mandatum,John.10.18,6,False,commandment,commandment,Gloss ≠ verse translation.
 curated:mandavit_num,mandavit,John.8.5,1,False,commanded,commanded,Gloss ≠ verse translation.
 curated:mando,mando,John.15.17,1,False,I command,I command,Gloss ≠ verse translation.
-curated:manducandum_ps,manducandum,John.6.53,1,False,chew,chew,Gloss ≠ verse translation.
 curated:manducare,manducare,John.4.32,3,False,to eat,to eat,Gloss ≠ verse translation.
 curated:manducarent_neh,manducarent,John.18.28,1,False,they should eat,they should eat,Gloss ≠ verse translation.
-curated:manducat_matt,manducat,John.6.57,4,False,chews,chews,Gloss ≠ verse translation.
-curated:manducaverunt_ps,manducaverunt,John.6.23,4,False,they chewed,they chewed,Gloss ≠ verse translation.
-curated:manducent_isa,manducent,John.6.5,1,False,they may chew,they may chew,Gloss ≠ verse translation.
+curated:manducat_luke,manducat,John.6.57,4,False,eats,eats,Gloss ≠ verse translation.
+curated:manducaverunt_luke,manducaverunt,John.6.23,4,False,they ate,they ate,Gloss ≠ verse translation.
 curated:mane,mane,John.18.28,3,False,morning / in the morning,morning / in the morning,Gloss ≠ verse translation.
 curated:maneat,maneat,John.12.46,3,False,let (her) stay,let (her) stay,Gloss ≠ verse translation.
 curated:manebit,manebit,John.14.17,1,False,shall remain,shall remain,Gloss ≠ verse translation.
@@ -1207,7 +1203,7 @@ curated:mittit_ps,mittit,John.13.5,1,False,sends,sends,Gloss ≠ verse translati
 curated:mittite,Mittite,John.21.6,1,False,send!,send!,Gloss ≠ verse translation.
 curated:mitto_ezek,mitto,John.20.21,1,False,I send,I send,Gloss ≠ verse translation.
 curated:modicum,modicum,John.6.7,12,False,a little,a little,Gloss ≠ verse translation.
-curated:modo_2sam,modo,John.5.17,10,False,manner,manner,Gloss ≠ verse translation.
+curated:modo,modo,John.5.17,10,False,now,now,Gloss ≠ verse translation.
 curated:monte_2chr,monte,John.4.20,2,False,mountain,mountain,Gloss ≠ verse translation.
 curated:montem_2chr,montem,John.6.3,3,False,mountain,mountain,Gloss ≠ verse translation.
 curated:monumentis_matt,monumentis,John.5.28,1,False,"tombs, sepulchres","tombs, sepulchres",Gloss ≠ verse translation.
@@ -1398,7 +1394,7 @@ curated:partem_part,partem,John.13.8,2,False,part,part,Gloss ≠ verse translati
 curated:partes_josh,partes,John.19.23,1,False,parts,parts,Gloss ≠ verse translation.
 curated:partiti_1macc,Partiti,John.19.24,1,False,shared,shared,Gloss ≠ verse translation.
 curated:pasce_2chr,Pasce,John.21.16,1,False,feed,feed,Gloss ≠ verse translation.
-curated:pascha_ezra,Pascha,John.2.13,7,False,phase,phase,Gloss ≠ verse translation.
+curated:pascha_luke,Pascha,John.2.13,7,False,Passover,Passover,Gloss ≠ verse translation.
 curated:paschae_ezek,Paschæ,John.12.1,3,False,of the Passover,of the Passover,Gloss ≠ verse translation.
 curated:pascua_1chr,pascua,John.10.9,1,False,pastures,pastures,Gloss ≠ verse translation.
 curated:pastor_jdt,pastor,John.10.2,6,False,shepherd,shepherd,Gloss ≠ verse translation.
@@ -1443,7 +1439,7 @@ curated:persequentur,persequentur,John.15.20,1,False,they shall pursue,they shal
 curated:pertinebat,pertinebat,John.12.6,1,False,belonged,belonged,Gloss ≠ verse translation.
 curated:pertinet_num,pertinet,John.10.13,1,False,pertains,pertains,Gloss ≠ verse translation.
 curated:petistis,petistis,John.16.24,1,False,you asked for,you asked for,Gloss ≠ verse translation.
-curated:petite_zech,petite,John.16.24,1,False,attack!,attack!,Gloss ≠ verse translation.
+curated:petite_luke,petite,John.16.24,1,False,ask! (pl.),ask! (pl.),Gloss ≠ verse translation.
 curated:petri_matt,Petri,John.1.40,3,False,of Peter,of Peter,Gloss ≠ verse translation.
 curated:petro_matt,Petro,John.18.11,5,False,Peter,Peter,Gloss ≠ verse translation.
 curated:petrum_matt,Petrum,John.13.6,3,False,Peter,Peter,Gloss ≠ verse translation.
@@ -1646,7 +1642,7 @@ curated:reliquit,reliquit,John.4.3,4,False,left (behind),left (behind),Gloss ≠
 curated:remanerent_4kgs,remanerent,John.19.31,1,False,(they) remained,(they) remained,Subjunctive in a result clause; English uses the indicative.
 curated:remansit,remansit,John.8.9,1,False,remained,remained,Gloss ≠ verse translation.
 curated:remiseritis_matt,remiseritis,John.20.23,1,False,you (pl.) will have forgiven,you (pl.) will have forgiven,Future perfect.
-curated:remittuntur_1macc,remittuntur,John.20.23,1,False,are sent back,are sent back,Gloss ≠ verse translation.
+curated:remittuntur_luke,remittuntur,John.20.23,1,False,are forgiven,are forgiven,Gloss ≠ verse translation.
 curated:renasci,renasci,John.3.4,1,False,to grow again,to grow again,Gloss ≠ verse translation.
 curated:respiciens,respiciens,John.1.36,1,False,facing (looking toward),facing (looking toward),Gloss ≠ verse translation.
 curated:responderunt,Responderunt,John.2.18,15,False,they answered,they answered,Perfect pl. of respondeō.
@@ -1678,7 +1674,6 @@ curated:sabbatum,sabbatum,John.5.9,5,False,sabbath,sabbath,Gloss ≠ verse trans
 curated:sacerdotes,sacerdotes,John.1.19,1,False,priests,priests,Gloss ≠ verse translation.
 curated:sacerdotum_levfix,sacerdotum,John.12.10,1,False,of the priests,of the priests,Gloss ≠ verse translation.
 curated:saeculo_jdt,sæculo,John.9.32,1,False,age (world),age (world),Gloss ≠ verse translation.
-curated:salim_1sam,Salim,John.3.23,1,False,Salim (proper name: Shaalim),Salim (proper name: Shaalim),Gloss ≠ verse translation.
 curated:salomonis_3kgs,Salomonis,John.10.23,1,False,of Salomon (proper name: Solomon),of Salomon (proper name: Solomon),Gloss ≠ verse translation.
 curated:salus_1sam,salus,John.4.22,1,False,deliverance,deliverance,Gloss ≠ verse translation.
 curated:salvabitur,salvabitur,John.10.9,1,False,shall be saved,shall be saved,Gloss ≠ verse translation.
@@ -1698,7 +1693,7 @@ curated:sanctificarent_2chr,sanctificarent,John.11.55,1,False,sanctify,sanctify,
 curated:sanctificati_1chr,sanctificati,John.17.19,1,False,sanctified,sanctified,Gloss ≠ verse translation.
 curated:sanctificavit,sanctificavit,John.10.36,1,False,sanctified / made holy,sanctified / made holy,sanctificavit — sanctificō perfect.
 curated:sanctifico,sanctifico,John.17.19,1,False,I consecrate / make holy,I consecrate / make holy,Gloss ≠ verse translation.
-curated:sancto,Sancto,John.1.33,1,False,holy (place),holy (place),Gloss ≠ verse translation.
+curated:sancto_luke,Sancto,John.1.33,1,False,Holy,Holy,Gloss ≠ verse translation.
 curated:sanctum,Sanctum,John.20.22,1,False,holy,holy,Gloss ≠ verse translation.
 curated:sanctus,Sanctus,John.14.26,1,False,holy,holy,Gloss ≠ verse translation.
 curated:sanem_isa,sanem,John.12.40,1,False,I may cure,I may cure,Gloss ≠ verse translation.
