@@ -1,0 +1,15 @@
+{
+  "book": "Eph",
+  "chapters": 6,
+  "verses": 155,
+  "tokens": 2150,
+  "distinctWords": 882,
+  "glossStubTokens": 0,
+  "curatedTokens": 2146,
+  "whitakerTokens": 4,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 774,
+  "newGlossEntries": 126,
+  "glossCount": 61124
+}

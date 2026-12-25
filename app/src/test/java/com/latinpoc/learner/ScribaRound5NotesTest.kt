@@ -249,9 +249,18 @@ class ScribaRound5NotesTest {
         assertEquals(60, greekSource.count { it.source == "curated Biblical Latin (1 Corinthians); Greek check" })
         assertEquals(21, greekSource.count { it.source == "curated Biblical Latin (2 Corinthians); Greek check" })
         assertEquals(14, greekSource.count { it.source == "curated Biblical Latin (Galatians); Greek check" })
-        assertEquals(17 + 4 + 4 + 13 + 29 + 4 + 3 + 102 + 85 + 76 + 53 + 64 + 59 + 80 + 97 + 60 + 21 + 14, greekSource.size)
+        assertEquals(19, greekSource.count { it.source == "curated Biblical Latin (Ephesians); Greek check" })
+        assertEquals(18, greekSource.count { it.source == "curated Biblical Latin (Philippians); Greek check" })
+        assertEquals(21, greekSource.count { it.source == "curated Biblical Latin (Colossians); Greek check" })
+        assertEquals(13, greekSource.count { it.source == "curated Biblical Latin (1 Thessalonians); Greek check" })
+        assertEquals(12, greekSource.count { it.source == "curated Biblical Latin (2 Thessalonians); Greek check" })
+        assertEquals(16, greekSource.count { it.source == "curated Biblical Latin (1 Timothy); Greek check" })
+        assertEquals(18, greekSource.count { it.source == "curated Biblical Latin (2 Timothy); Greek check" })
+        assertEquals(11, greekSource.count { it.source == "curated Biblical Latin (Titus); Greek check" })
+        assertEquals(5, greekSource.count { it.source == "curated Biblical Latin (Philemon); Greek check" })
+        assertEquals(17 + 4 + 4 + 13 + 29 + 4 + 3 + 102 + 85 + 76 + 53 + 64 + 59 + 80 + 97 + 60 + 21 + 14 + 19 + 18 + 21 + 13 + 12 + 16 + 18 + 11 + 5, greekSource.size)
         val greekNotes = glosses.filter { it.note?.contains("Greek check:") == true }
-        assertEquals(2105, greekNotes.size)
+        assertEquals(2238, greekNotes.size)
         assertTrue(greekSource.all { !it.note.isNullOrBlank() && it.note!!.contains("Greek check:") })
     }
 

@@ -1333,6 +1333,79 @@ Each fix is keyed to one verse and must match whole-word the counted number of t
 ### drbo.org pin
 `vendor/drbo/drbo_douay.json` (sha256 f88268177609bf97d00a30df29bfc151ecb2e141e7f9bb6678711db4643154fb, pinned in the build as `DRBO_DOUAY_SHA256`) holds the Douay-Rheims verse text of Genesis, Exodus, Leviticus, Numbers and Deuteronomy as the drbo.org chapter pages read on Dec 15, 2026, and of Joshua, Judges, Ruth, 1 Kings and 2 Kings as the pages read on Dec 16, 2026, with chapter notes dropped. The pages added before 2 Kings are unchanged. `tools/pipeline/extract_drbo_douay.py PAGES_DIR OUT_JSON` rebuilds it from saved pages; the raw pages are not committed. Their sha256:
 
+### Douay OCR fixes, Ephesians through Philemon
+
+Ephesians: 7 verses with OCR fixes, 0 shifts, 0 restores (155/155 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.3 | Blessed by | Blessed be | 1 |
+| 1.12 | hoped Christ | hoped in Christ | 1 |
+| 4.14 | to deceive | to deceive. | 1 |
+| 4.19 | unto the working of all uncleanness, unto the working of all uncleanness, | unto the working of all uncleanness, | 1 |
+| 4.25 | speak ;ye | speak ye | 1 |
+| 5.27 | any; such | any such | 1 |
+| 6.12 | and power | and powers | 1 |
+
+Philippians: 5 verses with OCR fixes, 0 shifts, 0 restores (104/104 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.20 | wither | whether | 1 |
+| 1.22 | that is to me | this is to me | 1 |
+| 2.2 | Fulfil | Fulfill | 1 |
+| 2.30 | fulfil | fulfill | 1 |
+| 3.12 | I has | I had | 1 |
+
+Colossians: 4 verses with OCR fixes, 0 shifts, 0 restores (95/95 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.19 | fullness | fulness | 1 |
+| 1.25 | fulfil | fulfill | 1 |
+| 4.17 | fulfil | fulfill | 1 |
+| 4.18 | Amen | Amen. | 1 |
+
+1 Thessalonians: 1 verses with OCR fixes, 6 shifts, 4 restores, 1 joined verse (`4.12` joined with `4.11`) (88/88 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.14 | coutrymen | countrymen | 1 |
+
+2 Thessalonians: 1 verses with OCR fixes, 6 shifts, 0 restores, 1 joined verse (`2.11` joined with `2.10`) (46/46 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 2.16 | hathloved | hath loved | 1 |
+
+1 Timothy: 1 verses with OCR fixes, 0 shifts, 0 restores (113/113 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.1 | Savior | Saviour | 1 |
+
+2 Timothy: 2 verses with OCR fixes, 0 shifts, 0 restores (83/83 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 4.5 | fulfil | fulfill | 1 |
+| 4.21 | winter Eubulus | winter. Eubulus | 1 |
+
+Titus: 7 verses with OCR fixes, 0 shifts, 0 restores (46/46 exact parity with `drbo.org`).
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 1.3 | Savior | Saviour | 1 |
+| 1.4 | Savior | Saviour | 1 |
+| 2.10 | Savior | Saviour | 1 |
+| 2.11 | Savior | Saviour | 1 |
+| 2.13 | Savior | Saviour | 1 |
+| 3.4 | Savior | Saviour | 1 |
+| 3.6 | Savior | Saviour | 1 |
+
+Philemon: 0 verses with OCR fixes, 0 shifts, 0 restores (25/25 exact parity with `drbo.org`).
+
+
 | page | sha256 |
 |------|--------|
 | https://www.drbo.org/chapter/01001.htm | f2ad94c9b527ad190d0872689f17da5b0105471fba05325669d4c3fcd2586ec7 |
@@ -4834,6 +4907,26 @@ Romans (`Rom`, `0.1.69-poc`) ships 16 chapters and 433 verses from `vendor/open-
 
 Galatians (`Gal`, `0.1.70-poc`) ships 6 chapters and 149 verses from `vendor/open-bibles/lat-clementine-galatians.usfx.xml` (sha256 f1e991083e260e64663dde1a9443694e33a4708b78cb5fdef1a39baf34c3fbcb, USFX book GAL) and `vendor/open-bibles/eng-dra-galatians.zefania.xml` (sha256 1d391509d8c515e46cd1c31b4992b24fbd7fbae21bd358b3a698b53a6de0ab3b, eng-dra book 48), checked against drbo.org (`55001.htm` to `55006.htm`).
 
+Ephesians (`Eph`, `0.1.71-poc`), Philippians (`Phil`, `0.1.71-poc`), Colossians (`Col`, `0.1.71-poc`), 1 Thessalonians (`1Thess`, `0.1.71-poc`), 2 Thessalonians (`2Thess`, `0.1.71-poc`), 1 Timothy (`1Tim`, `0.1.71-poc`), 2 Timothy (`2Tim`, `0.1.71-poc`), Titus (`Titus`, `0.1.71-poc`), and Philemon (`Phlm`, `0.1.71-poc`) are extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`56001.htm` to `64001.htm`, 36 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,278 pages (sha256 52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213); the 1,242 earlier pages are unchanged.
+
+Ephesians (`Eph`, `0.1.71-poc`) ships 6 chapters and 155 verses from `vendor/open-bibles/lat-clementine-ephesians.usfx.xml` (sha256 a35a2c7ededb02f776d07e6d9fa6ebebb6f6f76ff598a33326f4e15b0717bfd1, USFX book EPH) and `vendor/open-bibles/eng-dra-ephesians.zefania.xml` (sha256 57df864e04c6151f78996397f6e9772e14245143f8c8a3068560dbc4277cc942, eng-dra book 49), checked against drbo.org (`56001.htm` to `56006.htm`).
+
+Philippians (`Phil`, `0.1.71-poc`) ships 4 chapters and 104 verses from `vendor/open-bibles/lat-clementine-philippians.usfx.xml` (sha256 67be9a0f17c445e275d02eff56d11be213f9373b9be8407468c487e7db6535e3, USFX book PHP) and `vendor/open-bibles/eng-dra-philippians.zefania.xml` (sha256 af4e2790deecee1c123fdb40ab07ea3ce06ce286bb13e9760a3611dc0a3df5ed, eng-dra book 50), checked against drbo.org (`57001.htm` to `57004.htm`).
+
+Colossians (`Col`, `0.1.71-poc`) ships 4 chapters and 95 verses from `vendor/open-bibles/lat-clementine-colossians.usfx.xml` (sha256 df663df75bdfef0b027475962c9fd1bf46c5422217422b9d89f154e0b0f29019, USFX book COL) and `vendor/open-bibles/eng-dra-colossians.zefania.xml` (sha256 d809b30da333f9224b0e1b8dd7e75302134da0f45861bdfdb9b9fa0abd7f7fa4, eng-dra book 51), checked against drbo.org (`58001.htm` to `58004.htm`).
+
+1 Thessalonians (`1Thess`, `0.1.71-poc`) ships 5 chapters and 89 verses from `vendor/open-bibles/lat-clementine-1thessalonians.usfx.xml` (sha256 039f55b47fbae271c91303e623b7acb3edaaa91f3b0cb175b0e1a9c6d1ae8008, USFX book 1TH) and `vendor/open-bibles/eng-dra-1thessalonians.zefania.xml` (sha256 70f85dd7b523f31e28d72fda1363652042f179b5a45b486e16399d9b6b49bb4f, eng-dra book 52), checked against drbo.org (`59001.htm` to `59005.htm`).
+
+2 Thessalonians (`2Thess`, `0.1.71-poc`) ships 3 chapters and 47 verses from `vendor/open-bibles/lat-clementine-2thessalonians.usfx.xml` (sha256 520ca2bdf75d68180d4390290852a8e0bfd66036c182803820bedd993961e228, USFX book 2TH) and `vendor/open-bibles/eng-dra-2thessalonians.zefania.xml` (sha256 12ab58cc84c363796118bb721ef71700a8133c8222cd8ea059798abfa5d0a246, eng-dra book 53), checked against drbo.org (`60001.htm` to `60003.htm`).
+
+1 Timothy (`1Tim`, `0.1.71-poc`) ships 6 chapters and 113 verses from `vendor/open-bibles/lat-clementine-1timothy.usfx.xml` (sha256 63307fae83d7440d9a4aee2eda2c0a4ae185a7e9897242449c2e659880e9ce6c, USFX book 1TI) and `vendor/open-bibles/eng-dra-1timothy.zefania.xml` (sha256 5bce34bb1b0d1ea407908eb28c188978b5f69d76436b783f62cea7a422ccf8dc, eng-dra book 54), checked against drbo.org (`61001.htm` to `61006.htm`).
+
+2 Timothy (`2Tim`, `0.1.71-poc`) ships 4 chapters and 83 verses from `vendor/open-bibles/lat-clementine-2timothy.usfx.xml` (sha256 02fcecf1e81ac63fd60c6d49c609cb2b983605484efb92c46883f5b2c5a71e81, USFX book 2TI) and `vendor/open-bibles/eng-dra-2timothy.zefania.xml` (sha256 50e00acd53d07a7ef807a1beebca9570d799ffe48dc30a7025e98efcab33ac51, eng-dra book 55), checked against drbo.org (`62001.htm` to `62004.htm`).
+
+Titus (`Titus`, `0.1.71-poc`) ships 3 chapters and 46 verses from `vendor/open-bibles/lat-clementine-titus.usfx.xml` (sha256 18a807eb396f71ff15a9c12713f1dbb5e53f2af95bf7325025fc9e9255a3b5c6, USFX book TIT) and `vendor/open-bibles/eng-dra-titus.zefania.xml` (sha256 ae990649b13f9ff4f8eb0ce080737a7b6b919aad54c7a4cd1d46da0cd7898abd, eng-dra book 56), checked against drbo.org (`63001.htm` to `63003.htm`).
+
+Philemon (`Phlm`, `0.1.71-poc`) ships 1 chapter and 25 verses from `vendor/open-bibles/lat-clementine-philemon.usfx.xml` (sha256 f35e39743da6813f77a0b960cbec042bc56d4bacd08e69f5488fc87b191f3c40, USFX book PHM) and `vendor/open-bibles/eng-dra-philemon.zefania.xml` (sha256 64e8bc4749953d845f9d86e19b4125af0745768fd7f58e8fbc467d2e3260f374, eng-dra book 57), checked against drbo.org (`64001.htm`).
+
 Matthew (`Matt`, `0.1.67-poc`) ships 28 chapters and 1,070 verses from `vendor/open-bibles/lat-clementine-matthew.usfx.xml` (sha256 a9991192fcada1c5ef9ff6c173c3533900ffa76f095cb94bc6fb459824060856, USFX book MAT) and `vendor/open-bibles/eng-dra-matthew.zefania.xml` (sha256 ab5c57318d47f0a492afb2e37d02891df2eb34e829c3053b9065f4847fec6dae, eng-dra book 40), checked against drbo.org (`47001.htm` to `47028.htm`).
 
 eng-dra Matthew 12:42 runs straight into 12:43 after a "Transfer interrupted!" break, and 12:43 is a dummy verse ("dummy verses inserted by amos"), so both verses ship the drbo.org text verbatim (`DRBO_RESTORES`, source `Douay-Rheims Challoner (drbo.org)`). There are 2 restores. 32 counted exact-string fixes in 31 verses make every Matthew verse match drbo.org byte for byte (0 mismatches).
@@ -5285,3 +5378,39 @@ Galatians: 3 verses with OCR fixes, 0 shifts, 0 restores (149/149 exact parity w
 | https://www.drbo.org/chapter/55004.htm | 55ff213c5d0ab71121f713d870a3ad2f2bd2629aa53613f85f147cc6a404fce7 |
 | https://www.drbo.org/chapter/55005.htm | c957736a704c120bc06a47b75f6d76aa10dabf3ef21e345544df48f70fc277dc |
 | https://www.drbo.org/chapter/55006.htm | 95e4a1e50edaeef6ec5ec9b89a598c49fb024c9272185c117d116ff9626b563c |
+| https://www.drbo.org/chapter/56001.htm | 43c65d1700714a2b9f468faa9c9dc2692c95a22a02653ecd381fdb17c200ad14 |
+| https://www.drbo.org/chapter/56002.htm | 8b6ece2f17df042116a69d08f33f448199bb9b039271d3115ba4d1fe1708c8b0 |
+| https://www.drbo.org/chapter/56003.htm | 108231feb4fff8d88caaa2863d0a4080ae8ae6faaf50405df53129602ff36bf8 |
+| https://www.drbo.org/chapter/56004.htm | 1d0c040cf55bf3da3fa96d27b4e6bff5dc773c305bdd2fee550323164554638f |
+| https://www.drbo.org/chapter/56005.htm | cd3e08f503ef943b696577a440fdcf203d0e8a070018101551a5193d1154c6df |
+| https://www.drbo.org/chapter/56006.htm | 8605648b125b7e691a4e5cb896a4c4a069c67adb9ede2f2a97388580c2301046 |
+| https://www.drbo.org/chapter/57001.htm | 5f2b8eeaf111bce3a43fa954b7c278ffa9f5ab2eb42810a0c46d54a73e25995f |
+| https://www.drbo.org/chapter/57002.htm | ed05aafab0450c3f0b6c24ad7608b5fb8d05d986fb6df6f7cd4cd0b579fba5bf |
+| https://www.drbo.org/chapter/57003.htm | 55f6ac35725b1356fd48c3292f62d95191aee527678ab8a7a8486404db97abf8 |
+| https://www.drbo.org/chapter/57004.htm | 8e6145e75b08bfac4b10813446c096a4ad01fa7055517456feb93f6f4d2d3f84 |
+| https://www.drbo.org/chapter/58001.htm | 47d1c05252b3a3fc8e0135bec9c3fc122890ce9aeb40a4dd73e19407fb07cd6f |
+| https://www.drbo.org/chapter/58002.htm | da6dcad6e337fdc887cb80cffe9e8c388ee9c26f5887af310cf26d60d37dfd23 |
+| https://www.drbo.org/chapter/58003.htm | 877a514aa82a67c88948a7da3fb403d9ff006e713eb6c8bc1d38a792aebd9cd8 |
+| https://www.drbo.org/chapter/58004.htm | 86c09bdecc38c67019a926b807abfd8bfc65da44b9fdc2c35cad0cf55fb34a9c |
+| https://www.drbo.org/chapter/59001.htm | 867edc57c070bf06ecba75e0b3a383da73c7bfe037212f00fb97d4a3726c47ec |
+| https://www.drbo.org/chapter/59002.htm | 08a7bce3b223184418e21446248e5c7b6c3814b4230c3ec5b0b976edbbeb0d87 |
+| https://www.drbo.org/chapter/59003.htm | 6cfeed5a1deb0582cfbe98bffd48e6a6247a4bbf0c843a69fc29a861874a3ef1 |
+| https://www.drbo.org/chapter/59004.htm | 2232702be781587159218c3760251eae648835805dcbf84c31ac2ee1bebc4078 |
+| https://www.drbo.org/chapter/59005.htm | a44ff2f5a4ad30199345bbd88fff8277a4a65f1fb3efc980161c48a807c50421 |
+| https://www.drbo.org/chapter/60001.htm | f6494173ecae777d67498a3b6cf07940577a4e9e27b7c8a4c398b3f02504e809 |
+| https://www.drbo.org/chapter/60002.htm | 8c238c65b616822f71dde8efabaf6efb58f6265f9863957fcba447bf408281af |
+| https://www.drbo.org/chapter/60003.htm | 72099b3639109b31c39e365ddd502108b907dc3497b9021320e025a3d739d3c3 |
+| https://www.drbo.org/chapter/61001.htm | a5082969bd3152d5ba28b74bd64a034b5b1f309a8bfd79999fed2ba7671a3bf0 |
+| https://www.drbo.org/chapter/61002.htm | 8d74305968be8f824cfbdd5d1840605828eb0ab893db3ccd51b6c173501194d3 |
+| https://www.drbo.org/chapter/61003.htm | 5bf7984aff10343792cad95edc2eb2b4d43c09175604d7a4d1f4a924df00ebbc |
+| https://www.drbo.org/chapter/61004.htm | af3e828e46f3c68401beca5bdb908fdb66578fd4cfcdd395af29c02fb5ccfaf0 |
+| https://www.drbo.org/chapter/61005.htm | 0b7c2f361deda228fef14dcb64eed3c1ab8a5e33799015a85bdde1987e258b49 |
+| https://www.drbo.org/chapter/61006.htm | e47e8ee057bbc35a1130752f1e6024b80829e44be36128480af4238dd2ffe9bb |
+| https://www.drbo.org/chapter/62001.htm | bad80cd001242a445a073ca2a179ade6ad7d3dadcf0487ac485e54cbc24220ac |
+| https://www.drbo.org/chapter/62002.htm | 2a43fc8524a12d7f13699a9843f92a3de0ec849333f3c7ffbc289708aea3d935 |
+| https://www.drbo.org/chapter/62003.htm | 7b462bf8a4f6c6819fb0aff960e240c4b5b4a0436d0627a3ef7e6bf0dd21755b |
+| https://www.drbo.org/chapter/62004.htm | 6dd2ef996995a45db7886a0ddb7ca02f3c609c6f9323b24d7fba2c3b4adc4f91 |
+| https://www.drbo.org/chapter/63001.htm | 8c02ca86efe0d2196f93b14105398eff13a1801054302fef90c2aff2cb3841f4 |
+| https://www.drbo.org/chapter/63002.htm | 8715ea86b71fc75983d4adc0d7d212436368a3999b4bc5ef40acf4cdd123900b |
+| https://www.drbo.org/chapter/63003.htm | 2dc0879499d3a2ad2fc7a87aa1614dbb74a7e6dd998e104b002e4c23dcc921c3 |
+| https://www.drbo.org/chapter/64001.htm | a10e7dcda25e8eee6b56c2322b1cdd89df67697f865d34c15cfab220f9061a87 |

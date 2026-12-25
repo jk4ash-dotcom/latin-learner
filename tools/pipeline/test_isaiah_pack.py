@@ -31,14 +31,14 @@ def words(pack):
 
 class IsaiahPackTest(unittest.TestCase):
     def test_catalog_and_book_metadata(self):
-        self.assertEqual("0.1.70-poc", CATALOG["version"])
-        self.assertEqual(55, CATALOG["totals"]["books"])
-        self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60271, CATALOG["totals"]["glosses"])
+        self.assertEqual("0.1.71-poc", CATALOG["version"])
+        self.assertEqual(64, CATALOG["totals"]["books"])
+        self.assertEqual(34670, CATALOG["totals"]["verses"])
+        self.assertEqual(61101, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(169, CATALOG["totals"]["englishGaps"])
-        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians and Galatians (POC)"))
+        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
+        self.assertTrue(CATALOG["scope"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)"))
         self.assertTrue(CATALOG["navOrder"].endswith("Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)"))
         self.assertEqual("0.1.47-poc", ISA["meta"]["version"])
         self.assertEqual("Isa", ISA["meta"]["book"])

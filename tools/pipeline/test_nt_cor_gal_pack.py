@@ -91,7 +91,7 @@ BOOKS = {
     },
 }
 
-PACKS = {osis: json.loads(gzip.decompress((ASSETS / "books" / f"{osis}.json.gz").read_bytes())) for osis in EARLIER + ["1Cor", "2Cor", "Gal"]}
+PACKS = {osis: json.loads(gzip.decompress((ASSETS / "books" / f"{osis}.json.gz").read_bytes())) for osis in EARLIER + ["1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm"]}
 ROWS = {osis: json.loads((DATA / f"{spec['name']}_scriba_final.json").read_text(encoding="utf-8"))["rows"] for osis, spec in BOOKS.items()}
 TOKENS = {osis: {f"{v['chapter']}.{v['verse']}#{i}": w for v in PACKS[osis]["verses"] for i, w in enumerate(v["words"])} for osis in BOOKS}
 
@@ -107,17 +107,17 @@ def surface_tokens(osis, predicate):
 
 class NtCorGalPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.70-poc", CATALOG["version"])
-        self.assertEqual("0.1.70-poc", B.PACK_VERSION)
-        self.assertEqual(55, len(CATALOG["books"]))
-        self.assertEqual(55, CATALOG["totals"]["books"])
-        self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60271, CATALOG["totals"]["glosses"])
-        self.assertEqual(580951, CATALOG["totals"]["glossHits"])
-        self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.71-poc", CATALOG["version"])
+        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
+        self.assertEqual(64, len(CATALOG["books"]))
+        self.assertEqual(64, CATALOG["totals"]["books"])
+        self.assertEqual(34670, CATALOG["totals"]["verses"])
+        self.assertEqual(61101, CATALOG["totals"]["glosses"])
+        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
+        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(169, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
         self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
         for osis, spec in BOOKS.items():
             entry = CATALOG["books"][spec["order"]]
@@ -153,7 +153,7 @@ class NtCorGalPackTest(unittest.TestCase):
             self.assertTrue(all(r["same wording"] == "False" for r in rows))
 
     def test_drbo_parity_and_sources_md_vendor_shas(self):
-        self.assertEqual(1242, len(DRBO_FILE["pages"]))
+        self.assertEqual(1278, len(DRBO_FILE["pages"]))
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         for osis, spec in BOOKS.items():
             verses = PACKS[osis]["verses"]

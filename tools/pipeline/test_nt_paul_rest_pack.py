@@ -1,0 +1,404 @@
+import csv
+import gzip
+import hashlib
+import io
+import json
+import re
+import subprocess
+import sys
+import tokenize
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools" / "pipeline"))
+import build_genesis_pack as B
+import user_notes
+
+ASSETS = ROOT / "app" / "src" / "main" / "assets" / "data"
+REPORTS = ROOT / "reports"
+DATA = ROOT / "tools" / "pipeline" / "data"
+CATALOG = json.loads((ASSETS / "catalog.json").read_text(encoding="utf-8"))
+GLOSSES = json.loads(gzip.decompress((ASSETS / "glosses.json.gz").read_bytes()))
+DRBO_FILE = json.loads(B.DRBO_DOUAY.read_text(encoding="utf-8"))
+DRBO = DRBO_FILE["verses"]
+SOURCES_MD = (ROOT / "docs" / "SOURCES.md").read_text(encoding="utf-8")
+BASE = "05c39b64118f592cbe4d939d5a7662c94bacc36d"
+EARLIER = [
+    "Gen", "Exo", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam",
+    "1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Tob", "Jdt", "Esth", "Job",
+    "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar",
+    "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab",
+    "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John",
+    "Acts", "Rom", "1Cor", "2Cor", "Gal",
+]
+
+BOOKS = {
+    "Eph": {
+        "name": "ephesians",
+        "report": "pack_ephesians.json",
+        "title": "Ephesians",
+        "division": "Pauline Epistles",
+        "order": 55,
+        "chapters": 6,
+        "verses": 155,
+        "tokens": 2150,
+        "distinct": 882,
+        "curated": 2146,
+        "whitaker": 4,
+        "reused": 774,
+        "new": 126,
+        "rows": 900,
+        "greek_checks": 19,
+        "meta_gaps": 0,
+        "sha": "39dea6173854fcb4f36a17efc0a9a337a0ea40fae3ec1c8fb5df32c7d20f7040",
+    },
+    "Phil": {
+        "name": "philippians",
+        "report": "pack_philippians.json",
+        "title": "Philippians",
+        "division": "Pauline Epistles",
+        "order": 56,
+        "chapters": 4,
+        "verses": 104,
+        "tokens": 1558,
+        "distinct": 691,
+        "curated": 1553,
+        "whitaker": 5,
+        "reused": 597,
+        "new": 103,
+        "rows": 700,
+        "greek_checks": 18,
+        "meta_gaps": 0,
+        "sha": "3958de8a65eeb1bb00091a10eefff6fb84ea0c81e76e932476b0dadb039cd182",
+    },
+    "Col": {
+        "name": "colossians",
+        "report": "pack_colossians.json",
+        "title": "Colossians",
+        "division": "Pauline Epistles",
+        "order": 57,
+        "chapters": 4,
+        "verses": 95,
+        "tokens": 1464,
+        "distinct": 669,
+        "curated": 1464,
+        "whitaker": 0,
+        "reused": 583,
+        "new": 104,
+        "rows": 687,
+        "greek_checks": 21,
+        "meta_gaps": 0,
+        "sha": "b3b8c0df800ef6bb4df4f15523dea4e485709b11d61894fd7136bc098b2e837c",
+    },
+    "1Thess": {
+        "name": "1thessalonians",
+        "report": "pack_1thess.json",
+        "title": "1 Thessalonians",
+        "division": "Pauline Epistles",
+        "order": 58,
+        "chapters": 5,
+        "verses": 89,
+        "tokens": 1404,
+        "distinct": 555,
+        "curated": 1403,
+        "whitaker": 1,
+        "reused": 497,
+        "new": 66,
+        "rows": 563,
+        "greek_checks": 13,
+        "meta_gaps": 5,
+        "sha": "4d5055c34ee4e69aa0fb965c925b9e70e91fef47b23a5abeade4fa96c31f915f",
+    },
+    "2Thess": {
+        "name": "2thessalonians",
+        "report": "pack_2thess.json",
+        "title": "2 Thessalonians",
+        "division": "Pauline Epistles",
+        "order": 59,
+        "chapters": 3,
+        "verses": 47,
+        "tokens": 751,
+        "distinct": 375,
+        "curated": 751,
+        "whitaker": 0,
+        "reused": 328,
+        "new": 54,
+        "rows": 382,
+        "greek_checks": 12,
+        "meta_gaps": 1,
+        "sha": "8c791ff4c76f34ab47fda453ad51503312563c6ce4bd26be59a958a00ba6f603",
+    },
+    "1Tim": {
+        "name": "1timothy",
+        "report": "pack_1tim.json",
+        "title": "1 Timothy",
+        "division": "Pauline Epistles",
+        "order": 60,
+        "chapters": 6,
+        "verses": 113,
+        "tokens": 1591,
+        "distinct": 818,
+        "curated": 1589,
+        "whitaker": 2,
+        "reused": 663,
+        "new": 161,
+        "rows": 824,
+        "greek_checks": 16,
+        "meta_gaps": 0,
+        "sha": "3ad3d5209fe7eea41ef7ea3097c8ef3f7f3188d22421f11b0681d8229706b292",
+    },
+    "2Tim": {
+        "name": "2timothy",
+        "report": "pack_2tim.json",
+        "title": "2 Timothy",
+        "division": "Pauline Epistles",
+        "order": 61,
+        "chapters": 4,
+        "verses": 83,
+        "tokens": 1170,
+        "distinct": 647,
+        "curated": 1170,
+        "whitaker": 0,
+        "reused": 526,
+        "new": 131,
+        "rows": 657,
+        "greek_checks": 18,
+        "meta_gaps": 0,
+        "sha": "d87bb643366c3eee080294f922b28697a39112a4c109f4492f5b593618c89385",
+    },
+    "Titus": {
+        "name": "titus",
+        "report": "pack_titus.json",
+        "title": "Titus",
+        "division": "Pauline Epistles",
+        "order": 62,
+        "chapters": 3,
+        "verses": 46,
+        "tokens": 663,
+        "distinct": 396,
+        "curated": 659,
+        "whitaker": 4,
+        "reused": 340,
+        "new": 61,
+        "rows": 401,
+        "greek_checks": 11,
+        "meta_gaps": 0,
+        "sha": "102ac41a671392f8cc8fc5b7c712c1858bcb4f21c42a1035c5c994c6dcc2bbe3",
+    },
+    "Phlm": {
+        "name": "philemon",
+        "report": "pack_philemon.json",
+        "title": "Philemon",
+        "division": "Pauline Epistles",
+        "order": 63,
+        "chapters": 1,
+        "verses": 25,
+        "tokens": 322,
+        "distinct": 192,
+        "curated": 320,
+        "whitaker": 2,
+        "reused": 171,
+        "new": 24,
+        "rows": 195,
+        "greek_checks": 5,
+        "meta_gaps": 0,
+        "sha": "1361b940662505cdd68b2f06918a20a23e551f1d023f52091d097811c8715e08",
+    },
+}
+
+PACKS = {osis: json.loads(gzip.decompress((ASSETS / "books" / f"{osis}.json.gz").read_bytes())) for osis in EARLIER + list(BOOKS.keys())}
+ROWS = {osis: json.loads((DATA / f"{spec['name']}_scriba_final.json").read_text(encoding="utf-8"))["rows"] for osis, spec in BOOKS.items()}
+TOKENS = {osis: {f"{v['chapter']}.{v['verse']}#{i}": w for v in PACKS[osis]["verses"] for i, w in enumerate(v["words"])} for osis in BOOKS}
+
+OT_FOREIGN_BOOK_RE = re.compile(
+    r"\b(Gen|Genesis|Exod|Exo|Exodus|Lev|Leviticus|Num|Numbers|Deut|Deu|Deuteronomy|Jos|Josh|Joshua|Judg|Judges|Ruth|1\s*Sam|2\s*Sam|Sam|Samuel|1\s*Kgs|2\s*Kgs|3\s*Kgs|4\s*Kgs|Kgs|Kings|1\s*Chr|2\s*Chr|Chr|Chronicles|1\s*Par|2\s*Par|Ezra|Esdr|Esdras|Neh|Nehemiah|Tob|Tobit|Tobias|Jdt|Judith|Esth|Esther|Job|Ps|Psa|Psalm|Psalms|Prov|Proverbs|Eccl|Ecclesiastes|Cant|Canticle|Wis|Wisdom|Sir|Sirach|Ecclus|Isa|Isaiah|Isaias|Jer|Jeremiah|Jeremias|Lam|Lamentations|Bar|Baruch|Ezek|Ezekiel|Ezechiel|Dan|Daniel|Hos|Hosea|Osee|Joel|Amos|Obad|Obadiah|Abdias|Jonah|Jonas|Mic|Micah|Micheas|Nah|Nahum|Hab|Habakkuk|Habacuc|Zeph|Zephaniah|Sophonias|Hag|Haggai|Aggeus|Zech|Zechariah|Zacharias|Mal|Malachi|Malachias|1\s*Macc|2\s*Macc|Macc|Maccabees|Machabees|Matt|Matthew|Mark|Luke|John|Acts|Rom|Romans|1\s*Cor|2\s*Cor|Corinthians|Gal|Galatians)\b"
+)
+VERSE_REF_RE = re.compile(r"\b\d+:\d+\b")
+OT_TERM_RE = re.compile(r"\b(Hebrew|Aramaic|LXX|MT|Septuagint|Masoretic|Urim|Thummim|YHWH|Tetragrammaton)\b", re.I)
+
+
+def surface_tokens(osis, predicate):
+    return [(ref, w) for ref, w in TOKENS[osis].items() if predicate(w["la"])]
+
+
+class NtPaulRestPackTest(unittest.TestCase):
+    def test_catalog_totals_and_book_metadata(self):
+        self.assertEqual("0.1.71-poc", CATALOG["version"])
+        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
+        self.assertEqual(64, len(CATALOG["books"]))
+        self.assertEqual(64, CATALOG["totals"]["books"])
+        self.assertEqual(34670, CATALOG["totals"]["verses"])
+        self.assertEqual(61101, CATALOG["totals"]["glosses"])
+        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
+        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
+        self.assertEqual(0, CATALOG["totals"]["glossStubs"])
+        self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
+        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
+        for osis, spec in BOOKS.items():
+            entry = CATALOG["books"][spec["order"]]
+            self.assertEqual(osis, entry["osis"])
+            self.assertEqual(spec["title"], entry["title"])
+            self.assertEqual(spec["division"], entry["division"])
+            self.assertEqual(spec["order"], entry["order"])
+            self.assertEqual(spec["chapters"], entry["chapters"])
+            self.assertEqual(spec["verses"], entry["verses"])
+            report = json.loads((REPORTS / spec["report"]).read_text(encoding="utf-8"))
+            self.assertEqual(spec["tokens"], report["tokens"])
+            self.assertEqual(spec["distinct"], report["distinctWords"])
+            self.assertEqual(spec["curated"], report["curatedTokens"])
+            self.assertEqual(spec["whitaker"], report["whitakerTokens"])
+            self.assertEqual(spec["reused"], report["scribaRowsOnEarlierIds"])
+            self.assertEqual(spec["new"], report["newGlossEntries"])
+            self.assertEqual(0, report["glossStubTokens"])
+            self.assertEqual(0, report["phoneticPending"])
+            self.assertEqual(spec["meta_gaps"], report["metaGaps"])
+
+    def test_scriba_final_pins_and_reuse_maps(self):
+        for osis, spec in BOOKS.items():
+            raw = (DATA / f"{spec['name']}_scriba_final.json").read_bytes()
+            self.assertEqual(spec["sha"], hashlib.sha256(raw).hexdigest())
+            self.assertEqual(spec["rows"], len(ROWS[osis]))
+            csv_path = DATA / f"{spec['name']}_key_reuse_map.csv"
+            self.assertNotIn(b"\r", csv_path.read_bytes())
+            with csv_path.open("r", encoding="utf-8", newline="") as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual(spec["reused"], len(rows))
+            keys = [r["new glossKey"] for r in rows]
+            self.assertEqual(keys, sorted(keys))
+            self.assertTrue(all(r["same wording"] == "False" for r in rows))
+
+    def test_drbo_parity_and_sources_md_vendor_shas(self):
+        self.assertEqual(1278, len(DRBO_FILE["pages"]))
+        self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
+        for osis, spec in BOOKS.items():
+            verses = PACKS[osis]["verses"]
+            self.assertEqual(spec["verses"], len(verses))
+            joined = B.DOUAY_JOINED.get(osis, {})
+            drbo_src = B.DOUAY_DRBO_SOURCES.get(osis, {})
+            for v in verses:
+                key = (v["chapter"], v["verse"])
+                if key in joined:
+                    self.assertEqual("", v["english"]["text"])
+                    continue
+                sc, sv = drbo_src.get(key, key)
+                self.assertEqual(DRBO[f"{osis}.{sc}.{sv}"], v["english"]["text"])
+        for osis, spec in BOOKS.items():
+            for rel in (
+                f"vendor/open-bibles/lat-clementine-{spec['name']}.usfx.xml",
+                f"vendor/open-bibles/eng-dra-{spec['name']}.zefania.xml",
+            ):
+                digest = hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()
+                self.assertIn(digest, SOURCES_MD, rel)
+
+    def test_earlier_books_and_glosses_untouched_against_base(self):
+        rev = subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e", f"{BASE}^{{commit}}"], capture_output=True)
+        self.assertEqual(0, rev.returncode, f"Base commit {BASE} must be present in git history")
+        for osis in EARLIER:
+            old_bytes = subprocess.check_output(["git", "-C", str(ROOT), "show", f"{BASE}:app/src/main/assets/data/books/{osis}.json.gz"])
+            cur_bytes = (ASSETS / "books" / f"{osis}.json.gz").read_bytes()
+            self.assertEqual(old_bytes, cur_bytes, osis)
+        old_glosses = json.loads(gzip.decompress(subprocess.check_output(["git", "-C", str(ROOT), "show", f"{BASE}:app/src/main/assets/data/glosses.json.gz"])))
+        self.assertEqual(60271, len(old_glosses))
+        for gid, entry in old_glosses.items():
+            self.assertEqual(entry, GLOSSES.get(gid), gid)
+
+    def test_no_ot_or_foreign_note_or_source_leaks(self):
+        self.assertIsNotNone(OT_TERM_RE.search("see LXX here"))
+        self.assertIsNotNone(OT_FOREIGN_BOOK_RE.search("in Lev 19"))
+        old_glosses = json.loads(gzip.decompress(subprocess.check_output(["git", "-C", str(ROOT), "show", f"{BASE}:app/src/main/assets/data/glosses.json.gz"])))
+        for osis in BOOKS:
+            used_ids = {w["glossId"] for w in TOKENS[osis].values()}
+            for gid in used_ids:
+                g = GLOSSES[gid]
+                note = g.get("note") or ""
+                primary = g.get("primary") or ""
+                source = g.get("source") or ""
+                self.assertNotIn("is Absent", note, gid)
+                self.assertNotIn("is Absent", primary, gid)
+                self.assertIsNone(OT_TERM_RE.search(source), (osis, gid, source))
+                if gid != "curated:hebraeus":
+                    self.assertIsNone(OT_TERM_RE.search(note), (osis, gid, note))
+                    self.assertIsNone(OT_TERM_RE.search(primary), (osis, gid, primary))
+                if gid in old_glosses:
+                    self.assertNotIn("Greek check", note, (osis, gid, note))
+                    self.assertNotIn("Greek check", source, (osis, gid, source))
+                    self.assertIsNone(OT_FOREIGN_BOOK_RE.search(note), (osis, gid, note))
+                    self.assertIsNone(VERSE_REF_RE.search(note), (osis, gid, note))
+
+    def test_preflight_catches_and_regressions(self):
+        expected = {
+            "curated:saluta_2tim": "greet!",
+            "curated:doctrinis_1tim": "doctrines, teachings",
+            "curated:infideli_1tim": "than an unbeliever",
+            "curated:operans_2tim": "working, doing",
+            "curated:placentes_eph": "pleasing",
+            "curated:sacramenti_eph": "of the mystery, sacrament",
+            "curated:sacramentum_eph": "mystery, sacrament",
+            "curated:auderent_phil": "they might dare, be bold",
+            "curated:germane_phil": "sincere, true",
+            "curated:expolians_col": "despoiling, stripping",
+            "curated:expoliantes_col": "stripping off",
+            "curated:legatis_col": "you (pl.) may read",
+            "curated:conservo_col": "fellow servant",
+            "curated:integer_1thess": "whole, entire",
+            "curated:passuros_1thess": "about to suffer",
+            "curated:circumveniat_1thess": "he may circumvent, defraud",
+            "curated:inquiete_2thess": "disorderly, restlessly",
+            "curated:missam_2thess": "sent",
+            "curated:hospitalem_1tim": "hospitable",
+            "curated:vivo_c6v17_1tim": "living",
+            "curated:avia_2tim": "grandmother",
+            "curated:commone_2tim": "put in mind!, remind!",
+            "curated:convivemus_2tim": "we shall live with",
+            "curated:gravitate_titus": "gravity, dignity",
+            "curated:volueram_phlm": "I had wished, would have wished",
+            "curated:salutem_phil": "salvation",
+            "curated:crucem_eph": "cross",
+            "curated:cruci_col": "to the cross",
+            "curated:fornicariis_1tim": "for fornicators",
+            "curated:confundatur_2thess": "he may be ashamed",
+            "curated:confundor_2tim": "I am ashamed",
+            "curated:continentes_phil": "holding fast, holding forth",
+            "curated:recipiet_eph": "shall receive",
+        }
+        for gid, prim in expected.items():
+            self.assertEqual(prim, GLOSSES[gid]["primary"], gid)
+        for osis in BOOKS:
+            for ref, w in surface_tokens(osis, lambda s: s.lower() == "est"):
+                self.assertNotEqual("curated:est_was", w["glossId"], (osis, ref))
+            for ref, w in surface_tokens(osis, lambda s: s.lower() in ("gratia", "gratiam")):
+                self.assertNotIn(w["glossId"], ("curated:gratia_2sam", "curated:gratiam_num"), (osis, ref))
+            for ref, w in surface_tokens(osis, lambda s: s.lower() in ("fide", "fidei", "fidem", "fides")):
+                self.assertNotIn(w["glossId"], ("curated:fide_4kgs", "curated:fidei", "curated:fidem_1sam", "curated:fides_sir"), (osis, ref))
+            for ref, w in surface_tokens(osis, lambda s: s.lower() == "doctrinam"):
+                self.assertNotEqual("curated:exo_doctrinam_r22_job", w["glossId"], (osis, ref))
+            for ref, w in surface_tokens(osis, lambda s: s.lower() == "loquimur"):
+                self.assertNotEqual("curated:loquimur_john", w["glossId"], (osis, ref))
+            for ref, w in surface_tokens(osis, lambda s: s.lower() == "desit"):
+                self.assertNotEqual("curated:desit_ps", w["glossId"], (osis, ref))
+            for ref, w in surface_tokens(osis, lambda s: s.lower().startswith("domin")):
+                g = GLOSSES[w["glossId"]]
+                self.assertNotIn("YHWH", g.get("primary") or "", (osis, ref))
+                self.assertNotIn("YHWH", g.get("note") or "", (osis, ref))
+
+    def test_greek_check_counts_hygiene_and_zero_comments_or_bs(self):
+        for osis, spec in BOOKS.items():
+            src = f"curated Biblical Latin ({spec['title']}); Greek check"
+            gc = [g for g in GLOSSES.values() if g.get("source") == src]
+            self.assertEqual(spec["greek_checks"], len(gc), osis)
+        for gid, g in GLOSSES.items():
+            for field in ("primary", "note"):
+                txt = g.get(field) or ""
+                self.assertIsNone(user_notes.DRAFT_OR_AGENT_WORDS.search(txt), (gid, field, txt))
+                self.assertFalse(any(ord(c) < 0x20 or ord(c) == 0x7F for c in txt), (gid, field, txt))
+        self_src = Path(__file__).read_text(encoding="utf-8")
+        comments = [tok for tok in tokenize.generate_tokens(io.StringIO(self_src).readline) if tok.type == tokenize.COMMENT]
+        self.assertEqual([], comments)
+        for test_file in (ROOT / "tools" / "pipeline").glob("test_*.py"):
+            self.assertNotIn(b"\x08", test_file.read_bytes(), test_file.name)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,15 @@
+{
+  "book": "Phil",
+  "chapters": 4,
+  "verses": 104,
+  "tokens": 1558,
+  "distinctWords": 691,
+  "glossStubTokens": 0,
+  "curatedTokens": 1553,
+  "whitakerTokens": 5,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 597,
+  "newGlossEntries": 103,
+  "glossCount": 61124
+}

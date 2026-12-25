@@ -56,7 +56,16 @@ object BookTitles {
         "Rom" to "Romans",
         "1Cor" to "1 Corinthians",
         "2Cor" to "2 Corinthians",
-        "Gal" to "Galatians"
+        "Gal" to "Galatians",
+        "Eph" to "Ephesians",
+        "Phil" to "Philippians",
+        "Col" to "Colossians",
+        "1Thess" to "1 Thessalonians",
+        "2Thess" to "2 Thessalonians",
+        "1Tim" to "1 Timothy",
+        "2Tim" to "2 Timothy",
+        "Titus" to "Titus",
+        "Phlm" to "Philemon"
     )
 
     fun title(osis: String): String = titles[osis] ?: osis

@@ -12,7 +12,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "cd3c89e6e42cd1bd9c51fa9f3ea3826b5d398edf8c483cebc417e2fc483e5b73"
-DRBO_SHA = "dd77294d75b926c7414319ac521a5e34d8b62bb446872ac4fbbb3c0fc2c5be10"
+DRBO_SHA = "52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213"
 
 
 def load(rel: str):
@@ -42,17 +42,17 @@ class SirachPackTest(unittest.TestCase):
         self.assertEqual(DRBO_SHA, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         self.assertIn(DRBO_SHA, SOURCES)
         self.assertIn(DRBO_SHA, PINS)
-        self.assertEqual("0.1.70-poc", CATALOG["version"])
+        self.assertEqual("0.1.71-poc", CATALOG["version"])
         self.assertEqual("0.1.46-poc", SIR["meta"]["version"])
-        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians and Galatians (POC)"))
-        self.assertEqual(55, len(CATALOG["books"]))
-        self.assertEqual(55, CATALOG["totals"]["books"])
-        self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60271, len(GLOSSES))
-        self.assertEqual(60271, CATALOG["totals"]["glosses"])
+        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)"))
+        self.assertEqual(64, len(CATALOG["books"]))
+        self.assertEqual(64, CATALOG["totals"]["books"])
+        self.assertEqual(34670, CATALOG["totals"]["verses"])
+        self.assertEqual(61101, len(GLOSSES))
+        self.assertEqual(61101, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(169, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
 
     def test_sirach_structure_and_counts(self):
         self.assertEqual("Sir", SIR["meta"]["book"])
@@ -78,7 +78,7 @@ class SirachPackTest(unittest.TestCase):
             self.assertEqual(DRBO[f"Sir.{sc}.{sn}"], v["english"]["text"])
 
     def test_every_gloss_id_resolves_and_none_unused(self):
-        used = {w["glossId"] for bk in EARLIER + [SIR, load("books/Isa.json.gz"), load("books/Jer.json.gz"), load("books/Lam.json.gz"), load("books/Bar.json.gz"), load("books/Ezek.json.gz"), load("books/Dan.json.gz")] + [load("books/Hos.json.gz")] + [load("books/Joel.json.gz")] + [load("books/Amos.json.gz")] + [load("books/Obad.json.gz")] + [load("books/Jonah.json.gz")] + [load("books/Mic.json.gz")] + [load("books/Nah.json.gz")] + [load("books/Hab.json.gz")] + [load("books/Zeph.json.gz")] + [load("books/Hag.json.gz")] + [load("books/Zech.json.gz")] + [load("books/Mal.json.gz")] + [load("books/1Macc.json.gz")] + [load("books/2Macc.json.gz")] + [load("books/Matt.json.gz")] + [load("books/Mark.json.gz")] + [load("books/Luke.json.gz")] + [load("books/John.json.gz")] + [load("books/Acts.json.gz")] + [load("books/Rom.json.gz")] + [load("books/1Cor.json.gz")] + [load("books/2Cor.json.gz")] + [load("books/Gal.json.gz")] for w in words(bk)}
+        used = {w["glossId"] for bk in EARLIER + [SIR, load("books/Isa.json.gz"), load("books/Jer.json.gz"), load("books/Lam.json.gz"), load("books/Bar.json.gz"), load("books/Ezek.json.gz"), load("books/Dan.json.gz")] + [load("books/Hos.json.gz")] + [load("books/Joel.json.gz")] + [load("books/Amos.json.gz")] + [load("books/Obad.json.gz")] + [load("books/Jonah.json.gz")] + [load("books/Mic.json.gz")] + [load("books/Nah.json.gz")] + [load("books/Hab.json.gz")] + [load("books/Zeph.json.gz")] + [load("books/Hag.json.gz")] + [load("books/Zech.json.gz")] + [load("books/Mal.json.gz")] + [load("books/1Macc.json.gz")] + [load("books/2Macc.json.gz")] + [load("books/Matt.json.gz")] + [load("books/Mark.json.gz")] + [load("books/Luke.json.gz")] + [load("books/John.json.gz")] + [load("books/Acts.json.gz")] + [load("books/Rom.json.gz")] + [load("books/1Cor.json.gz")] + [load("books/2Cor.json.gz")] + [load("books/Gal.json.gz")] + [load("books/Eph.json.gz")] + [load("books/Phil.json.gz")] + [load("books/Col.json.gz")] + [load("books/1Thess.json.gz")] + [load("books/2Thess.json.gz")] + [load("books/1Tim.json.gz")] + [load("books/2Tim.json.gz")] + [load("books/Titus.json.gz")] + [load("books/Phlm.json.gz")] for w in words(bk)}
         self.assertEqual(set(), used - set(GLOSSES))
         self.assertEqual(set(), set(GLOSSES) - used)
 
@@ -89,7 +89,7 @@ class SirachPackTest(unittest.TestCase):
         sir_greek_notes = [g for gid, g in GLOSSES.items() if gid.endswith("_sir") and "Greek check:" in (g.get("note") or "")]
         self.assertEqual(408, len(sir_greek_notes))
         total_greek_notes = [g for g in GLOSSES.values() if "Greek check:" in (g.get("note") or "")]
-        self.assertEqual(2105, len(total_greek_notes))
+        self.assertEqual(2238, len(total_greek_notes))
 
     def test_future_perfect_and_agent_hygiene(self):
         fp_tokens = 0

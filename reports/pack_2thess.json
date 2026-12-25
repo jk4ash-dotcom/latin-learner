@@ -1,0 +1,15 @@
+{
+  "book": "2Thess",
+  "chapters": 3,
+  "verses": 47,
+  "tokens": 751,
+  "distinctWords": 375,
+  "glossStubTokens": 0,
+  "curatedTokens": 751,
+  "whitakerTokens": 0,
+  "phoneticPending": 0,
+  "metaGaps": 1,
+  "scribaRowsOnEarlierIds": 328,
+  "newGlossEntries": 54,
+  "glossCount": 61124
+}

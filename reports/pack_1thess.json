@@ -1,0 +1,15 @@
+{
+  "book": "1Thess",
+  "chapters": 5,
+  "verses": 89,
+  "tokens": 1404,
+  "distinctWords": 555,
+  "glossStubTokens": 0,
+  "curatedTokens": 1403,
+  "whitakerTokens": 1,
+  "phoneticPending": 0,
+  "metaGaps": 5,
+  "scribaRowsOnEarlierIds": 497,
+  "newGlossEntries": 66,
+  "glossCount": 61124
+}

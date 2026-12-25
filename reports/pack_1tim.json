@@ -1,0 +1,15 @@
+{
+  "book": "1Tim",
+  "chapters": 6,
+  "verses": 113,
+  "tokens": 1591,
+  "distinctWords": 818,
+  "glossStubTokens": 0,
+  "curatedTokens": 1589,
+  "whitakerTokens": 2,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 663,
+  "newGlossEntries": 161,
+  "glossCount": 61124
+}

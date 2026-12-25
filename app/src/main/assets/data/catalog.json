@@ -1,8 +1,8 @@
 {
   "name": "latin-learner",
-  "version": "0.1.70-poc",
+  "version": "0.1.71-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians and Galatians (POC)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)",
   "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
@@ -555,18 +555,108 @@
       "verses": 149,
       "asset": "data/books/Gal.json",
       "assetGz": "data/books/Gal.json.gz"
+    },
+    {
+      "osis": "Eph",
+      "title": "Ephesians",
+      "division": "Pauline Epistles",
+      "order": 55,
+      "chapters": 6,
+      "verses": 155,
+      "asset": "data/books/Eph.json",
+      "assetGz": "data/books/Eph.json.gz"
+    },
+    {
+      "osis": "Phil",
+      "title": "Philippians",
+      "division": "Pauline Epistles",
+      "order": 56,
+      "chapters": 4,
+      "verses": 104,
+      "asset": "data/books/Phil.json",
+      "assetGz": "data/books/Phil.json.gz"
+    },
+    {
+      "osis": "Col",
+      "title": "Colossians",
+      "division": "Pauline Epistles",
+      "order": 57,
+      "chapters": 4,
+      "verses": 95,
+      "asset": "data/books/Col.json",
+      "assetGz": "data/books/Col.json.gz"
+    },
+    {
+      "osis": "1Thess",
+      "title": "1 Thessalonians",
+      "division": "Pauline Epistles",
+      "order": 58,
+      "chapters": 5,
+      "verses": 89,
+      "asset": "data/books/1Thess.json",
+      "assetGz": "data/books/1Thess.json.gz"
+    },
+    {
+      "osis": "2Thess",
+      "title": "2 Thessalonians",
+      "division": "Pauline Epistles",
+      "order": 59,
+      "chapters": 3,
+      "verses": 47,
+      "asset": "data/books/2Thess.json",
+      "assetGz": "data/books/2Thess.json.gz"
+    },
+    {
+      "osis": "1Tim",
+      "title": "1 Timothy",
+      "division": "Pauline Epistles",
+      "order": 60,
+      "chapters": 6,
+      "verses": 113,
+      "asset": "data/books/1Tim.json",
+      "assetGz": "data/books/1Tim.json.gz"
+    },
+    {
+      "osis": "2Tim",
+      "title": "2 Timothy",
+      "division": "Pauline Epistles",
+      "order": 61,
+      "chapters": 4,
+      "verses": 83,
+      "asset": "data/books/2Tim.json",
+      "assetGz": "data/books/2Tim.json.gz"
+    },
+    {
+      "osis": "Titus",
+      "title": "Titus",
+      "division": "Pauline Epistles",
+      "order": 62,
+      "chapters": 3,
+      "verses": 46,
+      "asset": "data/books/Titus.json",
+      "assetGz": "data/books/Titus.json.gz"
+    },
+    {
+      "osis": "Phlm",
+      "title": "Philemon",
+      "division": "Pauline Epistles",
+      "order": 63,
+      "chapters": 1,
+      "verses": 25,
+      "asset": "data/books/Phlm.json",
+      "assetGz": "data/books/Phlm.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 55,
-    "verses": 33913,
-    "glosses": 60271,
-    "glossHits": 580951,
-    "glossCurated": 563240,
+    "books": 64,
+    "verses": 34670,
+    "glosses": 61101,
+    "glossHits": 592024,
+    "glossCurated": 574295,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 169
+    "englishGaps": 175
   }
 }

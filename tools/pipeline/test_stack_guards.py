@@ -233,6 +233,15 @@ LOADERS = (
     ("1corinthians", "first_cor_rows", "first_cor_scriba_glosses"),
     ("2corinthians", "second_cor_rows", "second_cor_scriba_glosses"),
     ("galatians", "galatians_rows", "galatians_scriba_glosses"),
+    ("ephesians", "ephesians_rows", "ephesians_scriba_glosses"),
+    ("philippians", "philippians_rows", "philippians_scriba_glosses"),
+    ("colossians", "colossians_rows", "colossians_scriba_glosses"),
+    ("1thessalonians", "first_thess_rows", "first_thess_scriba_glosses"),
+    ("2thessalonians", "second_thess_rows", "second_thess_scriba_glosses"),
+    ("1timothy", "first_tim_rows", "first_tim_scriba_glosses"),
+    ("2timothy", "second_tim_rows", "second_tim_scriba_glosses"),
+    ("titus", "titus_rows", "titus_scriba_glosses"),
+    ("philemon", "philemon_rows", "philemon_scriba_glosses"),
 )
 
 

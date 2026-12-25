@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "09c53eec28d3581170fdb5a10ab1fac7d887330b81740cbb5409a15cc9d72dba"
-DRBO_SHA = "dd77294d75b926c7414319ac521a5e34d8b62bb446872ac4fbbb3c0fc2c5be10"
+DRBO_SHA = "52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213"
 
 
 def load(rel: str):
@@ -74,12 +74,12 @@ class ProverbsPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(PROV["meta"]["gaps"]))
-        self.assertEqual("0.1.70-poc", CATALOG["version"])
-        self.assertEqual(55, CATALOG["totals"]["books"])
-        self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60271, CATALOG["totals"]["glosses"])
-        self.assertEqual(580951, CATALOG["totals"]["glossHits"])
-        self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.71-poc", CATALOG["version"])
+        self.assertEqual(64, CATALOG["totals"]["books"])
+        self.assertEqual(34670, CATALOG["totals"]["verses"])
+        self.assertEqual(61101, CATALOG["totals"]["glosses"])
+        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
+        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertIn("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)", CATALOG["navOrder"])

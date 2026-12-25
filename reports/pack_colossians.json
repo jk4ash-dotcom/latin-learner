@@ -1,0 +1,15 @@
+{
+  "book": "Col",
+  "chapters": 4,
+  "verses": 95,
+  "tokens": 1464,
+  "distinctWords": 669,
+  "glossStubTokens": 0,
+  "curatedTokens": 1464,
+  "whitakerTokens": 0,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 583,
+  "newGlossEntries": 104,
+  "glossCount": 61124
+}

@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XMLBIBLE biblename="Douay Rheims (1Thessalonians extract)">
+<INFORMATION>
+    <title>Douay Rheims</title>
+    <creator>
+    </creator>
+    <subject>holy bible</subject>
+    <description>The Douay Version is the foundation on which nearly all English Catholic versions are still based.</description>
+    <publisher>FREE BIBLE SOFTWARE GROUP</publisher>
+    <contributors>Gregory Martin</contributors>
+    <date>2013-12-05</date>
+    <type>Bible</type>
+    <format>Zefania XML Bible Markup Language</format>
+    <identifier>DOUR</identifier>
+    <source>ftp://unboundftp.biola.edu/pub/douay_rheims.zip</source>
+    <language>ENG</language>
+    <coverage>provide the Bible to the nations of the world</coverage>
+    <rights>
+    </rights>
+  </INFORMATION>
+<BIBLEBOOK bnumber="52" bname="1 Thessalonians" bsname="1Thess">
+    <CHAPTER cnumber="1">
+      <VERS vnumber="1">Paul and Sylvanus and Timothy: to the church of the Thessalonians, in God the Father, and in the Lord Jesus Christ.</VERS>
+      <VERS vnumber="2">Grace be to you and peace. We give thanks to God always for you all; making a remembrance of you in our prayers without ceasing,</VERS>
+      <VERS vnumber="3">Being mindful of the work of your faith, and labour, and charity, and of the enduring of the hope of our Lord Jesus Christ before God and our Father:</VERS>
+      <VERS vnumber="4">Knowing, brethren beloved of God, your election:</VERS>
+      <VERS vnumber="5">For our gospel hath not been unto you in word only, but in power also, and in the Holy Ghost, and in much fulness, as you know what manner of men we have been among you for your sakes.</VERS>
+      <VERS vnumber="6">And you became followers of us, and of the Lord; receiving the word in much tribulation, with joy of the Holy Ghost:</VERS>
+      <VERS vnumber="7">So that you were made a pattern to all that believe in Macedonia and in Achaia.</VERS>
+      <VERS vnumber="8">For from you was spread abroad the word of the Lord, not only in Macedonia, and in Achaia, but also in every place, your faith which is towards God, is gone forth, so that we need not to speak any thing.</VERS>
+      <VERS vnumber="9">For they themselves relate of us, what manner of entering in we had unto you; and how you turned to God from idols, to serve the living and true God.</VERS>
+      <VERS vnumber="10">And to wait for his Son from heaven (whom he raised up from the dead,) Jesus, who hath delivered us from the wrath to come.</VERS>
+    </CHAPTER>
+    <CHAPTER cnumber="2">
+      <VERS vnumber="1">For yourselves know, brethren, our entrance in unto you, that it was not in vain:</VERS>
+      <VERS vnumber="2">But having suffered many things before, and been shamefully treated (as you know) at Philippi, we had confidence in our God, to speak unto you the gospel of God in much carefulness.</VERS>
+      <VERS vnumber="3">For our exhortation was not of error, nor of uncleanness, nor in deceit:</VERS>
+      <VERS vnumber="4">But as we were approved by God that the gospel should be committed to us: even so we speak, not as pleasing men, but God, who proveth our hearts.</VERS>
+      <VERS vnumber="5">For neither have we used, at any time, the speech of flattery, as you know; nor taken an occasion of covetousness, God is witness:</VERS>
+      <VERS vnumber="6">Nor sought we glory of men, neither of you, nor of others. 7 Whereas we might have been burdensome to you, as the apostles of Christ: but we became little ones in the midst of you, as if a nurse should cherish her children:</VERS>
+      <VERS vnumber="7">dummy verses inserted by amos</VERS>
+      <VERS vnumber="8">So desirous of you, we would gladly impart unto you not only the gospel of God, but also our own souls: because you were become most dear unto us.</VERS>
+      <VERS vnumber="9">For you remember, brethren, our labour and toil: working night and day, lest we should be chargeable to any of you, we preached among you the gospel of God.</VERS>
+      <VERS vnumber="10">You are witnesses, and God also, how holily, and justly, and without blame, we have been to you that have believed:</VERS>
+      <VERS vnumber="11">As you know in what manner, entreating and comforting you, (as a father doth his children,)</VERS>
+      <VERS vnumber="12">We testified to every one of you, that you would walk worthy of God, who hath called you unto his kingdom and glory.</VERS>
+      <VERS vnumber="13">Therefore, we also give thanks to God without ceasing: because, that when you had received of us the word of the hearing of God, you received it not as the word of men, but (as it is indeed) the word of God, who worketh in you that have believed.</VERS>
+      <VERS vnumber="14">For you, brethren, are become followers of the churches of God which are in Judea, in Christ Jesus: for you also have suffered the same things from your own coutrymen, even as they have from the Jews,</VERS>
+      <VERS vnumber="15">Who both killed the Lord Jesus, and the prophets, and have persecuted us, and please not God, and are adversaries to all men;</VERS>
+      <VERS vnumber="16">Prohibiting us to speak to the Gentiles, that they may be saved, to fill up their sins always: for the wrath of God is come upon them to the end.</VERS>
+      <VERS vnumber="17">But we, brethren, being taken away from you for a short time, in sight, not in heart, have hastened the more abundantly to see your face with great desire.</VERS>
+      <VERS vnumber="18">For we would have come unto you, I Paul indeed, once and again: but Satan hath hindered us.</VERS>
+      <VERS vnumber="19">For what is our hope, or joy, or crown of glory? Are not you, in the presence of our Lord Jesus Christ at his coming?</VERS>
+      <VERS vnumber="20">For you are our glory and joy.</VERS>
+    </CHAPTER>
+    <CHAPTER cnumber="3">
+      <VERS vnumber="1">For which cause, forbearing no longer, we thought it good to remain at Athens alone:</VERS>
+      <VERS vnumber="2">And we sent Timothy, our brother, and the minister of God in the gospel of Christ, to confirm you and exhort you concerning your faith:</VERS>
+      <VERS vnumber="3">That no man should be moved in these tribulations: for yourselves know, that we are appointed thereunto.</VERS>
+      <VERS vnumber="4">For even when we were with you, we foretold you that we should suffer tribulations, as also it is come to pass, and you know.</VERS>
+      <VERS vnumber="5">For this cause also, I, forbearing no longer, sent to know your faith: lest perhaps he that tempteth should have tempted you, and our labour should be made vain.</VERS>
+      <VERS vnumber="6">But now when Timothy came to us from you, and related to us your faith and charity, and that you have a good remembrance of us always, desiring to see us as we also to see you;</VERS>
+      <VERS vnumber="7">Therefore we were comforted, brethren, in you, in all our necessity and tribulation, by your faith,</VERS>
+      <VERS vnumber="8">Because now we live, if you stand in the Lord.</VERS>
+      <VERS vnumber="9">For what thanks can we return to God for you, in all the joy wherewith we rejoice for you before our God,</VERS>
+      <VERS vnumber="10">Night and day more abundantly praying that we may see your face, and may accomplish those things that are wanting to your faith?</VERS>
+      <VERS vnumber="11">Now God himself and our Father, and our Lord Jesus Christ, direct our way unto you.</VERS>
+      <VERS vnumber="12">And may the Lord multiply you, and make you abound in charity towards one another, and towards all men: as we do also towards you,</VERS>
+      <VERS vnumber="13">To confirm your hearts without blame, in holiness, before God and our Father, at the coming of our Lord Jesus Christ, with all his saints. Amen.</VERS>
+    </CHAPTER>
+    <CHAPTER cnumber="4">
+      <VERS vnumber="1">For the rest therefore, brethren, we pray and beseech you in the Lord Jesus, that as you have received from us, how you ought to walk, and to please God, so also you would walk, that you may abound the more.</VERS>
+      <VERS vnumber="2">For you know what precepts I have given to you by the Lord Jesus.</VERS>
+      <VERS vnumber="3">For this is the will of God, your sanctification; that you should abstain from fornication;</VERS>
+      <VERS vnumber="4">That every one of you should know how to possess his vessel in sanctification and honour:</VERS>
+      <VERS vnumber="5">Not in the passion of lust, like the Gentiles that know not God:</VERS>
+      <VERS vnumber="6">And that no man overreach, nor circumvent his brother in business: because the Lord is the avenger of all these things, as we have told you before, and have testified.</VERS>
+      <VERS vnumber="7">For God hath not called us unto uncleanness, but unto sanctification.</VERS>
+      <VERS vnumber="8">Therefore, he that despiseth these things, despiseth not man, but God, who also hath given his holy Spirit in us.</VERS>
+      <VERS vnumber="9">But as touching the charity of brotherhood, we have no need to write to you: for yourselves have learned of God to love one another.</VERS>
+      <VERS vnumber="10">For indeed you do it towards all the brethren in all Macedonia. But we entreat you, brethren, that you abound more:</VERS>
+      <VERS vnumber="11">And that you use your endeavour to be quiet, and that you do your own business, and work with your own hands, as we commanded you: and that you walk honestly towards them that are without; and that you want nothing of any man's.</VERS>
+      <VERS vnumber="12">And we will not have you ignorant, brethren, concerning them that are asleep, that you be not sorrowful, even as others who have no hope.</VERS>
+      <VERS vnumber="13">For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him.</VERS>
+      <VERS vnumber="14">For this we say unto you in the word of the Lord, that we who are alive, who remain unto the coming of the Lord, shall not prevent them who have slept.</VERS>
+      <VERS vnumber="15">For the Lord himself shall come down from heaven with commandment, and with the voice of an archangel, and with the trumpet of God: and the dead who are in Christ, shall rise first.</VERS>
+      <VERS vnumber="16">Then we who are alive, who are left, shall be taken up together with them in the clouds to meet Christ, into the air, and so shall we be always with the Lord.</VERS>
+      <VERS vnumber="17">Wherefore, comfort ye one another with these words.</VERS>
+    </CHAPTER>
+    <CHAPTER cnumber="5">
+      <VERS vnumber="1">But of the times and moments, brethren, you need not, that we should write to you;</VERS>
+      <VERS vnumber="2">For yourselves know perfectly, that the day of the Lord shall so come, as a thief in the night.</VERS>
+      <VERS vnumber="3">For when they shall say, peace and security; then shall sudden destruction come upon them, as the pains upon her that is with child, and they shall not escape.</VERS>
+      <VERS vnumber="4">But you, brethren, are not in darkness, that that day should overtake you as a thief.</VERS>
+      <VERS vnumber="5">For all you are the children of light, and children of the day: we are not of the night, nor of darkness. 6 Therefore, let us not sleep, as others do; but let us watch, and be sober.</VERS>
+      <VERS vnumber="6">dummy verses inserted by amos</VERS>
+      <VERS vnumber="7">For they that sleep, sleep in the night; and they that are drunk, are drunk in the night.</VERS>
+      <VERS vnumber="8">But let us, who are of the day, be sober, having on the breastplate of faith and charity, and for a helmet the hope of salvation.</VERS>
+      <VERS vnumber="9">For God hath not appointed us unto wrath, but unto the purchasing of salvation by our Lord Jesus Christ,</VERS>
+      <VERS vnumber="10">Who died for us; that, whether we watch or sleep, we may live together with him.</VERS>
+      <VERS vnumber="11">For which cause comfort one another; and edify one another, as you also do.</VERS>
+      <VERS vnumber="12">And we beseech you, brethren, to know them who labour among you, and are over you in the Lord, and admonish you:</VERS>
+      <VERS vnumber="13">That you esteem them more abundantly in charity, for their work's sake. Have peace with them.</VERS>
+      <VERS vnumber="14">And we beseech you, brethren, rebuke the unquiet, comfort the feeble minded, support the weak, be patient towards all men.</VERS>
+      <VERS vnumber="15">See that none render evil for evil to any man; but ever follow that which is good towards each other, and towards all men.</VERS>
+      <VERS vnumber="16">Always rejoice.</VERS>
+      <VERS vnumber="17">Pray without ceasing.</VERS>
+      <VERS vnumber="18">In all things give thanks; for this is the will of God in Christ Jesus concerning you all.</VERS>
+      <VERS vnumber="19">Extinguish not the spirit.</VERS>
+      <VERS vnumber="20">Despise not prophecies.</VERS>
+      <VERS vnumber="21">But prove all things; hold fast that which is good.</VERS>
+      <VERS vnumber="22">From all appearance of evil refrain yourselves.</VERS>
+      <VERS vnumber="23">And may the God of peace himself sanctify you in all things; that your whole spirit, and soul, and body, may be preserved blameless in the coming of our Lord Jesus Christ.</VERS>
+      <VERS vnumber="24">He is faithful who hath called you, who also will do it.</VERS>
+      <VERS vnumber="25">Brethren, pray for us.</VERS>
+      <VERS vnumber="26">Salute all the brethren with a holy kiss.</VERS>
+      <VERS vnumber="27">I charge you by the Lord, that this epistle be read to all the holy brethren.</VERS>
+      <VERS vnumber="28">The grace of our Lord Jesus Christ be with you. Amen.</VERS>
+    </CHAPTER>
+  </BIBLEBOOK>
+</XMLBIBLE>

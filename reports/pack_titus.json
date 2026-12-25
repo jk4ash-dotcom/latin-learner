@@ -1,0 +1,15 @@
+{
+  "book": "Titus",
+  "chapters": 3,
+  "verses": 46,
+  "tokens": 663,
+  "distinctWords": 396,
+  "glossStubTokens": 0,
+  "curatedTokens": 659,
+  "whitakerTokens": 4,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 340,
+  "newGlossEntries": 61,
+  "glossCount": 61124
+}
