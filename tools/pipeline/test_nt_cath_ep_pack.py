@@ -208,22 +208,22 @@ def token_at(osis, ref):
 
 class NtCathEpPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.72-poc", CATALOG["version"])
-        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
-        self.assertEqual(72, len(CATALOG["books"]))
-        self.assertEqual(72, CATALOG["totals"]["books"])
-        self.assertEqual(35404, CATALOG["totals"]["verses"])
-        self.assertEqual(62121, CATALOG["totals"]["glosses"])
-        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
-        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.73-poc", CATALOG["version"])
+        self.assertEqual("0.1.73-poc", B.PACK_VERSION)
+        self.assertEqual(73, len(CATALOG["books"]))
+        self.assertEqual(73, CATALOG["totals"]["books"])
+        self.assertEqual(35809, CATALOG["totals"]["verses"])
+        self.assertEqual(62585, CATALOG["totals"]["glosses"])
+        self.assertEqual(612226, CATALOG["totals"]["glossHits"])
+        self.assertEqual(594471, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(177, CATALOG["totals"]["englishGaps"])
         self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
-        self.assertTrue(CATALOG["navOrder"].endswith("Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation)"))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn('versionName = "0.1.72-poc"', gradle)
-        self.assertIn("versionCode = 73", gradle)
+        self.assertIn('versionName = "0.1.73-poc"', gradle)
+        self.assertIn("versionCode = 74", gradle)
         for osis, spec in BOOKS.items():
             entry = CATALOG["books"][spec["order"]]
             self.assertEqual(osis, entry["osis"])
@@ -262,7 +262,7 @@ class NtCathEpPackTest(unittest.TestCase):
             self.assertEqual(spec["new"], len(new_ids))
 
     def test_drbo_parity_and_sources_md_vendor_shas(self):
-        self.assertEqual(1312, len(DRBO_FILE["pages"]))
+        self.assertEqual(1334, len(DRBO_FILE["pages"]))
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         for osis, spec in BOOKS.items():
             verses = PACKS[osis]["verses"]

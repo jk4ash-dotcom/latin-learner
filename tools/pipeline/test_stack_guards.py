@@ -250,6 +250,7 @@ LOADERS = (
     ("2john", "second_john_rows", "second_john_scriba_glosses"),
     ("3john", "third_john_rows", "third_john_scriba_glosses"),
     ("jude", "jude_rows", "jude_scriba_glosses"),
+    ("revelation", "revelation_rows", "revelation_scriba_glosses"),
 )
 
 

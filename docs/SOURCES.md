@@ -4927,6 +4927,10 @@ James (`Jas`, `0.1.72-poc`) ships 5 chapters and 108 verses from `vendor/open-bi
 
 Jude (`Jude`, `0.1.72-poc`) ships 1 chapter and 25 verses from `vendor/open-bibles/lat-clementine-jude.usfx.xml` (sha256 5dc241fdbd39be42bcc0d038227fd9f3a8d4aea258615b541b0d573aa0a2f5c6, USFX book JUD) and `vendor/open-bibles/eng-dra-jude.zefania.xml` (sha256 07250d05c57401c19e338bb9f11e1596de853c91278f9e4410b652bfaf236181, eng-dra book 65), checked against drbo.org (`72001.htm`). 1 counted exact-string fix in 1 verse (`Jude 1:20` `upon you most holy` → `upon your most holy`) makes every Jude verse match drbo.org byte for byte (0 mismatches).
 
+Revelation (`Rev`, `0.1.73-poc`) is extracted from the pinned `lat-clementine.usfx.xml` and `eng-dra.zefania.xml` and verified word for word against drbo.org (`73001.htm` to `73022.htm`, 22 pages). The single drbo pin `vendor/drbo/drbo_douay.json` now holds 1,334 pages (sha256 c9cc5294a4434b551e5f31e3442a3f5a0786c21c2a703592e94df2433930e2b9); the 1,312 earlier pages are unchanged.
+
+Revelation (`Rev`, `0.1.73-poc`) ships 22 chapters and 405 verses from `vendor/open-bibles/lat-clementine-revelation.usfx.xml` (sha256 a1672f1e6fb46975bbde02bf39798bcfd521f4b534c40ae2fcb4de73fe72ced7, USFX book REV) and `vendor/open-bibles/eng-dra-revelation.zefania.xml` (sha256 664c33a750e235d713b56294daa9dec53e7459275286cf00883eb7bfc6bc5126, eng-dra book 66), checked against drbo.org (`73001.htm` to `73022.htm`). 5 counted exact-string fixes in 5 verses make every Revelation verse match drbo.org byte for byte (0 mismatches).
+
 Ephesians (`Eph`, `0.1.71-poc`) ships 6 chapters and 155 verses from `vendor/open-bibles/lat-clementine-ephesians.usfx.xml` (sha256 a35a2c7ededb02f776d07e6d9fa6ebebb6f6f76ff598a33326f4e15b0717bfd1, USFX book EPH) and `vendor/open-bibles/eng-dra-ephesians.zefania.xml` (sha256 57df864e04c6151f78996397f6e9772e14245143f8c8a3068560dbc4277cc942, eng-dra book 49), checked against drbo.org (`56001.htm` to `56006.htm`).
 
 Philippians (`Phil`, `0.1.71-poc`) ships 4 chapters and 104 verses from `vendor/open-bibles/lat-clementine-philippians.usfx.xml` (sha256 67be9a0f17c445e275d02eff56d11be213f9373b9be8407468c487e7db6535e3, USFX book PHP) and `vendor/open-bibles/eng-dra-philippians.zefania.xml` (sha256 af4e2790deecee1c123fdb40ab07ea3ce06ce286bb13e9760a3611dc0a3df5ed, eng-dra book 50), checked against drbo.org (`57001.htm` to `57004.htm`).
@@ -5466,6 +5470,28 @@ Galatians: 3 verses with OCR fixes, 0 shifts, 0 restores (149/149 exact parity w
 | https://www.drbo.org/chapter/70001.htm | d2715eb6df4911f5f8983ee742e94d2e580320ae591ddf9048843515d62f35b9 |
 | https://www.drbo.org/chapter/71001.htm | 30061fbd7fee67935d92784c86989e5f16b4874fa9def6b70d898a0c40adad86 |
 | https://www.drbo.org/chapter/72001.htm | 0802f1389c0e5512823315f2405d6e1f613b2356eef0652fda9dc195daf5369e |
+| https://www.drbo.org/chapter/73001.htm | 3a8e80f5897c0eaf5b40b476e1d4aa86d20636b0877c7525a0d05fbeb06f90bd |
+| https://www.drbo.org/chapter/73002.htm | 595832690315850482b35b93514e3e723b2a19b4cd6472275010ddfee4242cd0 |
+| https://www.drbo.org/chapter/73003.htm | 532988fa5f360a37dbc53695392c385f0a739035d97a5a4fe7e479edd222d20d |
+| https://www.drbo.org/chapter/73004.htm | 2b7262ae11dc49ec90c7e98ca55bf27efe5fdb88f3530c343e94125d72fb9794 |
+| https://www.drbo.org/chapter/73005.htm | d94bff6c7f5d7fd76842d4b707bff1eee8fee878db48070bc479668274246f0b |
+| https://www.drbo.org/chapter/73006.htm | c25cfb35872dd51bbd05ca4cdf2c1c220d7ab0141cc10898dea5bdc37993e698 |
+| https://www.drbo.org/chapter/73007.htm | 2bc754c7b5164f5ccf67d91554244c52021ad861b48880e33d056bd11eead337 |
+| https://www.drbo.org/chapter/73008.htm | e791def5705cc52bd670e792aee9207f2500d4bf76b3bb805e2fcbd291a59dab |
+| https://www.drbo.org/chapter/73009.htm | 513acb0848ededfd57b12c0f89529d07682c7ec7b410739b003ef4b68e68dac3 |
+| https://www.drbo.org/chapter/73010.htm | f05518c1c03fdf76e0082dc0403bf17bf12368cdafa199feb8e2a227a0cd259d |
+| https://www.drbo.org/chapter/73011.htm | d3ea2d1f75736cb77ea69788882e8ec43932fb4a3f997e62bcf60d54ee34c95b |
+| https://www.drbo.org/chapter/73012.htm | b7cc02cbb4cc6a4187d9bb0a946bebdbe76a1a1fff5661bfc314fc99a94d65b0 |
+| https://www.drbo.org/chapter/73013.htm | e06d83dc326679a3d01831c6274ad6ce81d3a4d63ceb11b0deff3acd9dfd5079 |
+| https://www.drbo.org/chapter/73014.htm | dbb64d5ec2edadf3c82d8870f51e9823e66b9c48a11c3fc3679caf50c61ae816 |
+| https://www.drbo.org/chapter/73015.htm | 4ef35537bedee45b73edade1cc68d92328d1a1c4e90e8fc4d4f6d86aa988cd37 |
+| https://www.drbo.org/chapter/73016.htm | 3caf5c3d9cfb07b3caa0760b469f57bdfd2239f671181b2c2a56f7907a8548f4 |
+| https://www.drbo.org/chapter/73017.htm | 0d959717cde5f121fa7aa58583e890ea4cc49a75f1021ba14b7d0b7a9216ab6b |
+| https://www.drbo.org/chapter/73018.htm | 50368e0c29d2effe2e6d19fca059665ca9e877c7284d90c8a1f548803582027b |
+| https://www.drbo.org/chapter/73019.htm | aa683d356a01fe5aef31ffd99cbe322f80b964e9b3556b4e4a60eb6c9b9bb839 |
+| https://www.drbo.org/chapter/73020.htm | a261ee2356d95ff1fa87d744c49ee2ab7332497d8adddf12b3422c9a0f8db082 |
+| https://www.drbo.org/chapter/73021.htm | c4b5a9bb273a0c9f3d36cc5ab428106fae847b20b0b9df0d7f00e50920fa8353 |
+| https://www.drbo.org/chapter/73022.htm | 06206554c782cf8c12da79c90f4c052d60a4d0e5ac3c5c9156b0e3e22f23d20b |
 
 ### Douay OCR fixes, Hebrews through Jude
 
@@ -5487,3 +5513,13 @@ Galatians: 3 verses with OCR fixes, 0 shifts, 0 restores (149/149 exact parity w
 | 3.8 | commmitteth | committeth | 1 |
 | 3.9 | commmitteth | committeth | 1 |
 | 1.20 | upon you most holy | upon your most holy | 1 |
+
+### Douay OCR fixes, Revelation
+
+| Verse | eng-dra | drbo.org | Count |
+|-------|---------|----------|-------|
+| 3.16 | neither cold, not hot | neither cold, nor hot | 1 |
+| 12.3 | on his head seven diadems | on his heads seven diadems | 1 |
+| 13.8 | all the dwell upon | all that dwell upon | 1 |
+| 17.2 | with the whine of her | with the wine of her | 1 |
+| 22.1 | And he showed me | And he shewed me | 1 |

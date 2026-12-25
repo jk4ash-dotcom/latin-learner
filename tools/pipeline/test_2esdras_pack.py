@@ -130,16 +130,16 @@ class SecondEsdrasPackTest(unittest.TestCase):
 
     def test_catalog_lists_neh_after_ezra(self):
         books = CATALOG["books"]
-        self.assertEqual([*EARLIER_BOOKS, "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude"], [b["osis"] for b in books])
+        self.assertEqual([*EARLIER_BOOKS, "Neh", "Tob", "Jdt", "Esth", "Job", "Ps", "Prov", "Eccl", "Song", "Wis", "Sir", "Isa", "Jer", "Lam", "Bar", "Ezek", "Dan", "Hos", "Joel", "Amos", "Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal", "1Macc", "2Macc", "Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude", "Rev"], [b["osis"] for b in books])
         book = next(b for b in books if b["osis"] == "Neh")
         self.assertEqual(("2 Esdras", 15, 13, 404, "data/books/Neh.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
-        self.assertEqual(("0.1.72-poc", "0.1.72-poc", 72, 35404, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
+        self.assertEqual(("0.1.73-poc", "0.1.73-poc", 73, 35809, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
         self.assertEqual("0.1.36-poc", SECOND_ESDRAS["meta"]["version"])
         self.assertEqual(("Neh", "2 Esdras"), (SECOND_ESDRAS["meta"]["book"], SECOND_ESDRAS["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Neh.{v['chapter']}.{v['verse']}" for v in SECOND_ESDRAS["verses"]))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 73", gradle)
-        self.assertIn('versionName = "0.1.72-poc"', gradle)
+        self.assertIn("versionCode = 74", gradle)
+        self.assertIn('versionName = "0.1.73-poc"', gradle)
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):
         checked = []

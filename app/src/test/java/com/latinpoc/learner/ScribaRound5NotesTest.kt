@@ -291,9 +291,10 @@ class ScribaRound5NotesTest {
         assertEquals(2, greekSource.count { it.source == "curated Biblical Latin (2 John); Greek check" })
         assertEquals(2, greekSource.count { it.source == "curated Biblical Latin (3 John); Greek check" })
         assertEquals(7, greekSource.count { it.source == "curated Biblical Latin (Jude); Greek check" })
-        assertEquals(17 + 4 + 4 + 13 + 29 + 4 + 3 + 102 + 85 + 76 + 53 + 64 + 59 + 80 + 97 + 60 + 21 + 14 + 19 + 18 + 21 + 13 + 12 + 16 + 18 + 11 + 5 + 26 + 13 + 15 + 13 + 26 + 2 + 2 + 7, greekSource.size)
+        assertEquals(36, greekSource.count { it.source == "curated Biblical Latin (Revelation); Greek check" })
+        assertEquals(17 + 4 + 4 + 13 + 29 + 4 + 3 + 102 + 85 + 76 + 53 + 64 + 59 + 80 + 97 + 60 + 21 + 14 + 19 + 18 + 21 + 13 + 12 + 16 + 18 + 11 + 5 + 26 + 13 + 15 + 13 + 26 + 2 + 2 + 7 + 36, greekSource.size)
         val greekNotes = glosses.filter { it.note?.contains("Greek check:") == true }
-        assertEquals(2342, greekNotes.size)
+        assertEquals(2378, greekNotes.size)
         assertTrue(greekSource.all { !it.note.isNullOrBlank() && it.note!!.contains("Greek check:") })
     }
 

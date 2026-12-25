@@ -1,0 +1,15 @@
+{
+  "book": "Rev",
+  "chapters": 22,
+  "verses": 405,
+  "tokens": 8483,
+  "distinctWords": 2147,
+  "glossStubTokens": 0,
+  "curatedTokens": 8483,
+  "whitakerTokens": 0,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 1732,
+  "newGlossEntries": 464,
+  "glossCount": 62608
+}

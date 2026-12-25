@@ -216,7 +216,7 @@ class LeftoverGuardTest(unittest.TestCase):
                     data["meta"]["title"] = "Jacobus"
                 if path.name == "Jas.json.gz" and data.get("meta", {}).get("scope") == "James (Clementine Vulgate)":
                     data["meta"]["scope"] = "Jacobus (Clementine Vulgate)"
-                if path.name in ("Matt.json.gz", "Mark.json.gz", "Luke.json.gz", "John.json.gz", "Acts.json.gz", "Rom.json.gz", "1Cor.json.gz", "2Cor.json.gz", "Gal.json.gz", "Jas.json.gz", "Jude.json.gz"):
+                if path.name in ("Matt.json.gz", "Mark.json.gz", "Luke.json.gz", "John.json.gz", "Acts.json.gz", "Rom.json.gz", "1Cor.json.gz", "2Cor.json.gz", "Gal.json.gz", "Jas.json.gz", "Jude.json.gz", "Rev.json.gz"):
                     for verse in data["verses"]:
                         verse["english"]["text"] = re.sub(r"\bJames\b", "Jacobus", verse["english"]["text"])
                 if isinstance(data, dict) and "verses" in data:

@@ -107,14 +107,14 @@ def surface_tokens(osis, predicate):
 
 class NtCorGalPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.72-poc", CATALOG["version"])
-        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
-        self.assertEqual(72, len(CATALOG["books"]))
-        self.assertEqual(72, CATALOG["totals"]["books"])
-        self.assertEqual(35404, CATALOG["totals"]["verses"])
-        self.assertEqual(62121, CATALOG["totals"]["glosses"])
-        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
-        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.73-poc", CATALOG["version"])
+        self.assertEqual("0.1.73-poc", B.PACK_VERSION)
+        self.assertEqual(73, len(CATALOG["books"]))
+        self.assertEqual(73, CATALOG["totals"]["books"])
+        self.assertEqual(35809, CATALOG["totals"]["verses"])
+        self.assertEqual(62585, CATALOG["totals"]["glosses"])
+        self.assertEqual(612226, CATALOG["totals"]["glossHits"])
+        self.assertEqual(594471, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(177, CATALOG["totals"]["englishGaps"])
@@ -153,7 +153,7 @@ class NtCorGalPackTest(unittest.TestCase):
             self.assertTrue(all(r["same wording"] == "False" for r in rows))
 
     def test_drbo_parity_and_sources_md_vendor_shas(self):
-        self.assertEqual(1312, len(DRBO_FILE["pages"]))
+        self.assertEqual(1334, len(DRBO_FILE["pages"]))
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         for osis, spec in BOOKS.items():
             verses = PACKS[osis]["verses"]
