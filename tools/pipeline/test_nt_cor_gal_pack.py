@@ -49,7 +49,7 @@ BOOKS = {
         "rows": 2008,
         "greek_checks": 60,
         "meta_gaps": 0,
-        "sha": "28be1d58d3ea8cc1d40fb9dcdb61b909dfde005446551d730ce7496900b04ecf",
+        "sha": "ade950fb8dcb094413a8d3442119e5bd5e4092753cb95ca36bf8e8aa6b2b0249",
     },
     "2Cor": {
         "name": "2corinthians",
@@ -63,12 +63,12 @@ BOOKS = {
         "distinct": 1454,
         "curated": 4287,
         "whitaker": 12,
-        "reused": 1156,
-        "new": 322,
+        "reused": 1155,
+        "new": 323,
         "rows": 1478,
         "greek_checks": 21,
         "meta_gaps": 0,
-        "sha": "a33af2a7752874cc305492a9f5a3eb73bf1339f8cba32afcfeeeedbf70975d6c",
+        "sha": "6af9ef8dab165d5e97b447c431cb34bb9c3cdedca5241f1e07ea6f0f9f0d06fa",
     },
     "Gal": {
         "name": "galatians",
@@ -82,12 +82,12 @@ BOOKS = {
         "distinct": 877,
         "curated": 2127,
         "whitaker": 3,
-        "reused": 724,
-        "new": 167,
+        "reused": 722,
+        "new": 169,
         "rows": 891,
         "greek_checks": 14,
         "meta_gaps": 0,
-        "sha": "29fad21ea1bfd21e936210d80b045b425048072f0ae4fc39f86708457ea1e4c9",
+        "sha": "84635e30a143c7c70e23a910fff415fb8a2bc718949ffd8cc263fc5272b99597",
     },
 }
 
@@ -112,7 +112,7 @@ class NtCorGalPackTest(unittest.TestCase):
         self.assertEqual(55, len(CATALOG["books"]))
         self.assertEqual(55, CATALOG["totals"]["books"])
         self.assertEqual(33913, CATALOG["totals"]["verses"])
-        self.assertEqual(60268, CATALOG["totals"]["glosses"])
+        self.assertEqual(60271, CATALOG["totals"]["glosses"])
         self.assertEqual(580951, CATALOG["totals"]["glossHits"])
         self.assertEqual(563240, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -379,6 +379,25 @@ class NtCorGalPackTest(unittest.TestCase):
         self.assertEqual("curated:acceptabile_2cor", TOKENS["2Cor"]["6.2#15"]["glossId"])
         self.assertEqual("curated Biblical Latin (2 Corinthians); reviewed", GLOSSES["curated:actione_2cor"]["source"])
         self.assertEqual("curated Biblical Latin (2 Corinthians); reviewed", GLOSSES["curated:acceptabile_2cor"]["source"])
+        r3_expected = {
+            ("Gal", "6.10#4", "curated:operemur_gal"): "let us work, do",
+            ("2Cor", "6.15#11", "curated:infideli_2cor"): "unbeliever",
+            ("1Cor", "9.27#7", "curated:redigo_1cor"): "I bring into",
+            ("2Cor", "11.20#7", "curated:redigit_2cor"): "brings into",
+            ("Gal", "2.4#19", "curated:redigerent_gal"): "they might bring into",
+            ("2Cor", "10.5#11", "curated:redigentes_2cor"): "bringing into",
+            ("2Cor", "12.20#23", "curated:animositates_2cor"): "animosities",
+            ("Gal", "2.8#6", "curated:apostolatum_gal"): "apostleship",
+        }
+        for (osis, ref, gid), primary in r3_expected.items():
+            self.assertEqual(gid, TOKENS[osis][ref]["glossId"], (osis, ref))
+            self.assertEqual(primary, GLOSSES[gid]["primary"], (osis, ref, gid))
+        self.assertEqual("operor; verb pres. subj. dep. 1st pl.", GLOSSES["curated:operemur_gal"]["definition"])
+        for osis, ref, gid in (("John", "6.28#7", "curated:operemur_john"), ("Rom", "1.5#5", "curated:apostolatum_rom")):
+            words = {f"{v['chapter']}.{v['verse']}#{i}": w for v in PACKS[osis]["verses"] for i, w in enumerate(v["words"])}
+            self.assertEqual(gid, words[ref]["glossId"], (osis, ref))
+        prov = {f"{v['chapter']}.{v['verse']}#{i}": w for v in PACKS["Prov"]["verses"] for i, w in enumerate(v["words"])}
+        self.assertEqual("curated:infideli_prov", prov["25.19#8"]["glossId"])
 
 if __name__ == "__main__":
     unittest.main()

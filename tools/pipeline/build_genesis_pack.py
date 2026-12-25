@@ -14154,9 +14154,9 @@ MACCABEES_ROWS = {
     "John": ("john_scriba_final.json", "270c8edc4251756e38580a9df3a5e3292eb899f3f1d94fe0b134ff786ce53edc", 2622),
     "Acts": ("acts_scriba_final.json", "976a51d2250dd92c9680944e2494d6c485403e5dda1b74922e8943aa9643957f", 4592),
     "Romans": ("romans_scriba_final.json", "6ed5cd64f8821122ab05d3e023e26384ed9e8f917ddef7ba8e19242e0f3a20af", 2048),
-    "1 Corinthians": ("1corinthians_scriba_final.json", "28be1d58d3ea8cc1d40fb9dcdb61b909dfde005446551d730ce7496900b04ecf", 2008),
-    "2 Corinthians": ("2corinthians_scriba_final.json", "a33af2a7752874cc305492a9f5a3eb73bf1339f8cba32afcfeeeedbf70975d6c", 1478),
-    "Galatians": ("galatians_scriba_final.json", "29fad21ea1bfd21e936210d80b045b425048072f0ae4fc39f86708457ea1e4c9", 891),
+    "1 Corinthians": ("1corinthians_scriba_final.json", "ade950fb8dcb094413a8d3442119e5bd5e4092753cb95ca36bf8e8aa6b2b0249", 2008),
+    "2 Corinthians": ("2corinthians_scriba_final.json", "6af9ef8dab165d5e97b447c431cb34bb9c3cdedca5241f1e07ea6f0f9f0d06fa", 1478),
+    "Galatians": ("galatians_scriba_final.json", "84635e30a143c7c70e23a910fff415fb8a2bc718949ffd8cc263fc5272b99597", 891),
 }
 
 

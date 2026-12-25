@@ -43,7 +43,6 @@ curated:annos_gal,curated:annos,False,annos,years,years
 curated:ante_gal,curated:ante_before_lev,False,ante,before (in front of),before (in front of)
 curated:antecessores_gal,curated:antecessores_wis,False,antecessores,forerunners,forerunners
 curated:antiochiam_gal,curated:antiochiam_1macc,False,Antiochiam,Antioch,Antioch
-curated:apostolatum_gal,curated:apostolatum_rom,False,apostolatum,apostlate,apostlate
 curated:apostolorum_gal,curated:apostolorum_matt,False,Apostolorum,of the apostles,of the apostles
 curated:apostolos_gal,curated:apostolos_luke,False,Apostolos,apostles,apostles
 curated:apostolus_gal,curated:apostolus_john,False,Apostolus,apostle,apostle
@@ -463,7 +462,6 @@ curated:onus_gal,curated:onus,False,onus,burden (load),burden (load)
 curated:opera_gal,curated:opera_1chr,False,opera,works,works
 curated:operatur_gal,curated:operatur_job,False,operatur,labors,labors
 curated:operatus_gal,curated:operatus_num,False,operatus,worked (done),worked (done)
-curated:operemur_gal,curated:operemur_john,False,operemur,we are covered,we are covered
 curated:operibus_gal,curated:operibus,False,operibus,works (dat./abl. pl.),works (dat./abl. pl.)
 curated:opus_gal,curated:opus_num,False,Opus,work,work
 curated:ordinata_gal,curated:ordinata_song,False,ordinata,set in array,set in array
