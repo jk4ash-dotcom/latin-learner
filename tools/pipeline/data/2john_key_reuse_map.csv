@@ -33,7 +33,6 @@ curated:domum_2john,curated:domum_b1,False,domum,house,house
 curated:ego_2john,curated:ego,False,ego,I,I
 curated:ei_2john,curated:ei_to_him,False,ei,to him,to him
 curated:ejus_2john,curated:ejus_his,False,ejus,his,his
-curated:electae_2john,curated:electae,False,Electæ,choice / select,choice / select
 curated:enim_2john,curated:enim,False,enim,for,for
 curated:eo_2john,curated:eo_him,False,eo,him,him
 curated:erit_2john,curated:erit_will_be,False,erit,will be,will be
@@ -45,7 +44,7 @@ curated:exierunt_2john,curated:exierunt,False,exierunt,went out,went out
 curated:os_2john,curated:exo_os,False,os,mouth,mouth
 curated:filii_2john,curated:filii_sons,False,filii,sons,sons
 curated:filiis_2john,curated:filiis_sons,False,filiis,sons,sons
-curated:filio_2john,curated:filio_to_the_son_3kgs,False,Filio,to the son,to the son
+curated:filio_2john,curated:filio_heb,False,Filio,to the Son,to the Son
 curated:filium_2john,curated:filium_2chr,False,Filium,son,son
 curated:futurum_2john,curated:futurum_1chr,False,futurum,about to be,about to be
 curated:gaudium_2john,curated:gaudium_1chr,False,gaudium,joy,joy

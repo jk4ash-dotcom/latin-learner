@@ -119,7 +119,7 @@ curated:fidelis_1john,curated:fidelis,False,fidelis,faithful,faithful
 curated:fiducia_1john,curated:fiducia_4kgs,False,fiducia,confidence,confidence
 curated:fiduciam_1john,curated:fiduciam,False,fiduciam,trust (confidence),trust (confidence)
 curated:filii_1john,curated:filii_sons,False,Filii,sons,sons
-curated:filio_1john,curated:filio_to_the_son_3kgs,False,Filio,to the son,to the son
+curated:filio_1john,curated:filio_heb,False,Filio,to the Son,to the Son
 curated:filioli_1john,curated:filioli_mark,False,Filioli,little children,little children
 curated:filium_1john,curated:filium_2chr,False,Filium,son,son
 curated:filius_1john,curated:filius_2chr,False,Filius,son,son
@@ -377,7 +377,6 @@ curated:totius_1john,curated:totius,False,totius,of the whole,of the whole
 curated:totus_1john,curated:totus,False,totus,whole,whole
 curated:transierunt_1john,curated:transierunt,False,transierunt,passed,passed
 curated:transit_1john,curated:transit_josh,False,transit,passes over,passes over
-curated:translati_1john,curated:translati_1chr,False,translati,carried away,carried away
 curated:tres_1john,curated:tres,False,tres,three,three
 curated:ullae_1john,curated:ullae_job,False,ullæ,any,any
 curated:umquam_1john,curated:umquam,False,umquam,ever,ever

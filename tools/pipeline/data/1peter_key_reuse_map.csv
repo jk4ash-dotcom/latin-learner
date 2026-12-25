@@ -10,7 +10,6 @@ curated:ad_1pet,curated:ad_to,False,Ad,to,to
 curated:administrat_1pet,curated:administrat_2cor,False,administrat,administers,administers
 curated:admirabile_1pet,curated:admirabile_ps,False,admirabile,admirable,admirable
 curated:adolescentes_1pet,curated:adolescentes_1sam,False,adolescentes,young men,young men
-curated:advenas_1pet,curated:advenas_2chr,False,advenas,come to,come to
 curated:advenis_1pet,curated:advenis,False,advenis,strangers / sojourners,strangers / sojourners
 curated:adversarius_1pet,curated:adversarius,False,adversarius,adversary (opponent),adversary (opponent)
 curated:adversus_1pet,curated:adversus,False,adversus,against,against
@@ -95,7 +94,6 @@ curated:concupiscite_1pet,curated:concupiscite_wis,False,concupiscite,desire (co
 curated:concurrentibus_1pet,curated:concurrentibus_luke,False,concurrentibus,running together,running together
 curated:confirmabit_1pet,curated:confirmabit_sir,False,confirmabit,"strengthen, develop, build up","strengthen, develop, build up"
 curated:confundantur_1pet,curated:confundantur_ps,False,confundantur,may they be confounded (put to shame),may they be confounded (put to shame)
-curated:confundetur_1pet,curated:confundetur_ps,False,confundetur,will be poured,will be poured
 curated:confusionem_1pet,curated:confusionem_1sam,False,confusionem,shame,shame
 curated:conscientiae_1pet,curated:conscientiae_prov,False,conscientiæ,of conscience,of conscience
 curated:considerantes_1pet,curated:considerantes_2macc,False,considerantes,considering,considering
@@ -226,7 +224,7 @@ curated:filii_1pet,curated:filii_sons,False,filii,sons,sons
 curated:filius_1pet,curated:filius_2chr,False,filius,son,son
 curated:fine_1pet,curated:fine,False,fine,end (boundary),end (boundary)
 curated:finem_1pet,curated:finem,False,finem,end,end
-curated:finis_1pet,curated:finis,False,finis,boundary,boundary
+curated:finis_1pet,curated:finis_heb,False,finis,end,end
 curated:fit_1pet,curated:fit,False,fit,is done (is made),is done (is made)
 curated:flos_1pet,curated:flos_job,False,flos,flower,flower
 curated:foenum_1pet,curated:foenum_job,False,fœnum,hay,hay
@@ -343,7 +341,7 @@ curated:lucri_1pet,curated:lucri_titus,False,lucri,gain,gain
 curated:lumbos_1pet,curated:lumbos_3kgs,False,lumbos,loins,loins
 curated:lumen_1pet,curated:lumen_tob,False,lumen,light,light
 curated:luxuriae_1pet,curated:luxuriae,False,luxuriæ,to excess (debauchery),to excess (debauchery)
-curated:luxuriis_1pet,curated:luxuriis_jas,False,luxuriis,grow luxuriantly/rank,grow luxuriantly/rank
+curated:luxuriis_1pet,curated:luxuriis_jas,False,luxuriis,"riotousness, luxury","riotousness, luxury"
 curated:magnam_1pet,curated:magnam,False,magnam,great,great
 curated:mala_1pet,curated:mala_num,False,mala,bad (evil),bad (evil)
 curated:maledicebat_1pet,curated:maledicebat_2sam,False,maledicebat,cursed,cursed
@@ -397,7 +395,7 @@ curated:nos_1pet,curated:nos_us,False,nos,us,us
 curated:nostra_1pet,curated:nostra,False,nostra,our,our
 curated:nostri_1pet,curated:nostri_our_num,False,nostri,our,our
 curated:nostris_1pet,curated:nostris,False,nostris,our,our
-curated:novi_1pet,curated:novi,False,novi,I know,I know
+curated:novi_1pet,curated:novi_heb,False,novi,of the new,of the new
 curated:novissimis_1pet,curated:novissimis_3kgs,False,novissimis,lowest,lowest
 curated:novissimo_1pet,curated:novissimo,False,novissimo,last,last
 curated:nunc_1pet,curated:nunc,False,nunc,now,now
@@ -436,11 +434,11 @@ curated:passionem_1pet,curated:passionem,False,passionem,affliction (suffering),
 curated:passiones_1pet,curated:passiones_rom,False,passiones,suffering,suffering
 curated:passionibus_1pet,curated:passionibus_col,False,passionibus,suffering,suffering
 curated:passionum_1pet,curated:passionum_2cor,False,passionum,suffering,suffering
-curated:passus_1pet,curated:passus,False,passus,allowed / suffered,allowed / suffered
+curated:passus_1pet,curated:passus_heb,False,passus,having suffered,having suffered
 curated:pastorem_1pet,curated:pastorem_3kgs,False,pastorem,shepherd,shepherd
 curated:pater_1pet,curated:pater_2chr,False,Pater,father,father
 curated:paternae_1pet,curated:paternae_acts,False,paternæ,father's,father's
-curated:pati_1pet,curated:pati_3kgs,False,pati,to allow,to allow
+curated:pati_1pet,curated:pati_heb,False,pati,to suffer,to suffer
 curated:patiatur_1pet,curated:patiatur,False,patiatur,(lest) he suffer,(lest) he suffer
 curated:patiens_1pet,curated:patiens_num,False,patiens,patient (long-suffering),patient (long-suffering)
 curated:patientiam_1pet,curated:patientiam_job,False,patientiam,endurance,endurance
@@ -517,8 +515,8 @@ curated:relinquens_1pet,curated:relinquens_tob,False,relinquens,leaving,leaving
 curated:reliquum_1pet,curated:reliquum,False,reliquum,remaining,remaining
 curated:reprobaverunt_1pet,curated:reprobaverunt_ps,False,reprobaverunt,they condemned,they condemned
 curated:requiescit_1pet,curated:requiescit_prov,False,requiescit,quiets down,quiets down
-curated:resistit_1pet,curated:resistit_sir,False,resistit,pause (continue),pause (continue)
-curated:resistite_1pet,curated:resistite_jas,False,resistite,pause,pause
+curated:resistit_1pet,curated:resistit_jas,False,resistit,resists,resists
+curated:resistite_1pet,curated:resistite_jas,False,resistite,resist! (pl.),resist! (pl.)
 curated:resurrectionem_1pet,curated:resurrectionem_lam,False,resurrectionem,rising up,rising up
 curated:revelanda_1pet,curated:revelanda_gal,False,revelanda,to be shown,to be shown
 curated:revelatione_1pet,curated:revelatione_sir,False,revelatione,"revelation (uncovering, laying bare)","revelation (uncovering, laying bare)"

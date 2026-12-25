@@ -14,7 +14,6 @@ curated:adventum_jas,curated:adventum,False,adventum,coming (arrival),coming (ar
 curated:adventus_jas,curated:adventus_ezra,False,adventus,of the coming,of the coming
 curated:adversus_jas,curated:adversus,False,adversus,against,against
 curated:aequo_jas,curated:aequo_1chr,False,Æquo,calm,calm
-curated:aerugo_jas,curated:aerugo_3kgs,False,ærugo,blight,blight
 curated:aestimet_jas,curated:aestimet_2sam,False,æstimet,let (him) not think,let (him) not think
 curated:agite_jas,curated:agite,False,Agite,act (pl.),act (pl.)
 curated:alia_jas,curated:alia_lev,False,alia,other,other
@@ -211,8 +210,6 @@ curated:facite_jas,curated:facite,False,facite,do!,do!
 curated:facitis_jas,curated:facitis,False,facitis,you do,you do
 curated:facti_jas,curated:facti,False,facti,made / became,made / became
 curated:facto_jas,curated:facto,False,facto,done / having come about,done / having come about
-curated:factor_jas,curated:factor_job,False,factor,maker,maker
-curated:factores_jas,curated:factores_1macc,False,factores,maker,maker
 curated:factus_jas,curated:factus_1sam,False,factus,made,made
 curated:fecit_jas,curated:fecit_did,False,fecit,did,did
 curated:ferens_jas,curated:ferens,False,ferens,carrying,carrying
@@ -449,7 +446,6 @@ curated:optimum_jas,curated:optimum,False,optimum,best,best
 curated:opus_jas,curated:opus_num,False,opus,work,work
 curated:ora_jas,curated:ora_levfix,False,ora,pray!,pray!
 curated:orate_jas,curated:orate,False,orate,pray! / entreat!,pray! / entreat!
-curated:oratio_jas,curated:oratio_2chr,False,oratio,speech,speech
 curated:oratione_jas,curated:oratione_2sam,False,oratione,prayer,prayer
 curated:oravit_jas,curated:oravit,False,oravit,prayed (to),prayed (to)
 curated:ore_jas,curated:ore,False,ore,mouth,mouth
@@ -540,7 +536,6 @@ curated:regni_jas,curated:regni,False,regni,of the kingdom,of the kingdom
 curated:religio_jas,curated:religio,False,religio,rite / observance,rite / observance
 curated:repromisit_jas,curated:repromisit_acts,False,repromisit,guaranteed,guaranteed
 curated:reputatum_jas,curated:reputatum,False,reputatum,reckoned / reputed,reckoned / reputed
-curated:resistit_jas,curated:resistit_sir,False,resistit,pause (continue),pause (continue)
 curated:reus_jas,curated:reus,False,reus,guilty,guilty
 curated:risus_jas,curated:risus_prov,False,risus,laughter,laughter
 curated:rotam_jas,curated:rotam_ps,False,rotam,wheel,wheel
@@ -670,7 +665,6 @@ curated:viduas_jas,curated:viduas_job,False,viduas,widows,widows
 curated:viis_jas,curated:viis,False,viis,ways,ways
 curated:vir_jas,curated:vir_man_1sam,False,Vir,man,man
 curated:viri_jas,curated:viri_men,False,viri,men,men
-curated:viro_jas,curated:viro_husband,False,viro,husband,husband
 curated:vis_jas,curated:vis,False,Vis,you want (will),you want (will)
 curated:visitare_jas,curated:visitare_sir,False,visitare,"to visit, call upon (see frequently)","to visit, call upon (see frequently)"
 curated:vita_jas,curated:vita_prov,False,vita,life,life

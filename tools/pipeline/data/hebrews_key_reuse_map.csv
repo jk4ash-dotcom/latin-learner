@@ -140,7 +140,6 @@ curated:bonum_heb,curated:bonum,False,bonum,good,good
 curated:cadavera_heb,curated:cadavera,False,cadavera,corpses (carcasses),corpses (carcasses)
 curated:caede_heb,curated:caede,False,cæde,slaughter,slaughter
 curated:caeleste_heb,curated:caeleste_2tim,False,cæleste,heavenly,heavenly
-curated:caelestem_heb,curated:caelestem_dan,False,cælestem,supernatural,supernatural
 curated:caelestia_heb,curated:caelestia_john,False,cælestia,heavenly things,heavenly things
 curated:caelestis_heb,curated:caelestis_ps,False,cælestis,heavenly,heavenly
 curated:caelestium_heb,curated:caelestium_1cor,False,cælestium,heavenly,heavenly
@@ -200,13 +199,11 @@ curated:confirmatum_heb,curated:confirmatum_3kgs,False,confirmatum,established,e
 curated:confitentes_heb,curated:confitentes_3kgs,False,confitentes,confessing,confessing
 curated:confitentium_heb,curated:confitentium_neh,False,confitentium,of those giving thanks,of those giving thanks
 curated:confugimus_heb,curated:confugimus_isa,False,confugimus,we have fled,we have fled
-curated:confunditur_heb,curated:confunditur_jer,False,confunditur,is poured,is poured
 curated:confusione_heb,curated:confusione_job,False,confusione,confusion (shame),confusion (shame)
 curated:conscientia_heb,curated:conscientia_eccl,False,conscientia,conscience,conscience
 curated:consedit_heb,curated:consedit_1macc,False,consedit,settled,settled
 curated:consequamur_heb,curated:consequamur_jer,False,consequamur,we may obtain (take),we may obtain (take)
 curated:considerate_heb,curated:considerate,False,considerate,view (survey)!,view (survey)!
-curated:consilii_heb,curated:consilii_2chr,False,consilii,debate,debate
 curated:consolantes_heb,curated:consolantes_1thess,False,consolantes,console,console
 curated:consolationis_heb,curated:consolationis_isa,False,consolationis,of consolation,of consolation
 curated:conspectu_heb,curated:conspectu_sight,False,conspectu,sight,sight
@@ -324,7 +321,6 @@ curated:dixi_heb,curated:dixi,False,dixi,I said,I said
 curated:dixit_heb,curated:dixit_said,False,dixit,said,said
 curated:docebit_heb,curated:docebit_job,False,docebit,will teach,will teach
 curated:doctrinae_heb,curated:doctrinae_prov,False,doctrinæ,of doctrine (learning),of doctrine (learning)
-curated:doctrinis_heb,curated:doctrinis_isa,False,Doctrinis,educations,educations
 curated:dominum_heb,curated:dominum_luke,False,Dominum,the Lord,the Lord
 curated:dominus_heb,curated:dominus_matt,False,Dominus,the Lord,the Lord
 curated:domo_heb,curated:domo_num,False,domo,house,house
@@ -405,7 +401,6 @@ curated:exire_heb,curated:exire,False,exire,to go out,to go out
 curated:exitum_heb,curated:exitum_2sam,False,exitum,going out,going out
 curated:castra_heb,curated:exo_castra,False,castra,camp,camp
 curated:primogenitum_heb,curated:exo_primogenitum,False,primogenitum,first-born,first-born
-curated:expedit_heb,curated:expedit_2chr,False,expedit,disengage,disengage
 curated:experti_heb,curated:experti_wis,False,experti,having experienced (proved),having experienced (proved)
 curated:expletionem_heb,curated:expletionem_acts,False,expletionem,fulfillment,fulfillment
 curated:exploratores_heb,curated:exploratores,False,exploratores,spies (scouts),spies (scouts)
@@ -451,13 +446,11 @@ curated:fili_heb,curated:fili_2sam,False,Fili,son,son
 curated:filiae_heb,curated:filiae_daughters,False,filiæ,daughters,daughters
 curated:filii_heb,curated:filii_sons,False,filii,sons,sons
 curated:filiis_heb,curated:filiis_sons,False,filiis,sons,sons
-curated:filio_heb,curated:filio_to_the_son_3kgs,False,Filio,to the son,to the son
 curated:filiorum_heb,curated:filiorum,False,filiorum,of the sons (children),of the sons (children)
 curated:filios_heb,curated:filios,False,filios,sons (children),sons (children)
 curated:filium_heb,curated:filium_2chr,False,filium,son,son
 curated:filius_heb,curated:filius_2chr,False,Filius,son,son
 curated:finem_heb,curated:finem,False,finem,end,end
-curated:finis_heb,curated:finis,False,finis,boundary,boundary
 curated:firmam_heb,curated:firmam_2macc,False,firmam,strong,strong
 curated:firmum_heb,curated:firmum_2sam,False,firmum,firm,firm
 curated:firmus_heb,curated:firmus_2sam,False,firmus,firm,firm
@@ -880,7 +873,6 @@ curated:nostram_heb,curated:nostram,False,nostram,our,our
 curated:nostris_heb,curated:nostris,False,nostris,our,our
 curated:nostrum_heb,curated:nostrum_our_of_us,False,nostrum,our (of us),our (of us)
 curated:novam_heb,curated:novam,False,novam,new,new
-curated:novi_heb,curated:novi,False,novi,I know,I know
 curated:novissime_heb,curated:novissime_wis,False,novissime,at last (finally),at last (finally)
 curated:novum_heb,curated:novum,False,novum,new,new
 curated:nubem_heb,curated:nubem,False,nubem,cloud,cloud
@@ -969,10 +961,8 @@ curated:parvulus_heb,curated:parvulus_1sam,False,parvulus,little,little
 curated:pascha_heb,curated:pascha_luke,False,Pascha,Passover,Passover
 curated:passionem_heb,curated:passionem,False,passionem,affliction (suffering),affliction (suffering)
 curated:passionum_heb,curated:passionum_2cor,False,passionum,suffering,suffering
-curated:passus_heb,curated:passus,False,passus,allowed / suffered,allowed / suffered
 curated:pastorem_heb,curated:pastorem_3kgs,False,pastorem,shepherd,shepherd
 curated:pater_heb,curated:pater_2chr,False,pater,father,father
-curated:pati_heb,curated:pati_3kgs,False,pati,to allow,to allow
 curated:patientia_heb,curated:patientia_job,False,patientia,patience,patience
 curated:patientiam_heb,curated:patientiam_job,False,patientiam,endurance,endurance
 curated:patre_heb,curated:patre_2chr,False,patre,father,father
@@ -1324,7 +1314,6 @@ curated:suum_heb,curated:suum_his_own,False,suum,his (own),his (own)
 curated:tabernaculi_heb,curated:tabernaculi,False,tabernaculi,of the tent (of meeting),of the tent (of meeting)
 curated:tabernaculo_heb,curated:tabernaculo_tent_of_meeting,False,tabernaculo,tent (of meeting),tent (of meeting)
 curated:tabernaculum_heb,curated:tabernaculum_tent_of_meeting,False,tabernaculum,tent (of meeting),tent (of meeting)
-curated:tabulae_heb,curated:tabulae,False,tabulæ,boards / planks,boards / planks
 curated:talibus_heb,curated:talibus_wis,False,talibus,such things,such things
 curated:talis_heb,curated:talis,False,Talis,such,such
 curated:taliter_heb,curated:taliter_1sam,False,taliter,thus,thus
@@ -1343,7 +1332,6 @@ curated:tempore_heb,curated:tempore,False,tempore,time,time
 curated:temporis_heb,curated:temporis,False,temporis,of time,of time
 curated:tempus_heb,curated:tempus,False,tempus,time,time
 curated:tenendam_heb,curated:tenendam_2chr,False,tenendam,to be kept,to be kept
-curated:tentaretur_heb,curated:tentaretur_2chr,False,tentaretur,hold,hold
 curated:tentati_heb,curated:tentati_jdt,False,tentati,tested,tested
 curated:tentatus_heb,curated:tentatus_jdt,False,tentatus,tested,tested
 curated:tentaverunt_heb,curated:tentaverunt,False,tentaverunt,tested,tested
@@ -1353,7 +1341,6 @@ curated:terram_heb,curated:terram_land,False,terram,land,land
 curated:terribile_heb,curated:terribile,False,terribile,awesome,awesome
 curated:terribilis_heb,curated:terribilis,False,terribilis,terrible,terrible
 curated:testamenti_heb,curated:testamenti,False,testamenti,of the covenant (testament),of the covenant (testament)
-curated:testamento_heb,curated:testamento_ps,False,testamento,will,will
 curated:testamentum_heb,curated:testamentum_ps,False,testamentum,testament (covenant),testament (covenant)
 curated:testibus_heb,curated:testibus_by_witnesses,False,testibus,by witnesses,by witnesses
 curated:testimonio_heb,curated:testimonio,False,testimonio,testimony,testimony
@@ -1371,8 +1358,6 @@ curated:timuerunt_heb,curated:timuerunt,False,timuerunt,feared,feared
 curated:tota_heb,curated:tota,False,tota,whole / all,whole / all
 curated:totam_heb,curated:totam,False,totam,whole / all,whole / all
 curated:transierunt_heb,curated:transierunt,False,transierunt,passed,passed
-curated:translato_heb,curated:translato_2macc,False,Translato,carried away,carried away
-curated:translatus_heb,curated:translatus_4kgs,False,translatus,carried away,carried away
 curated:transtulit_heb,curated:transtulit_has_taken_away_4kgs,False,transtulit,has taken away,has taken away
 curated:tribu_heb,curated:tribu,False,tribu,tribe,tribe
 curated:tribulationibus_heb,curated:tribulationibus_1sam,False,tribulationibus,troubles,troubles

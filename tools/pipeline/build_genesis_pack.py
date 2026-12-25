@@ -14326,14 +14326,14 @@ MACCABEES_ROWS = {
     "2 Timothy": ("2timothy_scriba_final.json", "fba5bc05035c2ba245eb7ff8a4f19de5b117174810b325497294f41ad2fe49a6", 657),
     "Titus": ("titus_scriba_final.json", "37b9cec93f6a414f5269e2eef65af88c3af5b82c1acc3bf2bf233c644915ac9b", 401),
     "Philemon": ("philemon_scriba_final.json", "e455aee7e3a756530c9b34bac27e4d0f0787c736509785c9b749afc02692061a", 195),
-    "Hebrews": ("hebrews_scriba_final.json", "15fcd655905f5b65a15b2dd1bd3b485a893734babe61e870ff1764bdc706630e", 1889),
-    "James": ("james_scriba_final.json", "1690e1b433de9159b7b58b2ab02e1e9ce8465baccb8d6143f7f471fd8b9e3992", 835),
-    "1 Peter": ("1peter_scriba_final.json", "dee7c34722341ddde30fc09505abfe50967d38a419683ad585e42f8bdbd13a7b", 852),
-    "2 Peter": ("2peter_scriba_final.json", "33e9b7ebd7558904ee8891dceeb0bdf94dd5848ddc7e823d55fba0411b11b5f9", 614),
-    "1 John": ("1john_scriba_final.json", "5848d21c6d3f776f7c8252ec52a9ffda1529bc11e71e97f7375605842f19d528", 497),
-    "2 John": ("2john_scriba_final.json", "bd034f8c9f4327f640a54fe8a869c71466ceb5ab7033ade3a2cfc8a53fd6c0a7", 148),
+    "Hebrews": ("hebrews_scriba_final.json", "98899f17554b4af5d5ec37268e3aafd80adcaee23825f1cf180cb3244b2c4320", 1890),
+    "James": ("james_scriba_final.json", "3bf4ff39e492916225d81711b33f152671f6b989e93e32659babbbab82f07fff", 835),
+    "1 Peter": ("1peter_scriba_final.json", "8b9f0e76ad6d1b9f4710e381eec2f983a0659e3e343aff37e585a3386b33ef3a", 852),
+    "2 Peter": ("2peter_scriba_final.json", "ecd3e34a7f9989fd4e77ab0dc6f586adcf92809c8ce2761f45db52f7152085a3", 614),
+    "1 John": ("1john_scriba_final.json", "5ece721b7afc5afdd17585f7e911c28b2086bf65bf843e7de9cab9db358e7e5f", 497),
+    "2 John": ("2john_scriba_final.json", "3eb5a80f2adf755b6923c56a5c193f1b0c41f04e57af84991b79165f7f49fb5b", 148),
     "3 John": ("3john_scriba_final.json", "7c16f74ca1ba97468a4b1269d2f281b95c67f600203a9dd9e773863095382dd9", 152),
-    "Jude": ("jude_scriba_final.json", "e13c1b40a3d4b4a7567179cefb15dddf1ded89760d27f5a55d0042c09846291b", 299),
+    "Jude": ("jude_scriba_final.json", "8f12abfd35f2fa5200e68f2294ef8e04c2fcb0e3bc562d93f5c350891069e3ae", 299),
 }
 
 

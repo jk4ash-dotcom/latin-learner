@@ -74,7 +74,6 @@ curated:christi_2pet,curated:christi_matt,False,Christi,of Christ,of Christ
 curated:christus_2pet,curated:christus_matt,False,Christus,"Christ, Anointed One","Christ, Anointed One"
 curated:cinerem_2pet,curated:cinerem,False,cinerem,ashes,ashes
 curated:civitates_2pet,curated:civitates,False,civitates,cities,cities
-curated:cognitionem_2pet,curated:cognitionem_acts,False,cognitionem,examination,examination
 curated:cognoscere_2pet,curated:cognoscere_tob,False,cognoscere,to know,to know
 curated:complacui_2pet,curated:complacui_2sam,False,complacui,I pleased,I pleased
 curated:concupiscentia_2pet,curated:concupiscentia_tob,False,concupiscentia,lust,lust
@@ -111,7 +110,7 @@ curated:deliciis_2pet,curated:deliciis_2sam,False,deliciis,delights,delights
 curated:delicti_2pet,curated:delicti,False,delicti,of the offense (guilt),of the offense (guilt)
 curated:delictorum_2pet,curated:delictorum_ps,False,delictorum,of sins (offenses),of sins (offenses)
 curated:deo_2pet,curated:deo_god,False,Deo,God,God
-curated:depositio_2pet,curated:depositio_1pet,False,depositio,putting on deposit,putting on deposit
+curated:depositio_2pet,curated:depositio_1pet,False,depositio,putting away,putting away
 curated:derelinquentes_2pet,curated:derelinquentes_2chr,False,derelinquentes,leave behind,leave behind
 curated:desideriis_2pet,curated:desideriis_ps,False,desideriis,desires,desires
 curated:deteriora_2pet,curated:deteriora_wis,False,deteriora,worse,worse
@@ -409,13 +408,11 @@ curated:reversus_2pet,curated:reversus,False,reversus,returned,returned
 curated:reverti_2pet,curated:reverti,False,reverti,to return,to return
 curated:rursus_2pet,curated:rursus,False,rursus,again,again
 curated:salutem_2pet,curated:salutem_1sam,False,salutem,deliverance,deliverance
-curated:salvatoris_2pet,curated:salvatoris_isa,False,Salvatoris,of savior,of savior
 curated:sapientiam_2pet,curated:sapientiam,False,sapientiam,wisdom,wisdom
 curated:scientes_2pet,curated:scientes,False,scientes,knowing,knowing
 curated:scientiam_2pet,curated:scientiam_2chr,False,scientiam,skill,skill
 curated:scribo_2pet,curated:scribo_1cor,False,scribo,I write,I write
 curated:scripsit_2pet,curated:scripsit,False,scripsit,wrote,wrote
-curated:scripturae_2pet,curated:scripturae_1macc,False,Scripturæ,writing,writing
 curated:se_2pet,curated:se_himself,False,se,himself,himself
 curated:secundam_2pet,curated:secundam_3kgs,False,secundam,second,second
 curated:secundum_2pet,curated:secundum_ps,False,secundum,according to,according to
