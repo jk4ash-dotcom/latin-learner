@@ -148,7 +148,7 @@ class PsalmsPackTest(unittest.TestCase):
             self.assertIn("senses", GLOSSES[gid], gid)
         self.assertEqual(3435, len(ids & earlier))
         self.assertEqual(5813, len(ids))
-        self.assertEqual(61101, len(GLOSSES))
+        self.assertEqual(61131, len(GLOSSES))
 
     def test_every_token_has_a_reviewed_gloss_and_a_phonetic(self):
         for w in words(PS):
@@ -221,7 +221,7 @@ class PsalmsPackTest(unittest.TestCase):
         book = next(b for b in books if b["osis"] == "Ps")
         self.assertEqual(("Psalms", 20, 150, 2527, "data/books/Ps.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
         self.assertEqual(("0.1.71-poc", "0.1.71-poc", 64, 34670, 0, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"], CATALOG["totals"]["phoneticPending"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)"))
         self.assertEqual("0.1.41-poc", PS["meta"]["version"])
 
     def test_future_perfect_tokens_read_will_have_with_the_exact_note(self):

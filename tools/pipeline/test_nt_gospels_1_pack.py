@@ -81,7 +81,7 @@ class NtGospels1PackTest(unittest.TestCase):
         self.assertEqual(64, len(CATALOG["books"]))
         self.assertEqual(64, CATALOG["totals"]["books"])
         self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61101, CATALOG["totals"]["glosses"])
+        self.assertEqual(61131, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         for osis, spec in BOOKS.items():

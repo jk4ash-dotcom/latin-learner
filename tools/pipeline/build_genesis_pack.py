@@ -14253,15 +14253,15 @@ MACCABEES_ROWS = {
     "1 Corinthians": ("1corinthians_scriba_final.json", "ade950fb8dcb094413a8d3442119e5bd5e4092753cb95ca36bf8e8aa6b2b0249", 2008),
     "2 Corinthians": ("2corinthians_scriba_final.json", "6af9ef8dab165d5e97b447c431cb34bb9c3cdedca5241f1e07ea6f0f9f0d06fa", 1478),
     "Galatians": ("galatians_scriba_final.json", "84635e30a143c7c70e23a910fff415fb8a2bc718949ffd8cc263fc5272b99597", 891),
-    "Ephesians": ("ephesians_scriba_final.json", "39dea6173854fcb4f36a17efc0a9a337a0ea40fae3ec1c8fb5df32c7d20f7040", 900),
-    "Philippians": ("philippians_scriba_final.json", "3958de8a65eeb1bb00091a10eefff6fb84ea0c81e76e932476b0dadb039cd182", 700),
-    "Colossians": ("colossians_scriba_final.json", "b3b8c0df800ef6bb4df4f15523dea4e485709b11d61894fd7136bc098b2e837c", 687),
-    "1 Thessalonians": ("1thessalonians_scriba_final.json", "4d5055c34ee4e69aa0fb965c925b9e70e91fef47b23a5abeade4fa96c31f915f", 563),
-    "2 Thessalonians": ("2thessalonians_scriba_final.json", "8c791ff4c76f34ab47fda453ad51503312563c6ce4bd26be59a958a00ba6f603", 382),
-    "1 Timothy": ("1timothy_scriba_final.json", "3ad3d5209fe7eea41ef7ea3097c8ef3f7f3188d22421f11b0681d8229706b292", 824),
-    "2 Timothy": ("2timothy_scriba_final.json", "d87bb643366c3eee080294f922b28697a39112a4c109f4492f5b593618c89385", 657),
-    "Titus": ("titus_scriba_final.json", "102ac41a671392f8cc8fc5b7c712c1858bcb4f21c42a1035c5c994c6dcc2bbe3", 401),
-    "Philemon": ("philemon_scriba_final.json", "1361b940662505cdd68b2f06918a20a23e551f1d023f52091d097811c8715e08", 195),
+    "Ephesians": ("ephesians_scriba_final.json", "f0398b24f5b0425614fba56de22284e33263fbc9478ea0c8aefaf3a8ca56ac95", 901),
+    "Philippians": ("philippians_scriba_final.json", "060c22382e10a7cce5cb8bda528325b2e5ca36fa482bbd8ee671c5ae9482fef7", 700),
+    "Colossians": ("colossians_scriba_final.json", "bc4d4265e7b4b16ef4c149411fc4c07b2a96c795a6dc409f52f7efbb0e78eb67", 687),
+    "1 Thessalonians": ("1thessalonians_scriba_final.json", "f5a8ae1cc11e10999ad98adf7ef343649338d78b88469d8e83b3abb7e317554d", 563),
+    "2 Thessalonians": ("2thessalonians_scriba_final.json", "85276058aab7a14b89e9110424ec080d1d73071180b7a40ffccb98e21e6ca9c7", 382),
+    "1 Timothy": ("1timothy_scriba_final.json", "f3fe4f9faf890b0827bedaf90a155ace21b63c30b855025efb0011428e5bd6b0", 824),
+    "2 Timothy": ("2timothy_scriba_final.json", "fba5bc05035c2ba245eb7ff8a4f19de5b117174810b325497294f41ad2fe49a6", 657),
+    "Titus": ("titus_scriba_final.json", "37b9cec93f6a414f5269e2eef65af88c3af5b82c1acc3bf2bf233c644915ac9b", 401),
+    "Philemon": ("philemon_scriba_final.json", "e455aee7e3a756530c9b34bac27e4d0f0787c736509785c9b749afc02692061a", 195),
 }
 
 
@@ -14899,7 +14899,7 @@ def build(out_root: Path = ROOT):
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
         "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {

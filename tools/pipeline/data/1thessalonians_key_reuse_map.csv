@@ -16,7 +16,6 @@ curated:adventu_4kgs,curated:adventu_4kgs,False
 curated:adventum,curated:adventum,False
 curated:adversantur_ps,curated:adversantur_ps,False
 curated:aedificate,curated:aedificate,False
-curated:aera_2macc,curated:aera_2macc,False
 curated:agatis_2macc,curated:agatis_2macc,False
 curated:agimus_2macc,curated:agimus_2macc,False
 curated:agite,curated:agite,False
@@ -174,8 +173,8 @@ curated:gaudemus_2cor,curated:gaudemus_2cor,False
 curated:gaudete_isa,curated:gaudete_isa,False
 curated:gaudio,curated:gaudio,False
 curated:gaudium_1chr,curated:gaudium_1chr,False
-curated:gentes,curated:gentes,False
-curated:gentibus,curated:gentibus,False
+curated:gentes_eph,curated:gentes_eph,False
+curated:gentibus_eph,curated:gentibus_eph,False
 curated:gloria,curated:gloria,False
 curated:gloriam,curated:gloriam,False
 curated:gratia_rom,curated:gratia_rom,False
@@ -306,7 +305,6 @@ curated:oneri,curated:oneri,False
 curated:operam,curated:operam,False
 curated:operantes_ps,curated:operantes_ps,False
 curated:operatur_job,curated:operatur_job,False
-curated:operemini,curated:operemini,False
 curated:operis,curated:operis,False
 curated:oporteat_ezra,curated:oporteat_ezra,False
 curated:opus_num,curated:opus_num,False
@@ -386,7 +384,7 @@ curated:sancti,curated:sancti,False
 curated:sanctificatio,curated:sanctificatio,False
 curated:sanctificatione,curated:sanctificatione,False
 curated:sanctificationem,curated:sanctificationem,False
-curated:sanctis,curated:sanctis,False
+curated:sanctis_eph,curated:sanctis_eph,False
 curated:sanctitate,curated:sanctitate,False
 curated:sanctum,curated:sanctum,False
 curated:satanas_matt,curated:satanas_matt,False

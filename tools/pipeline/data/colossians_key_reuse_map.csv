@@ -9,7 +9,7 @@ curated:abundanter_tob,curated:abundanter_tob,False
 curated:abundantes_ps,curated:abundantes_ps,False
 curated:accepisti_4kgs,curated:accepisti_4kgs,False
 curated:accepistis_mal,curated:accepistis_mal,False
-curated:acceptio_2chr,curated:acceptio_2chr,False
+curated:acceptio_eph,curated:acceptio_eph,False
 curated:accipietis,curated:accipietis,False
 curated:actibus_luke,curated:actibus_luke,False
 curated:actione_2cor,curated:actione_2cor,False
@@ -19,7 +19,7 @@ curated:adjutores_1macc,curated:adjutores_1macc,False
 curated:adversus,curated:adversus,False
 curated:aequum,curated:aequum,False
 curated:affigens,curated:affigens,False
-curated:agentes,curated:agentes,False
+curated:agentes_eph,curated:agentes_eph,False
 curated:agimus_2macc,curated:agimus_2macc,False
 curated:agnitione_sir,curated:agnitione_sir,False
 curated:agnitionem_sir,curated:agnitionem_sir,False
@@ -214,9 +214,7 @@ curated:gaudens_prov,curated:gaudens_prov,False
 curated:gaudeo_john,curated:gaudeo_john,False
 curated:gaudio,curated:gaudio,False
 curated:generationibus,curated:generationibus,False
-curated:gentibus,curated:gentibus,False
-curated:gentilis_2macc,curated:gentilis_2macc,False
-curated:gessit_3kgs,curated:gessit_3kgs,False
+curated:gentibus_eph,curated:gentibus_eph,False
 curated:gloria,curated:gloria,False
 curated:gloriae,curated:gloriae,False
 curated:gratia_rom,curated:gratia_rom,False
@@ -449,7 +447,7 @@ curated:salutat_rom,curated:salutat_rom,False
 curated:salutate_matt,curated:salutate_matt,False
 curated:salutatio_luke,curated:salutatio_luke,False
 curated:sancti,curated:sancti,False
-curated:sanctis,curated:sanctis,False
+curated:sanctis_eph,curated:sanctis_eph,False
 curated:sanctorum,curated:sanctorum,False
 curated:sanctos,curated:sanctos,False
 curated:sanguinem_2chr,curated:sanguinem_2chr,False

@@ -7,8 +7,7 @@ curated:accipiens,curated:accipiens,False
 curated:ad_to,curated:ad_to,False
 curated:adduc_1sam,curated:adduc_1sam,False
 curated:adventum,curated:adventum,False
-curated:aerarius_isa,curated:aerarius_isa,False
-curated:affectione_rom,curated:affectione_rom,False
+curated:affectione_phil,curated:affectione_phil,False
 curated:affer_3kgs,curated:affer_3kgs,False
 curated:affuit,curated:affuit,False
 curated:ago_job,curated:ago_job,False
@@ -60,7 +59,6 @@ curated:cognovit,curated:cognovit,False
 curated:confortare,curated:confortare,False
 curated:confortavit,curated:confortavit,False
 curated:conscientia_eccl,curated:conscientia_eccl,False
-curated:consequantur_rom,curated:consequantur_rom,False
 curated:consummavi_john,curated:consummavi_john,False
 curated:contendere_job,curated:contendere_job,False
 curated:contumeliam_1chr,curated:contumeliam_1chr,False
@@ -176,7 +174,7 @@ curated:fuge_prov,curated:fuge_prov,False
 curated:fuit_num,curated:fuit_num,False
 curated:fundamentum,curated:fundamentum,False
 curated:gaudio,curated:gaudio,False
-curated:gentes,curated:gentes,False
+curated:gentes_eph,curated:gentes_eph,False
 curated:gloria,curated:gloria,False
 curated:gratia_rom,curated:gratia_rom,False
 curated:gratiam_rom,curated:gratiam_rom,False
@@ -418,7 +416,7 @@ curated:saeculum,curated:saeculum,False
 curated:saepe_ps,curated:saepe_ps,False
 curated:salutant_rom,curated:salutant_rom,False
 curated:salutem_phil,curated:salutem_phil,False
-curated:salvatoris_isa,curated:salvatoris_isa,False
+curated:salvatoris_1tim,curated:salvatoris_1tim,False
 curated:salvum,curated:salvum,False
 curated:sancta,curated:sancta,False
 curated:sanctificatum,curated:sanctificatum,False
@@ -428,7 +426,7 @@ curated:scientiam_2chr,curated:scientiam_2chr,False
 curated:scio,curated:scio,False
 curated:scis,curated:scis,False
 curated:scito,curated:scito,False
-curated:scriptura,curated:scriptura,False
+curated:scriptura_1tim,curated:scriptura_1tim,False
 curated:se_himself,curated:se_himself,False
 curated:sectare_1tim,curated:sectare_1tim,False
 curated:secundum_ps,curated:secundum_ps,False

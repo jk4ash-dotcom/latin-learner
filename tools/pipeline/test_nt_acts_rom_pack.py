@@ -89,7 +89,7 @@ class NtActsRomPackTest(unittest.TestCase):
         self.assertEqual(64, len(CATALOG["books"]))
         self.assertEqual(64, CATALOG["totals"]["books"])
         self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61101, CATALOG["totals"]["glosses"])
+        self.assertEqual(61131, CATALOG["totals"]["glosses"])
         self.assertEqual(592024, CATALOG["totals"]["glossHits"])
         self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])

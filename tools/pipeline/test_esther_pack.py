@@ -150,7 +150,7 @@ class EstherPackTest(unittest.TestCase):
         book = next(b for b in books if b["osis"] == "Esth")
         self.assertEqual(("Esther", 18, 16, 275, "data/books/Esth.json.gz"), (book["title"], book["order"], book["chapters"], book["verses"], book["assetGz"]))
         self.assertEqual(("0.1.71-poc", "0.1.71-poc", 64, 34670, 0), (B.PACK_VERSION, CATALOG["version"], CATALOG["totals"]["books"], CATALOG["totals"]["verses"], CATALOG["totals"]["glossStubs"]))
-        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)"))
         self.assertEqual("0.1.39-poc", ESTHER["meta"]["version"])
         self.assertEqual(("Esth", "Esther"), (ESTHER["meta"]["book"], ESTHER["meta"]["title"]))
         self.assertTrue(all(v["id"] == f"Esth.{v['chapter']}.{v['verse']}" for v in ESTHER["verses"]))

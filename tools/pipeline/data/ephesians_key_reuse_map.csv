@@ -3,7 +3,6 @@ curated:a_from,curated:a_from,False
 curated:ab_from,curated:ab_from,False
 curated:absconditi_1sam,curated:absconditi_1sam,False
 curated:abundantes_ps,curated:abundantes_ps,False
-curated:acceptio_2chr,curated:acceptio_2chr,False
 curated:accessum_2macc,curated:accessum_2macc,False
 curated:accipite,curated:accipite,False
 curated:acquisitionis_bar,curated:acquisitionis_bar,False
@@ -13,13 +12,9 @@ curated:adhaerebit,curated:adhaerebit,False
 curated:adimpletur_hab,curated:adimpletur_hab,False
 curated:advenae,curated:advenae,False
 curated:adversus,curated:adversus,False
-curated:aedificatio_sir,curated:aedificatio_sir,False
-curated:aedificationem_rom,curated:aedificationem_rom,False
-curated:aeris_deu,curated:aeris_deu,False
 curated:aetatis,curated:aetatis,False
 curated:agam,curated:agam,False
 curated:agens,curated:agens,False
-curated:agentes,curated:agentes,False
 curated:agnitione_sir,curated:agnitione_sir,False
 curated:agnitionis_wis,curated:agnitionis_wis,False
 curated:alienati_ps,curated:alienati_ps,False
@@ -72,7 +67,6 @@ curated:bonus_3kgs,curated:bonus_3kgs,False
 curated:brevi_job,curated:brevi_job,False
 curated:caelis_1sam,curated:caelis_1sam,False
 curated:caelos_1chr,curated:caelos_1chr,False
-curated:calceati_isa,curated:calceati_isa,False
 curated:cantantes_1sam,curated:cantantes_1sam,False
 curated:canticis,curated:canticis,False
 curated:captivam_4kgs,curated:captivam_4kgs,False
@@ -195,7 +189,6 @@ curated:donec,curated:donec,False
 curated:donum,curated:donum,False
 curated:duo,curated:duo,False
 curated:duos,curated:duos,False
-curated:duxit_took_4kgs,curated:duxit_took_4kgs,False
 curated:ea_it,curated:ea_it,False
 curated:eam_it,curated:eam_it,False
 curated:ecclesia_1cor,curated:ecclesia_1cor,False
@@ -274,8 +267,6 @@ curated:futuro_matt,curated:futuro_matt,False
 curated:galeam_1sam,curated:galeam_1sam,False
 curated:generationes_num,curated:generationes_num,False
 curated:generationibus,curated:generationibus,False
-curated:gentes,curated:gentes,False
-curated:gentibus,curated:gentibus,False
 curated:genua,curated:genua,False
 curated:gladium_2chr,curated:gladium_2chr,False
 curated:gloria,curated:gloria,False
@@ -599,7 +590,6 @@ curated:salvator_2sam,curated:salvator_2sam,False
 curated:sancta,curated:sancta,False
 curated:sancti,curated:sancti,False
 curated:sanctificaret_isa,curated:sanctificaret_isa,False
-curated:sanctis,curated:sanctis,False
 curated:sanctitate,curated:sanctitate,False
 curated:sanctorum,curated:sanctorum,False
 curated:sanctos,curated:sanctos,False
@@ -628,7 +618,6 @@ curated:sermo_num,curated:sermo_num,False
 curated:servare,curated:servare,False
 curated:servi_lev,curated:servi_lev,False
 curated:servientes,curated:servientes,False
-curated:servitus_gal,curated:servitus_gal,False
 curated:servus_num,curated:servus_num,False
 curated:si_if,curated:si_if,False
 curated:sibi_for_himself,curated:sibi_for_himself,False

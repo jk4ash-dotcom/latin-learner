@@ -46,12 +46,12 @@ BOOKS = {
         "distinct": 882,
         "curated": 2146,
         "whitaker": 4,
-        "reused": 774,
-        "new": 126,
-        "rows": 900,
+        "reused": 763,
+        "new": 138,
+        "rows": 901,
         "greek_checks": 19,
         "meta_gaps": 0,
-        "sha": "39dea6173854fcb4f36a17efc0a9a337a0ea40fae3ec1c8fb5df32c7d20f7040",
+        "sha": "f0398b24f5b0425614fba56de22284e33263fbc9478ea0c8aefaf3a8ca56ac95",
     },
     "Phil": {
         "name": "philippians",
@@ -65,12 +65,12 @@ BOOKS = {
         "distinct": 691,
         "curated": 1553,
         "whitaker": 5,
-        "reused": 597,
-        "new": 103,
+        "reused": 596,
+        "new": 104,
         "rows": 700,
         "greek_checks": 18,
         "meta_gaps": 0,
-        "sha": "3958de8a65eeb1bb00091a10eefff6fb84ea0c81e76e932476b0dadb039cd182",
+        "sha": "060c22382e10a7cce5cb8bda528325b2e5ca36fa482bbd8ee671c5ae9482fef7",
     },
     "Col": {
         "name": "colossians",
@@ -84,12 +84,12 @@ BOOKS = {
         "distinct": 669,
         "curated": 1464,
         "whitaker": 0,
-        "reused": 583,
-        "new": 104,
+        "reused": 581,
+        "new": 106,
         "rows": 687,
         "greek_checks": 21,
         "meta_gaps": 0,
-        "sha": "b3b8c0df800ef6bb4df4f15523dea4e485709b11d61894fd7136bc098b2e837c",
+        "sha": "bc4d4265e7b4b16ef4c149411fc4c07b2a96c795a6dc409f52f7efbb0e78eb67",
     },
     "1Thess": {
         "name": "1thessalonians",
@@ -103,12 +103,12 @@ BOOKS = {
         "distinct": 555,
         "curated": 1403,
         "whitaker": 1,
-        "reused": 497,
-        "new": 66,
+        "reused": 495,
+        "new": 68,
         "rows": 563,
         "greek_checks": 13,
         "meta_gaps": 5,
-        "sha": "4d5055c34ee4e69aa0fb965c925b9e70e91fef47b23a5abeade4fa96c31f915f",
+        "sha": "f5a8ae1cc11e10999ad98adf7ef343649338d78b88469d8e83b3abb7e317554d",
     },
     "2Thess": {
         "name": "2thessalonians",
@@ -122,12 +122,12 @@ BOOKS = {
         "distinct": 375,
         "curated": 751,
         "whitaker": 0,
-        "reused": 328,
-        "new": 54,
+        "reused": 327,
+        "new": 55,
         "rows": 382,
         "greek_checks": 12,
         "meta_gaps": 1,
-        "sha": "8c791ff4c76f34ab47fda453ad51503312563c6ce4bd26be59a958a00ba6f603",
+        "sha": "85276058aab7a14b89e9110424ec080d1d73071180b7a40ffccb98e21e6ca9c7",
     },
     "1Tim": {
         "name": "1timothy",
@@ -141,12 +141,12 @@ BOOKS = {
         "distinct": 818,
         "curated": 1589,
         "whitaker": 2,
-        "reused": 663,
-        "new": 161,
+        "reused": 656,
+        "new": 168,
         "rows": 824,
         "greek_checks": 16,
         "meta_gaps": 0,
-        "sha": "3ad3d5209fe7eea41ef7ea3097c8ef3f7f3188d22421f11b0681d8229706b292",
+        "sha": "f3fe4f9faf890b0827bedaf90a155ace21b63c30b855025efb0011428e5bd6b0",
     },
     "2Tim": {
         "name": "2timothy",
@@ -160,12 +160,12 @@ BOOKS = {
         "distinct": 647,
         "curated": 1170,
         "whitaker": 0,
-        "reused": 526,
-        "new": 131,
+        "reused": 524,
+        "new": 133,
         "rows": 657,
         "greek_checks": 18,
         "meta_gaps": 0,
-        "sha": "d87bb643366c3eee080294f922b28697a39112a4c109f4492f5b593618c89385",
+        "sha": "fba5bc05035c2ba245eb7ff8a4f19de5b117174810b325497294f41ad2fe49a6",
     },
     "Titus": {
         "name": "titus",
@@ -179,12 +179,12 @@ BOOKS = {
         "distinct": 396,
         "curated": 659,
         "whitaker": 4,
-        "reused": 340,
-        "new": 61,
+        "reused": 338,
+        "new": 63,
         "rows": 401,
         "greek_checks": 11,
         "meta_gaps": 0,
-        "sha": "102ac41a671392f8cc8fc5b7c712c1858bcb4f21c42a1035c5c994c6dcc2bbe3",
+        "sha": "37b9cec93f6a414f5269e2eef65af88c3af5b82c1acc3bf2bf233c644915ac9b",
     },
     "Phlm": {
         "name": "philemon",
@@ -198,12 +198,12 @@ BOOKS = {
         "distinct": 192,
         "curated": 320,
         "whitaker": 2,
-        "reused": 171,
-        "new": 24,
+        "reused": 170,
+        "new": 25,
         "rows": 195,
         "greek_checks": 5,
         "meta_gaps": 0,
-        "sha": "1361b940662505cdd68b2f06918a20a23e551f1d023f52091d097811c8715e08",
+        "sha": "e455aee7e3a756530c9b34bac27e4d0f0787c736509785c9b749afc02692061a",
     },
 }
 
@@ -229,7 +229,7 @@ class NtPaulRestPackTest(unittest.TestCase):
         self.assertEqual(64, len(CATALOG["books"]))
         self.assertEqual(64, CATALOG["totals"]["books"])
         self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61101, CATALOG["totals"]["glosses"])
+        self.assertEqual(61131, CATALOG["totals"]["glosses"])
         self.assertEqual(592024, CATALOG["totals"]["glossHits"])
         self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
@@ -398,6 +398,86 @@ class NtPaulRestPackTest(unittest.TestCase):
         self.assertEqual([], comments)
         for test_file in (ROOT / "tools" / "pipeline").glob("test_*.py"):
             self.assertNotIn(b"\x08", test_file.read_bytes(), test_file.name)
+
+    def test_r2_critic_fixes(self):
+        self.assertTrue(CATALOG["navOrder"].endswith("1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)"))
+        token_checks = {
+            ("Eph", "Eph.2.21", 3): ("curated:aedificatio_eph", "building"),
+            ("Eph", "Eph.4.12", 7): ("curated:aedificationem_eph", "edifying, edification"),
+            ("Eph", "Eph.4.16", 21): ("curated:aedificationem_eph", "edifying, edification"),
+            ("Eph", "Eph.4.29", 13): ("curated:aedificationem_eph", "edifying, edification"),
+            ("Eph", "Eph.2.2", 11): ("curated:aeris_eph", "of the air"),
+            ("1Thess", "1Thess.4.17", 15): ("curated:aera_1thess", "air"),
+            ("Phlm", "Phlm.1.22", 11): ("curated:donari_phlm", "to be given, granted"),
+            ("Eph", "Eph.4.28", 19): ("curated:patienti_eph", "suffering, in need"),
+            ("1Thess", "1Thess.4.11", 12): ("curated:operemini_1thess", "you (pl.) should work"),
+            ("Titus", "Titus.1.9", 14): ("curated:sana_titus", "sound"),
+            ("1Tim", "1Tim.6.3", 6): ("curated:acquiescit_1tim", "consents, agrees"),
+            ("Eph", "Eph.5.20", 1): ("curated:agentes_eph", "giving (thanks)"),
+            ("Col", "Col.1.12", 1): ("curated:agentes_eph", "giving (thanks)"),
+            ("Col", "Col.3.17", 15): ("curated:agentes_eph", "giving (thanks)"),
+            ("2Thess", "2Thess.3.11", 11): ("curated:agentes_2thess", "acting, meddling"),
+            ("Titus", "Titus.3.3", 17): ("curated:agentes_titus", "living"),
+            ("2Tim", "2Tim.4.14", 1): ("curated:aerarius_2tim", "coppersmith"),
+            ("2Tim", "2Tim.2.10", 9): ("curated:consequantur_2tim", "they may obtain"),
+            ("1Tim", "1Tim.1.19", 4): ("curated:conscientiam_1tim", "conscience"),
+            ("1Tim", "1Tim.4.2", 8): ("curated:conscientiam_1tim", "conscience"),
+            ("Eph", "Eph.2.2", 19): ("curated:diffidentiae_eph", "unbelief"),
+            ("Eph", "Eph.5.6", 13): ("curated:diffidentiae_eph", "unbelief"),
+            ("1Tim", "1Tim.2.2", 16): ("curated:pietate_1tim", "piety, godliness"),
+            ("1Tim", "1Tim.5.18", 2): ("curated:scriptura_1tim", "scripture"),
+            ("2Tim", "2Tim.3.16", 1): ("curated:scriptura_1tim", "scripture"),
+            ("2Tim", "2Tim.1.6", 7): ("curated:gratiam_c1v6_2tim", "grace"),
+            ("Eph", "Eph.1.1", 8): ("curated:sanctis_eph", "saints"),
+            ("Eph", "Eph.3.5", 12): ("curated:sanctis_c3v5_eph", "holy"),
+            ("Phil", "Phil.1.1", 7): ("curated:sanctis_eph", "saints"),
+            ("Col", "Col.1.2", 4): ("curated:sanctis_eph", "saints"),
+            ("1Thess", "1Thess.3.13", 21): ("curated:sanctis_eph", "saints"),
+            ("2Thess", "2Thess.1.10", 4): ("curated:sanctis_eph", "saints"),
+            ("1Tim", "1Tim.3.3", 9): ("curated:cupidum_1tim", "covetous, greedy"),
+            ("Titus", "Titus.1.7", 20): ("curated:cupidum_1tim", "covetous, greedy"),
+            ("Phil", "Phil.1.18", 4): ("curated:modo_phil", "means, way"),
+            ("2Thess", "2Thess.2.3", 5): ("curated:modo_2thess", "means, way"),
+            ("Eph", "Eph.5.5", 14): ("curated:servitus_eph", "service"),
+            ("Col", "Col.3.5", 18): ("curated:servitus_c3v5_col", "service"),
+            ("Eph", "Eph.6.15", 1): ("curated:calceati_eph", "shod"),
+            ("Phil", "Phil.2.20", 7): ("curated:affectione_phil", "affection"),
+            ("2Tim", "2Tim.3.3", 1): ("curated:affectione_phil", "affection"),
+            ("Col", "Col.3.25", 8): ("curated:gessit_col", "did"),
+            ("Eph", "Eph.6.9", 20): ("curated:acceptio_eph", "respect (of persons)"),
+            ("Col", "Col.3.25", 13): ("curated:acceptio_eph", "respect (of persons)"),
+            ("Eph", "Eph.4.8", 7): ("curated:duxit_eph", "led"),
+            ("1Tim", "1Tim.5.9", 3): ("curated:minus_1tim", "less"),
+            ("Eph", "Eph.2.11", 7): ("curated:gentes_eph", "Gentiles"),
+            ("Eph", "Eph.3.1", 10): ("curated:gentibus_eph", "Gentiles"),
+            ("Col", "Col.3.11", 3): ("curated:gentilis_col", "Gentile"),
+            ("1Tim", "1Tim.2.7", 13): ("curated:gentium_1tim", "of the Gentiles"),
+            ("2Tim", "2Tim.1.11", 10): ("curated:gentium_c1v11_2tim", "of the Gentiles"),
+            ("Eph", "Eph.1.6", 11): ("curated:filio_c1v6_eph", "to the Son"),
+            ("1Tim", "1Tim.1.1", 7): ("curated:salvatoris_1tim", "of the Saviour"),
+            ("2Tim", "2Tim.1.10", 6): ("curated:salvatoris_1tim", "of the Saviour"),
+            ("Titus", "Titus.1.3", 14): ("curated:salvatoris_1tim", "of the Saviour"),
+            ("Titus", "Titus.2.11", 4): ("curated:salvatoris_c2v11_titus", "of the Saviour"),
+        }
+        for (osis, vid, idx), (expected_gid, expected_prim) in token_checks.items():
+            verse = next(v for v in PACKS[osis]["verses"] if v["id"] == vid)
+            w = verse["words"][idx]
+            self.assertEqual(expected_gid, w["glossId"], (vid, idx))
+            self.assertEqual(expected_prim, GLOSSES[w["glossId"]]["primary"], (vid, idx))
+        def_checks = {
+            "curated:adolescentiores_1tim": "adolescens;",
+            "curated:cancer_2tim": "cancer;",
+            "curated:comparticipes_eph": "comparticeps;",
+            "curated:incontinentes_2tim": "incontinens;",
+            "curated:inquietos_1thess": "inquietus;",
+            "curated:notate_2thess": "noto;",
+            "curated:patienti_eph": "patior;",
+            "curated:principatibus_eph": "principatus;",
+            "curated:sanguinem_c1v14_col": "sanguis; noun m. acc. sg.",
+            "curated:presbyterum_1tim": "presbyter; noun m. acc. sg.",
+        }
+        for gid, prefix in def_checks.items():
+            self.assertTrue((GLOSSES[gid].get("definition") or "").startswith(prefix), (gid, GLOSSES[gid].get("definition")))
 
 
 if __name__ == "__main__":

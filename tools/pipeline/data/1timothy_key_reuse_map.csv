@@ -7,7 +7,6 @@ curated:ac,curated:ac,False
 curated:acceptione_sir,curated:acceptione_sir,False
 curated:acceptum_wis,curated:acceptum_wis,False
 curated:accusationem_ezra,curated:accusationem_ezra,False
-curated:acquiescit_prov,curated:acquiescit_prov,False
 curated:acquirent_ps,curated:acquirent_ps,False
 curated:actione_2cor,curated:actione_2cor,False
 curated:actiones_2cor,curated:actiones_2cor,False
@@ -85,7 +84,6 @@ curated:confessionem_ezra,curated:confessionem_ezra,False
 curated:confessus,curated:confessus,False
 curated:confortavit,curated:confortavit,False
 curated:conscientia_eccl,curated:conscientia_eccl,False
-curated:conscientiam_acts,curated:conscientiam_acts,False
 curated:consecutus,curated:consecutus,False
 curated:contemnant_esth,curated:contemnant_esth,False
 curated:contemnat_jdt,curated:contemnat_jdt,False
@@ -233,8 +231,7 @@ curated:fuit_num,curated:fuit_num,False
 curated:fundamentum,curated:fundamentum,False
 curated:futurum_1chr,curated:futurum_1chr,False
 curated:generationem,curated:generationem,False
-curated:gentibus,curated:gentibus,False
-curated:gentium,curated:gentium,False
+curated:gentibus_eph,curated:gentibus_eph,False
 curated:gloria,curated:gloria,False
 curated:gloriae,curated:gloriae,False
 curated:gradum_2chr,curated:gradum_2chr,False
@@ -350,7 +347,6 @@ curated:militiam,curated:militiam,False
 curated:minister,curated:minister,False
 curated:ministerio,curated:ministerio,False
 curated:ministrent_num,curated:ministrent_num,False
-curated:minus_3kgs,curated:minus_3kgs,False
 curated:misericordiam_2sam,curated:misericordiam_2sam,False
 curated:modestum_2macc,curated:modestum_2macc,False
 curated:modico_ps,curated:modico_ps,False
@@ -444,7 +440,6 @@ curated:perditionem,curated:perditionem,False
 curated:perjuris_mal,curated:perjuris_mal,False
 curated:permanserit_sir,curated:permanserit_sir,False
 curated:permitto,curated:permitto,False
-curated:pietate_sir,curated:pietate_sir,False
 curated:pietatem_sir,curated:pietatem_sir,False
 curated:pietatis_bar,curated:pietatis_bar,False
 curated:pilato_matt,curated:pilato_matt,False
@@ -520,7 +515,6 @@ curated:saeculi_ps,curated:saeculi_ps,False
 curated:saeculorum_tob,curated:saeculorum_tob,False
 curated:salvabitur,curated:salvabitur,False
 curated:salvator_2sam,curated:salvator_2sam,False
-curated:salvatoris_isa,curated:salvatoris_isa,False
 curated:salvos_4kgs,curated:salvos_4kgs,False
 curated:salvum,curated:salvum,False
 curated:sanae_mark,curated:sanae_mark,False
@@ -534,7 +528,6 @@ curated:sciens,curated:sciens,False
 curated:scientiae_prov,curated:scientiae_prov,False
 curated:scimus,curated:scimus,False
 curated:scribo_1cor,curated:scribo_1cor,False
-curated:scriptura,curated:scriptura,False
 curated:se_himself,curated:se_himself,False
 curated:sectantes_rom,curated:sectantes_rom,False
 curated:secundum_ps,curated:secundum_ps,False
