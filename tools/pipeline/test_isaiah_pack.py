@@ -34,7 +34,7 @@ class IsaiahPackTest(unittest.TestCase):
         self.assertEqual("0.1.73-poc", CATALOG["version"])
         self.assertEqual(73, CATALOG["totals"]["books"])
         self.assertEqual(35809, CATALOG["totals"]["verses"])
-        self.assertEqual(62585, CATALOG["totals"]["glosses"])
+        self.assertEqual(62667, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertEqual(177, CATALOG["totals"]["englishGaps"])

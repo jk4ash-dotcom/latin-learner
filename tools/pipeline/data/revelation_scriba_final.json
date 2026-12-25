@@ -4,9 +4,9 @@
   "version": "0.1.73-poc",
   "tradition": "Clementine Vulgate (Revelation)",
   "greekSweepSha256": "784ecfb9bf28f80d15de8220f1494ca01632e18803165d7545e0c142b8d63ad7",
-  "rowCount": 2196,
-  "reusedRows": 1732,
-  "newRows": 464,
+  "rowCount": 2213,
+  "reusedRows": 1667,
+  "newRows": 546,
   "sourceChecks": 36,
   "fpTokens": 29,
   "fpExemptPsubj": [
@@ -2535,37 +2535,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:altari_1chr",
-      "surface": "altari",
-      "surfaceForms": [
-        "altari"
-      ],
-      "firstRef": "Rev.14.18",
-      "occurrencesRev": 2,
-      "tokenRefs": "14.18#5 16.7#4",
-      "lemma": "altare",
-      "parse": "noun n. dat. sg.",
-      "proposedPrimary": "for the altar",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (1 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:altari_1chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.18, 16.7",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "for the altar"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:altaris",
       "surface": "altaris",
       "surfaceForms": [
@@ -2686,37 +2655,6 @@
       "sourceCheck": "",
       "senses": [
         "height"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:altum",
-      "surface": "altum",
-      "surfaceForms": [
-        "altum"
-      ],
-      "firstRef": "Rev.21.10",
-      "occurrencesRev": 2,
-      "tokenRefs": "21.10#9 21.12#5",
-      "lemma": "altum",
-      "parse": "noun n. acc. sg.",
-      "proposedPrimary": "the height (on high)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Judges); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:altum",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "21.10, 21.12",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "the height (on high)"
       ]
     },
     {
@@ -2872,37 +2810,6 @@
       "sourceCheck": "",
       "senses": [
         "walks"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:ambulet",
-      "surface": "ambulet",
-      "surfaceForms": [
-        "ambulet"
-      ],
-      "firstRef": "Rev.16.15",
-      "occurrencesRev": 1,
-      "tokenRefs": "16.15#13",
-      "lemma": "ambulo",
-      "parse": "pres. subj. 3 sg.",
-      "proposedPrimary": "(whether) he will walk",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:ambulet",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "16.15",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "(whether) he will walk"
       ]
     },
     {
@@ -3131,8 +3038,8 @@
         "angeli"
       ],
       "firstRef": "Rev.1.20",
-      "occurrencesRev": 14,
-      "tokenRefs": "1.20#14 7.11#2 8.4#9 8.6#2 9.15#4 10.7#5 10.8#17 10.10#5 12.7#9 12.7#18 12.9#23 15.6#3 21.17#13 22.8#18",
+      "occurrencesRev": 8,
+      "tokenRefs": "1.20#14 7.11#2 8.6#2 9.15#4 12.7#9 12.7#18 12.9#23 15.6#3",
       "lemma": "angelus",
       "parse": "noun m. nom. pl.",
       "proposedPrimary": "angels",
@@ -3147,7 +3054,7 @@
       "oldKey": "curated:angeli_matt",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.20, 7.11, 8.4, 8.6, 9.15, 10.7, 10.8, 10.10, 12.7, 12.9, 15.6, 21.17, 22.8",
+      "allRefs": "1.20, 7.11, 8.6, 9.15, 12.7, 12.9, 15.6",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -5824,37 +5731,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:aureorum_2chr",
-      "surface": "aureorum",
-      "surfaceForms": [
-        "aureorum"
-      ],
-      "firstRef": "Rev.1.13",
-      "occurrencesRev": 2,
-      "tokenRefs": "1.13#5 2.1#19",
-      "lemma": "aure",
-      "parse": "adj.",
-      "proposedPrimary": "of gold",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:aureorum_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "1.13, 2.1",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of gold"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:aureum_num",
       "surface": "aureum",
       "surfaceForms": [
@@ -6917,8 +6793,8 @@
         "cæli"
       ],
       "firstRef": "Rev.8.13",
-      "occurrencesRev": 7,
-      "tokenRefs": "8.13#10 11.13#32 12.4#7 12.12#2 14.6#7 16.11#3 19.17#18",
+      "occurrencesRev": 6,
+      "tokenRefs": "8.13#10 11.13#32 12.4#7 14.6#7 16.11#3 19.17#18",
       "lemma": "caelum",
       "parse": "noun n. gen. sg.",
       "proposedPrimary": "of heaven",
@@ -6933,7 +6809,7 @@
       "oldKey": "curated:caeli_josh",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "8.13, 11.13, 12.4, 12.12, 14.6, 16.11, 19.17",
+      "allRefs": "8.13, 11.13, 12.4, 14.6, 16.11, 19.17",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -7965,37 +7841,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:caudae_tob",
-      "surface": "caudæ",
-      "surfaceForms": [
-        "caudæ"
-      ],
-      "firstRef": "Rev.9.19",
-      "occurrencesRev": 1,
-      "tokenRefs": "9.19#12",
-      "lemma": "cauda",
-      "parse": "noun f. gen. sg.",
-      "proposedPrimary": "of the tail",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Tobias); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:caudae_tob",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "9.19",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the tail"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:caudas",
       "surface": "caudas",
       "surfaceForms": [
@@ -8800,37 +8645,6 @@
       "sourceCheck": "",
       "senses": [
         "cities"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:civitati_2sam",
-      "surface": "civitati",
-      "surfaceForms": [
-        "civitati"
-      ],
-      "firstRef": "Rev.18.18",
-      "occurrencesRev": 1,
-      "tokenRefs": "18.18#9",
-      "lemma": "civitas",
-      "parse": "noun f. dat. sg. (with circumdo)",
-      "proposedPrimary": "around the city",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:civitati_2sam",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.18",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "around the city"
       ]
     },
     {
@@ -10540,37 +10354,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:creaturae_tob",
-      "surface": "creaturæ",
-      "surfaceForms": [
-        "creaturæ"
-      ],
-      "firstRef": "Rev.3.14",
-      "occurrencesRev": 2,
-      "tokenRefs": "3.14#15 8.9#5",
-      "lemma": "creatura",
-      "parse": "noun f. nom. pl.",
-      "proposedPrimary": "creatures",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Tobias); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:creaturae_tob",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "3.14, 8.9",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "creatures"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:creaturam_wis",
       "surface": "creaturam",
       "surfaceForms": [
@@ -10660,37 +10443,6 @@
       "sourceCheck": "",
       "senses": [
         "they will be tormented"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:cruciatus_eccl",
-      "surface": "cruciatus",
-      "surfaceForms": [
-        "cruciatus"
-      ],
-      "firstRef": "Rev.9.5",
-      "occurrencesRev": 2,
-      "tokenRefs": "9.5#13 9.5#16",
-      "lemma": "crucio",
-      "parse": "perf. pass. part. m. nom. sg.",
-      "proposedPrimary": "tormented",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiastes); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:cruciatus_eccl",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "9.5",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "tormented"
       ]
     },
     {
@@ -13211,9 +12963,9 @@
       "surfaceForms": [
         "dies"
       ],
-      "firstRef": "Rev.6.17",
-      "occurrencesRev": 3,
-      "tokenRefs": "6.17#2 11.9#14 11.11#2",
+      "firstRef": "Rev.11.9",
+      "occurrencesRev": 2,
+      "tokenRefs": "11.9#14 11.11#2",
       "lemma": "dies",
       "parse": "noun nom./acc. pl.",
       "proposedPrimary": "days",
@@ -13228,7 +12980,7 @@
       "oldKey": "curated:dies_days",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "6.17, 11.9, 11.11",
+      "allRefs": "11.9, 11.11",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -16344,37 +16096,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:exibat_jdt",
-      "surface": "exibat",
-      "surfaceForms": [
-        "exibat"
-      ],
-      "firstRef": "Rev.1.16",
-      "occurrencesRev": 1,
-      "tokenRefs": "1.16#15",
-      "lemma": "exeo",
-      "parse": "imperf. 3 sg.",
-      "proposedPrimary": "she went out",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Judith); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:exibat_jdt",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "1.16",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "she went out"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:exibit",
       "surface": "exibit",
       "surfaceForms": [
@@ -17310,9 +17031,9 @@
       "surfaceForms": [
         "facta"
       ],
-      "firstRef": "Rev.2.6",
-      "occurrencesRev": 12,
-      "tokenRefs": "2.6#5 6.12#23 8.5#15 8.7#6 8.8#16 8.11#6 11.19#17 12.10#8 16.18#1 16.19#1 16.21#19 18.2#10",
+      "firstRef": "Rev.6.12",
+      "occurrencesRev": 11,
+      "tokenRefs": "6.12#23 8.5#15 8.7#6 8.8#16 8.11#6 11.19#17 12.10#8 16.18#1 16.19#1 16.21#19 18.2#10",
       "lemma": "facio",
       "parse": "perf. pass. part. f. nom. sg.",
       "proposedPrimary": "made",
@@ -17327,7 +17048,7 @@
       "oldKey": "curated:facta_1sam",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "2.6, 6.12, 8.5, 8.7, 8.8, 8.11, 11.19, 12.10, 16.18, 16.19, 16.21, 18.2",
+      "allRefs": "6.12, 8.5, 8.7, 8.8, 8.11, 11.19, 12.10, 16.18, 16.19, 16.21, 18.2",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -18140,37 +17861,6 @@
       "sourceCheck": "",
       "senses": [
         "sons (children)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:filium_2chr",
-      "surface": "filium",
-      "surfaceForms": [
-        "filium"
-      ],
-      "firstRef": "Rev.12.5",
-      "occurrencesRev": 1,
-      "tokenRefs": "12.5#2",
-      "lemma": "filium",
-      "parse": "noun",
-      "proposedPrimary": "son",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:filium_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "12.5",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "son"
       ]
     },
     {
@@ -19293,37 +18983,6 @@
       ]
     },
     {
-      "section": "rev_reused",
-      "glossKey": "curated:frenos_sir",
-      "surface": "frenos",
-      "surfaceForms": [
-        "frenos"
-      ],
-      "firstRef": "Rev.14.20",
-      "occurrencesRev": 1,
-      "tokenRefs": "14.20#13",
-      "lemma": "frenus",
-      "parse": "noun m. acc. pl.",
-      "proposedPrimary": "bridle, harness (harnessed horses)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:frenos_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.20",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "bridle, harness (harnessed horses)"
-      ]
-    },
-    {
       "section": "rev_new",
       "glossKey": "curated:frigidus_rev",
       "surface": "frigidus",
@@ -20317,37 +19976,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:glorificavit_sir",
-      "surface": "glorificavit",
-      "surfaceForms": [
-        "glorificavit"
-      ],
-      "firstRef": "Rev.18.7",
-      "occurrencesRev": 1,
-      "tokenRefs": "18.7#1",
-      "lemma": "glorifico",
-      "parse": "3 sg. perf. ind. act.",
-      "proposedPrimary": "glorify (magnify, honor, worship)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:glorificavit_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.7",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "glorify (magnify, honor, worship)"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:gog_1chr",
       "surface": "Gog",
       "surfaceForms": [
@@ -20937,37 +20565,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:habentium_sir",
-      "surface": "habentium",
-      "surfaceForms": [
-        "habentium"
-      ],
-      "firstRef": "Rev.19.10",
-      "occurrencesRev": 1,
-      "tokenRefs": "19.10#20",
-      "lemma": "habeo",
-      "parse": "pres. part. gen. pl.",
-      "proposedPrimary": "managing",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:habentium_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "19.10",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "managing"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:habeo",
       "surface": "habeo",
       "surfaceForms": [
@@ -21247,37 +20844,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:habitantibus_2chr",
-      "surface": "habitantibus",
-      "surfaceForms": [
-        "habitantibus"
-      ],
-      "firstRef": "Rev.8.13",
-      "occurrencesRev": 2,
-      "tokenRefs": "8.13#17 13.14#16",
-      "lemma": "habitant",
-      "parse": "noun dat./abl. pl.",
-      "proposedPrimary": "inhabitant",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:habitantibus_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "8.13, 13.14",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "inhabitant"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:habitas",
       "surface": "habitas",
       "surfaceForms": [
@@ -21403,14 +20969,14 @@
     {
       "section": "rev_reused",
       "glossKey": "curated:haec_this",
-      "surface": "hæc",
+      "surface": "Hæc",
       "surfaceForms": [
         "Hæc",
         "hæc"
       ],
-      "firstRef": "Rev.1.19",
-      "occurrencesRev": 28,
-      "tokenRefs": "1.19#12 2.1#4 2.8#5 2.12#5 2.18#5 3.1#5 3.7#5 3.14#5 4.1#1 4.1#28 7.1#1 7.9#1 9.12#10 15.5#2 16.5#15 18.1#2 19.1#1 19.9#15 20.3#22 20.5#8 20.14#9 21.5#15 21.7#3 22.6#3 22.8#7 22.8#21 22.16#7 22.18#12",
+      "firstRef": "Rev.2.1",
+      "occurrencesRev": 13,
+      "tokenRefs": "2.1#4 2.8#5 2.12#5 2.18#5 3.1#5 3.7#5 3.14#5 16.5#15 19.9#15 20.5#8 20.14#9 21.5#15 22.6#3",
       "lemma": "hic",
       "parse": "pron./adj. f. nom. sg.",
       "proposedPrimary": "this",
@@ -21425,7 +20991,7 @@
       "oldKey": "curated:haec_this",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.19, 2.1, 2.8, 2.12, 2.18, 3.1, 3.7, 3.14, 4.1, 7.1, 7.9, 9.12, 15.5, 16.5, 18.1, 19.1, 19.9, 20.3, 20.5, 20.14, 21.5, 21.7, 22.6, 22.8, 22.16, 22.18",
+      "allRefs": "2.1, 2.8, 2.12, 2.18, 3.1, 3.7, 3.14, 16.5, 19.9, 20.5, 20.14, 21.5, 22.6",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -21566,8 +21132,8 @@
         "hic"
       ],
       "firstRef": "Rev.13.10",
-      "occurrencesRev": 5,
-      "tokenRefs": "13.10#15 13.18#0 14.10#1 14.12#0 17.9#1",
+      "occurrencesRev": 4,
+      "tokenRefs": "13.10#15 13.18#0 14.12#0 17.9#1",
       "lemma": "here",
       "parse": "",
       "proposedPrimary": "here",
@@ -21582,7 +21148,7 @@
       "oldKey": "curated:hic_here",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "13.10, 13.18, 14.10, 14.12, 17.9",
+      "allRefs": "13.10, 13.18, 14.12, 17.9",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -21650,37 +21216,6 @@
       "sourceCheck": "",
       "senses": [
         "this"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:homicidae_4kgs",
-      "surface": "homicidæ",
-      "surfaceForms": [
-        "homicidæ"
-      ],
-      "firstRef": "Rev.22.15",
-      "occurrencesRev": 1,
-      "tokenRefs": "22.15#7",
-      "lemma": "homicida",
-      "parse": "noun m. gen. sg.",
-      "proposedPrimary": "of a murderer",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (4 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:homicidae_4kgs",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "22.15",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of a murderer"
       ]
     },
     {
@@ -22621,8 +22156,8 @@
         "illi"
       ],
       "firstRef": "Rev.1.1",
-      "occurrencesRev": 26,
-      "tokenRefs": "1.1#5 2.17#14 2.21#2 2.26#11 2.28#9 6.8#10 6.8#19 6.11#28 7.14#2 8.3#14 13.2#21 13.7#3 13.7#14 13.14#10 13.15#3 14.7#7 16.8#11 16.9#19 16.19#21 17.17#11 18.6#1 18.6#18 18.7#9 19.8#3 21.7#6 22.3#18",
+      "occurrencesRev": 25,
+      "tokenRefs": "1.1#5 2.17#14 2.21#2 2.26#11 2.28#9 6.8#10 6.8#19 7.14#2 8.3#14 13.2#21 13.7#3 13.7#14 13.14#10 13.15#3 14.7#7 16.8#11 16.9#19 16.19#21 17.17#11 18.6#1 18.6#18 18.7#9 19.8#3 21.7#6 22.3#18",
       "lemma": "ille",
       "parse": "pron. m. dat. sg.",
       "proposedPrimary": "to him",
@@ -22637,7 +22172,7 @@
       "oldKey": "curated:illi_tohim",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.1, 2.17, 2.21, 2.26, 2.28, 6.8, 6.11, 7.14, 8.3, 13.2, 13.7, 13.14, 13.15, 14.7, 16.8, 16.9, 16.19, 17.17, 18.6, 18.7, 19.8, 21.7, 22.3",
+      "allRefs": "1.1, 2.17, 2.21, 2.26, 2.28, 6.8, 7.14, 8.3, 13.2, 13.7, 13.14, 13.15, 14.7, 16.8, 16.9, 16.19, 17.17, 18.6, 18.7, 19.8, 21.7, 22.3",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -24100,37 +23635,6 @@
       "sourceCheck": "",
       "senses": [
         "inside"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:invenient_1sam",
-      "surface": "invenient",
-      "surfaceForms": [
-        "invenient"
-      ],
-      "firstRef": "Rev.9.6",
-      "occurrencesRev": 2,
-      "tokenRefs": "9.6#9 18.14#21",
-      "lemma": "invenio",
-      "parse": "fut. ind. act. 3 pl.",
-      "proposedPrimary": "will meet",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (1 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:invenient_1sam",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "9.6, 18.14",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "will meet"
       ]
     },
     {
@@ -26802,37 +26306,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:legit",
-      "surface": "legit",
-      "surfaceForms": [
-        "legit"
-      ],
-      "firstRef": "Rev.1.3",
-      "occurrencesRev": 1,
-      "tokenRefs": "1.3#2",
-      "lemma": "lego",
-      "parse": "perf. 3 sg.",
-      "proposedPrimary": "read (aloud)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:legit",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "1.3",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "read (aloud)"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:leo_ps",
       "surface": "leo",
       "surfaceForms": [
@@ -27056,8 +26529,8 @@
         "liber"
       ],
       "firstRef": "Rev.6.14",
-      "occurrencesRev": 3,
-      "tokenRefs": "6.14#4 6.15#15 20.12#16",
+      "occurrencesRev": 2,
+      "tokenRefs": "6.14#4 20.12#16",
       "lemma": "liber",
       "parse": "noun m. nom. sg.",
       "proposedPrimary": "book",
@@ -27072,7 +26545,7 @@
       "oldKey": "curated:liber",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "6.14, 6.15, 20.12",
+      "allRefs": "6.14, 20.12",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -27449,37 +26922,6 @@
       "sourceCheck": "",
       "senses": [
         "with the tongue"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:linguae_job",
-      "surface": "linguæ",
-      "surfaceForms": [
-        "linguæ"
-      ],
-      "firstRef": "Rev.17.15",
-      "occurrencesRev": 1,
-      "tokenRefs": "17.15#14",
-      "lemma": "lingua",
-      "parse": "noun f. gen./dat. sg. / nom. pl.",
-      "proposedPrimary": "tongue",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Job); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:linguae_job",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "17.15",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "tongue"
       ]
     },
     {
@@ -28135,37 +27577,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:loricas_2chr",
-      "surface": "loricas",
-      "surfaceForms": [
-        "loricas"
-      ],
-      "firstRef": "Rev.9.9",
-      "occurrencesRev": 3,
-      "tokenRefs": "9.9#2 9.9#4 9.17#12",
-      "lemma": "loric",
-      "parse": "noun",
-      "proposedPrimary": "coat of mail",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:loricas_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "9.9, 9.17",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "coat of mail"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:luceant",
       "surface": "luceant",
       "surfaceForms": [
@@ -28286,37 +27697,6 @@
       "sourceCheck": "",
       "senses": [
         "lamp"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:lucernae",
-      "surface": "lucernæ",
-      "surfaceForms": [
-        "lucernæ"
-      ],
-      "firstRef": "Rev.18.23",
-      "occurrencesRev": 2,
-      "tokenRefs": "18.23#2 22.5#9",
-      "lemma": "lucerna",
-      "parse": "noun f. nom. pl.",
-      "proposedPrimary": "lamps",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:lucernae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.23, 22.5",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "lamps"
       ]
     },
     {
@@ -28787,37 +28167,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:magnificabit_sir",
-      "surface": "magnificabit",
-      "surfaceForms": [
-        "magnificabit"
-      ],
-      "firstRef": "Rev.15.4",
-      "occurrencesRev": 1,
-      "tokenRefs": "15.4#6",
-      "lemma": "magnifico",
-      "parse": "3 sg. fut. ind. act.",
-      "proposedPrimary": "prize, esteem greatly",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:magnificabit_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "15.4",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "prize, esteem greatly"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:magnis",
       "surface": "magnis",
       "surfaceForms": [
@@ -29093,37 +28442,6 @@
       "sourceCheck": "",
       "senses": [
         "bad"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:manasse_2chr",
-      "surface": "Manasse",
-      "surfaceForms": [
-        "Manasse"
-      ],
-      "firstRef": "Rev.7.6",
-      "occurrencesRev": 1,
-      "tokenRefs": "7.6#14",
-      "lemma": "manasse",
-      "parse": "noun",
-      "proposedPrimary": "Manasses",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:manasse_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "7.6",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "Manasses"
       ]
     },
     {
@@ -30337,37 +29655,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:mensuram_2chr",
-      "surface": "mensuram",
-      "surfaceForms": [
-        "mensuram"
-      ],
-      "firstRef": "Rev.21.15",
-      "occurrencesRev": 1,
-      "tokenRefs": "21.15#5",
-      "lemma": "mensuram",
-      "parse": "noun",
-      "proposedPrimary": "measure",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:mensuram_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "21.15",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "measure"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:mensus_2sam",
       "surface": "mensus",
       "surfaceForms": [
@@ -31206,37 +30493,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:miser_ps",
-      "surface": "miser",
-      "surfaceForms": [
-        "miser"
-      ],
-      "firstRef": "Rev.3.17",
-      "occurrencesRev": 1,
-      "tokenRefs": "3.17#15",
-      "lemma": "miser",
-      "parse": "adj. m. nom. sg.",
-      "proposedPrimary": "poor",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Psalms); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:miser_ps",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "3.17",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "poor"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:miserabilis",
       "surface": "miserabilis",
       "surfaceForms": [
@@ -31264,37 +30520,6 @@
       "sourceCheck": "",
       "senses": [
         "wretched (pitiable)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:miserunt",
-      "surface": "miserunt",
-      "surfaceForms": [
-        "miserunt"
-      ],
-      "firstRef": "Rev.18.19",
-      "occurrencesRev": 1,
-      "tokenRefs": "18.19#1",
-      "lemma": "sent",
-      "parse": "",
-      "proposedPrimary": "sent",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:miserunt",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.19",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "sent"
       ]
     },
     {
@@ -31951,37 +31176,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:montem_2chr",
-      "surface": "montem",
-      "surfaceForms": [
-        "montem"
-      ],
-      "firstRef": "Rev.14.1",
-      "occurrencesRev": 2,
-      "tokenRefs": "14.1#7 21.10#6",
-      "lemma": "montem",
-      "parse": "noun",
-      "proposedPrimary": "mountain",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:montem_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.1, 21.10",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "mountain"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:montes",
       "surface": "montes",
       "surfaceForms": [
@@ -32223,37 +31417,6 @@
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
       "allRefs": "2.11, 2.23, 6.8",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "death"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:mortem_2chr",
-      "surface": "mortem",
-      "surfaceForms": [
-        "mortem"
-      ],
-      "firstRef": "Rev.2.10",
-      "occurrencesRev": 4,
-      "tokenRefs": "2.10#26 9.6#6 12.11#19 13.3#9",
-      "lemma": "mortem",
-      "parse": "noun",
-      "proposedPrimary": "death",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:mortem_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "2.10, 9.6, 12.11, 13.3",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -32913,37 +32076,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:multum_1chr",
-      "surface": "multum",
-      "surfaceForms": [
-        "multum"
-      ],
-      "firstRef": "Rev.5.4",
-      "occurrencesRev": 1,
-      "tokenRefs": "5.4#3",
-      "lemma": "multus",
-      "parse": "adj. m. acc. sg.",
-      "proposedPrimary": "numerous",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (1 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:multum_1chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "5.4",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "numerous"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:mundi",
       "surface": "mundi",
       "surfaceForms": [
@@ -33002,37 +32134,6 @@
       "sourceCheck": "",
       "senses": [
         "gifts (offerings)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:muri",
-      "surface": "muri",
-      "surfaceForms": [
-        "muri"
-      ],
-      "firstRef": "Rev.21.18",
-      "occurrencesRev": 2,
-      "tokenRefs": "21.18#3 21.19#2",
-      "lemma": "murus",
-      "parse": "noun m. nom. pl.",
-      "proposedPrimary": "walls",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Deuteronomy); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:muri",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "21.18, 21.19",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "walls"
       ]
     },
     {
@@ -33099,69 +32200,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:musicorum_1chr",
-      "surface": "musicorum",
-      "surfaceForms": [
-        "musicorum"
-      ],
-      "firstRef": "Rev.18.22",
-      "occurrencesRev": 1,
-      "tokenRefs": "18.22#4",
-      "lemma": "musicus",
-      "parse": "adj. n. gen. pl.",
-      "proposedPrimary": "of music",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (1 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:musicorum_1chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.22",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of music"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:mysterium_jdt",
-      "surface": "mysterium",
-      "surfaceForms": [
-        "Mysterium",
-        "mysterium"
-      ],
-      "firstRef": "Rev.10.7",
-      "occurrencesRev": 2,
-      "tokenRefs": "10.7#11 17.5#6",
-      "lemma": "mysterium",
-      "parse": "noun n. acc. sg.",
-      "proposedPrimary": "secret",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Judith); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:mysterium_jdt",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "10.7, 17.5",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "secret"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:nam",
       "surface": "nam",
       "surfaceForms": [
@@ -33189,68 +32227,6 @@
       "sourceCheck": "",
       "senses": [
         "for"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:natione_wis",
-      "surface": "natione",
-      "surfaceForms": [
-        "natione"
-      ],
-      "firstRef": "Rev.5.9",
-      "occurrencesRev": 1,
-      "tokenRefs": "5.9#32",
-      "lemma": "natio",
-      "parse": "noun f. abl. sg.",
-      "proposedPrimary": "kind (brood)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Wisdom); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:natione_wis",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "5.9",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "kind (brood)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:nautae_ezek",
-      "surface": "nautæ",
-      "surfaceForms": [
-        "nautæ"
-      ],
-      "firstRef": "Rev.18.17",
-      "occurrencesRev": 1,
-      "tokenRefs": "18.17#17",
-      "lemma": "nauta",
-      "parse": "noun m. gen./dat. sg. or nom. pl.",
-      "proposedPrimary": "sailor (seaman)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ezechiel); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:nautae_ezek",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.17",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "sailor (seaman)"
       ]
     },
     {
@@ -34995,37 +33971,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:nuptiae_1macc",
-      "surface": "nuptiæ",
-      "surfaceForms": [
-        "nuptiæ"
-      ],
-      "firstRef": "Rev.19.7",
-      "occurrencesRev": 1,
-      "tokenRefs": "19.7#9",
-      "lemma": "nupti",
-      "parse": "noun f. gen./dat. sg. / nom. pl.",
-      "proposedPrimary": "marriage",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (1 Machabees); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:nuptiae_1macc",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "19.7",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "marriage"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:nuptiarum_tob",
       "surface": "nuptiarum",
       "surfaceForms": [
@@ -35239,37 +34184,6 @@
       "sourceCheck": "",
       "senses": [
         "killed"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:occisi_of_the_slain",
-      "surface": "occisi",
-      "surfaceForms": [
-        "occisi"
-      ],
-      "firstRef": "Rev.9.20",
-      "occurrencesRev": 2,
-      "tokenRefs": "9.20#6 19.21#2",
-      "lemma": "occido",
-      "parse": "perf. pass. part. m. gen. sg.",
-      "proposedPrimary": "of the slain (man)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:occisi_of_the_slain",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "9.20, 19.21",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the slain (man)"
       ]
     },
     {
@@ -35705,37 +34619,6 @@
       "sourceCheck": "",
       "senses": [
         "oil"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:olivae",
-      "surface": "olivæ",
-      "surfaceForms": [
-        "olivæ"
-      ],
-      "firstRef": "Rev.11.4",
-      "occurrencesRev": 1,
-      "tokenRefs": "11.4#3",
-      "lemma": "oliva",
-      "parse": "noun f. gen. sg.",
-      "proposedPrimary": "of the olive (tree)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:olivae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "11.4",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the olive (tree)"
       ]
     },
     {
@@ -36299,37 +35182,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:origine_2sam",
-      "surface": "origine",
-      "surfaceForms": [
-        "origine"
-      ],
-      "firstRef": "Rev.13.8",
-      "occurrencesRev": 1,
-      "tokenRefs": "13.8#20",
-      "lemma": "origo",
-      "parse": "noun f. abl. sg.",
-      "proposedPrimary": "stock",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:origine_2sam",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "13.8",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "stock"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:oris",
       "surface": "oris",
       "surfaceForms": [
@@ -36698,37 +35550,6 @@
       "sourceCheck": "",
       "senses": [
         "openly / known"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:palmae",
-      "surface": "palmæ",
-      "surfaceForms": [
-        "palmæ"
-      ],
-      "firstRef": "Rev.7.9",
-      "occurrencesRev": 1,
-      "tokenRefs": "7.9#29",
-      "lemma": "palma",
-      "parse": "noun f. nom. pl.",
-      "proposedPrimary": "palm trees",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:palmae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "7.9",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "palm trees"
       ]
     },
     {
@@ -37628,37 +36449,6 @@
       "sourceCheck": "",
       "senses": [
         "breasts"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:pedem_2chr",
-      "surface": "pedem",
-      "surfaceForms": [
-        "pedem"
-      ],
-      "firstRef": "Rev.10.2",
-      "occurrencesRev": 1,
-      "tokenRefs": "10.2#9",
-      "lemma": "pedem",
-      "parse": "noun",
-      "proposedPrimary": "foot",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:pedem_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "10.2",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "foot"
       ]
     },
     {
@@ -38775,37 +37565,6 @@
       "sourceCheck": "",
       "senses": [
         "weight"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:populi_of_the_people",
-      "surface": "populi",
-      "surfaceForms": [
-        "populi"
-      ],
-      "firstRef": "Rev.17.15",
-      "occurrencesRev": 1,
-      "tokenRefs": "17.15#9",
-      "lemma": "populus",
-      "parse": "noun m. gen. sg.",
-      "proposedPrimary": "of the people",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:populi_of_the_people",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "17.15",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the people"
       ]
     },
     {
@@ -40359,37 +39118,6 @@
       "sourceCheck": "",
       "senses": [
         "thrown down"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:prope_2sam",
-      "surface": "prope",
-      "surfaceForms": [
-        "prope"
-      ],
-      "firstRef": "Rev.1.3",
-      "occurrencesRev": 2,
-      "tokenRefs": "1.3#18 22.10#11",
-      "lemma": "prope",
-      "parse": "adv.",
-      "proposedPrimary": "nearly (almost)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:prope_2sam",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "1.3, 22.10",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "nearly (almost)"
       ]
     },
     {
@@ -42043,37 +40771,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:quominus_john",
-      "surface": "quominus",
-      "surfaceForms": [
-        "quominus"
-      ],
-      "firstRef": "Rev.2.16",
-      "occurrencesRev": 1,
-      "tokenRefs": "2.16#4",
-      "lemma": "quominus",
-      "parse": "conj.",
-      "proposedPrimary": "that not",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (John); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:quominus_john",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "2.16",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "that not"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:quoniam_because_since",
       "surface": "quoniam",
       "surfaceForms": [
@@ -43253,37 +41950,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:rhomphaeam_sir",
-      "surface": "rhomphæam",
-      "surfaceForms": [
-        "rhomphæam"
-      ],
-      "firstRef": "Rev.2.12",
-      "occurrencesRev": 1,
-      "tokenRefs": "2.12#9",
-      "lemma": "rhomphaea",
-      "parse": "noun f. acc. sg.",
-      "proposedPrimary": "long spear, javelin",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:rhomphaeam_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "2.12",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "long spear, javelin"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:ruben_num",
       "surface": "Ruben",
       "surfaceForms": [
@@ -43466,38 +42132,6 @@
       "sourceCheck": "",
       "senses": [
         "of ages (sæcula sæculorum = for ever and ever)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:salus_1sam",
-      "surface": "salus",
-      "surfaceForms": [
-        "Salus",
-        "salus"
-      ],
-      "firstRef": "Rev.7.10",
-      "occurrencesRev": 3,
-      "tokenRefs": "7.10#5 12.10#10 19.1#11",
-      "lemma": "salus",
-      "parse": "noun f. nom. sg.",
-      "proposedPrimary": "deliverance",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (1 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:salus_1sam",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "7.10, 12.10, 19.1",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "deliverance"
       ]
     },
     {
@@ -43774,37 +42408,6 @@
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
       "allRefs": "1.5, 5.9, 7.14, 8.7, 17.6, 19.13, 22.14",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "blood"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:sanguinem_2chr",
-      "surface": "sanguinem",
-      "surfaceForms": [
-        "sanguinem"
-      ],
-      "firstRef": "Rev.6.10",
-      "occurrencesRev": 6,
-      "tokenRefs": "6.10#15 11.6#18 12.11#5 16.6#1 16.6#7 19.2#20",
-      "lemma": "sanguinem",
-      "parse": "adj.",
-      "proposedPrimary": "blood",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:sanguinem_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "6.10, 11.6, 12.11, 16.6, 19.2",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -44243,37 +42846,6 @@
       "sourceCheck": "",
       "senses": [
         "of a scorpion"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:scorpiones_luke",
-      "surface": "scorpiones",
-      "surfaceForms": [
-        "scorpiones"
-      ],
-      "firstRef": "Rev.9.3",
-      "occurrencesRev": 1,
-      "tokenRefs": "9.3#16",
-      "lemma": "scorpio",
-      "parse": "noun m. nom./acc. pl.",
-      "proposedPrimary": "scorpion",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Luke); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:scorpiones_luke",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "9.3",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "scorpion"
       ]
     },
     {
@@ -45428,37 +44000,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:seduxit_2chr",
-      "surface": "seduxit",
-      "surfaceForms": [
-        "seduxit"
-      ],
-      "firstRef": "Rev.13.14",
-      "occurrencesRev": 2,
-      "tokenRefs": "13.14#1 19.20#14",
-      "lemma": "sedux",
-      "parse": "perf. ind. act. 3 sg.",
-      "proposedPrimary": "lead away",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:seduxit_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "13.14, 19.20",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "lead away"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:semine_esth",
       "surface": "semine",
       "surfaceForms": [
@@ -46116,9 +44657,9 @@
       "surfaceForms": [
         "servi"
       ],
-      "firstRef": "Rev.15.3",
-      "occurrencesRev": 3,
-      "tokenRefs": "15.3#4 19.5#11 22.3#15",
+      "firstRef": "Rev.19.5",
+      "occurrencesRev": 2,
+      "tokenRefs": "19.5#11 22.3#15",
       "lemma": "servus",
       "parse": "noun m. nom. pl.",
       "proposedPrimary": "servants",
@@ -46133,7 +44674,7 @@
       "oldKey": "curated:servi_lev",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "15.3, 19.5, 22.3",
+      "allRefs": "19.5, 22.3",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -46760,68 +45301,6 @@
       "sourceCheck": "",
       "senses": [
         "signs"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:signacula_sir",
-      "surface": "signacula",
-      "surfaceForms": [
-        "signacula"
-      ],
-      "firstRef": "Rev.5.2",
-      "occurrencesRev": 3,
-      "tokenRefs": "5.2#14 5.5#21 5.9#12",
-      "lemma": "signaculum",
-      "parse": "noun n. nom./abl. sg.",
-      "proposedPrimary": "seal",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:signacula_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "5.2, 5.5, 5.9",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "seal"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:signati_isa",
-      "surface": "signati",
-      "surfaceForms": [
-        "signati"
-      ],
-      "firstRef": "Rev.7.4",
-      "occurrencesRev": 13,
-      "tokenRefs": "7.4#8 7.5#5 7.5#11 7.5#17 7.6#5 7.6#11 7.6#17 7.7#5 7.7#11 7.7#17 7.8#5 7.8#11 7.8#17",
-      "lemma": "signo",
-      "parse": "perf. pass. part. m. nom. pl. or gen. sg.",
-      "proposedPrimary": "of the marked",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Isaias); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:signati_isa",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "7.4, 7.5, 7.6, 7.7, 7.8",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the marked"
       ]
     },
     {
@@ -47633,37 +46112,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:sitient_sir",
-      "surface": "sitient",
-      "surfaceForms": [
-        "sitient"
-      ],
-      "firstRef": "Rev.7.16",
-      "occurrencesRev": 1,
-      "tokenRefs": "7.16#3",
-      "lemma": "sitio",
-      "parse": "3 pl. fut. ind. act.",
-      "proposedPrimary": "be thirsty",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Ecclesiasticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:sitient_sir",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "7.16",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "be thirsty"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:sitienti_prov",
       "surface": "sitienti",
       "surfaceForms": [
@@ -48349,12 +46797,11 @@
       "glossKey": "curated:spiritus_num",
       "surface": "spiritus",
       "surfaceForms": [
-        "Spiritus",
         "spiritus"
       ],
-      "firstRef": "Rev.2.7",
-      "occurrencesRev": 17,
-      "tokenRefs": "2.7#5 2.11#5 2.17#5 2.29#5 3.1#10 3.6#5 3.13#5 3.22#5 4.5#18 5.6#27 11.11#6 14.13#17 16.13#13 16.14#2 18.2#17 19.10#29 22.17#1",
+      "firstRef": "Rev.11.11",
+      "occurrencesRev": 3,
+      "tokenRefs": "11.11#6 18.2#17 19.10#29",
       "lemma": "spiritus",
       "parse": "noun m. nom. sg.",
       "proposedPrimary": "spirit",
@@ -48369,7 +46816,7 @@
       "oldKey": "curated:spiritus_num",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "2.7, 2.11, 2.17, 2.29, 3.1, 3.6, 3.13, 3.22, 4.5, 5.6, 11.11, 14.13, 16.13, 16.14, 18.2, 19.10, 22.17",
+      "allRefs": "11.11, 18.2, 19.10",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -48687,37 +47134,6 @@
       ]
     },
     {
-      "section": "rev_reused",
-      "glossKey": "curated:stadia_2macc",
-      "surface": "stadia",
-      "surfaceForms": [
-        "stadia"
-      ],
-      "firstRef": "Rev.14.20",
-      "occurrencesRev": 2,
-      "tokenRefs": "14.20#16 21.16#22",
-      "lemma": "stadi",
-      "parse": "noun n. nom./abl. sg. f. / nom./acc. pl. n.",
-      "proposedPrimary": "stade",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Machabees); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:stadia_2macc",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.20, 21.16",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "stade"
-      ]
-    },
-    {
       "section": "rev_new",
       "glossKey": "curated:stagnum_rev",
       "surface": "stagnum",
@@ -48973,8 +47389,8 @@
         "stellæ"
       ],
       "firstRef": "Rev.1.20",
-      "occurrencesRev": 3,
-      "tokenRefs": "1.20#13 6.13#1 8.11#2",
+      "occurrencesRev": 2,
+      "tokenRefs": "1.20#13 6.13#1",
       "lemma": "stella",
       "parse": "noun f. nom. pl.",
       "proposedPrimary": "stars",
@@ -48989,7 +47405,7 @@
       "oldKey": "curated:stellae_deut",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.20, 6.13, 8.11",
+      "allRefs": "1.20, 6.13",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -50146,37 +48562,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:tabernaculum_tent_of_meeting",
-      "surface": "tabernaculum",
-      "surfaceForms": [
-        "tabernaculum"
-      ],
-      "firstRef": "Rev.13.6",
-      "occurrencesRev": 2,
-      "tokenRefs": "13.6#12 21.3#8",
-      "lemma": "tabernaculum",
-      "parse": "noun n. nom./acc. sg.",
-      "proposedPrimary": "tent (of meeting)",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:tabernaculum_tent_of_meeting",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "13.6, 21.3",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "tent (of meeting)"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:talentum",
       "surface": "talentum",
       "surfaceForms": [
@@ -50332,45 +48717,14 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:tantae",
-      "surface": "tantæ",
-      "surfaceForms": [
-        "tantæ"
-      ],
-      "firstRef": "Rev.18.17",
-      "occurrencesRev": 1,
-      "tokenRefs": "18.17#5",
-      "lemma": "tantus",
-      "parse": "adj. f. dat. sg.",
-      "proposedPrimary": "to so great",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:tantae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "18.17",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "to so great"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:tantum_num",
       "surface": "tantum",
       "surfaceForms": [
         "tantum"
       ],
       "firstRef": "Rev.9.4",
-      "occurrencesRev": 2,
-      "tokenRefs": "9.4#15 18.7#7",
+      "occurrencesRev": 1,
+      "tokenRefs": "9.4#15",
       "lemma": "tantum",
       "parse": "adv.",
       "proposedPrimary": "only",
@@ -50385,7 +48739,7 @@
       "oldKey": "curated:tantum_num",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "9.4, 18.7",
+      "allRefs": "9.4",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -51103,37 +49457,6 @@
       "sourceCheck": "",
       "senses": [
         "of the covenant (testament)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:testibus_by_witnesses",
-      "surface": "testibus",
-      "surfaceForms": [
-        "testibus"
-      ],
-      "firstRef": "Rev.11.3",
-      "occurrencesRev": 1,
-      "tokenRefs": "11.3#3",
-      "lemma": "testis",
-      "parse": "noun m. abl. pl. (agent / means)",
-      "proposedPrimary": "by witnesses",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:testibus_by_witnesses",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "11.3",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "by witnesses"
       ]
     },
     {
@@ -52317,37 +50640,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:tritici_2chr",
-      "surface": "tritici",
-      "surfaceForms": [
-        "tritici"
-      ],
-      "firstRef": "Rev.6.6",
-      "occurrencesRev": 2,
-      "tokenRefs": "6.6#10 18.13#15",
-      "lemma": "tritici",
-      "parse": "adj.",
-      "proposedPrimary": "of wheat",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:tritici_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "6.6, 18.13",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of wheat"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:trium",
       "surface": "trium",
       "surfaceForms": [
@@ -52540,8 +50832,8 @@
         "tubæ"
       ],
       "firstRef": "Rev.1.10",
-      "occurrencesRev": 3,
-      "tokenRefs": "1.10#13 4.1#15 8.2#13",
+      "occurrencesRev": 2,
+      "tokenRefs": "1.10#13 4.1#15",
       "lemma": "tuba",
       "parse": "noun f. gen. sg.",
       "proposedPrimary": "of the trumpet",
@@ -52556,7 +50848,7 @@
       "oldKey": "curated:tubae",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.10, 4.1, 8.2",
+      "allRefs": "1.10, 4.1",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -52747,37 +51039,6 @@
       "sourceCheck": "",
       "senses": [
         "your"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:turbae_4kgs",
-      "surface": "turbæ",
-      "surfaceForms": [
-        "turbæ"
-      ],
-      "firstRef": "Rev.19.6",
-      "occurrencesRev": 1,
-      "tokenRefs": "19.6#4",
-      "lemma": "turba",
-      "parse": "noun f. dat. sg.",
-      "proposedPrimary": "for the crowd",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (4 Kings); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:turbae_4kgs",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "19.6",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "for the crowd"
       ]
     },
     {
@@ -53088,37 +51349,6 @@
       "sourceCheck": "",
       "senses": [
         "one (f.)"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:unde_from_there",
-      "surface": "unde",
-      "surfaceForms": [
-        "unde"
-      ],
-      "firstRef": "Rev.2.5",
-      "occurrencesRev": 2,
-      "tokenRefs": "2.5#3 7.13#17",
-      "lemma": "unde",
-      "parse": "adv.",
-      "proposedPrimary": "from there",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:unde_from_there",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "2.5, 7.13",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "from there"
       ]
     },
     {
@@ -53470,8 +51700,8 @@
         "ut"
       ],
       "firstRef": "Rev.1.12",
-      "occurrencesRev": 47,
-      "tokenRefs": "1.12#3 2.10#15 2.21#4 3.9#18 3.11#6 3.18#8 3.18#26 6.2#21 6.4#13 6.4#19 6.11#11 8.3#17 8.6#9 8.12#20 9.5#8 9.5#15 9.15#16 9.20#17 10.1#19 10.9#6 12.2#8 12.4#21 12.6#11 12.14#8 12.15#11 13.13#4 13.14#19 13.15#4 13.15#10 13.15#16 14.6#11 14.13#18 14.15#21 16.9#17 16.12#15 17.17#6 17.17#12 18.4#12 19.8#4 19.10#5 19.15#10 19.18#0 20.3#11 21.15#8 21.23#7 22.8#14 22.14#8",
+      "occurrencesRev": 45,
+      "tokenRefs": "1.12#3 2.10#15 2.21#4 3.9#18 3.11#6 3.18#8 3.18#26 6.2#21 6.4#13 6.4#19 6.11#11 8.3#17 8.6#9 8.12#20 9.5#8 9.15#16 9.20#17 10.9#6 12.2#8 12.4#21 12.6#11 12.14#8 12.15#11 13.13#4 13.14#19 13.15#4 13.15#10 13.15#16 14.6#11 14.13#18 14.15#21 16.9#17 16.12#15 17.17#6 17.17#12 18.4#12 19.8#4 19.10#5 19.15#10 19.18#0 20.3#11 21.15#8 21.23#7 22.8#14 22.14#8",
       "lemma": "ut",
       "parse": "conj.",
       "proposedPrimary": "that (so that)",
@@ -53486,7 +51716,7 @@
       "oldKey": "curated:ut_that_lev",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.12, 2.10, 2.21, 3.9, 3.11, 3.18, 6.2, 6.4, 6.11, 8.3, 8.6, 8.12, 9.5, 9.15, 9.20, 10.1, 10.9, 12.2, 12.4, 12.6, 12.14, 12.15, 13.13, 13.14, 13.15, 14.6, 14.13, 14.15, 16.9, 16.12, 17.17, 18.4, 19.8, 19.10, 19.15, 19.18, 20.3, 21.15, 21.23, 22.8, 22.14",
+      "allRefs": "1.12, 2.10, 2.21, 3.9, 3.11, 3.18, 6.2, 6.4, 6.11, 8.3, 8.6, 8.12, 9.5, 9.15, 9.20, 10.9, 12.2, 12.4, 12.6, 12.14, 12.15, 13.13, 13.14, 13.15, 14.6, 14.13, 14.15, 16.9, 16.12, 17.17, 18.4, 19.8, 19.10, 19.15, 19.18, 20.3, 21.15, 21.23, 22.8, 22.14",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -53588,37 +51818,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:uvae",
-      "surface": "uvæ",
-      "surfaceForms": [
-        "uvæ"
-      ],
-      "firstRef": "Rev.14.18",
-      "occurrencesRev": 1,
-      "tokenRefs": "14.18#34",
-      "lemma": "uva",
-      "parse": "gen. sg.",
-      "proposedPrimary": "of the grape",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:uvae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.18",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the grape"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:uxor_2chr",
       "surface": "uxor",
       "surfaceForms": [
@@ -53642,37 +51841,6 @@
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
       "allRefs": "19.7",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "wife"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:uxorem_2chr",
-      "surface": "uxorem",
-      "surfaceForms": [
-        "uxorem"
-      ],
-      "firstRef": "Rev.21.9",
-      "occurrencesRev": 1,
-      "tokenRefs": "21.9#22",
-      "lemma": "uxorem",
-      "parse": "noun",
-      "proposedPrimary": "wife",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:uxorem_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "21.9",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -53988,37 +52156,6 @@
       "sourceCheck": "",
       "senses": [
         "to sell"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:venefici_ps",
-      "surface": "venefici",
-      "surfaceForms": [
-        "venefici"
-      ],
-      "firstRef": "Rev.22.15",
-      "occurrencesRev": 1,
-      "tokenRefs": "22.15#3",
-      "lemma": "veneficus",
-      "parse": "noun m. gen. sg. / nom. pl.",
-      "proposedPrimary": "sorcerer",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Psalms); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:venefici_ps",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "22.15",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "sorcerer"
       ]
     },
     {
@@ -54708,12 +52845,11 @@
       "glossKey": "curated:verbum_ezra",
       "surface": "verbum",
       "surfaceForms": [
-        "Verbum",
         "verbum"
       ],
       "firstRef": "Rev.1.9",
-      "occurrencesRev": 7,
-      "tokenRefs": "1.9#22 3.8#19 3.10#2 6.9#11 12.11#9 19.13#10 20.4#20",
+      "occurrencesRev": 6,
+      "tokenRefs": "1.9#22 3.8#19 3.10#2 6.9#11 12.11#9 20.4#20",
       "lemma": "verbum",
       "parse": "noun n. nom./acc. sg.",
       "proposedPrimary": "word",
@@ -54728,7 +52864,7 @@
       "oldKey": "curated:verbum_ezra",
       "replacesShippedGlossKey": "",
       "replacesShippedGloss": "",
-      "allRefs": "1.9, 3.8, 3.10, 6.9, 12.11, 19.13, 20.4",
+      "allRefs": "1.9, 3.8, 3.10, 6.9, 12.11, 20.4",
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
@@ -55141,37 +53277,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:viae",
-      "surface": "viæ",
-      "surfaceForms": [
-        "viæ"
-      ],
-      "firstRef": "Rev.15.3",
-      "occurrencesRev": 1,
-      "tokenRefs": "15.3#23",
-      "lemma": "via",
-      "parse": "gen. sg.",
-      "proposedPrimary": "of the way",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:viae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "15.3",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "of the way"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:vicerit_1chr",
       "surface": "vicerit",
       "surfaceForms": [
@@ -55355,37 +53460,6 @@
       "sourceCheck": "",
       "senses": [
         "(they) may see"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:videas",
-      "surface": "videas",
-      "surfaceForms": [
-        "videas"
-      ],
-      "firstRef": "Rev.3.18",
-      "occurrencesRev": 1,
-      "tokenRefs": "3.18#27",
-      "lemma": "video",
-      "parse": "pres. subj. 2 sg.",
-      "proposedPrimary": "(that you not) see",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Genesis POC); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:videas",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "3.18",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "(that you not) see"
       ]
     },
     {
@@ -56010,37 +54084,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:vindemia",
-      "surface": "vindemia",
-      "surfaceForms": [
-        "vindemia"
-      ],
-      "firstRef": "Rev.14.18",
-      "occurrencesRev": 1,
-      "tokenRefs": "14.18#27",
-      "lemma": "vindemia",
-      "parse": "noun f. nom. sg.",
-      "proposedPrimary": "vintage",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Leviticus); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:vindemia",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.18",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "vintage"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:vindemiavit_lam",
       "surface": "vindemiavit",
       "surfaceForms": [
@@ -56130,37 +54173,6 @@
       "sourceCheck": "",
       "senses": [
         "he has avenged"
-      ]
-    },
-    {
-      "section": "rev_reused",
-      "glossKey": "curated:vineae",
-      "surface": "vineæ",
-      "surfaceForms": [
-        "vineæ"
-      ],
-      "firstRef": "Rev.14.18",
-      "occurrencesRev": 1,
-      "tokenRefs": "14.18#29",
-      "lemma": "vinea",
-      "parse": "noun f. nom. pl.",
-      "proposedPrimary": "vineyards",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (Numbers); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:vineae",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "14.18",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "vineyards"
       ]
     },
     {
@@ -57531,37 +55543,6 @@
     },
     {
       "section": "rev_reused",
-      "glossKey": "curated:vulneribus_2chr",
-      "surface": "vulneribus",
-      "surfaceForms": [
-        "vulneribus"
-      ],
-      "firstRef": "Rev.16.11",
-      "occurrencesRev": 1,
-      "tokenRefs": "16.11#7",
-      "lemma": "vulner",
-      "parse": "noun dat./abl. pl.",
-      "proposedPrimary": "wound",
-      "confidence": "high",
-      "tradition": "curated Biblical Latin (2 Paralipomenon); reviewed",
-      "note": "Gloss ≠ verse translation.",
-      "provisional": false,
-      "provisionalReason": "",
-      "stubStatus": "reused_from_earlier_books",
-      "swapGroup": "",
-      "status": "final",
-      "oldKey": "curated:vulneribus_2chr",
-      "replacesShippedGlossKey": "",
-      "replacesShippedGloss": "",
-      "allRefs": "16.11",
-      "inReuseFixList": false,
-      "sourceCheck": "",
-      "senses": [
-        "wound"
-      ]
-    },
-    {
-      "section": "rev_reused",
       "glossKey": "curated:vulnus_2sam",
       "surface": "vulnus",
       "surfaceForms": [
@@ -58098,8 +56079,8 @@
       "occurrencesRev": 1,
       "tokenRefs": "9.10#6",
       "lemma": "aculeus",
-      "parse": "noun m. gen./dat. sg. / nom. pl.",
-      "proposedPrimary": "sting",
+      "parse": "noun m. nom. pl.",
+      "proposedPrimary": "stings",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
       "note": "",
@@ -58115,7 +56096,7 @@
       "inReuseFixList": false,
       "sourceCheck": "",
       "senses": [
-        "sting"
+        "stings"
       ]
     },
     {
@@ -61229,7 +59210,7 @@
       "occurrencesRev": 1,
       "tokenRefs": "12.7#13",
       "lemma": "draco",
-      "parse": "noun m. abl. sg. / adv.",
+      "parse": "noun m. abl. sg.",
       "proposedPrimary": "dragon",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
@@ -62748,7 +60729,7 @@
       "occurrencesRev": 1,
       "tokenRefs": "21.18#7",
       "lemma": "jaspis",
-      "parse": "noun f. abl. sg. / adv.",
+      "parse": "noun f. abl. sg.",
       "proposedPrimary": "jasper",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
@@ -64794,7 +62775,7 @@
       "occurrencesRev": 1,
       "tokenRefs": "19.2#16",
       "lemma": "prostitutio",
-      "parse": "noun f. abl. sg. / adv.",
+      "parse": "noun f. abl. sg.",
       "proposedPrimary": "prostitution",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
@@ -67155,7 +65136,7 @@
       "proposedPrimary": "angel (messenger)",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
-      "note": "Greek check: Greek Revelation 16:10 in SBLGNT begins Καὶ ὁ πέμπτος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the fifth poured out his bowl'). Latin has 'Et fifth angelus effudit phialam suam' ('And the fifth angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
+      "note": "Greek check: Greek Revelation 16:10 in SBLGNT begins Καὶ ὁ πέμπτος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the fifth poured out his bowl'). Latin has 'Et quintus angelus effudit phialam suam' ('And the fifth angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
       "provisional": false,
       "provisionalReason": "",
       "stubStatus": "new_own_book",
@@ -67186,7 +65167,7 @@
       "proposedPrimary": "angel (messenger)",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
-      "note": "Greek check: Greek Revelation 16:12 in SBLGNT begins Καὶ ὁ ἕκτος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the sixth poured out his bowl'). Latin has 'Et sixth angelus effudit phialam suam' ('And the sixth angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
+      "note": "Greek check: Greek Revelation 16:12 in SBLGNT begins Καὶ ὁ ἕκτος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the sixth poured out his bowl'). Latin has 'Et sextus angelus effudit phialam suam' ('And the sixth angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
       "provisional": false,
       "provisionalReason": "",
       "stubStatus": "new_own_book",
@@ -67217,7 +65198,7 @@
       "proposedPrimary": "angel (messenger)",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
-      "note": "Greek check: Greek Revelation 16:17 in SBLGNT begins Καὶ ὁ ἕβδομος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the seventh poured out his bowl'). Latin has 'Et seventh angelus effudit phialam suam' ('And the seventh angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
+      "note": "Greek check: Greek Revelation 16:17 in SBLGNT begins Καὶ ὁ ἕβδομος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the seventh poured out his bowl'). Latin has 'Et septimus angelus effudit phialam suam' ('And the seventh angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
       "provisional": false,
       "provisionalReason": "",
       "stubStatus": "new_own_book",
@@ -67248,7 +65229,7 @@
       "proposedPrimary": "angel (messenger)",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
-      "note": "Greek check: Greek Revelation 16:3 in SBLGNT begins Καὶ ὁ δεύτερος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the second poured out his bowl'). Latin has 'Et second angelus effudit phialam suam' ('And the second angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
+      "note": "Greek check: Greek Revelation 16:3 in SBLGNT begins Καὶ ὁ δεύτερος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the second poured out his bowl'). Latin has 'Et secundus angelus effudit phialam suam' ('And the second angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
       "provisional": false,
       "provisionalReason": "",
       "stubStatus": "new_own_book",
@@ -67279,7 +65260,7 @@
       "proposedPrimary": "angel (messenger)",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
-      "note": "Greek check: Greek Revelation 16:8 in SBLGNT begins Καὶ ὁ τέταρτος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the fourth poured out his bowl'). Latin has 'Et fourth angelus effudit phialam suam' ('And the fourth angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
+      "note": "Greek check: Greek Revelation 16:8 in SBLGNT begins Καὶ ὁ τέταρτος ἐξέχεεν τὴν φιάλην αὐτοῦ ('And the fourth poured out his bowl'). Latin has 'Et quartus angelus effudit phialam suam' ('And the fourth angel poured out his vial'). 'angelus' is added in the Latin. Latin-only wording (no Greek counterpart in this verse).",
       "provisional": false,
       "provisionalReason": "",
       "stubStatus": "new_own_book",
@@ -67584,7 +65565,7 @@
       "firstRef": "Rev.21.3",
       "occurrencesRev": 1,
       "tokenRefs": "21.3#28",
-      "lemma": "deus",
+      "lemma": "Deus",
       "parse": "noun m. nom. sg.",
       "proposedPrimary": "God",
       "confidence": "high",
@@ -67615,7 +65596,7 @@
       "firstRef": "Rev.21.4",
       "occurrencesRev": 1,
       "tokenRefs": "21.4#2",
-      "lemma": "deus",
+      "lemma": "Deus",
       "parse": "noun m. nom. sg.",
       "proposedPrimary": "God",
       "confidence": "high",
@@ -67833,8 +65814,8 @@
       "occurrencesRev": 1,
       "tokenRefs": "12.4#24",
       "lemma": "filius",
-      "parse": "noun",
-      "proposedPrimary": "son",
+      "parse": "noun m. acc. sg.",
+      "proposedPrimary": "Son",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
       "note": "Greek check: Greek Revelation 12:4 in SBLGNT ends ἵνα ὅταν τέκῃ τὸ τέκνον αὐτῆς καταφάγῃ ('so that when she gave birth he might devour her child'). Latin has 'ut cum peperisset, filium ejus devoraret' ('that, when she should be delivered, he might devour her son'). Latin filium ('son') corresponds to τέκνον ('child'), a neutral word for offspring; Greek υἱός ('son') is used in the next verse, 12:5 υἱόν ἄρσεν.",
@@ -67850,7 +65831,7 @@
       "inReuseFixList": false,
       "sourceCheck": "greek:REV-0376:NOTE",
       "senses": [
-        "son"
+        "Son"
       ]
     },
     {
@@ -67864,8 +65845,8 @@
       "occurrencesRev": 1,
       "tokenRefs": "12.5#15",
       "lemma": "filius",
-      "parse": "noun",
-      "proposedPrimary": "son",
+      "parse": "noun m. nom. sg.",
+      "proposedPrimary": "Son",
       "confidence": "high",
       "tradition": "Clementine Vulgate (Revelation); reviewed",
       "note": "Greek check: Greek Revelation 12:5 in SBLGNT reads καὶ ἔτεκεν υἱόν, ἄρσεν ... καὶ ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν θεόν ('and she bore a son, a male ... and her child was caught up to God'). Latin has 'Et peperit filium masculum ... et raptus est filius ejus ad Deum' ('and she brought forth a male child ... and her son was taken up to God'). The second Latin filius ('son') corresponds to τέκνον ('child'); the first filium in 12:5 corresponds to υἱόν.",
@@ -67881,7 +65862,7 @@
       "inReuseFixList": false,
       "sourceCheck": "greek:REV-0379:NOTE",
       "senses": [
-        "son"
+        "Son"
       ]
     },
     {
@@ -68161,6 +66142,2551 @@
       "sourceCheck": "greek:REV-0796:NOTE",
       "senses": [
         "of life"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:liber_free_rev",
+      "surface": "liber",
+      "surfaceForms": [
+        "liber"
+      ],
+      "firstRef": "Rev.6.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "6.15#15",
+      "lemma": "liber",
+      "parse": "adj. m. nom. sg.",
+      "proposedPrimary": "free",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "6.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "free"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:facta_deeds_rev",
+      "surface": "facta",
+      "surfaceForms": [
+        "facta"
+      ],
+      "firstRef": "Rev.2.6",
+      "occurrencesRev": 1,
+      "tokenRefs": "2.6#5",
+      "lemma": "factum",
+      "parse": "noun n. acc. pl.",
+      "proposedPrimary": "deeds",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "2.6",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "deeds"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:angeli_of_the_angel_rev",
+      "surface": "angeli",
+      "surfaceForms": [
+        "angeli"
+      ],
+      "firstRef": "Rev.8.4",
+      "occurrencesRev": 6,
+      "tokenRefs": "8.4#9 10.7#5 10.8#17 10.10#5 21.17#13 22.8#18",
+      "lemma": "angelus",
+      "parse": "noun m. gen. sg.",
+      "proposedPrimary": "of the angel",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "8.4, 10.7, 10.8, 10.10, 21.17, 22.8",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the angel"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:spiritus_pl_rev",
+      "surface": "spiritus",
+      "surfaceForms": [
+        "spiritus"
+      ],
+      "firstRef": "Rev.3.1",
+      "occurrencesRev": 5,
+      "tokenRefs": "3.1#10 4.5#18 5.6#27 16.13#13 16.14#2",
+      "lemma": "spiritus",
+      "parse": "noun m. nom./acc. pl.",
+      "proposedPrimary": "spirits",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "3.1, 4.5, 5.6, 16.13, 16.14",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "spirits"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:stellae_of_the_star_rev",
+      "surface": "stellæ",
+      "surfaceForms": [
+        "stellæ"
+      ],
+      "firstRef": "Rev.8.11",
+      "occurrencesRev": 1,
+      "tokenRefs": "8.11#2",
+      "lemma": "stella",
+      "parse": "noun f. gen. sg.",
+      "proposedPrimary": "of the star",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "8.11",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the star"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:tubae_pl_rev",
+      "surface": "tubæ",
+      "surfaceForms": [
+        "tubæ"
+      ],
+      "firstRef": "Rev.8.2",
+      "occurrencesRev": 1,
+      "tokenRefs": "8.2#13",
+      "lemma": "tuba",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "trumpets",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "8.2",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "trumpets"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:dies_day_rev",
+      "surface": "dies",
+      "surfaceForms": [
+        "dies"
+      ],
+      "firstRef": "Rev.6.17",
+      "occurrencesRev": 1,
+      "tokenRefs": "6.17#2",
+      "lemma": "dies",
+      "parse": "noun m. nom. sg.",
+      "proposedPrimary": "day",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "6.17",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "day"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:caudae_pl_rev",
+      "surface": "caudæ",
+      "surfaceForms": [
+        "caudæ"
+      ],
+      "firstRef": "Rev.9.19",
+      "occurrencesRev": 1,
+      "tokenRefs": "9.19#12",
+      "lemma": "cauda",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "tails",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.19",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "tails"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:olivae_pl_rev",
+      "surface": "olivæ",
+      "surfaceForms": [
+        "olivæ"
+      ],
+      "firstRef": "Rev.11.4",
+      "occurrencesRev": 1,
+      "tokenRefs": "11.4#3",
+      "lemma": "oliva",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "olive trees",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "11.4",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "olive trees"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:servi_sg_rev",
+      "surface": "servi",
+      "surfaceForms": [
+        "servi"
+      ],
+      "firstRef": "Rev.15.3",
+      "occurrencesRev": 1,
+      "tokenRefs": "15.3#4",
+      "lemma": "servus",
+      "parse": "noun m. gen. sg.",
+      "proposedPrimary": "servant",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "15.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "servant"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:viae_pl_rev",
+      "surface": "viæ",
+      "surfaceForms": [
+        "viæ"
+      ],
+      "firstRef": "Rev.15.3",
+      "occurrencesRev": 1,
+      "tokenRefs": "15.3#23",
+      "lemma": "via",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "ways",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "15.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "ways"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:populi_pl_rev",
+      "surface": "populi",
+      "surfaceForms": [
+        "populi"
+      ],
+      "firstRef": "Rev.17.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "17.15#9",
+      "lemma": "populus",
+      "parse": "noun m. nom. pl.",
+      "proposedPrimary": "peoples",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "17.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "peoples"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:linguae_pl_rev",
+      "surface": "linguæ",
+      "surfaceForms": [
+        "linguæ"
+      ],
+      "firstRef": "Rev.17.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "17.15#14",
+      "lemma": "lingua",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "tongues",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "17.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "tongues"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:lucernae_sg_rev",
+      "surface": "lucernæ",
+      "surfaceForms": [
+        "lucernæ"
+      ],
+      "firstRef": "Rev.18.23",
+      "occurrencesRev": 2,
+      "tokenRefs": "18.23#2 22.5#9",
+      "lemma": "lucerna",
+      "parse": "noun f. gen. sg.",
+      "proposedPrimary": "of the lamp",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.23, 22.5",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the lamp"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:muri_sg_rev",
+      "surface": "muri",
+      "surfaceForms": [
+        "muri"
+      ],
+      "firstRef": "Rev.21.18",
+      "occurrencesRev": 2,
+      "tokenRefs": "21.18#3 21.19#2",
+      "lemma": "murus",
+      "parse": "noun m. gen. sg.",
+      "proposedPrimary": "of the wall",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "21.18, 21.19",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the wall"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:homicidae_pl_rev",
+      "surface": "homicidæ",
+      "surfaceForms": [
+        "homicidæ"
+      ],
+      "firstRef": "Rev.22.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "22.15#7",
+      "lemma": "homicida",
+      "parse": "noun m. nom. pl.",
+      "proposedPrimary": "murderers",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "22.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "murderers"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:occisi_pl_rev",
+      "surface": "occisi",
+      "surfaceForms": [
+        "occisi"
+      ],
+      "firstRef": "Rev.9.20",
+      "occurrencesRev": 2,
+      "tokenRefs": "9.20#6 19.21#2",
+      "lemma": "occido",
+      "parse": "perf. pass. part. m. nom. pl.",
+      "proposedPrimary": "slain",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.20, 19.21",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "slain"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:nautae_pl_rev",
+      "surface": "nautæ",
+      "surfaceForms": [
+        "nautæ"
+      ],
+      "firstRef": "Rev.18.17",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.17#17",
+      "lemma": "nauta",
+      "parse": "noun m. nom. pl.",
+      "proposedPrimary": "sailors",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.17",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "sailors"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:venefici_pl_rev",
+      "surface": "venefici",
+      "surfaceForms": [
+        "venefici"
+      ],
+      "firstRef": "Rev.22.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "22.15#3",
+      "lemma": "veneficus",
+      "parse": "noun m. nom. pl.",
+      "proposedPrimary": "sorcerers",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "22.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "sorcerers"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:scorpiones_pl_rev",
+      "surface": "scorpiones",
+      "surfaceForms": [
+        "scorpiones"
+      ],
+      "firstRef": "Rev.9.3",
+      "occurrencesRev": 1,
+      "tokenRefs": "9.3#16",
+      "lemma": "scorpio",
+      "parse": "noun m. nom. pl.",
+      "proposedPrimary": "scorpions",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "scorpions"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:habitantibus_pl_rev",
+      "surface": "habitantibus",
+      "surfaceForms": [
+        "habitantibus"
+      ],
+      "firstRef": "Rev.8.13",
+      "occurrencesRev": 2,
+      "tokenRefs": "8.13#17 13.14#16",
+      "lemma": "habito",
+      "parse": "pres. part. dat./abl. pl.",
+      "proposedPrimary": "inhabitants",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "8.13, 13.14",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "inhabitants"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:signacula_pl_rev",
+      "surface": "signacula",
+      "surfaceForms": [
+        "signacula"
+      ],
+      "firstRef": "Rev.5.2",
+      "occurrencesRev": 3,
+      "tokenRefs": "5.2#14 5.5#21 5.9#12",
+      "lemma": "signaculum",
+      "parse": "noun n. acc. pl.",
+      "proposedPrimary": "seals",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "5.2, 5.5, 5.9",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "seals"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:signati_pl_rev",
+      "surface": "signati",
+      "surfaceForms": [
+        "signati"
+      ],
+      "firstRef": "Rev.7.4",
+      "occurrencesRev": 13,
+      "tokenRefs": "7.4#8 7.5#5 7.5#11 7.5#17 7.6#5 7.6#11 7.6#17 7.7#5 7.7#11 7.7#17 7.8#5 7.8#11 7.8#17",
+      "lemma": "signo",
+      "parse": "perf. pass. part. m. nom. pl.",
+      "proposedPrimary": "signed",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "7.4, 7.5, 7.6, 7.7, 7.8",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "signed"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:illi_they_rev",
+      "surface": "illi",
+      "surfaceForms": [
+        "illi"
+      ],
+      "firstRef": "Rev.6.11",
+      "occurrencesRev": 1,
+      "tokenRefs": "6.11#28",
+      "lemma": "ille",
+      "parse": "pron. m. nom. pl.",
+      "proposedPrimary": "they",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "6.11",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "they"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:turbae_gen_rev",
+      "surface": "turbæ",
+      "surfaceForms": [
+        "turbæ"
+      ],
+      "firstRef": "Rev.19.6",
+      "occurrencesRev": 1,
+      "tokenRefs": "19.6#4",
+      "lemma": "turba",
+      "parse": "noun f. gen. sg.",
+      "proposedPrimary": "of the crowd",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "19.6",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the crowd"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:tantae_pl_rev",
+      "surface": "tantæ",
+      "surfaceForms": [
+        "tantæ"
+      ],
+      "firstRef": "Rev.18.17",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.17#5",
+      "lemma": "tantus",
+      "parse": "adj. f. nom. pl.",
+      "proposedPrimary": "so great",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.17",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "so great"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:stadia_pl_rev",
+      "surface": "stadia",
+      "surfaceForms": [
+        "stadia"
+      ],
+      "firstRef": "Rev.14.20",
+      "occurrencesRev": 2,
+      "tokenRefs": "14.20#16 21.16#22",
+      "lemma": "stadium",
+      "parse": "noun n. acc. pl.",
+      "proposedPrimary": "stades",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.20, 21.16",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "stades"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:loricas_pl_rev",
+      "surface": "loricas",
+      "surfaceForms": [
+        "loricas"
+      ],
+      "firstRef": "Rev.9.9",
+      "occurrencesRev": 3,
+      "tokenRefs": "9.9#2 9.9#4 9.17#12",
+      "lemma": "lorica",
+      "parse": "noun f. acc. pl.",
+      "proposedPrimary": "breastplates",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.9, 9.17",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "breastplates"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:vulneribus_pl_rev",
+      "surface": "vulneribus",
+      "surfaceForms": [
+        "vulneribus"
+      ],
+      "firstRef": "Rev.16.11",
+      "occurrencesRev": 1,
+      "tokenRefs": "16.11#7",
+      "lemma": "vulnus",
+      "parse": "noun n. abl. pl.",
+      "proposedPrimary": "wounds",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "16.11",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "wounds"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:frenos_pl_rev",
+      "surface": "frenos",
+      "surfaceForms": [
+        "frenos"
+      ],
+      "firstRef": "Rev.14.20",
+      "occurrencesRev": 1,
+      "tokenRefs": "14.20#13",
+      "lemma": "frenum",
+      "parse": "noun m. acc. pl.",
+      "proposedPrimary": "bridles",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.20",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "bridles"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:cruciatus_noun_rev",
+      "surface": "cruciatus",
+      "surfaceForms": [
+        "cruciatus"
+      ],
+      "firstRef": "Rev.9.5",
+      "occurrencesRev": 2,
+      "tokenRefs": "9.5#13 9.5#16",
+      "lemma": "cruciatus",
+      "parse": "noun m. nom. sg.",
+      "proposedPrimary": "torment",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.5",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "torment"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:ut_as_rev",
+      "surface": "ut",
+      "surfaceForms": [
+        "ut"
+      ],
+      "firstRef": "Rev.9.5",
+      "occurrencesRev": 2,
+      "tokenRefs": "9.5#15 10.1#19",
+      "lemma": "ut",
+      "parse": "conj.",
+      "proposedPrimary": "as",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.5, 10.1",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "as"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:hic_he_rev",
+      "surface": "hic",
+      "surfaceForms": [
+        "hic"
+      ],
+      "firstRef": "Rev.14.10",
+      "occurrencesRev": 1,
+      "tokenRefs": "14.10#1",
+      "lemma": "hic",
+      "parse": "pron. m. nom. sg.",
+      "proposedPrimary": "he",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.10",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "he"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:tantum_so_much_rev",
+      "surface": "tantum",
+      "surfaceForms": [
+        "tantum"
+      ],
+      "firstRef": "Rev.18.7",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.7#7",
+      "lemma": "tantum",
+      "parse": "adv.",
+      "proposedPrimary": "so much",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.7",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "so much"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:videas_rev",
+      "surface": "videas",
+      "surfaceForms": [
+        "videas"
+      ],
+      "firstRef": "Rev.3.18",
+      "occurrencesRev": 1,
+      "tokenRefs": "3.18#27",
+      "lemma": "video",
+      "parse": "pres. subj. act. 2 sg.",
+      "proposedPrimary": "you may see",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "3.18",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "you may see"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:ambulet_rev",
+      "surface": "ambulet",
+      "surfaceForms": [
+        "ambulet"
+      ],
+      "firstRef": "Rev.16.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "16.15#13",
+      "lemma": "ambulo",
+      "parse": "pres. subj. act. 3 sg.",
+      "proposedPrimary": "he walk",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "16.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "he walk"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:natione_rev",
+      "surface": "natione",
+      "surfaceForms": [
+        "natione"
+      ],
+      "firstRef": "Rev.5.9",
+      "occurrencesRev": 1,
+      "tokenRefs": "5.9#32",
+      "lemma": "natio",
+      "parse": "noun f. abl. sg.",
+      "proposedPrimary": "nation",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "5.9",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "nation"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:origine_rev",
+      "surface": "origine",
+      "surfaceForms": [
+        "origine"
+      ],
+      "firstRef": "Rev.13.8",
+      "occurrencesRev": 1,
+      "tokenRefs": "13.8#20",
+      "lemma": "origo",
+      "parse": "noun f. abl. sg.",
+      "proposedPrimary": "beginning",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "13.8",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "beginning"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:invenient_rev",
+      "surface": "invenient",
+      "surfaceForms": [
+        "invenient"
+      ],
+      "firstRef": "Rev.9.6",
+      "occurrencesRev": 2,
+      "tokenRefs": "9.6#9 18.14#21",
+      "lemma": "invenio",
+      "parse": "fut. ind. act. 3 pl.",
+      "proposedPrimary": "will find",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "9.6, 18.14",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "will find"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:habentium_rev",
+      "surface": "habentium",
+      "surfaceForms": [
+        "habentium"
+      ],
+      "firstRef": "Rev.19.10",
+      "occurrencesRev": 1,
+      "tokenRefs": "19.10#20",
+      "lemma": "habeo",
+      "parse": "pres. part. gen. pl.",
+      "proposedPrimary": "having",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "19.10",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "having"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:musicorum_rev",
+      "surface": "musicorum",
+      "surfaceForms": [
+        "musicorum"
+      ],
+      "firstRef": "Rev.18.22",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.22#4",
+      "lemma": "musicus",
+      "parse": "noun m. gen. pl.",
+      "proposedPrimary": "of musicians",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.22",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of musicians"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:civitati_rev",
+      "surface": "civitati",
+      "surfaceForms": [
+        "civitati"
+      ],
+      "firstRef": "Rev.18.18",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.18#9",
+      "lemma": "civitas",
+      "parse": "noun f. dat. sg.",
+      "proposedPrimary": "to the city",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.18",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "to the city"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:rhomphaeam_rev",
+      "surface": "rhomphæam",
+      "surfaceForms": [
+        "rhomphæam"
+      ],
+      "firstRef": "Rev.2.12",
+      "occurrencesRev": 1,
+      "tokenRefs": "2.12#9",
+      "lemma": "rhomphaea",
+      "parse": "noun f. acc. sg.",
+      "proposedPrimary": "sword",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "2.12",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "sword"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:miser_rev",
+      "surface": "miser",
+      "surfaceForms": [
+        "miser"
+      ],
+      "firstRef": "Rev.3.17",
+      "occurrencesRev": 1,
+      "tokenRefs": "3.17#15",
+      "lemma": "miser",
+      "parse": "adj. m. nom. sg.",
+      "proposedPrimary": "wretched",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "3.17",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "wretched"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:vindemia_imp_rev",
+      "surface": "vindemia",
+      "surfaceForms": [
+        "vindemia"
+      ],
+      "firstRef": "Rev.14.18",
+      "occurrencesRev": 1,
+      "tokenRefs": "14.18#27",
+      "lemma": "vindemio",
+      "parse": "pres. imp. act. 2 sg.",
+      "proposedPrimary": "gather! (grapes)",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.18",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "gather! (grapes)"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:creaturae_rev",
+      "surface": "creaturæ",
+      "surfaceForms": [
+        "creaturæ"
+      ],
+      "firstRef": "Rev.3.14",
+      "occurrencesRev": 1,
+      "tokenRefs": "3.14#15",
+      "lemma": "creatura",
+      "parse": "noun f. gen. sg.",
+      "proposedPrimary": "of the creation",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "3.14",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the creation"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:multum_adv_rev",
+      "surface": "multum",
+      "surfaceForms": [
+        "multum"
+      ],
+      "firstRef": "Rev.5.4",
+      "occurrencesRev": 1,
+      "tokenRefs": "5.4#3",
+      "lemma": "multum",
+      "parse": "adv.",
+      "proposedPrimary": "much",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "5.4",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "much"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:legit_pres_rev",
+      "surface": "legit",
+      "surfaceForms": [
+        "legit"
+      ],
+      "firstRef": "Rev.1.3",
+      "occurrencesRev": 1,
+      "tokenRefs": "1.3#2",
+      "lemma": "lego",
+      "parse": "pres. ind. act. 3 sg.",
+      "proposedPrimary": "reads (aloud)",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "1.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "reads (aloud)"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:miserunt_cast_rev",
+      "surface": "miserunt",
+      "surfaceForms": [
+        "miserunt"
+      ],
+      "firstRef": "Rev.18.19",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.19#1",
+      "lemma": "mitto",
+      "parse": "perf. ind. act. 3 pl.",
+      "proposedPrimary": "cast (threw)",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.19",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "cast (threw)"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:unde_rev",
+      "surface": "unde",
+      "surfaceForms": [
+        "unde"
+      ],
+      "firstRef": "Rev.2.5",
+      "occurrencesRev": 2,
+      "tokenRefs": "2.5#3 7.13#17",
+      "lemma": "unde",
+      "parse": "adv.",
+      "proposedPrimary": "whence",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "2.5, 7.13",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "whence"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:prope_rev",
+      "surface": "prope",
+      "surfaceForms": [
+        "prope"
+      ],
+      "firstRef": "Rev.1.3",
+      "occurrencesRev": 2,
+      "tokenRefs": "1.3#18 22.10#11",
+      "lemma": "prope",
+      "parse": "adv.",
+      "proposedPrimary": "at hand",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "1.3, 22.10",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "at hand"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:quominus_rev",
+      "surface": "quominus",
+      "surfaceForms": [
+        "quominus"
+      ],
+      "firstRef": "Rev.2.16",
+      "occurrencesRev": 1,
+      "tokenRefs": "2.16#4",
+      "lemma": "quominus",
+      "parse": "conj.",
+      "proposedPrimary": "if not",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "2.16",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "if not"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:altari_rev",
+      "surface": "altari",
+      "surfaceForms": [
+        "altari"
+      ],
+      "firstRef": "Rev.14.18",
+      "occurrencesRev": 2,
+      "tokenRefs": "14.18#5 16.7#4",
+      "lemma": "altare",
+      "parse": "noun n. abl. sg.",
+      "proposedPrimary": "the altar",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.18, 16.7",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "the altar"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:uvae_pl_rev",
+      "surface": "uvæ",
+      "surfaceForms": [
+        "uvæ"
+      ],
+      "firstRef": "Rev.14.18",
+      "occurrencesRev": 1,
+      "tokenRefs": "14.18#34",
+      "lemma": "uva",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "grapes",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.18",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "grapes"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:vineae_sg_rev",
+      "surface": "vineæ",
+      "surfaceForms": [
+        "vineæ"
+      ],
+      "firstRef": "Rev.14.18",
+      "occurrencesRev": 1,
+      "tokenRefs": "14.18#29",
+      "lemma": "vinea",
+      "parse": "noun f. gen. sg.",
+      "proposedPrimary": "of the vineyard",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.18",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the vineyard"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:mysterium_rev",
+      "surface": "mysterium",
+      "surfaceForms": [
+        "mysterium",
+        "Mysterium"
+      ],
+      "firstRef": "Rev.10.7",
+      "occurrencesRev": 2,
+      "tokenRefs": "10.7#11 17.5#6",
+      "lemma": "mysterium",
+      "parse": "noun n. nom./acc. sg.",
+      "proposedPrimary": "mystery",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "10.7, 17.5",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "mystery"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:tabernaculum_rev",
+      "surface": "tabernaculum",
+      "surfaceForms": [
+        "tabernaculum"
+      ],
+      "firstRef": "Rev.13.6",
+      "occurrencesRev": 2,
+      "tokenRefs": "13.6#12 21.3#8",
+      "lemma": "tabernaculum",
+      "parse": "noun n. nom./acc. sg.",
+      "proposedPrimary": "tabernacle",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "13.6, 21.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "tabernacle"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:palmae_rev",
+      "surface": "palmæ",
+      "surfaceForms": [
+        "palmæ"
+      ],
+      "firstRef": "Rev.7.9",
+      "occurrencesRev": 1,
+      "tokenRefs": "7.9#29",
+      "lemma": "palma",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "palms (branches)",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "7.9",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "palms (branches)"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:salus_rev",
+      "surface": "Salus",
+      "surfaceForms": [
+        "Salus",
+        "salus"
+      ],
+      "firstRef": "Rev.7.10",
+      "occurrencesRev": 3,
+      "tokenRefs": "7.10#5 12.10#10 19.1#11",
+      "lemma": "salus",
+      "parse": "noun f. nom. sg.",
+      "proposedPrimary": "salvation",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "7.10, 12.10, 19.1",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "salvation"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:altum_adj_rev",
+      "surface": "altum",
+      "surfaceForms": [
+        "altum"
+      ],
+      "firstRef": "Rev.21.10",
+      "occurrencesRev": 2,
+      "tokenRefs": "21.10#9 21.12#5",
+      "lemma": "altus",
+      "parse": "adj. m. acc. sg.",
+      "proposedPrimary": "high",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "21.10, 21.12",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "high"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:seduxit_rev",
+      "surface": "seduxit",
+      "surfaceForms": [
+        "seduxit"
+      ],
+      "firstRef": "Rev.13.14",
+      "occurrencesRev": 2,
+      "tokenRefs": "13.14#1 19.20#14",
+      "lemma": "seduco",
+      "parse": "perf. ind. act. 3 sg.",
+      "proposedPrimary": "seduced",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "13.14, 19.20",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "seduced"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:testibus_dat_rev",
+      "surface": "testibus",
+      "surfaceForms": [
+        "testibus"
+      ],
+      "firstRef": "Rev.11.3",
+      "occurrencesRev": 1,
+      "tokenRefs": "11.3#3",
+      "lemma": "testis",
+      "parse": "noun m. dat. pl.",
+      "proposedPrimary": "to witnesses",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "11.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "to witnesses"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:caeli_voc_rev",
+      "surface": "cæli",
+      "surfaceForms": [
+        "cæli"
+      ],
+      "firstRef": "Rev.12.12",
+      "occurrencesRev": 1,
+      "tokenRefs": "12.12#2",
+      "lemma": "caelum",
+      "parse": "noun m. voc. pl.",
+      "proposedPrimary": "O heavens",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "12.12",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "O heavens"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:exibat_rev",
+      "surface": "exibat",
+      "surfaceForms": [
+        "exibat"
+      ],
+      "firstRef": "Rev.1.16",
+      "occurrencesRev": 1,
+      "tokenRefs": "1.16#15",
+      "lemma": "exeo",
+      "parse": "imperf. ind. act. 3 sg.",
+      "proposedPrimary": "came out",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "1.16",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "came out"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:glorificavit_rev",
+      "surface": "glorificavit",
+      "surfaceForms": [
+        "glorificavit"
+      ],
+      "firstRef": "Rev.18.7",
+      "occurrencesRev": 1,
+      "tokenRefs": "18.7#1",
+      "lemma": "glorifico",
+      "parse": "perf. ind. act. 3 sg.",
+      "proposedPrimary": "glorified",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "18.7",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "glorified"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:sitient_rev",
+      "surface": "sitient",
+      "surfaceForms": [
+        "sitient"
+      ],
+      "firstRef": "Rev.7.16",
+      "occurrencesRev": 1,
+      "tokenRefs": "7.16#3",
+      "lemma": "sitio",
+      "parse": "fut. ind. act. 3 pl.",
+      "proposedPrimary": "will thirst",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "7.16",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "will thirst"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:haec_these_rev",
+      "surface": "hæc",
+      "surfaceForms": [
+        "hæc"
+      ],
+      "firstRef": "Rev.1.19",
+      "occurrencesRev": 15,
+      "tokenRefs": "1.19#12 4.1#1 4.1#28 7.1#1 7.9#1 9.12#10 15.5#2 18.1#2 19.1#1 20.3#22 21.7#3 22.8#7 22.8#21 22.16#7 22.18#12",
+      "lemma": "hic",
+      "parse": "pron. n. nom./acc. pl.",
+      "proposedPrimary": "these (things)",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "1.19, 4.1, 7.1, 7.9, 9.12, 15.5, 18.1, 19.1, 20.3, 21.7, 22.8, 22.16, 22.18",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "these (things)"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:creaturae_pl_rev",
+      "surface": "creaturæ",
+      "surfaceForms": [
+        "creaturæ"
+      ],
+      "firstRef": "Rev.8.9",
+      "occurrencesRev": 1,
+      "tokenRefs": "8.9#5",
+      "lemma": "creatura",
+      "parse": "noun f. gen. pl.",
+      "proposedPrimary": "of the creatures",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "8.9",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of the creatures"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:magnificabit_rev",
+      "surface": "magnificabit",
+      "surfaceForms": [
+        "magnificabit"
+      ],
+      "firstRef": "Rev.15.4",
+      "occurrencesRev": 1,
+      "tokenRefs": "15.4#6",
+      "lemma": "magnifico",
+      "parse": "fut. ind. act. 3 sg.",
+      "proposedPrimary": "will magnify",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "15.4",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "will magnify"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:aureorum_rev",
+      "surface": "aureorum",
+      "surfaceForms": [
+        "aureorum"
+      ],
+      "firstRef": "Rev.1.13",
+      "occurrencesRev": 2,
+      "tokenRefs": "1.13#5 2.1#19",
+      "lemma": "aureus",
+      "parse": "adj. n. gen. pl.",
+      "proposedPrimary": "of gold",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "1.13, 2.1",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of gold"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:nuptiae_rev",
+      "surface": "nuptiæ",
+      "surfaceForms": [
+        "nuptiæ"
+      ],
+      "firstRef": "Rev.19.7",
+      "occurrencesRev": 1,
+      "tokenRefs": "19.7#9",
+      "lemma": "nuptiae",
+      "parse": "noun f. nom. pl.",
+      "proposedPrimary": "marriage",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "19.7",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "marriage"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:sanguinem_rev",
+      "surface": "sanguinem",
+      "surfaceForms": [
+        "sanguinem"
+      ],
+      "firstRef": "Rev.6.10",
+      "occurrencesRev": 6,
+      "tokenRefs": "6.10#15 11.6#18 12.11#5 16.6#1 16.6#7 19.2#20",
+      "lemma": "sanguis",
+      "parse": "noun m. acc. sg.",
+      "proposedPrimary": "blood",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "6.10, 11.6, 12.11, 16.6, 19.2",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "blood"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:montem_rev",
+      "surface": "montem",
+      "surfaceForms": [
+        "montem"
+      ],
+      "firstRef": "Rev.14.1",
+      "occurrencesRev": 2,
+      "tokenRefs": "14.1#7 21.10#6",
+      "lemma": "mons",
+      "parse": "noun m. acc. sg.",
+      "proposedPrimary": "mountain",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "14.1, 21.10",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "mountain"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:pedem_rev",
+      "surface": "pedem",
+      "surfaceForms": [
+        "pedem"
+      ],
+      "firstRef": "Rev.10.2",
+      "occurrencesRev": 1,
+      "tokenRefs": "10.2#9",
+      "lemma": "pes",
+      "parse": "noun m. acc. sg.",
+      "proposedPrimary": "foot",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "10.2",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "foot"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:mortem_rev",
+      "surface": "mortem",
+      "surfaceForms": [
+        "mortem"
+      ],
+      "firstRef": "Rev.2.10",
+      "occurrencesRev": 4,
+      "tokenRefs": "2.10#26 9.6#6 12.11#19 13.3#9",
+      "lemma": "mors",
+      "parse": "noun f. acc. sg.",
+      "proposedPrimary": "death",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "2.10, 9.6, 12.11, 13.3",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "death"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:uxorem_rev",
+      "surface": "uxorem",
+      "surfaceForms": [
+        "uxorem"
+      ],
+      "firstRef": "Rev.21.9",
+      "occurrencesRev": 1,
+      "tokenRefs": "21.9#22",
+      "lemma": "uxor",
+      "parse": "noun f. acc. sg.",
+      "proposedPrimary": "wife",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "21.9",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "wife"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:mensuram_rev",
+      "surface": "mensuram",
+      "surfaceForms": [
+        "mensuram"
+      ],
+      "firstRef": "Rev.21.15",
+      "occurrencesRev": 1,
+      "tokenRefs": "21.15#5",
+      "lemma": "mensura",
+      "parse": "noun f. acc. sg.",
+      "proposedPrimary": "measure",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "21.15",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "measure"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:manasse_rev",
+      "surface": "Manasse",
+      "surfaceForms": [
+        "Manasse"
+      ],
+      "firstRef": "Rev.7.6",
+      "occurrencesRev": 1,
+      "tokenRefs": "7.6#14",
+      "lemma": "Manasses",
+      "parse": "proper noun m. gen. sg.",
+      "proposedPrimary": "Manasses",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "7.6",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "Manasses"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:tritici_rev",
+      "surface": "tritici",
+      "surfaceForms": [
+        "tritici"
+      ],
+      "firstRef": "Rev.6.6",
+      "occurrencesRev": 2,
+      "tokenRefs": "6.6#10 18.13#15",
+      "lemma": "triticum",
+      "parse": "noun n. gen. sg.",
+      "proposedPrimary": "of wheat",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "6.6, 18.13",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "of wheat"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:verbum_word_rev",
+      "surface": "Verbum",
+      "surfaceForms": [
+        "Verbum"
+      ],
+      "firstRef": "Rev.19.13",
+      "occurrencesRev": 1,
+      "tokenRefs": "19.13#10",
+      "lemma": "Verbum",
+      "parse": "noun n. nom. sg.",
+      "proposedPrimary": "Word",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "19.13",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "Word"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:spiritus_holy_rev",
+      "surface": "Spiritus",
+      "surfaceForms": [
+        "Spiritus",
+        "spiritus"
+      ],
+      "firstRef": "Rev.2.7",
+      "occurrencesRev": 9,
+      "tokenRefs": "2.7#5 2.11#5 2.17#5 2.29#5 3.6#5 3.13#5 3.22#5 14.13#17 22.17#1",
+      "lemma": "Spiritus",
+      "parse": "noun m. nom. sg.",
+      "proposedPrimary": "Spirit",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "2.7, 2.11, 2.17, 2.29, 3.6, 3.13, 3.22, 14.13, 22.17",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "Spirit"
+      ]
+    },
+    {
+      "section": "rev_new",
+      "glossKey": "curated:filium_son_rev",
+      "surface": "filium",
+      "surfaceForms": [
+        "filium"
+      ],
+      "firstRef": "Rev.12.5",
+      "occurrencesRev": 1,
+      "tokenRefs": "12.5#2",
+      "lemma": "filius",
+      "parse": "noun m. acc. sg.",
+      "proposedPrimary": "Son",
+      "confidence": "high",
+      "tradition": "Clementine Vulgate (Revelation); reviewed",
+      "note": "",
+      "provisional": false,
+      "provisionalReason": "",
+      "stubStatus": "new_own_book",
+      "swapGroup": "",
+      "status": "final",
+      "oldKey": "",
+      "replacesShippedGlossKey": "",
+      "replacesShippedGloss": "",
+      "allRefs": "12.5",
+      "inReuseFixList": false,
+      "sourceCheck": "",
+      "senses": [
+        "Son"
       ]
     }
   ]

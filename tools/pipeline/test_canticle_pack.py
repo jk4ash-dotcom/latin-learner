@@ -61,7 +61,7 @@ class CanticlePackTest(unittest.TestCase):
         self.assertEqual("0.1.73-poc", CATALOG["version"])
         self.assertEqual(73, CATALOG["totals"]["books"])
         self.assertEqual(35809, CATALOG["totals"]["verses"])
-        self.assertEqual(62585, CATALOG["totals"]["glosses"])
+        self.assertEqual(62667, CATALOG["totals"]["glosses"])
         self.assertEqual(612226, CATALOG["totals"]["glossHits"])
         self.assertEqual(594471, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])

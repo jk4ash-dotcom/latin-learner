@@ -37,7 +37,7 @@ EARLIER = [
 REV_PACK = json.loads(gzip.decompress((ASSETS / "books" / "Rev.json.gz").read_bytes()))
 REV_REPORT = json.loads((REPORTS / "pack_revelation.json").read_text(encoding="utf-8"))
 REV_DATA = json.loads((DATA / "revelation_scriba_final.json").read_text(encoding="utf-8"))
-REV_SHA = "763f57d2ec3cab656bd7833c3aebe29d2ae3b10e1ecbc0ffe097fa6ce490c519"
+REV_SHA = "87323ec67cab86d8d3b3f6c9dda1cfb5907df398e5022c317da3592a1dc81728"
 
 
 def _git_show(spec: str) -> bytes:
@@ -63,7 +63,7 @@ class NtRevPackTest(unittest.TestCase):
         self.assertEqual(73, CATALOG["totals"]["books"])
         self.assertEqual(73, len(CATALOG["books"]))
         self.assertEqual(35809, CATALOG["totals"]["verses"])
-        self.assertEqual(62585, CATALOG["totals"]["glosses"])
+        self.assertEqual(62667, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         self.assertTrue(CATALOG["navOrder"].endswith("1 John, 2 John, 3 John, Jude, Revelation)"))
@@ -87,15 +87,15 @@ class NtRevPackTest(unittest.TestCase):
         self.assertEqual(0, REV_REPORT["whitakerTokens"])
         self.assertEqual(0, REV_REPORT["phoneticPending"])
         self.assertEqual(0, REV_REPORT["metaGaps"])
-        self.assertEqual(1732, REV_REPORT["scribaRowsOnEarlierIds"])
-        self.assertEqual(464, REV_REPORT["newGlossEntries"])
+        self.assertEqual(1667, REV_REPORT["scribaRowsOnEarlierIds"])
+        self.assertEqual(546, REV_REPORT["newGlossEntries"])
         raw = (DATA / "revelation_scriba_final.json").read_bytes()
         self.assertEqual(REV_SHA, hashlib.sha256(raw).hexdigest())
-        self.assertEqual(2196, len(REV_DATA["rows"]))
+        self.assertEqual(2213, len(REV_DATA["rows"]))
         csv_raw = (DATA / "revelation_key_reuse_map.csv").read_bytes()
         self.assertNotIn(b"\r", csv_raw)
         rows = list(csv.DictReader(io.StringIO(csv_raw.decode("utf-8"))))
-        self.assertEqual(1732, len(rows))
+        self.assertEqual(1667, len(rows))
         self.assertTrue(all(r["same wording"] == "False" for r in rows))
 
     def test_earlier_books_and_glosses_byte_identical(self):
@@ -107,7 +107,7 @@ class NtRevPackTest(unittest.TestCase):
         self.assertEqual(62121, len(old_glosses))
         for gid, entry in old_glosses.items():
             self.assertEqual(entry, GLOSSES.get(gid), f"earlier gloss {gid} changed")
-        self.assertEqual(464, len(GLOSSES) - len(old_glosses))
+        self.assertEqual(546, len(GLOSSES) - len(old_glosses))
 
     def test_drbo_parity_and_vendor_hashes(self):
         self.assertEqual(1334, len(DRBO_FILE["pages"]))
@@ -213,6 +213,104 @@ class NtRevPackTest(unittest.TestCase):
             gids = [w["glossId"] for w in hits]
             self.assertIn(expected_gid, gids, f"Rev.{ch}.{vs} {surf}: {gids}")
             self.assertEqual(expected_prim, GLOSSES[expected_gid]["primary"], expected_gid)
+
+    def test_r2_critic_fixes(self):
+        checks = [
+            (6, 15, "liber", "curated:liber_free_rev", "free"),
+            (2, 6, "facta", "curated:facta_deeds_rev", "deeds"),
+            (8, 4, "angeli", "curated:angeli_of_the_angel_rev", "of the angel"),
+            (22, 8, "angeli", "curated:angeli_of_the_angel_rev", "of the angel"),
+            (3, 1, "spiritus", "curated:spiritus_pl_rev", "spirits"),
+            (16, 14, "spiritus", "curated:spiritus_pl_rev", "spirits"),
+            (8, 11, "stellæ", "curated:stellae_of_the_star_rev", "of the star"),
+            (8, 2, "tubæ", "curated:tubae_pl_rev", "trumpets"),
+            (6, 17, "dies", "curated:dies_day_rev", "day"),
+            (9, 19, "caudæ", "curated:caudae_pl_rev", "tails"),
+            (11, 4, "olivæ", "curated:olivae_pl_rev", "olive trees"),
+            (15, 3, "servi", "curated:servi_sg_rev", "servant"),
+            (15, 3, "viæ", "curated:viae_pl_rev", "ways"),
+            (17, 15, "populi", "curated:populi_pl_rev", "peoples"),
+            (17, 15, "linguæ", "curated:linguae_pl_rev", "tongues"),
+            (18, 23, "lucernæ", "curated:lucernae_sg_rev", "of the lamp"),
+            (21, 18, "muri", "curated:muri_sg_rev", "of the wall"),
+            (22, 15, "homicidæ", "curated:homicidae_pl_rev", "murderers"),
+            (9, 20, "occisi", "curated:occisi_pl_rev", "slain"),
+            (18, 17, "nautæ", "curated:nautae_pl_rev", "sailors"),
+            (22, 15, "venefici", "curated:venefici_pl_rev", "sorcerers"),
+            (9, 3, "scorpiones", "curated:scorpiones_pl_rev", "scorpions"),
+            (8, 13, "habitantibus", "curated:habitantibus_pl_rev", "inhabitants"),
+            (5, 2, "signacula", "curated:signacula_pl_rev", "seals"),
+            (7, 4, "signati", "curated:signati_pl_rev", "signed"),
+            (6, 11, "illi", "curated:illi_they_rev", "they"),
+            (19, 6, "turbæ", "curated:turbae_gen_rev", "of the crowd"),
+            (18, 17, "tantæ", "curated:tantae_pl_rev", "so great"),
+            (9, 10, "aculei", "curated:aculei_rev", "stings"),
+            (14, 20, "stadia", "curated:stadia_pl_rev", "stades"),
+            (9, 9, "loricas", "curated:loricas_pl_rev", "breastplates"),
+            (16, 11, "vulneribus", "curated:vulneribus_pl_rev", "wounds"),
+            (14, 20, "frenos", "curated:frenos_pl_rev", "bridles"),
+            (9, 5, "cruciatus", "curated:cruciatus_noun_rev", "torment"),
+            (9, 5, "ut", "curated:ut_as_rev", "as"),
+            (10, 1, "ut", "curated:ut_as_rev", "as"),
+            (14, 10, "hic", "curated:hic_he_rev", "he"),
+            (18, 7, "tantum", "curated:tantum_so_much_rev", "so much"),
+            (3, 18, "videas", "curated:videas_rev", "you may see"),
+            (16, 15, "ambulet", "curated:ambulet_rev", "he walk"),
+            (5, 9, "natione", "curated:natione_rev", "nation"),
+            (13, 8, "origine", "curated:origine_rev", "beginning"),
+            (9, 6, "invenient", "curated:invenient_rev", "will find"),
+            (19, 10, "habentium", "curated:habentium_rev", "having"),
+            (18, 22, "musicorum", "curated:musicorum_rev", "of musicians"),
+            (18, 18, "civitati", "curated:civitati_rev", "to the city"),
+            (2, 12, "rhomphæam", "curated:rhomphaeam_rev", "sword"),
+            (3, 17, "miser", "curated:miser_rev", "wretched"),
+            (14, 18, "vindemia", "curated:vindemia_imp_rev", "gather! (grapes)"),
+            (3, 14, "creaturæ", "curated:creaturae_rev", "of the creation"),
+            (5, 4, "multum", "curated:multum_adv_rev", "much"),
+            (1, 3, "legit", "curated:legit_pres_rev", "reads (aloud)"),
+            (18, 19, "miserunt", "curated:miserunt_cast_rev", "cast (threw)"),
+            (2, 5, "unde", "curated:unde_rev", "whence"),
+            (1, 3, "prope", "curated:prope_rev", "at hand"),
+            (2, 16, "quominus", "curated:quominus_rev", "if not"),
+            (14, 18, "altari", "curated:altari_rev", "the altar"),
+            (14, 18, "uvæ", "curated:uvae_pl_rev", "grapes"),
+            (14, 18, "vineæ", "curated:vineae_sg_rev", "of the vineyard"),
+            (10, 7, "mysterium", "curated:mysterium_rev", "mystery"),
+            (13, 6, "tabernaculum", "curated:tabernaculum_rev", "tabernacle"),
+            (7, 9, "palmæ", "curated:palmae_rev", "palms (branches)"),
+            (7, 10, "Salus", "curated:salus_rev", "salvation"),
+            (21, 10, "altum", "curated:altum_adj_rev", "high"),
+            (13, 14, "seduxit", "curated:seduxit_rev", "seduced"),
+            (11, 3, "testibus", "curated:testibus_dat_rev", "to witnesses"),
+            (12, 12, "cæli", "curated:caeli_voc_rev", "O heavens"),
+            (1, 16, "exibat", "curated:exibat_rev", "came out"),
+            (18, 7, "glorificavit", "curated:glorificavit_rev", "glorified"),
+            (7, 16, "sitient", "curated:sitient_rev", "will thirst"),
+            (1, 19, "hæc", "curated:haec_these_rev", "these (things)"),
+            (8, 9, "creaturæ", "curated:creaturae_pl_rev", "of the creatures"),
+            (15, 4, "magnificabit", "curated:magnificabit_rev", "will magnify"),
+            (19, 13, "Verbum", "curated:verbum_word_rev", "Word"),
+            (22, 17, "spiritus", "curated:spiritus_holy_rev", "Spirit"),
+            (12, 4, "filium", "curated:filium_c12v4_rev", "Son"),
+            (12, 5, "filium", "curated:filium_son_rev", "Son"),
+            (12, 5, "filius", "curated:filius_c12v5_rev", "Son"),
+        ]
+        for ch, vs, surf, expected_gid, expected_prim in checks:
+            hits = _word_at(ch, vs, surf)
+            self.assertTrue(hits, f"missing {surf} at Rev.{ch}.{vs}")
+            gids = [w["glossId"] for w in hits]
+            self.assertIn(expected_gid, gids, f"Rev.{ch}.{vs} {surf}: {gids}")
+            self.assertEqual(expected_prim, GLOSSES[expected_gid]["primary"], expected_gid)
+        for gid, ordinal in (
+            ("curated:angelus_c16v3_rev", "Et secundus angelus"),
+            ("curated:angelus_c16v8_rev", "Et quartus angelus"),
+            ("curated:angelus_c16v10_rev", "Et quintus angelus"),
+            ("curated:angelus_c16v12_rev", "Et sextus angelus"),
+            ("curated:angelus_c16v17_rev", "Et septimus angelus"),
+        ):
+            self.assertIn(ordinal, GLOSSES[gid]["note"], gid)
+        for gid in ("curated:dracone_rev", "curated:jaspide_rev", "curated:prostitutione_rev"):
+            self.assertNotIn("/ adv.", GLOSSES[gid]["definition"], gid)
 
     def test_zero_comments_and_zero_backspace_bytes(self):
         src = Path(__file__).read_bytes()
