@@ -1,0 +1,15 @@
+{
+  "book": "2John",
+  "chapters": 1,
+  "verses": 13,
+  "tokens": 218,
+  "distinctWords": 148,
+  "glossStubTokens": 0,
+  "curatedTokens": 218,
+  "whitakerTokens": 0,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 135,
+  "newGlossEntries": 13,
+  "glossCount": 62115
+}

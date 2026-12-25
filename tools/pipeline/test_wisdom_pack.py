@@ -13,7 +13,7 @@ import user_notes
 
 DATA = ROOT / "app" / "src" / "main" / "assets" / "data"
 SCRIBA_SHA = "5c64a411a8ec533fe37ffbb80d5bf97b851f25720d31d377959a1e7ec802f223"
-DRBO_SHA = "52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213"
+DRBO_SHA = "2c35f7d0dc792b63044ad73964d3c9ba12217df5b9bb5ae33c2af7ac60c12359"
 
 
 def load(rel: str):
@@ -73,20 +73,20 @@ class WisdomPackTest(unittest.TestCase):
         self.assertEqual(0, sum(w["glossId"].startswith("stub:") for w in ws))
         self.assertEqual(0, sum(w["phoneticPending"] for w in ws))
         self.assertEqual(0, len(WIS["meta"]["gaps"]))
-        self.assertEqual("0.1.71-poc", CATALOG["version"])
-        self.assertEqual(64, CATALOG["totals"]["books"])
-        self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61131, CATALOG["totals"]["glosses"])
-        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
-        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.72-poc", CATALOG["version"])
+        self.assertEqual(72, CATALOG["totals"]["books"])
+        self.assertEqual(35404, CATALOG["totals"]["verses"])
+        self.assertEqual(62092, CATALOG["totals"]["glosses"])
+        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
+        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual("Phlm", CATALOG["books"][-1]["osis"])
-        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)"))
-        self.assertTrue(CATALOG["navOrder"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)"))
+        self.assertEqual("Jude", CATALOG["books"][-1]["osis"])
+        self.assertTrue(CATALOG["scope"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John and Jude (POC)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude)"))
         gradle = (ROOT / "app" / "build.gradle.kts").read_text(encoding="utf-8")
-        self.assertIn("versionCode = 72", gradle)
-        self.assertIn('versionName = "0.1.71-poc"', gradle)
+        self.assertIn("versionCode = 73", gradle)
+        self.assertIn('versionName = "0.1.72-poc"', gradle)
 
     def test_source_pins_and_drbo_match(self):
         self.assertEqual(SCRIBA_SHA, hashlib.sha256(B.WISDOM_SCRIBA_FINAL.read_bytes()).hexdigest())
@@ -138,8 +138,8 @@ class WisdomPackTest(unittest.TestCase):
         ids = {w["glossId"] for w in words(WIS)}
         self.assertEqual(108, len([gid for gid in ids if "Greek check:" in (GLOSSES[gid].get("note") or "")]))
         self.assertEqual(110, sum("Greek check:" in (GLOSSES[w["glossId"]].get("note") or "") for w in TOKENS.values()))
-        self.assertEqual(918, sum("Greek check" in g["source"] for g in GLOSSES.values()))
-        self.assertEqual(2238, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
+        self.assertEqual(1022, sum("Greek check" in g["source"] for g in GLOSSES.values()))
+        self.assertEqual(2342, sum("Greek check:" in (g.get("note") or "") for g in GLOSSES.values()))
 
     def test_gloss_hygiene(self):
         for gid in {w["glossId"] for w in words(WIS)}:

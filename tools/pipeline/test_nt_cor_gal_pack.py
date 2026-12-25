@@ -107,17 +107,17 @@ def surface_tokens(osis, predicate):
 
 class NtCorGalPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.71-poc", CATALOG["version"])
-        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
-        self.assertEqual(64, len(CATALOG["books"]))
-        self.assertEqual(64, CATALOG["totals"]["books"])
-        self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61131, CATALOG["totals"]["glosses"])
-        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
-        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.72-poc", CATALOG["version"])
+        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
+        self.assertEqual(72, len(CATALOG["books"]))
+        self.assertEqual(72, CATALOG["totals"]["books"])
+        self.assertEqual(35404, CATALOG["totals"]["verses"])
+        self.assertEqual(62092, CATALOG["totals"]["glosses"])
+        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
+        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(177, CATALOG["totals"]["englishGaps"])
         self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
         for osis, spec in BOOKS.items():
             entry = CATALOG["books"][spec["order"]]
@@ -153,7 +153,7 @@ class NtCorGalPackTest(unittest.TestCase):
             self.assertTrue(all(r["same wording"] == "False" for r in rows))
 
     def test_drbo_parity_and_sources_md_vendor_shas(self):
-        self.assertEqual(1278, len(DRBO_FILE["pages"]))
+        self.assertEqual(1312, len(DRBO_FILE["pages"]))
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         for osis, spec in BOOKS.items():
             verses = PACKS[osis]["verses"]

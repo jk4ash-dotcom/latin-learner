@@ -1,0 +1,136 @@
+new glossKey,older id,same wording,surface,2johnPrimary,earlierPrimary
+curated:a_2john,curated:a_from,False,a,from,from
+curated:ab_2john,curated:ab_from,False,ab,from,from
+curated:accepimus_2john,curated:accepimus_1chr,False,accepimus,we received,we received
+curated:accipiatis_2john,curated:accipiatis,False,accipiatis,you (pl.) may take,you (pl.) may take
+curated:ad_2john,curated:ad_to,False,ad,to,to
+curated:aeternum_2john,curated:aeternum,False,æternum,eternity,eternity
+curated:affert_2john,curated:affert_job,False,affert,brings,brings
+curated:alterutrum_2john,curated:alterutrum_1sam,False,alterutrum,one another,one another
+curated:ambulantes_2john,curated:ambulantes,False,ambulantes,walking,walking
+curated:ambulemus_2john,curated:ambulemus_3kgs,False,ambulemus,(we) may walk,(we) may walk
+curated:ambuletis_2john,curated:ambuletis,False,ambuletis,you (pl.) may walk,you (pl.) may walk
+curated:apud_2john,curated:apud_with,False,apud,with,with
+curated:audistis_2john,curated:audistis,False,audistis,you (pl.) heard,you (pl.) heard
+curated:ave_2john,curated:ave_matt,False,Ave,hail,hail
+curated:caritas_2john,curated:caritas_prov,False,caritas,charity,charity
+curated:caritate_2john,curated:caritate_prov,False,caritate,charity,charity
+curated:carnem_2john,curated:carnem,False,carnem,flesh,flesh
+curated:christi_2john,curated:christi_matt,False,Christi,of Christ,of Christ
+curated:christo_2john,curated:christo_matt,False,Christo,Christ,Christ
+curated:christum_2john,curated:christum_matt,False,Christum,Christ,Christ
+curated:cognoverunt_2john,curated:cognoverunt,False,cognoverunt,have known,have known
+curated:communicat_2john,curated:communicat_sir,False,communicat,share,share
+curated:confitentur_2john,curated:confitentur_job,False,confitentur,they confess,they confess
+curated:de_2john,curated:de_from,False,de,from,from
+curated:deo_2john,curated:deo_god,False,Deo,God,God
+curated:deum_2john,curated:deum_num,False,Deum,God,God
+curated:dicit_2john,curated:dicit,False,dicit,says,says
+curated:diligamus_2john,curated:diligamus_1john,False,diligamus,love,love
+curated:diligo_2john,curated:diligo,False,diligo,I love,I love
+curated:doctrina_2john,curated:doctrina,False,doctrina,teaching / learning,teaching / learning
+curated:domum_2john,curated:domum_b1,False,domum,house,house
+curated:ego_2john,curated:ego,False,ego,I,I
+curated:ei_2john,curated:ei_to_him,False,ei,to him,to him
+curated:ejus_2john,curated:ejus_his,False,ejus,his,his
+curated:electae_2john,curated:electae,False,Electæ,choice / select,choice / select
+curated:enim_2john,curated:enim,False,enim,for,for
+curated:eo_2john,curated:eo_him,False,eo,him,him
+curated:erit_2john,curated:erit_will_be,False,erit,will be,will be
+curated:est_2john,curated:est_is,False,est,is,is
+curated:estis_2john,curated:estis,False,estis,you (pl.) are,you (pl.) are
+curated:et_2john,curated:et,False,et,and,and
+curated:eum_2john,curated:eum_him,False,eum,him,him
+curated:exierunt_2john,curated:exierunt,False,exierunt,went out,went out
+curated:os_2john,curated:exo_os,False,os,mouth,mouth
+curated:filii_2john,curated:filii_sons,False,filii,sons,sons
+curated:filiis_2john,curated:filiis_sons,False,filiis,sons,sons
+curated:filio_2john,curated:filio_to_the_son_3kgs,False,Filio,to the son,to the son
+curated:filium_2john,curated:filium_2chr,False,Filium,son,son
+curated:futurum_2john,curated:futurum_1chr,False,futurum,about to be,about to be
+curated:gaudium_2john,curated:gaudium_1chr,False,gaudium,joy,joy
+curated:gavisus_2john,curated:gavisus,False,Gavisus,having rejoiced / rejoiced,having rejoiced / rejoiced
+curated:habens_2john,curated:habens,False,habens,having,having
+curated:habet_2john,curated:habet,False,habet,has,has
+curated:habuimus_2john,curated:habuimus,False,habuimus,we had,we had
+curated:haec_2john,curated:haec_this,False,hæc,this,this
+curated:hanc_2john,curated:hanc_b1,False,hanc,this,this
+curated:hic_2john,curated:hic_here,False,hic,here,here
+curated:hoc_2john,curated:hoc,False,Hoc,this,this
+curated:illi_2john,curated:illi_tohim,False,illi,to him,to him
+curated:in_2john,curated:in_in,False,in,in,in
+curated:initio_2john,curated:initio,False,initio,beginning,beginning
+curated:inveni_2john,curated:inveni,False,inveni,I found,I found
+curated:jesu_2john,curated:jesu_matt,False,Jesu,Jesus,Jesus
+curated:jesum_2john,curated:jesum_matt,False,Jesum,Jesus,Jesus
+curated:loqui_2john,curated:loqui,False,loqui,to speak,to speak
+curated:malignis_2john,curated:malignis_job,False,malignis,spiteful,spiteful
+curated:mandata_2john,curated:mandata_lev,False,mandata,commandments,commandments
+curated:mandatum_2john,curated:mandatum,False,mandatum,commandment,commandment
+curated:me_2john,curated:me_me,False,me,me,me
+curated:mercedem_2john,curated:mercedem,False,mercedem,reward (pay),reward (pay)
+curated:multi_2john,curated:multi_2sam,False,multi,many,many
+curated:mundum_2john,curated:mundum_world_matt,False,mundum,the world,the world
+curated:natis_2john,curated:natis_1macc,False,natis,children,children
+curated:ne_2john,curated:ne_prov,False,ne,lest / do not,lest / do not
+curated:nec_2john,curated:nec,False,nec,nor (and not),nor (and not)
+curated:nobis_2john,curated:nobis_to_us,False,nobis,to us,to us
+curated:nobiscum_2john,curated:nobiscum,False,nobiscum,with us,with us
+curated:nolite_2john,curated:nolite,False,nolite,do not (pl.),do not (pl.)
+curated:nolui_2john,curated:nolui_1sam,False,nolui,I would not,I would not
+curated:non_2john,curated:non,False,non,not,not
+curated:novum_2john,curated:novum,False,novum,new,new
+curated:nunc_2john,curated:nunc,False,nunc,now,now
+curated:omnes_2john,curated:omnes_num,False,omnes,all,all
+curated:omnis_2john,curated:omnis,False,Omnis,all,all
+curated:operati_2john,curated:operati,False,operati,done (having worked),done (having worked)
+curated:operibus_2john,curated:operibus,False,operibus,works (dat./abl. pl.),works (dat./abl. pl.)
+curated:patre_2john,curated:patre_2chr,False,Patre,father,father
+curated:patrem_2john,curated:patrem_2chr,False,Patrem,father,father
+curated:patris_2john,curated:patris,False,Patris,of the father,of the father
+curated:pax_2john,curated:pax_2chr,False,pax,peace,peace
+curated:per_2john,curated:per_by,False,per,by,by
+curated:permanet_2john,curated:permanet,False,permanet,abides (remains),abides (remains)
+curated:plenam_2john,curated:plenam,False,plenam,full,full
+curated:plenum_2john,curated:plenum,False,plenum,full,full
+curated:plura_2john,curated:plura,False,Plura,more (many),more (many)
+curated:propter_2john,curated:propter_lev,False,propter,because of (for),because of (for)
+curated:quae_2john,curated:quae_which,False,quæ,which,which
+curated:quemadmodum_2john,curated:quemadmodum_tob,False,quemadmodum,as,as
+curated:qui_2john,curated:qui_who,False,qui,who,who
+curated:quis_2john,curated:quis_who,False,quis,who,who
+curated:quod_2john,curated:quod_eo,False,quod,that,that
+curated:quoniam_2john,curated:quoniam_because_since,False,quoniam,because (since),because (since)
+curated:quos_2john,curated:quos_whom,False,quos,whom,whom
+curated:recipere_2john,curated:recipere,False,recipere,to receive back,to receive back
+curated:rogo_2john,curated:rogo_tob,False,rogo,I ask,I ask
+curated:scribens_2john,curated:scribens_2sam,False,scribens,writing,writing
+curated:scribere_2john,curated:scribere,False,scribere,to write,to write
+curated:secundum_2john,curated:secundum_ps,False,secundum,according to,according to
+curated:sed_2john,curated:sed,False,sed,but,but
+curated:seductor_2john,curated:seductor_matt,False,seductor,seducer,seducer
+curated:seductores_2john,curated:seductores_2cor,False,seductores,seducer,seducer
+curated:si_2john,curated:si_if,False,Si,if,if
+curated:sicut_2john,curated:sicut,False,sicut,as (just as),as (just as)
+curated:sit_2john,curated:sit_may_be,False,Sit,may be,may be
+curated:solus_2john,curated:solus,False,solus,alone,alone
+curated:sororis_2john,curated:sororis_1chr,False,sororis,of the sister,of the sister
+curated:spero_2john,curated:spero_job,False,spero,I hope for,I hope for
+curated:sum_2john,curated:sum_i_am,False,sum,I am,I am
+curated:tamquam_2john,curated:tamquam_job,False,tamquam,as,as
+curated:te_2john,curated:te_you,False,te,you,you
+curated:tibi_2john,curated:tibi_to_you,False,tibi,to you,to you
+curated:tuae_2john,curated:tuae_num_b1,False,tuæ,your,your
+curated:tuis_2john,curated:tuis_b1,False,tuis,your,your
+curated:ut_2john,curated:ut_that_lev,False,ut,that (so that),that (so that)
+curated:valde_2john,curated:valde,False,valde,very (greatly),very (greatly)
+curated:venisse_2john,curated:venisse,False,venisse,to have come,to have come
+curated:venit_2john,curated:venit_num,False,venit,came,came
+curated:veritate_2john,curated:veritate_3kgs,False,veritate,truth,truth
+curated:veritatem_2john,curated:veritatem,False,veritatem,truth,truth
+curated:vestrum_2john,curated:vestrum,False,vestrum,your,your
+curated:videte_2john,curated:videte,False,Videte,see!,see!
+curated:vobis_2john,curated:vobis_to_you_pl,False,vobis,to you (pl.),to you (pl.)
+curated:vobiscum_2john,curated:vobiscum,False,vobiscum,with you (pl.),with you (pl.)
+curated:vos_2john,curated:vos,False,vos,you (pl.),you (pl.)
+curated:vosmetipsos_2john,curated:vosmetipsos,False,vosmetipsos,yourselves,yourselves

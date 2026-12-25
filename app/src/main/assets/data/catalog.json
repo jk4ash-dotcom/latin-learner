@@ -1,9 +1,9 @@
 {
   "name": "latin-learner",
-  "version": "0.1.71-poc",
+  "version": "0.1.72-poc",
   "generatedAt": "2026-12-07T12:00:00Z",
-  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)",
-  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)",
+  "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John and Jude (POC)",
+  "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude)",
   "latinPin": "Clementine Vulgate USFX (open-bibles)",
   "books": [
     {
@@ -645,18 +645,98 @@
       "verses": 25,
       "asset": "data/books/Phlm.json",
       "assetGz": "data/books/Phlm.json.gz"
+    },
+    {
+      "osis": "Heb",
+      "title": "Hebrews",
+      "division": "Pauline Epistles",
+      "order": 64,
+      "chapters": 13,
+      "verses": 303,
+      "asset": "data/books/Heb.json",
+      "assetGz": "data/books/Heb.json.gz"
+    },
+    {
+      "osis": "Jas",
+      "title": "James",
+      "division": "Catholic Epistles",
+      "order": 65,
+      "chapters": 5,
+      "verses": 108,
+      "asset": "data/books/Jas.json",
+      "assetGz": "data/books/Jas.json.gz"
+    },
+    {
+      "osis": "1Pet",
+      "title": "1 Peter",
+      "division": "Catholic Epistles",
+      "order": 66,
+      "chapters": 5,
+      "verses": 105,
+      "asset": "data/books/1Pet.json",
+      "assetGz": "data/books/1Pet.json.gz"
+    },
+    {
+      "osis": "2Pet",
+      "title": "2 Peter",
+      "division": "Catholic Epistles",
+      "order": 67,
+      "chapters": 3,
+      "verses": 61,
+      "asset": "data/books/2Pet.json",
+      "assetGz": "data/books/2Pet.json.gz"
+    },
+    {
+      "osis": "1John",
+      "title": "1 John",
+      "division": "Catholic Epistles",
+      "order": 68,
+      "chapters": 5,
+      "verses": 105,
+      "asset": "data/books/1John.json",
+      "assetGz": "data/books/1John.json.gz"
+    },
+    {
+      "osis": "2John",
+      "title": "2 John",
+      "division": "Catholic Epistles",
+      "order": 69,
+      "chapters": 1,
+      "verses": 13,
+      "asset": "data/books/2John.json",
+      "assetGz": "data/books/2John.json.gz"
+    },
+    {
+      "osis": "3John",
+      "title": "3 John",
+      "division": "Catholic Epistles",
+      "order": 70,
+      "chapters": 1,
+      "verses": 14,
+      "asset": "data/books/3John.json",
+      "assetGz": "data/books/3John.json.gz"
+    },
+    {
+      "osis": "Jude",
+      "title": "Jude",
+      "division": "Catholic Epistles",
+      "order": 71,
+      "chapters": 1,
+      "verses": 25,
+      "asset": "data/books/Jude.json",
+      "assetGz": "data/books/Jude.json.gz"
     }
   ],
   "glossesAsset": "data/glosses.json",
   "glossesAssetGz": "data/glosses.json.gz",
   "totals": {
-    "books": 64,
-    "verses": 34670,
-    "glosses": 61131,
-    "glossHits": 592024,
-    "glossCurated": 574295,
+    "books": 72,
+    "verses": 35404,
+    "glosses": 62092,
+    "glossHits": 603743,
+    "glossCurated": 585988,
     "glossStubs": 0,
     "phoneticPending": 0,
-    "englishGaps": 175
+    "englishGaps": 177
   }
 }

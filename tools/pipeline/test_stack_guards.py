@@ -242,6 +242,14 @@ LOADERS = (
     ("2timothy", "second_tim_rows", "second_tim_scriba_glosses"),
     ("titus", "titus_rows", "titus_scriba_glosses"),
     ("philemon", "philemon_rows", "philemon_scriba_glosses"),
+    ("hebrews", "hebrews_rows", "hebrews_scriba_glosses"),
+    ("james", "james_rows", "james_scriba_glosses"),
+    ("1peter", "first_pet_rows", "first_pet_scriba_glosses"),
+    ("2peter", "second_pet_rows", "second_pet_scriba_glosses"),
+    ("1john", "first_john_rows", "first_john_scriba_glosses"),
+    ("2john", "second_john_rows", "second_john_scriba_glosses"),
+    ("3john", "third_john_rows", "third_john_scriba_glosses"),
+    ("jude", "jude_rows", "jude_scriba_glosses"),
 )
 
 

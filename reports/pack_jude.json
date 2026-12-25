@@ -1,0 +1,15 @@
+{
+  "book": "Jude",
+  "chapters": 1,
+  "verses": 25,
+  "tokens": 442,
+  "distinctWords": 295,
+  "glossStubTokens": 0,
+  "curatedTokens": 440,
+  "whitakerTokens": 2,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 246,
+  "newGlossEntries": 53,
+  "glossCount": 62115
+}

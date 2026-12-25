@@ -80,19 +80,19 @@ def surface_tokens(osis, predicate):
 
 class NtGospels2PackTest(unittest.TestCase):
     def test_catalog_totals_and_gospel_metadata(self):
-        self.assertEqual("0.1.71-poc", CATALOG["version"])
-        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
-        self.assertEqual(64, len(CATALOG["books"]))
-        self.assertEqual(64, CATALOG["totals"]["books"])
-        self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61131, CATALOG["totals"]["glosses"])
-        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
-        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.72-poc", CATALOG["version"])
+        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
+        self.assertEqual(72, len(CATALOG["books"]))
+        self.assertEqual(72, CATALOG["totals"]["books"])
+        self.assertEqual(35404, CATALOG["totals"]["verses"])
+        self.assertEqual(62092, CATALOG["totals"]["glosses"])
+        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
+        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
-        self.assertEqual(EARLIER + ["Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm"], [b["osis"] for b in CATALOG["books"]])
-        self.assertEqual(list(range(64)), [b["order"] for b in CATALOG["books"]])
+        self.assertEqual(177, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(EARLIER + ["Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude"], [b["osis"] for b in CATALOG["books"]])
+        self.assertEqual(list(range(72)), [b["order"] for b in CATALOG["books"]])
         for osis, spec in BOOKS.items():
             summary = next(b for b in CATALOG["books"] if b["osis"] == osis)
             self.assertEqual(spec["title"], summary["title"])
@@ -135,10 +135,10 @@ class NtGospels2PackTest(unittest.TestCase):
             self.assertEqual([], [w["glossId"] for w in words if w["glossId"] not in GLOSSES])
 
     def test_drbo_exact_parity_restores_and_sources(self):
-        self.assertEqual(1278, len(DRBO_FILE["pages"]))
-        self.assertEqual(34665, len(DRBO))
-        self.assertEqual("52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213", B.DRBO_DOUAY_SHA256)
-        self.assertEqual("52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213", hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
+        self.assertEqual(1312, len(DRBO_FILE["pages"]))
+        self.assertEqual(35399, len(DRBO))
+        self.assertEqual("2c35f7d0dc792b63044ad73964d3c9ba12217df5b9bb5ae33c2af7ac60c12359", B.DRBO_DOUAY_SHA256)
+        self.assertEqual("2c35f7d0dc792b63044ad73964d3c9ba12217df5b9bb5ae33c2af7ac60c12359", hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         for osis in BOOKS:
             for v in PACKS[osis]["verses"]:
                 self.assertEqual(DRBO[v["id"]], v["english"]["text"], v["id"])

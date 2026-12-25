@@ -1,0 +1,15 @@
+{
+  "book": "Heb",
+  "chapters": 13,
+  "verses": 303,
+  "tokens": 4598,
+  "distinctWords": 1854,
+  "glossStubTokens": 0,
+  "curatedTokens": 4586,
+  "whitakerTokens": 12,
+  "phoneticPending": 0,
+  "metaGaps": 2,
+  "scribaRowsOnEarlierIds": 1506,
+  "newGlossEntries": 383,
+  "glossCount": 62115
+}

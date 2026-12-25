@@ -76,12 +76,12 @@ PACKS = {
 
 class NtGospels1PackTest(unittest.TestCase):
     def test_catalog_totals_and_gospel_metadata(self):
-        self.assertEqual("0.1.71-poc", CATALOG["version"])
-        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
-        self.assertEqual(64, len(CATALOG["books"]))
-        self.assertEqual(64, CATALOG["totals"]["books"])
-        self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61131, CATALOG["totals"]["glosses"])
+        self.assertEqual("0.1.72-poc", CATALOG["version"])
+        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
+        self.assertEqual(72, len(CATALOG["books"]))
+        self.assertEqual(72, CATALOG["totals"]["books"])
+        self.assertEqual(35404, CATALOG["totals"]["verses"])
+        self.assertEqual(62092, CATALOG["totals"]["glosses"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
         for osis, spec in BOOKS.items():
@@ -114,8 +114,8 @@ class NtGospels1PackTest(unittest.TestCase):
             self.assertEqual(spec["new"], rep["newGlossEntries"])
 
     def test_drbo_exact_parity_and_sources_hashes(self):
-        self.assertEqual(1278, len(json.loads(B.DRBO_DOUAY.read_text(encoding="utf-8"))["pages"]))
-        self.assertEqual("52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213", B.DRBO_DOUAY_SHA256)
+        self.assertEqual(1312, len(json.loads(B.DRBO_DOUAY.read_text(encoding="utf-8"))["pages"]))
+        self.assertEqual("2c35f7d0dc792b63044ad73964d3c9ba12217df5b9bb5ae33c2af7ac60c12359", B.DRBO_DOUAY_SHA256)
         for osis in BOOKS:
             for v in PACKS[osis]["verses"]:
                 self.assertEqual(DRBO[v["id"]], v["english"]["text"], v["id"])

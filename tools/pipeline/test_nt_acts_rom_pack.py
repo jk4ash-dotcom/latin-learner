@@ -69,7 +69,7 @@ BOOKS = {
     },
 }
 
-PACKS = {osis: json.loads(gzip.decompress((ASSETS / "books" / f"{osis}.json.gz").read_bytes())) for osis in EARLIER + ["Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm"]}
+PACKS = {osis: json.loads(gzip.decompress((ASSETS / "books" / f"{osis}.json.gz").read_bytes())) for osis in EARLIER + ["Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude"]}
 ROWS = {osis: json.loads((DATA / f"{spec['name']}_scriba_final.json").read_text(encoding="utf-8"))["rows"] for osis, spec in BOOKS.items()}
 TOKENS = {osis: {f"{v['chapter']}.{v['verse']}#{i}": w for v in PACKS[osis]["verses"] for i, w in enumerate(v["words"])} for osis in BOOKS}
 
@@ -84,19 +84,19 @@ def surface_tokens(osis, predicate):
 
 class NtActsRomPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.71-poc", CATALOG["version"])
-        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
-        self.assertEqual(64, len(CATALOG["books"]))
-        self.assertEqual(64, CATALOG["totals"]["books"])
-        self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61131, CATALOG["totals"]["glosses"])
-        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
-        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.72-poc", CATALOG["version"])
+        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
+        self.assertEqual(72, len(CATALOG["books"]))
+        self.assertEqual(72, CATALOG["totals"]["books"])
+        self.assertEqual(35404, CATALOG["totals"]["verses"])
+        self.assertEqual(62092, CATALOG["totals"]["glosses"])
+        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
+        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
-        self.assertEqual(EARLIER + ["Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm"], [b["osis"] for b in CATALOG["books"]])
-        self.assertEqual(list(range(64)), [b["order"] for b in CATALOG["books"]])
+        self.assertEqual(177, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(EARLIER + ["Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph", "Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas", "1Pet", "2Pet", "1John", "2John", "3John", "Jude"], [b["osis"] for b in CATALOG["books"]])
+        self.assertEqual(list(range(72)), [b["order"] for b in CATALOG["books"]])
         for osis, spec in BOOKS.items():
             summary = next(b for b in CATALOG["books"] if b["osis"] == osis)
             self.assertEqual(spec["title"], summary["title"])
@@ -145,8 +145,8 @@ class NtActsRomPackTest(unittest.TestCase):
                         self.assertFalse(ord(ch) < 0x20 or ord(ch) == 0x7F, (osis, row["glossKey"], fld))
 
     def test_drbo_parity_and_sources_doc(self):
-        self.assertEqual(1278, len(DRBO_FILE["pages"]))
-        self.assertEqual(34665, len(DRBO))
+        self.assertEqual(1312, len(DRBO_FILE["pages"]))
+        self.assertEqual(35399, len(DRBO))
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         self.assertIn(B.DRBO_DOUAY_SHA256, SOURCES_MD)
         for vpath in (B.VULGATE_ACTS, B.DOUAY_ACTS, B.VULGATE_ROMANS, B.DOUAY_ROMANS):

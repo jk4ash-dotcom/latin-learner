@@ -224,17 +224,17 @@ def surface_tokens(osis, predicate):
 
 class NtPaulRestPackTest(unittest.TestCase):
     def test_catalog_totals_and_book_metadata(self):
-        self.assertEqual("0.1.71-poc", CATALOG["version"])
-        self.assertEqual("0.1.71-poc", B.PACK_VERSION)
-        self.assertEqual(64, len(CATALOG["books"]))
-        self.assertEqual(64, CATALOG["totals"]["books"])
-        self.assertEqual(34670, CATALOG["totals"]["verses"])
-        self.assertEqual(61131, CATALOG["totals"]["glosses"])
-        self.assertEqual(592024, CATALOG["totals"]["glossHits"])
-        self.assertEqual(574295, CATALOG["totals"]["glossCurated"])
+        self.assertEqual("0.1.72-poc", CATALOG["version"])
+        self.assertEqual("0.1.72-poc", B.PACK_VERSION)
+        self.assertEqual(72, len(CATALOG["books"]))
+        self.assertEqual(72, CATALOG["totals"]["books"])
+        self.assertEqual(35404, CATALOG["totals"]["verses"])
+        self.assertEqual(62092, CATALOG["totals"]["glosses"])
+        self.assertEqual(603743, CATALOG["totals"]["glossHits"])
+        self.assertEqual(585988, CATALOG["totals"]["glossCurated"])
         self.assertEqual(0, CATALOG["totals"]["glossStubs"])
         self.assertEqual(0, CATALOG["totals"]["phoneticPending"])
-        self.assertEqual(175, CATALOG["totals"]["englishGaps"])
+        self.assertEqual(177, CATALOG["totals"]["englishGaps"])
         self.assertEqual(len(GLOSSES), CATALOG["totals"]["glosses"])
         for osis, spec in BOOKS.items():
             entry = CATALOG["books"][spec["order"]]
@@ -270,7 +270,7 @@ class NtPaulRestPackTest(unittest.TestCase):
             self.assertTrue(all(r["same wording"] == "False" for r in rows))
 
     def test_drbo_parity_and_sources_md_vendor_shas(self):
-        self.assertEqual(1278, len(DRBO_FILE["pages"]))
+        self.assertEqual(1312, len(DRBO_FILE["pages"]))
         self.assertEqual(B.DRBO_DOUAY_SHA256, hashlib.sha256(B.DRBO_DOUAY.read_bytes()).hexdigest())
         for osis, spec in BOOKS.items():
             verses = PACKS[osis]["verses"]
@@ -400,7 +400,7 @@ class NtPaulRestPackTest(unittest.TestCase):
             self.assertNotIn(b"\x08", test_file.read_bytes(), test_file.name)
 
     def test_r2_critic_fixes(self):
-        self.assertTrue(CATALOG["navOrder"].endswith("1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)"))
+        self.assertTrue(CATALOG["navOrder"].endswith("1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude)"))
         token_checks = {
             ("Eph", "Eph.2.21", 3): ("curated:aedificatio_eph", "building"),
             ("Eph", "Eph.4.12", 7): ("curated:aedificationem_eph", "edifying, edification"),

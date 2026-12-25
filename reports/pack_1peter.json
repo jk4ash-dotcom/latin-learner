@@ -1,0 +1,15 @@
+{
+  "book": "1Pet",
+  "chapters": 5,
+  "verses": 105,
+  "tokens": 1661,
+  "distinctWords": 839,
+  "glossStubTokens": 0,
+  "curatedTokens": 1658,
+  "whitakerTokens": 3,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 693,
+  "newGlossEntries": 159,
+  "glossCount": 62115
+}

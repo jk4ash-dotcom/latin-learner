@@ -1,0 +1,15 @@
+{
+  "book": "Jas",
+  "chapters": 5,
+  "verses": 108,
+  "tokens": 1650,
+  "distinctWords": 828,
+  "glossStubTokens": 0,
+  "curatedTokens": 1648,
+  "whitakerTokens": 2,
+  "phoneticPending": 0,
+  "metaGaps": 0,
+  "scribaRowsOnEarlierIds": 688,
+  "newGlossEntries": 147,
+  "glossCount": 62115
+}

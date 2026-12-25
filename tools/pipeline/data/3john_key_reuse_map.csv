@@ -1,0 +1,138 @@
+new glossKey,older id,same wording,surface,3johnPrimary,earlierPrimary
+curated:a_3john,curated:a_from,False,a,from,from
+curated:ab_3john,curated:ab_from,False,ab,from,from
+curated:accipientes_3john,curated:accipientes_jdt,False,accipientes,taking,taking
+curated:ad_3john,curated:ad_to,False,ad,to,to
+curated:agit_3john,curated:agit_prov,False,agit,drives,drives
+curated:amat_3john,curated:amat,False,amat,loves,loves
+curated:ambulare_3john,curated:ambulare,False,ambulare,to walk,to walk
+curated:ambulas_3john,curated:ambulas_ps,False,ambulas,you walk,you walk
+curated:amici_3john,curated:amici,False,amici,of a friend,of a friend
+curated:amicos_3john,curated:amicos_3kgs,False,amicos,friends,friends
+curated:anima_3john,curated:anima_soul_person,False,anima,soul (person),soul (person)
+curated:atramentum_3john,curated:atramentum_2john,False,atramentum,writing-ink,writing-ink
+curated:audiam_3john,curated:audiam,False,audiam,(that) I should hear / obey,(that) I should hear / obey
+curated:autem_3john,curated:autem_and,False,autem,and,and
+curated:benefaciens_3john,curated:benefaciens_wis,False,benefaciens,beneficent (doing good),beneficent (doing good)
+curated:benefacit_3john,curated:benefacit_prov,False,benefacit,does good,does good
+curated:bonum_3john,curated:bonum,False,bonum,good,good
+curated:calamum_3john,curated:calamum_isa,False,calamum,reed (cane),reed (cane)
+curated:carissimo_3john,curated:carissimo_col,False,carissimo,dear,dear
+curated:caritati_3john,curated:caritati_1john,False,caritati,charity,charity
+curated:conspectu_3john,curated:conspectu_sight,False,conspectu,sight,sight
+curated:de_3john,curated:de_from,False,de,from,from
+curated:debemus_3john,curated:debemus_2sam,False,debemus,we ought,we ought
+curated:deduces_3john,curated:deduces_3kgs,False,deduces,you will bring down,you will bring down
+curated:deo_3john,curated:deo_god,False,Deo,God,God
+curated:deum_3john,curated:deum_num,False,Deum,God,God
+curated:digne_3john,curated:digne_2chr,False,digne,worthily,worthily
+curated:diligo_3john,curated:diligo,False,diligo,I love,I love
+curated:ecclesiae_3john,curated:ecclesiae_matt,False,ecclesiæ,Church,Church
+curated:ego_3john,curated:ego,False,ego,I,I
+curated:ei_3john,curated:ei_to_him,False,ei,to him,to him
+curated:eis_3john,curated:eis_them,False,eis,them,them
+curated:ejicit_3john,curated:ejicit_matt,False,ejicit,casts out,casts out
+curated:ejus_3john,curated:ejus_his,False,ejus,his,his
+curated:enim_3john,curated:enim,False,enim,for,for
+curated:eos_3john,curated:eos_b1,False,eos,them,them
+curated:ergo_3john,curated:ergo_so,False,ergo,so,so
+curated:est_3john,curated:est_is,False,est,is,is
+curated:et_3john,curated:et,False,et,and,and
+curated:ex_3john,curated:ex_from,False,ex,from,from
+curated:os_3john,curated:exo_os,False,os,mouth,mouth
+curated:facio_3john,curated:facio_1sam,False,facio,I do,I do
+curated:facis_3john,curated:facis,False,facis,you do,you do
+curated:facit_3john,curated:facit,False,facit,makes / causes,makes / causes
+curated:fideliter_3john,curated:fideliter_2chr,False,fideliter,faithfully,faithfully
+curated:filios_3john,curated:filios,False,filios,sons (children),sons (children)
+curated:forsitan_3john,curated:forsitan_tob,False,forsitan,perhaps,perhaps
+curated:fratres_3john,curated:fratres,False,fratres,brothers (brethren),brothers (brethren)
+curated:fratribus_3john,curated:fratribus,False,fratribus,brothers (brethren),brothers (brethren)
+curated:gajo_3john,curated:gajo_acts,False,Gajo,Gaius,Gaius
+curated:gavisus_3john,curated:gavisus,False,Gavisus,having rejoiced / rejoiced,having rejoiced / rejoiced
+curated:gerere_3john,curated:gerere_tob,False,gerere,to bear (dubium gerere = to doubt),to bear (dubium gerere = to doubt)
+curated:habeo_3john,curated:habeo,False,habeo,I have,I have
+curated:habui_3john,curated:habui_job,False,habui,I had,I had
+curated:hoc_3john,curated:hoc,False,hoc,this,this
+curated:horum_3john,curated:horum,False,horum,of these (things),of these (things)
+curated:hujusmodi_3john,curated:hujusmodi_sir,False,hujusmodi,of this kind (such),of this kind (such)
+curated:imitari_3john,curated:imitari,False,imitari,to imitate,to imitate
+curated:in_3john,curated:in_in,False,in,in,in
+curated:ingredi_3john,curated:ingredi_4kgs,False,ingredi,to go in,to go in
+curated:ipsa_3john,curated:ipsa_itself,False,ipsa,itself,itself
+curated:ipse_3john,curated:ipse_he_himself,False,ipse,he himself,he himself
+curated:is_3john,curated:is,False,is,he (the one),he (the one)
+curated:ista_3john,curated:ista_this,False,ista,this,this
+curated:loquemur_3john,curated:loquemur,False,loquemur,shall we say,shall we say
+curated:majorem_3john,curated:major_greater_elder,False,Majorem,greater / elder,greater / elder
+curated:malignis_3john,curated:malignis_job,False,malignis,spiteful,spiteful
+curated:malum_3john,curated:malum_num,False,malum,evil,evil
+curated:meos_3john,curated:meos_ps,False,meos,my (m. pl. acc.),my (m. pl. acc.)
+curated:multa_3john,curated:multa,False,Multa,many,many
+curated:neque_3john,curated:neque_num,False,neque,nor,nor
+curated:nihil_3john,curated:nihil_2chr,False,nihil,nothing,nothing
+curated:noli_3john,curated:noli,False,noli,do not!,do not!
+curated:nolui_3john,curated:nolui_1sam,False,nolui,I would not,I would not
+curated:nominatim_3john,curated:nominatim_1chr,False,nominatim,by name,by name
+curated:nomine_3john,curated:nomine_name_deu,False,nomine,name,name
+curated:non_3john,curated:non,False,non,not,not
+curated:nos_3john,curated:nos_us,False,Nos,us,us
+curated:nosti_3john,curated:nosti,False,nosti,you know,you know
+curated:nostrum_3john,curated:nostrum_our_of_us,False,nostrum,our (of us),our (of us)
+curated:omnibus_3john,curated:omnibus_num,False,omnibus,all,all
+curated:opera_3john,curated:opera_1chr,False,opera,works,works
+curated:operaris_3john,curated:operaris_john,False,operaris,"you work, do","you work, do"
+curated:orationem_3john,curated:orationem_3kgs,False,orationem,prayer,prayer
+curated:pax_3john,curated:pax_2chr,False,Pax,peace,peace
+curated:per_3john,curated:per_by,False,per,by,by
+curated:peregrinos_3john,curated:peregrinos,False,peregrinos,strangers (sojourners),strangers (sojourners)
+curated:primatum_3john,curated:primatum_sir,False,primatum,supremacy (first place),supremacy (first place)
+curated:pro_3john,curated:pro_4kgs,False,Pro,for,for
+curated:profecti_3john,curated:profecti_num,False,profecti,set out (departed),set out (departed)
+curated:prohibet_3john,curated:prohibet_jer,False,prohibet,hinders,hinders
+curated:propter_3john,curated:propter_lev,False,propter,because of (for),because of (for)
+curated:prospere_3john,curated:prospere_3kgs,False,prospere,prosperously,prosperously
+curated:protinus_3john,curated:protinus,False,protinus,at once (straightway),at once (straightway)
+curated:quae_3john,curated:quae_which,False,quæ,which,which
+curated:quam_3john,curated:quam_which_num,False,quam,which,which
+curated:quasi_3john,curated:quasi_like,False,quasi,like,like
+curated:quem_3john,curated:quem_whom,False,quem,whom,whom
+curated:qui_3john,curated:qui_who,False,qui,who,who
+curated:quidquid_3john,curated:quidquid,False,quidquid,whatever,whatever
+curated:quod_3john,curated:quod_eo,False,quod,that,that
+curated:quoniam_3john,curated:quoniam_because_since,False,quoniam,because (since),because (since)
+curated:quos_3john,curated:quos_whom,False,quos,whom,whom
+curated:recipit_3john,curated:recipit_prov,False,recipit,receives,receives
+curated:reddiderunt_3john,curated:reddiderunt_1sam,False,reddiderunt,returned,returned
+curated:redditur_3john,curated:redditur,False,redditur,is rendered (given back),is rendered (given back)
+curated:salutant_3john,curated:salutant_rom,False,Salutant,they greet,they greet
+curated:scribere_3john,curated:scribere,False,scribere,to write,to write
+curated:sed_3john,curated:sed,False,sed,but,but
+curated:si_3john,curated:si_if,False,si,if,if
+curated:sicut_3john,curated:sicut,False,sicut,as (just as),as (just as)
+curated:simus_3john,curated:simus_neh,False,simus,we may be,we may be
+curated:spero_3john,curated:spero_job,False,Spero,I hope for,I hope for
+curated:sufficiant_3john,curated:sufficiant_ezek,False,sufficiant,they may be sufficient,they may be sufficient
+curated:sum_3john,curated:sum_i_am,False,sum,I am,I am
+curated:sunt_3john,curated:sunt_were,False,sunt,were,were
+curated:suscipere_3john,curated:suscipere_tob,False,suscipere,to take,to take
+curated:suscipit_3john,curated:suscipit_prov,False,suscipit,receives,receives
+curated:suscipiunt_3john,curated:suscipiunt_tob,False,suscipiunt,undertake,undertake
+curated:te_3john,curated:te_you,False,te,you,you
+curated:testimonium_3john,curated:testimonium_2chr,False,testimonium,testimony,testimony
+curated:tibi_3john,curated:tibi_to_you,False,tibi,to you,to you
+curated:tu_3john,curated:tu_1sam,False,tu,you,you
+curated:tua_3john,curated:tua_your,False,tua,your,your
+curated:tuae_3john,curated:tuae_num_b1,False,tuæ,your,your
+curated:ut_3john,curated:ut_that_lev,False,ut,that (so that),that (so that)
+curated:valde_3john,curated:valde,False,valde,very (greatly),very (greatly)
+curated:valere_3john,curated:valere,False,valere,to be worth,to be worth
+curated:venero_3john,curated:venero_neh,False,venero,I will have come,I will have come
+curated:venientibus_3john,curated:venientibus,False,venientibus,(for those) coming,(for those) coming
+curated:verbis_3john,curated:verbis,False,verbis,words,words
+curated:veritate_3john,curated:veritate_3kgs,False,veritate,truth,truth
+curated:veritati_3john,curated:veritati_job,False,veritati,truth,truth
+curated:veritatis_3john,curated:veritatis_neh,False,veritatis,of truth,of truth
+curated:verum_3john,curated:verum,False,verum,true,true
+curated:videre_3john,curated:videre,False,videre,to see,to see
+curated:vidit_3john,curated:vidit_saw,False,vidit,saw,saw

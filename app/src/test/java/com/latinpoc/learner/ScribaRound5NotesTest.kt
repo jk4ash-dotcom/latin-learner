@@ -108,11 +108,36 @@ class ScribaRound5NotesTest {
             "curated:jacobi_matt" to "of James",
             "curated:jacobum_matt" to "James",
             "curated:jacobo_mark" to "James",
+            "curated:jacobus_c1v1_jas" to "James",
+        )
+        val exemptNotes = mapOf(
+            "curated:deum_c3v9_jas" to "Greek check: Greek James 3:9 in SBLGNT reads ἐν αὐτῇ εὐλογοῦμεν τὸν κύριον καὶ πατέρα ('with it we bless the Lord and Father'). Latin has 'In ipsa benedicimus Deum et Patrem' ('with it we bless God and the Father'), reflecting the reading θεόν ('God') found in many Greek manuscripts.",
+            "curated:deus_c1v12_jas" to "Greek check: Greek James 1:12 in SBLGNT reads ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν ('which he promised to those who love him'), with no expressed subject. Latin has 'quam repromisit Deus diligentibus se', adding 'Deus'. Latin-only wording (no Greek counterpart in this verse).",
+            "curated:deus_c2v5_jas" to "Greek check: Greek James 2:5 in SBLGNT reads ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν ('which he promised to those who love him'), with no expressed subject; the earlier 'Deus elegit' in the same verse does match ὁ θεός. Latin has 'quod repromisit Deus diligentibus se', adding a second 'Deus'. Latin-only wording (no Greek counterpart in this verse).",
+            "curated:diabolica_c3v15_jas" to "Greek check: Greek James 3:15 ends ἀλλὰ ἐπίγειος, ψυχική, δαιμονιώδης ('but earthly, unspiritual, demonic'). δαιμονιώδης means 'demonic, devilish'; Latin diabolica ('devilish') renders it with an adjective formed from diabolus.",
+            "curated:fidem_c2v14_jas" to "Catholic scholarship (Ignatius Catholic Study Bible and Douay-Rheims): St. James distinguishes living faith formed by charity from dead intellectual assent without works, harmonizing with St. Paul (Gal 5:6).",
+            "curated:fides_c2v20_jas" to "Greek check: Greek James 2:20 in SBLGNT reads ἡ πίστις χωρὶς τῶν ἔργων ἀργή ἐστιν ('faith without works is idle, useless'). Latin has 'fides sine operibus mortua est' ('faith without works is dead'), reflecting the reading νεκρά ('dead') found in many Greek manuscripts; 2:17 and 2:26 have νεκρά in SBLGNT as well.",
+            "curated:jacobus_c1v1_jas" to "Catholic scholarship (Ignatius Catholic Study Bible and Haydock): traditionally St. James the Less, bishop of Jerusalem and kinsman of the Lord (Gal 1:19), addressing Jewish Christians scattered among the nations.",
+            "curated:judas_c1v1_jude" to "Catholic scholarship (Ignatius Catholic Study Bible and Douay-Rheims): St. Jude Thaddaeus, brother of St. James the Less and kinsman of the Lord, writes to defend apostolic orthodoxy against libertine false teachers.",
+            "curated:judicans_c3v17_jas" to "Greek check: Greek James 3:17 describes the wisdom from above as ἀδιάκριτος, ἀνυπόκριτος. ἀδιάκριτος can mean 'impartial, without discrimination' or 'unwavering, without doubting'; Latin 'non judicans' reflects the first sense.",
+            "curated:judicatis_c2v4_jas" to "Greek check: Greek James 2:4 reads οὐ διεκρίθητε ἐν ἑαυτοῖς. διακρίνω here means 'to make a distinction, discriminate' (it can also mean 'to doubt', as at 1:6); Latin judicatis ('you judge') expresses the judging involved in such partiality.",
+            "curated:liberare_c4v12_jas" to "Greek check: Greek James 4:12 reads ὁ δυνάμενος σῶσαι καὶ ἀπολέσαι ('who is able to save and to destroy'). σῴζω means 'to save'; Latin liberare ('to set free, deliver') gives a related sense, and the Latin puts the two verbs in the reverse order ('perdere et liberare').",
+            "curated:misericordia_c2v13_jas" to "Greek check: Greek James 2:13 reads ἡ γὰρ κρίσις ἀνέλεος τῷ μὴ ποιήσαντι ἔλεος ('for judgment is merciless to the one who has shown no mercy'). ἀνέλεος is a single adjective meaning 'merciless, without mercy'; Latin expresses it as 'sine misericordia' ('without mercy').",
+            "curated:nuntios_c2v25_jas" to "Greek check: Greek James 2:25 reads ὑποδεξαμένη τοὺς ἀγγέλους ('having received the messengers'). ἄγγελος means 'messenger' here, as in the story of Rahab; Latin nuntios ('messengers') gives that sense.",
+            "curated:salutem_c1v1_jas" to "Greek check: Greek James 1:1 ends with χαίρειν ('greetings', literally 'to rejoice'), the usual opening greeting of a Greek letter. Latin has 'salutem' ('greeting, health'), the usual opening of a Latin letter. Both are epistolary greeting formulas.",
+            "curated:salvemini_c5v16_jas" to "Greek check: Greek James 5:16 reads εὔχεσθε ὑπὲρ ἀλλήλων ὅπως ἰαθῆτε ('pray for one another, so that you may be healed'). ἰάομαι means 'to heal'; Latin 'ut salvemini' ('that you may be saved') uses salvo, which can include healing and deliverance.",
+            "curated:spiritus_c4v5_jas" to "Greek check: Greek James 4:5 reads πρὸς φθόνον ἐπιποθεῖ τὸ πνεῦμα ὃ κατῴκισεν ἐν ἡμῖν ('the spirit which he made to dwell in us longs jealously', or 'does the spirit . long enviously?'). Latin has 'Ad invidiam concupiscit spiritus qui habitat in vobis' ('the spirit that dwells in you covets unto envy'). SBLGNT has κατῴκισεν ('caused to dwell') and ἡμῖν ('us'); Latin habitat ('dwells') and vobis ('you') reflect the readings κατῴκησεν and ὑμῖν found in many Greek manuscripts. The subject and sense of the clause are disputed.",
+        )
+        val exemptSources = setOf(
+            "curated Biblical Latin (James); reviewed",
+            "curated Biblical Latin (James); Greek check",
         )
         val exemptPrimary = exemptPrimaries[g.id] == g.primary
         val exemptDef = exemptDefs[g.id] == g.definition
+        val exemptNote = exemptNotes[g.id] == g.note
+        val exemptSource = g.source in exemptSources
         val normalizedId = if (g.id == "curated:scriba_4kgs" || g.id == "curated:scriba_1chr") null else g.id.replace(':', ' ').replace('_', ' ')
-        val named = listOfNotNull(normalizedId, if (exemptPrimary) null else g.primary, if (exemptDef) null else g.definition, g.note, g.source) + g.senses.filterNot { exemptPrimary && it == g.primary }
+        val named = listOfNotNull(normalizedId, if (exemptPrimary) null else g.primary, if (exemptDef) null else g.definition, if (exemptNote) null else g.note, if (exemptSource) null else g.source) + g.senses.filterNot { exemptPrimary && it == g.primary }
         return named.filter { agentNames.containsMatchIn(it) || processWording.containsMatchIn(it) }
     }
 
@@ -258,9 +283,17 @@ class ScribaRound5NotesTest {
         assertEquals(18, greekSource.count { it.source == "curated Biblical Latin (2 Timothy); Greek check" })
         assertEquals(11, greekSource.count { it.source == "curated Biblical Latin (Titus); Greek check" })
         assertEquals(5, greekSource.count { it.source == "curated Biblical Latin (Philemon); Greek check" })
-        assertEquals(17 + 4 + 4 + 13 + 29 + 4 + 3 + 102 + 85 + 76 + 53 + 64 + 59 + 80 + 97 + 60 + 21 + 14 + 19 + 18 + 21 + 13 + 12 + 16 + 18 + 11 + 5, greekSource.size)
+        assertEquals(26, greekSource.count { it.source == "curated Biblical Latin (Hebrews); Greek check" })
+        assertEquals(13, greekSource.count { it.source == "curated Biblical Latin (James); Greek check" })
+        assertEquals(15, greekSource.count { it.source == "curated Biblical Latin (1 Peter); Greek check" })
+        assertEquals(13, greekSource.count { it.source == "curated Biblical Latin (2 Peter); Greek check" })
+        assertEquals(26, greekSource.count { it.source == "curated Biblical Latin (1 John); Greek check" })
+        assertEquals(2, greekSource.count { it.source == "curated Biblical Latin (2 John); Greek check" })
+        assertEquals(2, greekSource.count { it.source == "curated Biblical Latin (3 John); Greek check" })
+        assertEquals(7, greekSource.count { it.source == "curated Biblical Latin (Jude); Greek check" })
+        assertEquals(17 + 4 + 4 + 13 + 29 + 4 + 3 + 102 + 85 + 76 + 53 + 64 + 59 + 80 + 97 + 60 + 21 + 14 + 19 + 18 + 21 + 13 + 12 + 16 + 18 + 11 + 5 + 26 + 13 + 15 + 13 + 26 + 2 + 2 + 7, greekSource.size)
         val greekNotes = glosses.filter { it.note?.contains("Greek check:") == true }
-        assertEquals(2238, greekNotes.size)
+        assertEquals(2342, greekNotes.size)
         assertTrue(greekSource.all { !it.note.isNullOrBlank() && it.note!!.contains("Greek check:") })
     }
 

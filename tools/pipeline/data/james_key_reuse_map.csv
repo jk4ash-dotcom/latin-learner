@@ -1,0 +1,689 @@
+new glossKey,older id,same wording,surface,jasPrimary,earlierPrimary
+curated:a_jas,curated:a_from,False,a,from,from
+curated:ab_jas,curated:ab_from,False,ab,from,from
+curated:abiit_jas,curated:abiit_num,False,abiit,went (away),went (away)
+curated:abjicientes_jas,curated:abjicientes_isa,False,abjicientes,casting away (rejecting),casting away (rejecting)
+curated:abundantiam_jas,curated:abundantiam,False,abundantiam,abundance / plenty,abundance / plenty
+curated:accipiat_jas,curated:accipiat_2sam,False,accipiat,he may take,he may take
+curated:accipiet_jas,curated:accipiet,False,accipiet,will take,will take
+curated:accipite_jas,curated:accipite,False,accipite,take!,take!
+curated:accipitis_jas,curated:accipitis,False,accipitis,you receive,you receive
+curated:ad_jas,curated:ad_to,False,ad,to,to
+curated:adulteri_jas,curated:adulteri_job,False,Adulteri,of the adulterer,of the adulterer
+curated:adventum_jas,curated:adventum,False,adventum,coming (arrival),coming (arrival)
+curated:adventus_jas,curated:adventus_ezra,False,adventus,of the coming,of the coming
+curated:adversus_jas,curated:adversus,False,adversus,against,against
+curated:aequo_jas,curated:aequo_1chr,False,Æquo,calm,calm
+curated:aerugo_jas,curated:aerugo_3kgs,False,ærugo,blight,blight
+curated:aestimet_jas,curated:aestimet_2sam,False,æstimet,let (him) not think,let (him) not think
+curated:agite_jas,curated:agite,False,Agite,act (pl.),act (pl.)
+curated:alia_jas,curated:alia_lev,False,alia,other,other
+curated:aliquid_jas,curated:aliquid_lev,False,aliquid,anything (something),anything (something)
+curated:aliquis_jas,curated:aliquis,False,aliquis,someone,someone
+curated:aliquod_jas,curated:aliquod_3kgs,False,aliquod,some,some
+curated:aliud_jas,curated:aliud,False,aliud,other / something else,other / something else
+curated:altare_jas,curated:altare,False,altare,altar,altar
+curated:alterutrum_jas,curated:alterutrum_1sam,False,alterutrum,one another,one another
+curated:amaram_jas,curated:amaram_4kgs,False,amaram,bitter,bitter
+curated:amarum_jas,curated:amarum_2sam,False,amarum,bitter,bitter
+curated:amicitia_jas,curated:amicitia_2chr,False,amicitia,friendship,friendship
+curated:amicus_jas,curated:amicus,False,amicus,friend,friend
+curated:an_jas,curated:an_num,False,An,or,or
+curated:animalis_jas,curated:animalis,False,animalis,of the animal,of the animal
+curated:animam_jas,curated:animam_num,False,animam,soul (self),soul (self)
+curated:animas_jas,curated:animas_num,False,animas,souls (selves),souls (selves)
+curated:animo_jas,curated:animo_josh,False,animo,mind,mind
+curated:annos_jas,curated:annos,False,annos,years,years
+curated:annulum_jas,curated:annulum,False,annulum,ring,ring
+curated:annum_jas,curated:annum,False,annum,year,year
+curated:ante_jas,curated:ante_before_lev,False,ante,before (in front of),before (in front of)
+curated:appellatus_jas,curated:appellatus,False,appellatus,called (named),called (named)
+curated:appropinquabit_jas,curated:appropinquabit_ps,False,appropinquabit,will approach,will approach
+curated:appropinquavit_jas,curated:appropinquavit_job,False,appropinquavit,approached,approached
+curated:apud_jas,curated:apud_with,False,apud,with,with
+curated:aquam_jas,curated:aquam_b1,False,aquam,water,water
+curated:ardore_jas,curated:ardore_deu,False,ardore,fever (burning heat),fever (burning heat)
+curated:arefecit_jas,curated:arefecit_sir,False,arefecit,"dry up, wither up, break down","dry up, wither up, break down"
+curated:argentum_jas,curated:argentum_2chr,False,argentum,silver,silver
+curated:assidua_jas,curated:assidua_sir,False,assidua,"constant, regular (unremitting, incessant)","constant, regular (unremitting, incessant)"
+curated:audiendum_jas,curated:audiendum_wis,False,audiendum,hearing,hearing
+curated:audistis_jas,curated:audistis,False,audistis,you (pl.) heard,you (pl.) heard
+curated:audite_jas,curated:audite,False,Audite,hear!,hear!
+curated:auditor_jas,curated:auditor,False,auditor,hearer,hearer
+curated:auditores_jas,curated:auditores_rom,False,auditores,listener,listener
+curated:aures_jas,curated:aures,False,aures,ears,ears
+curated:aureum_jas,curated:aureum_num,False,aureum,golden,golden
+curated:aurum_jas,curated:aurum,False,Aurum,gold,gold
+curated:aut_jas,curated:aut,False,aut,or,or
+curated:autem_jas,curated:autem_and,False,autem,and,and
+curated:beatus_jas,curated:beatus,False,Beatus,blessed (happy),blessed (happy)
+curated:bella_jas,curated:bella,False,bella,wars,wars
+curated:bene_jas,curated:bene,False,bene,well,well
+curated:benedicimus_jas,curated:benedicimus_tob,False,benedicimus,we bless,we bless
+curated:benedictio_jas,curated:benedictio_2_tob,False,benedictio,blessing,blessing
+curated:bestiarum_jas,curated:bestiarum,False,bestiarum,of beasts,of beasts
+curated:blasphemant_jas,curated:blasphemant_jer,False,blasphemant,they blaspheme,they blaspheme
+curated:bona_jas,curated:bona_good,False,bona,good,good
+curated:bonis_jas,curated:bonis,False,bonis,good things,good things
+curated:bonum_jas,curated:bonum,False,bonum,good,good
+curated:bonus_jas,curated:bonus_3kgs,False,bonus,good,good
+curated:caelum_jas,curated:caelum,False,cælum,heaven / sky,heaven / sky
+curated:candida_jas,curated:candida_eccl,False,candida,white,white
+curated:carnes_jas,curated:carnes,False,carnes,meat (flesh),meat (flesh)
+curated:ceterorum_jas,curated:ceterorum_neh,False,ceterorum,of the other (rest),of the other (rest)
+curated:christi_jas,curated:christi_matt,False,Christi,of Christ,of Christ
+curated:civitatem_jas,curated:civitatem,False,civitatem,city,city
+curated:clamat_jas,curated:clamat,False,clamat,cries (out),cries (out)
+curated:clamor_jas,curated:clamor_1sam,False,clamor,cry,cry
+curated:cogitationum_jas,curated:cogitationum_wis,False,cogitationum,of thoughts,of thoughts
+curated:comesta_jas,curated:comesta_dan,False,comesta,eaten up,eaten up
+curated:comparabitur_jas,curated:comparabitur_job,False,comparabitur,will be compared,will be compared
+curated:concupiscentia_jas,curated:concupiscentia_tob,False,concupiscentia,lust,lust
+curated:concupiscentiis_jas,curated:concupiscentiis_dan,False,concupiscentiis,longings,longings
+curated:concupiscit_jas,curated:concupiscit_ps,False,concupiscit,desires eagerly,desires eagerly
+curated:concupiscitis_jas,curated:concupiscitis_sir,False,concupiscitis,"desire eagerly, ardently","desire eagerly, ardently"
+curated:confitemini_jas,curated:confitemini_1chr,False,Confitemini,give thanks!,give thanks!
+curated:consentiens_jas,curated:consentiens_matt,False,consentiens,joining in sensation,joining in sensation
+curated:consideravit_jas,curated:consideravit_prov,False,consideravit,examine,examine
+curated:conspectu_jas,curated:conspectu_sight,False,conspectu,sight,sight
+curated:constituitur_jas,curated:constituitur_heb,False,constituitur,set up/in position,set up/in position
+curated:consummata_jas,curated:consummata_wis,False,consummata,perfected (brought to completion),perfected (brought to completion)
+curated:consummatum_jas,curated:consummatum_2macc,False,consummatum,finished,finished
+curated:contentio_jas,curated:contentio,False,contentio,strife (dispute),strife (dispute)
+curated:contentiones_jas,curated:contentiones_isa,False,contentiones,stretchings (tension),stretchings (tension)
+curated:contremiscunt_jas,curated:contremiscunt_job,False,contremiscunt,they tremble all over,they tremble all over
+curated:conventum_jas,curated:conventum_1macc,False,conventum,assembly,assembly
+curated:conversatione_jas,curated:conversatione_tob,False,conversatione,conduct (way of life),conduct (way of life)
+curated:convertatur_jas,curated:convertatur_ps,False,convertatur,may it be turned,may it be turned
+curated:converterit_jas,curated:converterit_ps,False,converterit,will have turned back,will have turned back
+curated:converti_jas,curated:converti,False,converti,to turn (be turned),to turn (be turned)
+curated:cor_jas,curated:cor_2chr,False,cor,heart,heart
+curated:corda_jas,curated:corda,False,corda,hearts,hearts
+curated:cordibus_jas,curated:cordibus_deu,False,cordibus,hearts,hearts
+curated:coronam_jas,curated:coronam,False,coronam,crown / molding (rim),crown / molding (rim)
+curated:corpori_jas,curated:corpori_sir,False,corpori,"body (person, self)","body (person, self)"
+curated:corpus_jas,curated:corpus,False,corpus,body,body
+curated:crastino_jas,curated:crastino,False,crastino,next (tomorrow's),next (tomorrow's)
+curated:creaturae_jas,curated:creaturae_tob,False,creaturæ,creatures,creatures
+curated:credidit_jas,curated:credidit,False,Credidit,believed,believed
+curated:credis_jas,curated:credis_1macc,False,credis,trust,trust
+curated:credunt_jas,curated:credunt_2chr,False,credunt,believe,believe
+curated:cum_jas,curated:cum_with,False,cum,with,with
+curated:custodire_jas,curated:custodire,False,custodire,to keep / observe,to keep / observe
+curated:dabitur_jas,curated:dabitur_num,False,dabitur,shall be given,shall be given
+curated:daemones_jas,curated:daemones_matt,False,dæmones,"demons, evil spirits","demons, evil spirits"
+curated:dat_jas,curated:dat,False,dat,gives,gives
+curated:datum_jas,curated:datum,False,datum,given,given
+curated:de_jas,curated:de_from,False,de,from,from
+curated:debet_jas,curated:debet,False,debet,ought (must),ought (must)
+curated:decidit_jas,curated:decidit_1macc,False,decidit,"fell down, laid himself down","fell down, laid himself down"
+curated:decor_jas,curated:decor_prov,False,decor,beauty,beauty
+curated:dedit_jas,curated:dedit,False,dedit,gave,gave
+curated:deficientes_jas,curated:deficientes,False,deficientes,failing,failing
+curated:dei_jas,curated:dei_num,False,Dei,of God,of God
+curated:deinceps_jas,curated:deinceps,False,deinceps,henceforth / thereafter,henceforth / thereafter
+curated:deinde_jas,curated:deinde,False,Deinde,then,then
+curated:deo_jas,curated:deo_god,False,Deo,God,God
+curated:deperiit_jas,curated:deperiit_wis,False,deperiit,he perished,he perished
+curated:deprecatio_jas,curated:deprecatio_ezra,False,deprecatio,prayer (supplication),prayer (supplication)
+curated:descendens_jas,curated:descendens,False,descendens,descending,descending
+curated:desursum_jas,curated:desursum_ps,False,desursum,from above,from above
+curated:detrahere_jas,curated:detrahere,False,detrahere,to speak against (disparage),to speak against (disparage)
+curated:detrahit_jas,curated:detrahit_eccl,False,detrahit,slanders (backbites),slanders (backbites)
+curated:deum_jas,curated:deum_num,False,Deum,God,God
+curated:deus_jas,curated:deus_num,False,Deus,God,God
+curated:diabolo_jas,curated:diabolo_matt,False,diabolo,devil,devil
+curated:dicat_jas,curated:dicat,False,dicat,may say,may say
+curated:dicatis_jas,curated:dicatis_job,False,dicatis,you may say,you may say
+curated:dicens_jas,curated:dicens,False,dicens,saying,saying
+curated:dicet_jas,curated:dicet,False,dicet,shall say,shall say
+curated:dicit_jas,curated:dicit,False,dicit,says,says
+curated:dicitis_jas,curated:dicitis,False,dicitis,you say,you say
+curated:die_jas,curated:die,False,die,on/in the day (abl.),on/in the day (abl.)
+curated:diebus_jas,curated:diebus_b1,False,diebus,days,days
+curated:dilectissimi_jas,curated:dilectissimi_heb,False,dilectissimi,beloved,beloved
+curated:diligentibus_jas,curated:diligentibus,False,diligentibus,to those who love,to those who love
+curated:diliges_jas,curated:diliges,False,Diliges,you shall love,you shall love
+curated:disciplinatus_jas,curated:disciplinatus_sir,False,disciplinatus,disciplined (instructed),disciplined (instructed)
+curated:dispersione_jas,curated:dispersione_jdt,False,dispersione,dispersion,dispersion
+curated:dives_jas,curated:dives_2sam,False,dives,rich (man),rich (man)
+curated:divites_jas,curated:divites,False,divites,rich,rich
+curated:divitiae_jas,curated:divitiae_1chr,False,Divitiæ,riches,riches
+curated:dixeritis_jas,curated:dixeritis_jer,False,dixeritis,you (pl.) will have said,you (pl.) will have said
+curated:dixit_jas,curated:dixit_said,False,dixit,said,said
+curated:domare_jas,curated:domare_mark,False,domare,to subdue,to subdue
+curated:domini_jas,curated:domini_luke,False,Domini,of the Lord,of the Lord
+curated:dominus_jas,curated:dominus_matt,False,Dominus,the Lord,the Lord
+curated:donec_jas,curated:donec,False,donec,until,until
+curated:donum_jas,curated:donum,False,donum,gift,gift
+curated:duodecim_jas,curated:duodecim_2chr,False,duodecim,twelve,twelve
+curated:duplex_jas,curated:duplex_3kgs,False,duplex,double,double
+curated:duplices_jas,curated:duplices,False,duplices,double,double
+curated:ea_jas,curated:ea_it,False,ea,it,it
+curated:ecce_jas,curated:ecce_num,False,Ecce,behold,behold
+curated:ecclesiae_jas,curated:ecclesiae_matt,False,ecclesiæ,Church,Church
+curated:ego_jas,curated:ego,False,ego,I,I
+curated:ei_jas,curated:ei_to_him,False,ei,to him,to him
+curated:eis_jas,curated:eis_them,False,eis,them,them
+curated:ejiciens_jas,curated:ejiciens_mark,False,ejiciens,casting out,casting out
+curated:ejus_jas,curated:ejus_his,False,ejus,his,his
+curated:elegit_jas,curated:elegit,False,elegit,chose,chose
+curated:elias_jas,curated:elias_3kgs,False,Elias,Elias (proper name: Elijah),Elias (proper name: Elijah)
+curated:enim_jas,curated:enim,False,enim,for,for
+curated:eo_jas,curated:eo_him,False,eo,him,him
+curated:eodem_jas,curated:eodem,False,eodem,(the) same,(the) same
+curated:eorum_jas,curated:eorum_their,False,eorum,their,their
+curated:eos_jas,curated:eos_b1,False,eos,them,them
+curated:epulati_jas,curated:epulati_tob,False,Epulati,feasted,feasted
+curated:equis_jas,curated:equis,False,equis,horses,horses
+curated:erat_jas,curated:erat_was,False,erat,was,was
+curated:ergo_jas,curated:ergo_so,False,ergo,so,so
+curated:erit_jas,curated:erit_will_be,False,erit,will be,will be
+curated:errare_jas,curated:errare,False,errare,to go astray (wander),to go astray (wander)
+curated:errore_jas,curated:errore,False,errore,mistake / error,mistake / error
+curated:es_jas,curated:es_2sam,False,es,you are,you are
+curated:esse_jas,curated:esse,False,esse,to be,to be
+curated:est_jas,curated:est_is,False,est,is,is
+curated:estis_jas,curated:estis,False,estis,you (pl.) are,you (pl.) are
+curated:estote_jas,curated:estote,False,Estote,be!,be!
+curated:et_jas,curated:et,False,et,and,and
+curated:etenim_jas,curated:etenim,False,Etenim,for indeed,for indeed
+curated:etiam_jas,curated:etiam,False,etiam,also (even),also (even)
+curated:eum_jas,curated:eum_him,False,eum,him,him
+curated:ex_jas,curated:ex_from,False,ex,from,from
+curated:exaltabit_jas,curated:exaltabit_ps,False,exaltabit,will exalt,will exalt
+curated:exaltat_jas,curated:exaltat_ps,False,exaltat,exalts,exalts
+curated:exaltatione_jas,curated:exaltatione_isa,False,exaltatione,exaltation (elevation),exaltation (elevation)
+curated:exemplum_jas,curated:exemplum,False,Exemplum,example,example
+curated:existimate_jas,curated:existimate_rom,False,existimate,"value, esteem","value, esteem"
+curated:exitus_jas,curated:exitus,False,exitus,outlets,outlets
+curated:vento_jas,curated:exo_vento,False,vento,wind,wind
+curated:exortus_jas,curated:exortus,False,exortus,arisen (appeared),arisen (appeared)
+curated:exsultatio_jas,curated:exsultatio_ps,False,exsultatio,exultation,exultation
+curated:exsultatis_jas,curated:exsultatis_jer,False,exsultatis,you (pl.) rejoice,you (pl.) rejoice
+curated:exterminabitur_jas,curated:exterminabitur,False,exterminabitur,will be cut off / driven out,will be cut off / driven out
+curated:facere_jas,curated:facere,False,facere,to make / to do,to make / to do
+curated:faciemus_jas,curated:faciemus,False,faciemus,we will do,we will do
+curated:facienti_jas,curated:facienti_2sam,False,facienti,to the one doing,to the one doing
+curated:facientibus_jas,curated:facientibus_tob,False,facientibus,to those who do,to those who do
+curated:facis_jas,curated:facis,False,facis,you do,you do
+curated:facite_jas,curated:facite,False,facite,do!,do!
+curated:facitis_jas,curated:facitis,False,facitis,you do,you do
+curated:facti_jas,curated:facti,False,facti,made / became,made / became
+curated:facto_jas,curated:facto,False,facto,done / having come about,done / having come about
+curated:factor_jas,curated:factor_job,False,factor,maker,maker
+curated:factores_jas,curated:factores_1macc,False,factores,maker,maker
+curated:factus_jas,curated:factus_1sam,False,factus,made,made
+curated:fecit_jas,curated:fecit_did,False,fecit,did,did
+curated:ferens_jas,curated:ferens,False,ferens,carrying,carrying
+curated:ficus_jas,curated:ficus_neh,False,ficus,figs,figs
+curated:fidem_jas,curated:fidem_luke,False,fidem,faith,faith
+curated:fieri_jas,curated:fieri,False,fieri,to be (happen),to be (happen)
+curated:filium_jas,curated:filium_2chr,False,filium,son,son
+curated:finem_jas,curated:finem,False,finem,end,end
+curated:flos_jas,curated:flos_job,False,flos,flower,flower
+curated:foenum_jas,curated:foenum_job,False,fœnum,hay,hay
+curated:fons_jas,curated:fons_judg,False,fons,spring (fountain),spring (fountain)
+curated:foramine_jas,curated:foramine,False,foramine,hole / cleft,hole / cleft
+curated:frater_jas,curated:frater_2chr,False,frater,brother,brother
+curated:fratrem_jas,curated:fratrem_2chr,False,fratrem,brother,brother
+curated:fratres_jas,curated:fratres,False,fratres,brothers (brethren),brothers (brethren)
+curated:fratri_jas,curated:fratri_2sam,False,fratri,to brother,to brother
+curated:freno_jas,curated:freno_ps,False,freno,bridle,bridle
+curated:fructibus_jas,curated:fructibus,False,fructibus,fruits (produce),fruits (produce)
+curated:fructum_jas,curated:fructum,False,fructum,fruit,fruit
+curated:fructus_jas,curated:fructus,False,Fructus,fruits (produce),fruits (produce)
+curated:fugiet_jas,curated:fugiet,False,fugiet,will flee,will flee
+curated:gaudium_jas,curated:gaudium_1chr,False,gaudium,joy,joy
+curated:generat_jas,curated:generat_prov,False,generat,begets,begets
+curated:genuit_jas,curated:genuit_begot,False,genuit,begot,begot
+curated:gloriae_jas,curated:gloriae,False,gloriæ,of glory,of glory
+curated:gloriari_jas,curated:gloriari_sir,False,gloriari,"boast, brag (glory, pride oneself)","boast, brag (glory, pride oneself)"
+curated:glorietur_jas,curated:glorietur,False,Glorietur,should boast,should boast
+curated:habeat_jas,curated:habeat_num,False,habeat,is to have,is to have
+curated:habens_jas,curated:habens,False,habens,having,having
+curated:habeo_jas,curated:habeo,False,habeo,I have,I have
+curated:habere_jas,curated:habere,False,habere,to have,to have
+curated:habes_jas,curated:habes_2sam,False,habes,you have,you have
+curated:habet_jas,curated:habet,False,habet,has,has
+curated:habetis_jas,curated:habetis,False,habetis,you (pl.) have,you (pl.) have
+curated:habitat_jas,curated:habitat,False,habitat,dwells,dwells
+curated:habitu_jas,curated:habitu,False,habitu,dress / garb,dress / garb
+curated:haec_jas,curated:haec_this,False,hæc,this,this
+curated:haeredes_jas,curated:haeredes_ezra,False,hæredes,as heirs,as heirs
+curated:haesitans_jas,curated:haesitans_acts,False,hæsitans,"hesitating, doubting","hesitating, doubting"
+curated:hic_jas,curated:hic_here,False,hic,here,here
+curated:hinc_jas,curated:hinc,False,hinc,from here,from here
+curated:hoc_jas,curated:hoc,False,hoc,this,this
+curated:hodie_jas,curated:hodie,False,Hodie,today,today
+curated:homines_jas,curated:homines,False,homines,men (people),men (people)
+curated:hominum_jas,curated:hominum,False,hominum,of men (people),of men (people)
+curated:homo_jas,curated:homo,False,homo,man (human being),man (human being)
+curated:hujus_jas,curated:hujus_this,False,hujus,this,this
+curated:humana_jas,curated:humana_4kgs,False,humana,human,human
+curated:humiliamini_jas,curated:humiliamini_jer,False,Humiliamini,you (pl.) are humbled,you (pl.) are humbled
+curated:humilibus_jas,curated:humilibus_sir,False,humilibus,"low, lowly, small, slight, base, mean, humble, obscure, poor, ins","low, lowly, small, slight, base, mean, humble, obscure, poor, ins"
+curated:humilis_jas,curated:humilis_2sam,False,humilis,lowly,lowly
+curated:humilitate_jas,curated:humilitate_ps,False,humilitate,insignificance,insignificance
+curated:ibi_jas,curated:ibi,False,ibi,there,there
+curated:ibimus_jas,curated:ibimus,False,ibimus,we will go,we will go
+curated:igitur_jas,curated:igitur_num,False,igitur,so,so
+curated:ignis_jas,curated:ignis_fire,False,ignis,fire,fire
+curated:ignoratis_jas,curated:ignoratis,False,ignoratis,you (pl.) do not know,you (pl.) do not know
+curated:illam_jas,curated:illam_it,False,illam,it,it
+curated:ille_jas,curated:ille_he,False,ille,he,he
+curated:illi_jas,curated:illi_tohim,False,illi,to him,to him
+curated:illic_jas,curated:illic_jdt,False,illic,there,there
+curated:illis_jas,curated:illis_those,False,illis,those,those
+curated:illius_jas,curated:illius,False,illius,of that / his / her / its,of that / his / her / its
+curated:illorum_jas,curated:illorum_josh,False,illorum,of those,of those
+curated:illud_jas,curated:illud_num,False,illud,it,it
+curated:immaculata_jas,curated:immaculata_num,False,immaculata,unblemished (without blemish),unblemished (without blemish)
+curated:immaculatum_jas,curated:immaculatum_ps,False,immaculatum,unblemished (without blemish),unblemished (without blemish)
+curated:immunditiam_jas,curated:immunditiam,False,immunditiam,uncleanness,uncleanness
+curated:impetus_jas,curated:impetus_job,False,impetus,attack,attack
+curated:improperat_jas,curated:improperat_wis,False,improperat,he reproaches (upbraids),he reproaches (upbraids)
+curated:in_jas,curated:in_in,False,in,in,in
+curated:inanis_jas,curated:inanis_2sam,False,inanis,empty,empty
+curated:incendit_jas,curated:incendit,False,incendit,burned,burned
+curated:incipientes_jas,curated:incipientes_john,False,incipientes,beginning,beginning
+curated:inconstantia_jas,curated:inconstantia_wis,False,inconstantia,fickleness (inconstancy),fickleness (inconstancy)
+curated:indiget_jas,curated:indiget,False,indiget,needs,needs
+curated:inducat_jas,curated:inducat,False,inducat,may he lead (bring in),may he lead (bring in)
+curated:indutus_jas,curated:indutus_1chr,False,indutus,clothed,clothed
+curated:infirmatur_jas,curated:infirmatur_john,False,Infirmatur,is weakened,is weakened
+curated:infirmum_jas,curated:infirmum_wis,False,infirmum,weak,weak
+curated:inimica_jas,curated:inimica_mic,False,inimica,enemy (fem.),enemy (fem.)
+curated:inimicus_jas,curated:inimicus,False,inimicus,enemy,enemy
+curated:iniquitatis_jas,curated:iniquitatis,False,iniquitatis,of iniquity,of iniquity
+curated:initium_jas,curated:initium,False,initium,beginning,beginning
+curated:inter_jas,curated:inter_between,False,inter,between,between
+curated:introierit_jas,curated:introierit_mark,False,introierit,will have entered,will have entered
+curated:introivit_jas,curated:introivit_jdt,False,introivit,entered,entered
+curated:invicem_jas,curated:invicem_3kgs,False,invicem,one another,one another
+curated:invidiam_jas,curated:invidiam_wis,False,invidiam,envy,envy
+curated:invocatum_jas,curated:invocatum,False,invocatum,called (on),called (on)
+curated:ipsa_jas,curated:ipsa_itself,False,ipsa,itself,itself
+curated:ipso_jas,curated:ipse,False,ipso,he / she / it; himself / herself / itself; the same / very,he / she / it; himself / herself / itself; the same / very
+curated:ipse_jas,curated:ipse_he_himself,False,ipse,he himself,he himself
+curated:ipsi_jas,curated:ipsi_they_themselves,False,ipsi,they themselves,they themselves
+curated:ira_jas,curated:ira,False,Ira,anger,anger
+curated:iram_jas,curated:iram,False,iram,anger / wrath,anger / wrath
+curated:ista_jas,curated:ista_this,False,ista,this,this
+curated:ita_jas,curated:ita_so,False,ita,so,so
+curated:itaque_jas,curated:itaque,False,itaque,therefore (and so),therefore (and so)
+curated:ite_jas,curated:ite,False,Ite,go!,go!
+curated:itineribus_jas,curated:itineribus_prov,False,itineribus,ways (journeys),ways (journeys)
+curated:januam_jas,curated:januam_esth,False,januam,gate (door),gate (door)
+curated:jesu_jas,curated:jesu_matt,False,Jesu,Jesus,Jesus
+curated:job_jas,curated:job_tob,False,Job,Job (proper name),Job (proper name)
+curated:judex_jas,curated:judex_1sam,False,judex,judge,judge
+curated:judicari_jas,curated:judicari_acts,False,judicari,to be judged,to be judged
+curated:judicas_jas,curated:judicas_ps,False,judicas,you judge,you judge
+curated:judicat_jas,curated:judicat_job,False,judicat,judges,judges
+curated:judicemini_jas,curated:judicemini_matt,False,judicemini,you (pl.) be judged,you (pl.) be judged
+curated:judices_jas,curated:judices,False,judices,judges,judges
+curated:judicia_jas,curated:judicia,False,judicia,judgments,judgments
+curated:judicio_jas,curated:judicio,False,judicio,judgment / legal case,judgment / legal case
+curated:judicium_jas,curated:judicium_num,False,Judicium,judgment,judgment
+curated:juramentum_jas,curated:juramentum_neh,False,juramentum,oath,oath
+curated:jurare_jas,curated:jurare_2chr,False,jurare,to swear,to swear
+curated:justi_jas,curated:justi_2sam,False,justi,just,just
+curated:justificata_jas,curated:justificata_ps,False,justificata,justified,justified
+curated:justificatus_jas,curated:justificatus_job,False,justificatus,justified,justified
+curated:justitiae_jas,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:justitiam_jas,curated:justitiam,False,justitiam,righteousness,righteousness
+curated:justum_jas,curated:justum,False,justum,just (right),just (right)
+curated:laboris_jas,curated:laboris,False,laboris,of the hardship (toil),of the hardship (toil)
+curated:lege_jas,curated:lege,False,lege,law,law
+curated:legem_jas,curated:legem,False,legem,law,law
+curated:legi_jas,curated:legi_2chr,False,legi,to the law,to the law
+curated:legis_jas,curated:legis,False,legis,of the law,of the law
+curated:legislator_jas,curated:legislator_ps,False,legislator,legislator,legislator
+curated:lingua_jas,curated:lingua,False,lingua,with the tongue,with the tongue
+curated:linguam_jas,curated:linguam_neh,False,linguam,language,language
+curated:lites_jas,curated:lites_prov,False,lites,strifes (quarrels),strifes (quarrels)
+curated:locuti_jas,curated:locuti_num,False,locuti,spoke,spoke
+curated:loquendum_jas,curated:loquendum_neh,False,loquendum,speaking (ad loquendum: to speak upon),speaking (ad loquendum: to speak upon)
+curated:loquimini_jas,curated:loquimini,False,loquimini,speak!,speak!
+curated:lucrum_jas,curated:lucrum_prov,False,lucrum,gain,gain
+curated:luctum_jas,curated:luctum_2sam,False,luctum,mourning,mourning
+curated:luminum_jas,curated:luminum,False,luminum,of eyes (lights),of eyes (lights)
+curated:magistri_jas,curated:magistri,False,magistri,chief / master (of),chief / master (of)
+curated:magna_jas,curated:magna,False,magna,great,great
+curated:magnae_jas,curated:magnae,False,magnæ,great,great
+curated:magnam_jas,curated:magnam,False,magnam,great,great
+curated:majorem_jas,curated:major_greater_elder,False,majorem,greater / elder,greater / elder
+curated:majus_jas,curated:majus,False,majus,greater,greater
+curated:male_jas,curated:male,False,male,wrongly (badly),wrongly (badly)
+curated:maledictio_jas,curated:maledictio,False,maledictio,curse,curse
+curated:mali_jas,curated:mali,False,mali,evil (anything evil),evil (anything evil)
+curated:malitiae_jas,curated:malitiae_ps,False,malitiæ,ill will,ill will
+curated:malorum_jas,curated:malorum,False,malorum,of evils,of evils
+curated:malum_jas,curated:malum_num,False,malum,evil,evil
+curated:mansuetudine_jas,curated:mansuetudine_sir,False,mansuetudine,"tameness, gentleness, mildness","tameness, gentleness, mildness"
+curated:manus_jas,curated:manus_lev,False,manus,hands,hands
+curated:marcescet_jas,curated:marcescet_isa,False,marcescet,will wither,will wither
+curated:maris_jas,curated:maris,False,maris,of the sea,of the sea
+curated:meam_jas,curated:meam_b1,False,meam,my,my
+curated:mei_jas,curated:mei_my,False,mei,my,my
+curated:membris_jas,curated:membris,False,membris,limbs (parts),limbs (parts)
+curated:membrum_jas,curated:membrum_1cor,False,membrum,member,member
+curated:mendaces_jas,curated:mendaces_ps,False,mendaces,lying,lying
+curated:menses_jas,curated:menses,False,menses,months,months
+curated:meorum_jas,curated:meorum_4kgs,False,meorum,my,my
+curated:merces_jas,curated:merces_2chr,False,merces,pay,pay
+curated:meretrix_jas,curated:meretrix,False,meretrix,harlot,harlot
+curated:messuerunt_jas,curated:messuerunt_jer,False,messuerunt,they have reaped,they have reaped
+curated:mihi_jas,curated:mihi_to_me,False,mihi,to me,to me
+curated:militant_jas,curated:militant_job,False,militant,they serve as soldier,they serve as soldier
+curated:miserator_jas,curated:miserator_ps,False,miserator,one who pities,one who pities
+curated:misericordiam_jas,curated:misericordiam_2sam,False,misericordiam,mercy,mercy
+curated:misericors_jas,curated:misericors,False,misericors,merciful,merciful
+curated:miseriis_jas,curated:miseriis,False,miseriis,miseries,miseries
+curated:mittimus_jas,curated:mittimus_esth,False,mittimus,we send,we send
+curated:modico_jas,curated:modico_ps,False,modico,short,short
+curated:modicum_jas,curated:modicum,False,modicum,a little,a little
+curated:moechaberis_jas,curated:moechaberis,False,mœchaberis,you shall (not) commit adultery,you shall (not) commit adultery
+curated:morte_jas,curated:morte_4kgs,False,morte,death,death
+curated:mortem_jas,curated:mortem_2chr,False,mortem,death,death
+curated:mortua_jas,curated:mortua,False,mortua,dead,dead
+curated:mortuum_jas,curated:mortuum,False,mortuum,dead (person),dead (person)
+curated:movetur_jas,curated:movetur,False,movetur,moves / is moved,moves / is moved
+curated:multis_jas,curated:multis,False,multis,many,many
+curated:multitudinem_jas,curated:multitudinem_multitude,False,multitudinem,multitude,multitude
+curated:multum_jas,curated:multum_1chr,False,multum,numerous,numerous
+curated:munda_jas,curated:munda,False,munda,clean,clean
+curated:mundi_jas,curated:mundi,False,mundi,of the world,of the world
+curated:mundo_jas,curated:mundo_world_matt,False,mundo,world,world
+curated:nativitatis_jas,curated:nativitatis_ps,False,nativitatis,birth,birth
+curated:natura_jas,curated:natura_esth,False,natura,nature,nature
+curated:naves_jas,curated:naves_2chr,False,naves,ships,ships
+curated:nec_jas,curated:nec,False,nec,nor (and not),nor (and not)
+curated:necessaria_jas,curated:necessaria,False,necessaria,necessary (things),necessary (things)
+curated:neminem_jas,curated:neminem_eccl,False,neminem,no one,no one
+curated:nemo_jas,curated:nemo,False,Nemo,no one,no one
+curated:neque_jas,curated:neque_num,False,neque,nor,nor
+curated:nescitis_jas,curated:nescitis_ezek,False,nescitis,you (pl.) do not know,you (pl.) do not know
+curated:nihil_jas,curated:nihil_2chr,False,nihil,nothing,nothing
+curated:nobis_jas,curated:nobis_to_us,False,nobis,to us,to us
+curated:nolite_jas,curated:nolite,False,Nolite,do not (pl.),do not (pl.)
+curated:nomen_jas,curated:nomen,False,nomen,name,name
+curated:nomine_jas,curated:nomine_name_deu,False,nomine,name,name
+curated:non_jas,curated:non,False,non,not,not
+curated:nonne_jas,curated:nonne,False,nonne,"not? (expects ""yes"")","not? (expects ""yes"")"
+curated:nos_jas,curated:nos_us,False,nos,us,us
+curated:noster_jas,curated:noster_2chr,False,noster,our,our
+curated:nostrae_jas,curated:nostrae,False,nostræ,our,our
+curated:nostri_jas,curated:nostri_our_num,False,nostri,our,our
+curated:nostris_jas,curated:nostris,False,nostris,our,our
+curated:novissimis_jas,curated:novissimis_3kgs,False,novissimis,lowest,lowest
+curated:nudi_jas,curated:nudi_2chr,False,nudi,naked,naked
+curated:nullo_jas,curated:nullo_num,False,nullo,no,no
+curated:nullus_jas,curated:nullus,False,nullus,no one (none),no one (none)
+curated:numquid_jas,curated:numquid_num,False,numquid,"surely not? (expects ""no"")","surely not? (expects ""no"")"
+curated:nunc_jas,curated:nunc,False,nunc,now,now
+curated:o_jas,curated:o,False,o,O,O
+curated:oblitus_jas,curated:oblitus,False,oblitus,having forgotten,having forgotten
+curated:occidistis_jas,curated:occidistis,False,occidistis,you (pl.) killed,you (pl.) killed
+curated:occisionis_jas,curated:occisionis_ps,False,occisionis,murder,murder
+curated:offendit_jas,curated:offendit_bar,False,offendit,has offended,has offended
+curated:offerens_jas,curated:offerens,False,offerens,offering,offering
+curated:oleo_jas,curated:oleo_with_oil,False,oleo,with oil,with oil
+curated:omne_jas,curated:omne_all,False,Omne,all,all
+curated:omnem_jas,curated:omnem_all,False,omnem,all,all
+curated:omnes_jas,curated:omnes_num,False,omnes,all,all
+curated:omnia_jas,curated:omnia,False,omnia,all,all
+curated:omnibus_jas,curated:omnibus_num,False,omnibus,all,all
+curated:omnis_jas,curated:omnis,False,omnis,all,all
+curated:omnium_jas,curated:omnium,False,omnium,of all,of all
+curated:opera_jas,curated:opera_1chr,False,opera,works,works
+curated:operamini_jas,curated:operamini,False,operamini,work!,work!
+curated:operationem_jas,curated:operationem_ps,False,operationem,operation,operation
+curated:operatur_jas,curated:operatur_job,False,operatur,labors,labors
+curated:operibus_jas,curated:operibus,False,operibus,works (dat./abl. pl.),works (dat./abl. pl.)
+curated:operiet_jas,curated:operiet_job,False,operiet,will cover,will cover
+curated:operis_jas,curated:operis,False,operis,of work (gen.),of work (gen.)
+curated:oportet_jas,curated:oportet_tob,False,oportet,it is fitting,it is fitting
+curated:optimum_jas,curated:optimum,False,optimum,best,best
+curated:opus_jas,curated:opus_num,False,opus,work,work
+curated:ora_jas,curated:ora_levfix,False,ora,pray!,pray!
+curated:orate_jas,curated:orate,False,orate,pray! / entreat!,pray! / entreat!
+curated:oratio_jas,curated:oratio_2chr,False,oratio,speech,speech
+curated:oratione_jas,curated:oratione_2sam,False,oratione,prayer,prayer
+curated:oravit_jas,curated:oravit,False,oravit,prayed (to),prayed (to)
+curated:ore_jas,curated:ore,False,ore,mouth,mouth
+curated:orent_jas,curated:orent,False,orent,may pray,may pray
+curated:ostendam_jas,curated:ostendam_1sam,False,ostendam,I will show,I will show
+curated:ostendat_jas,curated:ostendat,False,Ostendat,may he show,may he show
+curated:ostende_jas,curated:ostende,False,ostende,show!,show!
+curated:pace_jas,curated:pace,False,pace,peace,peace
+curated:pacem_jas,curated:pacem,False,pacem,peace,peace
+curated:pacifica_jas,curated:pacifica,False,pacifica,peace-offerings,peace-offerings
+curated:parens_jas,curated:parens,False,parens,parent (father),parent (father)
+curated:parit_jas,curated:parit_job,False,parit,gives birth,gives birth
+curated:passibilis_jas,curated:passibilis_acts,False,passibilis,passible,passible
+curated:pater_jas,curated:pater_2chr,False,pater,father,father
+curated:patienter_jas,curated:patienter_job,False,patienter,patiently,patiently
+curated:patientes_jas,curated:patientes_ps,False,Patientes,suffering,suffering
+curated:patientia_jas,curated:patientia_job,False,Patientia,patience,patience
+curated:patientiae_jas,curated:patientiae_tob,False,patientiæ,of patience,of patience
+curated:patientiam_jas,curated:patientiam_job,False,patientiam,endurance,endurance
+curated:patre_jas,curated:patre_2chr,False,Patre,father,father
+curated:patrem_jas,curated:patrem_2chr,False,Patrem,father,father
+curated:pauper_jas,curated:pauper,False,pauper,poor (man),poor (man)
+curated:pauperem_jas,curated:pauperem_1sam,False,pauperem,poor,poor
+curated:pauperes_jas,curated:pauperes,False,pauperes,poor (people),poor (people)
+curated:pauperi_jas,curated:pauperi,False,pauperi,poor (man),poor (man)
+curated:peccata_jas,curated:peccata,False,peccata,sins,sins
+curated:peccatis_jas,curated:peccatis,False,peccatis,sins,sins
+curated:peccatorem_jas,curated:peccatorem_ps,False,peccatorem,sinner,sinner
+curated:peccatores_jas,curated:peccatores_3kgs,False,peccatores,sinners,sinners
+curated:peccatum_jas,curated:peccatum,False,peccatum,sin,sin
+curated:pedum_jas,curated:pedum,False,pedum,of the feet,of the feet
+curated:per_jas,curated:per_by,False,per,by,by
+curated:perdere_jas,curated:perdere,False,perdere,to destroy,to destroy
+curated:perfectam_jas,curated:perfectam_2sam,False,perfectam,perfect,perfect
+curated:perfecti_jas,curated:perfecti,False,perfecti,completed / finished,completed / finished
+curated:perfectum_jas,curated:perfectum_perfect_3kgs,False,perfectum,perfect,perfect
+curated:perfectus_jas,curated:perfectus,False,perfectus,perfect / blameless,perfect / blameless
+curated:permanserit_jas,curated:permanserit_sir,False,permanserit,will have remained,will have remained
+curated:personarum_jas,curated:personarum,False,personarum,of persons,of persons
+curated:personas_jas,curated:personas_job,False,personas,persons,persons
+curated:petitis_jas,curated:petitis,False,Petitis,you ask,you ask
+curated:plena_jas,curated:plena,False,plena,full,full
+curated:plueret_jas,curated:plueret_job,False,plueret,might rain,might rain
+curated:pluit_jas,curated:pluit,False,pluit,rained,rained
+curated:plures_jas,curated:plures_num,False,plures,more,more
+curated:pluviam_jas,curated:pluviam,False,pluviam,rain,rain
+curated:postulet_jas,curated:postulet,False,postulet,(that) he ask,(that) he ask
+curated:potentiam_jas,curated:potentiam,False,potentiam,power (force),power (force)
+curated:poterit_jas,curated:poterit,False,poterit,will be able,will be able
+curated:potest_jas,curated:potest_num,False,potest,can,can
+curated:potestis_jas,curated:potestis_4kgs,False,potestis,can you,can you
+curated:praeclara_jas,curated:praeclara,False,præclara,excellent (best),excellent (best)
+curated:pravum_jas,curated:pravum_job,False,pravum,crooked,crooked
+curated:pretiosum_jas,curated:pretiosum,False,pretiosum,precious (valuable),precious (valuable)
+curated:primum_jas,curated:primum,False,primum,first,first
+curated:pro_jas,curated:pro_4kgs,False,pro,for,for
+curated:probatio_jas,curated:probatio_sir,False,probatio,"approval (criterion, test)","approval (criterion, test)"
+curated:probatus_jas,curated:probatus_jdt,False,probatus,tested,tested
+curated:procedit_jas,curated:procedit_job,False,procedit,proceeds,proceeds
+curated:proderit_jas,curated:proderit,False,proderit,shall benefit (profit),shall benefit (profit)
+curated:prophetas_jas,curated:prophetas_3kgs,False,prophetas,prophets,prophets
+curated:propter_jas,curated:propter_lev,False,Propter,because of (for),because of (for)
+curated:proximum_jas,curated:proximum_neigh,False,proximum,neighbor,neighbor
+curated:psallat_jas,curated:psallat_1sam,False,psallat,he may play,he may play
+curated:pudica_jas,curated:pudica_phil,False,pudica,chaste,chaste
+curated:pupillos_jas,curated:pupillos_job,False,pupillos,orphans (fatherless),orphans (fatherless)
+curated:putat_jas,curated:putat_job,False,putat,thinks,thinks
+curated:putatis_jas,curated:putatis,False,putatis,you (pl.) think,you (pl.) think
+curated:quae_jas,curated:quae_which,False,quæ,which,which
+curated:qualis_jas,curated:qualis,False,qualis,such as,such as
+curated:quam_jas,curated:quam_which_num,False,quam,which,which
+curated:quantus_jas,curated:quantus_2sam,False,quantus,as great as,as great as
+curated:quasi_jas,curated:quasi_like,False,quasi,like,like
+curated:quem_jas,curated:quem_whom,False,quem,whom,whom
+curated:qui_jas,curated:qui_who,False,qui,who,who
+curated:quia_jas,curated:quia,False,Quia,because,because
+curated:quicumque_jas,curated:quicumque,False,Quicumque,whoever,whoever
+curated:quid_jas,curated:quid_what,False,Quid,what,what
+curated:quidem_jas,curated:quidem_indeed,False,quidem,indeed,indeed
+curated:quis_jas,curated:quis_who,False,quis,who,who
+curated:quod_jas,curated:quod_eo,False,quod,that,that
+curated:quodcumque_jas,curated:quodcumque,False,quodcumque,whatever,whatever
+curated:quoniam_jas,curated:quoniam_because_since,False,quoniam,because (since),because (since)
+curated:quotidiano_jas,curated:quotidiano_acts,False,quotidiano,daily,daily
+curated:rahab_jas,curated:rahab,False,Rahab,Rahab (proper name),Rahab (proper name)
+curated:regiones_jas,curated:regiones,False,regiones,regions,regions
+curated:regni_jas,curated:regni,False,regni,of the kingdom,of the kingdom
+curated:religio_jas,curated:religio,False,religio,rite / observance,rite / observance
+curated:repromisit_jas,curated:repromisit_acts,False,repromisit,guaranteed,guaranteed
+curated:reputatum_jas,curated:reputatum,False,reputatum,reckoned / reputed,reckoned / reputed
+curated:resistit_jas,curated:resistit_sir,False,resistit,pause (continue),pause (continue)
+curated:reus_jas,curated:reus,False,reus,guilty,guilty
+curated:risus_jas,curated:risus_prov,False,risus,laughter,laughter
+curated:rotam_jas,curated:rotam_ps,False,rotam,wheel,wheel
+curated:rursum_jas,curated:rursum,False,rursum,again,again
+curated:saeculi_jas,curated:saeculi_ps,False,sæculi,age,age
+curated:saeculo_jas,curated:saeculo_jdt,False,sæculo,age (world),age (world)
+curated:salvabit_jas,curated:salvabit_1sam,False,salvabit,will save,will save
+curated:salvare_jas,curated:salvare_1sam,False,salvare,to save,to save
+curated:sapiens_jas,curated:sapiens,False,sapiens,wise,wise
+curated:sapientia_jas,curated:sapientia,False,sapientia,wisdom,wisdom
+curated:sapientiae_jas,curated:sapientiae,False,sapientiæ,of wisdom,of wisdom
+curated:saturamini_jas,curated:saturamini_job,False,saturamini,you are filled to repletion,you are filled to repletion
+curated:scientes_jas,curated:scientes,False,scientes,knowing,knowing
+curated:scienti_jas,curated:scienti_isa,False,Scienti,knowing,knowing
+curated:scire_jas,curated:scire,False,scire,to know,to know
+curated:scitis_jas,curated:scitis,False,Scitis,you (pl.) know,you (pl.) know
+curated:scripturas_jas,curated:scripturas_matt,False,Scripturas,Scriptures,Scriptures
+curated:se_jas,curated:se_himself,False,se,himself,himself
+curated:secundum_jas,curated:secundum_ps,False,secundum,according to,according to
+curated:sed_jas,curated:sed,False,sed,but,but
+curated:sede_jas,curated:sede_4kgs,False,sede,sit!,sit!
+curated:seducens_jas,curated:seducens_acts,False,seducens,leading away,leading away
+curated:semetipsa_jas,curated:semetipsa_3kgs,False,semetipsa,itself,itself
+curated:seminatur_jas,curated:seminatur_jer,False,seminatur,is planted,is planted
+curated:sermo_jas,curated:sermo_num,False,sermo,word,word
+curated:serotinum_jas,curated:serotinum_job,False,serotinum,late in coming,late in coming
+curated:serpentium_jas,curated:serpentium,False,serpentium,of serpents (crawling things),of serpents (crawling things)
+curated:servus_jas,curated:servus_num,False,servus,servant,servant
+curated:sex_jas,curated:sex,False,sex,six,six
+curated:si_jas,curated:si_if,False,Si,if,if
+curated:sic_jas,curated:sic,False,Sic,thus,thus
+curated:sicut_jas,curated:sicut,False,sicut,as (just as),as (just as)
+curated:silvam_jas,curated:silvam,False,silvam,forest (wood),forest (wood)
+curated:similis_jas,curated:similis_num,False,similis,like (similar),like (similar)
+curated:similiter_jas,curated:similiter,False,Similiter,likewise (similarly),likewise (similarly)
+curated:similitudinem_jas,curated:similitudinem,False,similitudinem,likeness,likeness
+curated:simulatione_jas,curated:simulatione_rom,False,simulatione,pretense,pretense
+curated:simus_jas,curated:simus_neh,False,simus,we may be,we may be
+curated:sine_jas,curated:sine,False,sine,without,without
+curated:sint_jas,curated:sint,False,sint,they may be,they may be
+curated:sit_jas,curated:sit_may_be,False,Sit,may be,may be
+curated:sitis_jas,curated:sitis_levfix,False,sitis,you (pl.) should be,you (pl.) should be
+curated:sol_jas,curated:sol,False,sol,sun,sun
+curated:sordido_jas,curated:sordido_prov,False,sordido,dirty,dirty
+curated:soror_jas,curated:soror_2chr,False,soror,sister,sister
+curated:spiritu_jas,curated:spiritu_num,False,spiritu,spirit,spirit
+curated:sta_jas,curated:sta,False,sta,stand!,stand!
+curated:statim_jas,curated:statim,False,statim,immediately,immediately
+curated:sua_jas,curated:sua_his_own,False,sua,his (own),his (own)
+curated:suae_jas,curated:suae_his_own,False,suæ,his (own),his (own)
+curated:suam_jas,curated:suam_his_own,False,suam,his (own),his (own)
+curated:sub_jas,curated:sub_2chr,False,sub,under,under
+curated:subditi_jas,curated:subditi_jdt,False,Subditi,subject,subject
+curated:suffert_jas,curated:suffert_1cor,False,suffert,"bears, endures","bears, endures"
+curated:suis_jas,curated:suis_his_own,False,suis,his (own),his (own)
+curated:sumitis_jas,curated:sumitis_ps,False,sumitis,you take up,you take up
+curated:sunt_jas,curated:sunt_were,False,sunt,were,were
+curated:suo_jas,curated:suo_his_own,False,suo,his (own),his (own)
+curated:super_jas,curated:super_on_upon,False,super,on (upon),on (upon)
+curated:superbis_jas,curated:superbis_ps,False,superbis,arrogant,arrogant
+curated:suscipiens_jas,curated:suscipiens,False,suscipiens,accepting,accepting
+curated:suscipite_jas,curated:suscipite_rom,False,suscipite,undertake,undertake
+curated:sustinuerunt_jas,curated:sustinuerunt_esth,False,sustinuerunt,they upheld (undertook),they upheld (undertook)
+curated:suum_jas,curated:suum_his_own,False,suum,his (own),his (own)
+curated:talis_jas,curated:talis,False,talis,such,such
+curated:tamen_jas,curated:tamen,False,tamen,yet (nevertheless),yet (nevertheless)
+curated:tantum_jas,curated:tantum_num,False,tantum,only,only
+curated:teipsum_jas,curated:teipsum,False,teipsum,you yourself,you yourself
+curated:temporaneum_jas,curated:temporaneum_isa,False,temporaneum,opportune/timely,opportune/timely
+curated:tentat_jas,curated:tentat,False,tentat,tests (tempts),tests (tempts)
+curated:tentationem_jas,curated:tentationem_wis,False,tentationem,snare (temptation),snare (temptation)
+curated:tentationes_jas,curated:tentationes,False,tentationes,trials (testings),trials (testings)
+curated:terra_jas,curated:terra_land,False,terra,land,land
+curated:terrae_jas,curated:terrae_of_the_land,False,terræ,of the land,of the land
+curated:terram_jas,curated:terram_land,False,terram,land,land
+curated:terrena_jas,curated:terrena_wis,False,terrena,earthly,earthly
+curated:testimonium_jas,curated:testimonium_2chr,False,testimonium,testimony,testimony
+curated:tibi_jas,curated:tibi_to_you,False,tibi,to you,to you
+curated:totam_jas,curated:totam,False,totam,whole / all,whole / all
+curated:totum_jas,curated:totum,False,totum,whole,whole
+curated:transgressores_jas,curated:transgressores_ezek,False,transgressores,transgressors,transgressors
+curated:transibit_jas,curated:transibit,False,transibit,will pass over,will pass over
+curated:tres_jas,curated:tres,False,tres,three,three
+curated:tribubus_jas,curated:tribubus,False,tribubus,tribes,tribes
+curated:tribulatione_jas,curated:tribulatione,False,tribulatione,distress (tribulation),distress (tribulation)
+curated:tu_jas,curated:tu_1sam,False,Tu,you,you
+curated:tuam_jas,curated:tuam_b1,False,tuam,your,your
+curated:tuum_jas,curated:tuum_your,False,tuum,your,your
+curated:ubi_jas,curated:ubi,False,ubi,where,where
+curated:ululantes_jas,curated:ululantes_jdt,False,ululantes,howling,howling
+curated:unde_jas,curated:unde_from_there,False,Unde,from there,from there
+curated:universitas_jas,curated:universitas_tob,False,universitas,whole (universitas gentium = all nations),whole (universitas gentium = all nations)
+curated:uno_jas,curated:uno,False,uno,one,one
+curated:unus_jas,curated:unus_num,False,unus,one,one
+curated:unusquisque_jas,curated:unusquisque,False,Unusquisque,each one,each one
+curated:usque_jas,curated:usque_until,False,usque,until,until
+curated:ut_jas,curated:ut_that_lev,False,ut,that (so that),that (so that)
+curated:uvas_jas,curated:uvas,False,uvas,grapes,grapes
+curated:valet_jas,curated:valet,False,valet,is able,is able
+curated:vana_jas,curated:vana,False,vana,vain (empty),vain (empty)
+curated:vapor_jas,curated:vapor,False,vapor,vapor (smoke),vapor (smoke)
+curated:varias_jas,curated:varias_levfix,False,varias,various,various
+curated:velox_jas,curated:velox,False,velox,swift,swift
+curated:veneno_jas,curated:veneno_2macc,False,veneno,by poison,by poison
+curated:ventis_jas,curated:ventis_job,False,ventis,for the winds,for the winds
+curated:verbi_jas,curated:verbi_neh,False,verbi,of the word,of the word
+curated:verbo_jas,curated:verbo_deu,False,verbo,word,word
+curated:verbum_jas,curated:verbum_ezra,False,verbum,word,word
+curated:veritate_jas,curated:veritate_3kgs,False,veritate,truth,truth
+curated:veritatem_jas,curated:veritatem,False,veritatem,truth,truth
+curated:veritatis_jas,curated:veritatis_neh,False,veritatis,of truth,of truth
+curated:vero_jas,curated:vero_num,False,vero,but,but
+curated:veste_jas,curated:veste_num,False,veste,garment,garment
+curated:vester_jas,curated:vester,False,vester,your (pl.),your (pl.)
+curated:vestimenta_jas,curated:vestimenta,False,vestimenta,garments (clothes),garments (clothes)
+curated:vestra_jas,curated:vestra,False,vestra,your (pl.),your (pl.)
+curated:vestrae_jas,curated:vestrae,False,vestræ,your (pl.),your (pl.)
+curated:vestras_jas,curated:vestras,False,vestras,your (pl.),your (pl.)
+curated:vestris_jas,curated:vestris_your,False,vestris,your (pl.),your (pl.)
+curated:vestrum_jas,curated:vestrum,False,vestrum,your,your
+curated:via_jas,curated:via_way,False,via,way,way
+curated:viae_jas,curated:viae,False,viæ,of the way,of the way
+curated:vides_jas,curated:vides,False,Vides,you see,you see
+curated:videtis_jas,curated:videtis,False,Videtis,you see,you see
+curated:vidistis_jas,curated:vidistis,False,vidistis,you have seen,you have seen
+curated:viduas_jas,curated:viduas_job,False,viduas,widows,widows
+curated:viis_jas,curated:viis,False,viis,ways,ways
+curated:vir_jas,curated:vir_man_1sam,False,Vir,man,man
+curated:viri_jas,curated:viri_men,False,viri,men,men
+curated:viro_jas,curated:viro_husband,False,viro,husband,husband
+curated:vis_jas,curated:vis,False,Vis,you want (will),you want (will)
+curated:visitare_jas,curated:visitare_sir,False,visitare,"to visit, call upon (see frequently)","to visit, call upon (see frequently)"
+curated:vita_jas,curated:vita_prov,False,vita,life,life
+curated:vitae_jas,curated:vitae,False,vitæ,of life / lives,of life / lives
+curated:vitis_jas,curated:vitis_ps,False,vitis,vine,vine
+curated:vobis_jas,curated:vobis_to_you_pl,False,vobis,to you (pl.),to you (pl.)
+curated:volucrum_jas,curated:volucrum,False,volucrum,of birds / fowl,of birds / fowl
+curated:voluntarie_jas,curated:voluntarie,False,Voluntarie,voluntarily (freely),voluntarily (freely)
+curated:vos_jas,curated:vos,False,vos,you (pl.),you (pl.)
+curated:vosmetipsos_jas,curated:vosmetipsos,False,vosmetipsos,yourselves,yourselves
+curated:vultum_jas,curated:vultum,False,vultum,face (countenance),face (countenance)
+curated:vultus_jas,curated:vultus_2sam,False,vultus,faces,faces
+curated:zelum_jas,curated:zelum_4kgs,False,zelum,zeal,zeal
+curated:zelus_jas,curated:zelus,False,zelus,jealousy (zeal),jealousy (zeal)
+curated:agricola_jas,w:agricol,False,agricola,"farmer, cultivator, gardener, agriculturist","farmer, cultivator, gardener, agriculturist"
+curated:foeni_jas,w:foen,False,fœni,hay,hay

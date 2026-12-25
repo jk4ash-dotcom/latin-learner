@@ -1,0 +1,502 @@
+new glossKey,older id,same wording,surface,2petPrimary,earlierPrimary
+curated:a_2pet,curated:a_from,False,a,from,from
+curated:ab_2pet,curated:ab_from,False,ab,from,from
+curated:abstinentiam_2pet,curated:abstinentiam,False,abstinentiam,abstinence,abstinence
+curated:abundanter_2pet,curated:abundanter_tob,False,abundanter,abundantly,abundantly
+curated:ac_2pet,curated:ac,False,ac,and,and
+curated:accipiens_2pet,curated:accipiens,False,accipiens,receiving (taking),receiving (taking)
+curated:acturi_2pet,curated:acturi_2macc,False,acturi,about to celebrate (keep),about to celebrate (keep)
+curated:ad_2pet,curated:ad_to,False,ad,to,to
+curated:adimpleatur_2pet,curated:adimpleatur_john,False,adimpleatur,may be fulfilled,may be fulfilled
+curated:adulterii_2pet,curated:adulterii,False,adulterii,of adultery,of adultery
+curated:adveniet_2pet,curated:adveniet_sir,False,Adveniet,"come to, arrive (arrive at, reach, be brought)","come to, arrive (arrive at, reach, be brought)"
+curated:adventum_2pet,curated:adventum,False,adventum,coming (arrival),coming (arrival)
+curated:adventus_2pet,curated:adventus_ezra,False,adventus,of the coming,of the coming
+curated:adversum_2pet,curated:adversum,False,adversum,against,against
+curated:aeternitatis_2pet,curated:aeternitatis_eccl,False,æternitatis,eternity,eternity
+curated:aeternum_2pet,curated:aeternum,False,æternum,eternity,eternity
+curated:agit_2pet,curated:agit_prov,False,agit,drives,drives
+curated:agnitionem_2pet,curated:agnitionem_sir,False,agnitionem,"recognition, knowledge","recognition, knowledge"
+curated:aliquando_2pet,curated:aliquando,False,aliquando,ever,ever
+curated:aliquos_2pet,curated:aliquos,False,aliquos,some (people),some (people)
+curated:allata_2pet,curated:allata_3kgs,False,allata,brought,brought
+curated:allatam_2pet,curated:allatam,False,allatam,brought,brought
+curated:amavit_2pet,curated:amavit,False,amavit,loved,loved
+curated:ambulant_2pet,curated:ambulant_3kgs,False,ambulant,walk,walk
+curated:ambulantes_2pet,curated:ambulantes,False,ambulantes,walking,walking
+curated:amen_2pet,curated:amen,False,Amen,amen (so be it),amen (so be it)
+curated:amore_2pet,curated:amore_3kgs,False,amore,love,love
+curated:angeli_2pet,curated:angeli_matt,False,angeli,angels,angels
+curated:angelis_2pet,curated:angelis_job,False,angelis,angels,angels
+curated:animal_2pet,curated:animal,False,animal,animal (living creature),animal (living creature)
+curated:animam_2pet,curated:animam_num,False,animam,soul (self),soul (self)
+curated:animas_2pet,curated:animas_num,False,animas,souls (selves),souls (selves)
+curated:anni_2pet,curated:anni,False,anni,of the year / years,of the year / years
+curated:apostolorum_2pet,curated:apostolorum_matt,False,apostolorum,of the apostles,of the apostles
+curated:apostolus_2pet,curated:apostolus_john,False,apostolus,apostle,apostle
+curated:apud_2pet,curated:apud_with,False,apud,with,with
+curated:aqua_2pet,curated:aqua,False,aqua,water,water
+curated:aquam_2pet,curated:aquam_b1,False,aquam,water,water
+curated:arbitror_2pet,curated:arbitror_john,False,arbitror,"I think, judge","I think, judge"
+curated:ardentes_2pet,curated:ardentes_luke,False,ardentes,being on fire,being on fire
+curated:ardore_2pet,curated:ardore_deu,False,ardore,fever (burning heat),fever (burning heat)
+curated:aspectu_2pet,curated:aspectu_1sam,False,aspectu,appearance,appearance
+curated:attendentes_2pet,curated:attendentes_wis,False,attendentes,paying heed (attending),paying heed (attending)
+curated:audaces_2pet,curated:audaces_wis,False,audaces,bold (fierce),bold (fierce)
+curated:audite_2pet,curated:audite,False,audite,hear!,hear!
+curated:auditu_2pet,curated:auditu_2sam,False,auditu,hearing,hearing
+curated:audivimus_2pet,curated:audivimus,False,audivimus,we heard,we heard
+curated:aut_2pet,curated:aut,False,aut,or,or
+curated:autem_2pet,curated:autem_and,False,autem,and,and
+curated:avaritia_2pet,curated:avaritia_amos,False,avaritia,greed,greed
+curated:balaam_2pet,curated:balaam,False,Balaam,Balaam (proper name),Balaam (proper name)
+curated:benefacitis_2pet,curated:benefacitis_1macc,False,benefacitis,do good to,do good to
+curated:blasphemantes_2pet,curated:blasphemantes_2macc,False,blasphemantes,blaspheming,blaspheming
+curated:bona_2pet,curated:bona_good,False,bona,good,good
+curated:caecus_2pet,curated:caecus,False,cæcus,blind,blind
+curated:caeli_2pet,curated:caeli_josh,False,cæli,of heaven,of heaven
+curated:caelo_2pet,curated:caelo_deu,False,cælo,heaven,heaven
+curated:caelos_2pet,curated:caelos_1chr,False,cælos,heavens,heavens
+curated:caligo_2pet,curated:caligo,False,caligo,thick darkness,thick darkness
+curated:calore_2pet,curated:calore_job,False,calore,heat,heat
+curated:canis_2pet,curated:canis,False,Canis,dog,dog
+curated:captionem_2pet,curated:captionem_ps,False,captionem,deception,deception
+curated:carissimi_2pet,curated:carissimi_song,False,carissimi,dearly beloved,dearly beloved
+curated:carissimus_2pet,curated:carissimus_mark,False,carissimus,dear,dear
+curated:caritatem_2pet,curated:caritatem_song,False,caritatem,charity (love),charity (love)
+curated:carnem_2pet,curated:carnem,False,carnem,flesh,flesh
+curated:carnis_2pet,curated:carnis,False,carnis,of the flesh,of the flesh
+curated:certam_2pet,curated:certam_1sam,False,certam,certain,certain
+curated:certus_2pet,curated:certus_wis,False,certus,sure (steadfast),sure (steadfast)
+curated:cessat_2pet,curated:cessat,False,cessat,ceases,ceases
+curated:ceteras_2pet,curated:ceteras,False,ceteras,the other,the other
+curated:christi_2pet,curated:christi_matt,False,Christi,of Christ,of Christ
+curated:christus_2pet,curated:christus_matt,False,Christus,"Christ, Anointed One","Christ, Anointed One"
+curated:cinerem_2pet,curated:cinerem,False,cinerem,ashes,ashes
+curated:civitates_2pet,curated:civitates,False,civitates,cities,cities
+curated:cognitionem_2pet,curated:cognitionem_acts,False,cognitionem,examination,examination
+curated:cognoscere_2pet,curated:cognoscere_tob,False,cognoscere,to know,to know
+curated:complacui_2pet,curated:complacui_2sam,False,complacui,I pleased,I pleased
+curated:concupiscentia_2pet,curated:concupiscentia_tob,False,concupiscentia,lust,lust
+curated:concupiscentiae_2pet,curated:concupiscentiae,False,concupiscentiæ,of lust (craving),of lust (craving)
+curated:concupiscentias_2pet,curated:concupiscentias_sir,False,concupiscentias,"longing, eager desire for","longing, eager desire for"
+curated:consistens_2pet,curated:consistens_sir,False,consistens,stoping,stoping
+curated:constituent_2pet,curated:constituent_ezek,False,constituent,they will set up,they will set up
+curated:contemnunt_2pet,curated:contemnunt_1sam,False,contemnunt,despise,despise
+curated:contigit_2pet,curated:contigit_tob,False,Contigit,it happened,it happened
+curated:conversantur_2pet,curated:conversantur_sir,False,conversantur,"consort, associate","consort, associate"
+curated:conversatione_2pet,curated:conversatione_tob,False,conversatione,conduct (way of life),conduct (way of life)
+curated:converti_2pet,curated:converti,False,converti,to turn (be turned),to turn (be turned)
+curated:conviviis_2pet,curated:conviviis,False,conviviis,to banquets,to banquets
+curated:cor_2pet,curated:cor_2chr,False,cor,heart,heart
+curated:cordibus_2pet,curated:cordibus_deu,False,cordibus,hearts,hearts
+curated:correptionem_2pet,curated:correptionem_jdt,False,correptionem,correction,correction
+curated:corruptione_2pet,curated:corruptione_job,False,corruptione,corruption,corruption
+curated:corruptionem_2pet,curated:corruptionem_job,False,corruptionem,corruption,corruption
+curated:creaturae_2pet,curated:creaturae_tob,False,creaturæ,creatures,creatures
+curated:crescite_2pet,curated:crescite,False,crescite,grow / increase,grow / increase
+curated:cui_2pet,curated:cui_to_him,False,Cui,to him,to him
+curated:cum_2pet,curated:cum_with,False,cum,with,with
+curated:curam_2pet,curated:curam,False,curam,care (charge),care (charge)
+curated:custodite_2pet,curated:custodite,False,custodite,keep! / observe!,keep! / observe!
+curated:custodivit_2pet,curated:custodivit_3kgs,False,custodivit,has kept,has kept
+curated:dabo_2pet,curated:dabo,False,Dabo,I will give,I will give
+curated:damnavit_2pet,curated:damnavit_2macc,False,damnavit,condemned,condemned
+curated:datam_2pet,curated:datam_esth,False,datam,given,given
+curated:de_2pet,curated:de_from,False,de,from,from
+curated:deceptione_2pet,curated:deceptione_dan,False,deceptione,deception,deception
+curated:dei_2pet,curated:dei_num,False,Dei,of God,of God
+curated:delicias_2pet,curated:delicias,False,delicias,delicacies / delights,delicacies / delights
+curated:deliciis_2pet,curated:deliciis_2sam,False,deliciis,delights,delights
+curated:delicti_2pet,curated:delicti,False,delicti,of the offense (guilt),of the offense (guilt)
+curated:delictorum_2pet,curated:delictorum_ps,False,delictorum,of sins (offenses),of sins (offenses)
+curated:deo_2pet,curated:deo_god,False,Deo,God,God
+curated:depositio_2pet,curated:depositio_1pet,False,depositio,putting on deposit,putting on deposit
+curated:derelinquentes_2pet,curated:derelinquentes_2chr,False,derelinquentes,leave behind,leave behind
+curated:desideriis_2pet,curated:desideriis_ps,False,desideriis,desires,desires
+curated:deteriora_2pet,curated:deteriora_wis,False,deteriora,worse,worse
+curated:deus_2pet,curated:deus_num,False,Deus,God,God
+curated:dicentes_2pet,curated:dicentes_1sam,False,dicentes,saying,saying
+curated:die_2pet,curated:die,False,die,on/in the day (abl.),on/in the day (abl.)
+curated:diebus_2pet,curated:diebus_b1,False,diebus,days,days
+curated:diei_2pet,curated:diei,False,diei,of the day (gen.),of the day (gen.)
+curated:diem_2pet,curated:diem_b1,False,diem,day,day
+curated:dies_2pet,curated:dies_days,False,dies,days,days
+curated:difficilia_2pet,curated:difficilia_prov,False,difficilia,difficult,difficult
+curated:dilectus_2pet,curated:dilectus,False,dilectus,the beloved,the beloved
+curated:diluvium_2pet,curated:diluvium_ps,False,diluvium,flood,flood
+curated:domini_2pet,curated:domini_luke,False,Domini,of the Lord,of the Lord
+curated:dominum_2pet,curated:dominum_luke,False,Dominum,the Lord,the Lord
+curated:dominus_2pet,curated:dominus_matt,False,Dominus,the Lord,the Lord
+curated:donata_2pet,curated:donata,False,donata,granted (given),granted (given)
+curated:donavit_2pet,curated:donavit,False,donavit,gave (graciously),gave (graciously)
+curated:donec_2pet,curated:donec,False,donec,until,until
+curated:dormierunt_2pet,curated:dormierunt_ps,False,dormierunt,they slept,they slept
+curated:ecce_2pet,curated:ecce_num,False,ecce,behold,behold
+curated:efficiamini_2pet,curated:efficiamini_bar,False,efficiamini,you may become,you may become
+curated:ei_2pet,curated:ei_to_him,False,ei,to him,to him
+curated:eis_2pet,curated:eis_them,False,eis,them,them
+curated:ejus_2pet,curated:ejus_his,False,ejus,his,his
+curated:electionem_2pet,curated:electionem_rom,False,electionem,choice,choice
+curated:elementa_2pet,curated:elementa_wis,False,elementa,elements,elements
+curated:emit_2pet,curated:emit,False,emit,bought,bought
+curated:enim_2pet,curated:enim,False,enim,for,for
+curated:eo_2pet,curated:eo_him,False,eo,him,him
+curated:eodem_2pet,curated:eodem,False,eodem,(the) same,(the) same
+curated:eorum_2pet,curated:eorum_their,False,eorum,their,their
+curated:eos_2pet,curated:eos_b1,False,eos,them,them
+curated:epistolam_2pet,curated:epistolam_2sam,False,epistolam,letter,letter
+curated:epistolis_2pet,curated:epistolis_2chr,False,epistolis,note,note
+curated:erant_2pet,curated:erant_num,False,erant,were,were
+curated:erat_2pet,curated:erat_was,False,erat,was,was
+curated:eripere_2pet,curated:eripere,False,eripere,to rescue,to rescue
+curated:eripuit_2pet,curated:eripuit_1sam,False,eripuit,delivered,delivered
+curated:erraverunt_2pet,curated:erraverunt_ps,False,erraverunt,they wandered,they wandered
+curated:errore_2pet,curated:errore,False,errore,mistake / error,mistake / error
+curated:erunt_2pet,curated:erunt,False,erunt,they will be,they will be
+curated:esse_2pet,curated:esse,False,esse,to be,to be
+curated:essemus_2pet,curated:essemus,False,essemus,we were / would that we had been,we were / would that we had been
+curated:est_2pet,curated:est_is,False,est,is,is
+curated:et_2pet,curated:et,False,et,and,and
+curated:eum_2pet,curated:eum_him,False,eum,him,him
+curated:ex_2pet,curated:ex_from,False,ex,from,from
+curated:excidatis_2pet,curated:excidatis_wis,False,excidatis,you fall away,you fall away
+curated:exemplum_2pet,curated:exemplum,False,exemplum,example,example
+curated:existimantes_2pet,curated:existimantes_1macc,False,existimantes,thinking,thinking
+curated:scientia_2pet,curated:exo_scientia,False,scientia,knowledge / skill,knowledge / skill
+curated:fabulas_2pet,curated:fabulas_1tim,False,fabulas,talk,talk
+curated:faciatis_2pet,curated:faciatis_levfix,False,faciatis,you should do (make),you should do (make)
+curated:facientes_2pet,curated:facientes,False,facientes,doing,doing
+curated:facta_2pet,curated:facta_1sam,False,facta,made,made
+curated:facti_2pet,curated:facti,False,facti,made / became,made / became
+curated:fecimus_2pet,curated:fecimus,False,fecimus,we did,we did
+curated:fidem_2pet,curated:fidem_luke,False,fidem,faith,faith
+curated:filii_2pet,curated:filii_sons,False,filii,sons,sons
+curated:filius_2pet,curated:filius_2chr,False,Filius,son,son
+curated:firmitate_2pet,curated:firmitate_2macc,False,firmitate,firmness,firmness
+curated:fit_2pet,curated:fit,False,fit,is done (is made),is done (is made)
+curated:fontes_2pet,curated:fontes,False,fontes,springs (fountains),springs (fountains)
+curated:fortitudine_2pet,curated:fortitudine,False,fortitudine,strength,strength
+curated:frater_2pet,curated:frater_2chr,False,frater,brother,brother
+curated:fraternitatis_2pet,curated:fraternitatis_1macc,False,fraternitatis,of brotherhood,of brotherhood
+curated:fratres_2pet,curated:fratres,False,fratres,brothers (brethren),brothers (brethren)
+curated:frequenter_2pet,curated:frequenter_4kgs,False,frequenter,often,often
+curated:fructu_2pet,curated:fructu,False,fructu,fruit (abl.),fruit (abl.)
+curated:fuerunt_2pet,curated:fuerunt_num,False,Fuerunt,were,were
+curated:fugientes_2pet,curated:fugientes,False,fugientes,fleeing,fleeing
+curated:fur_2pet,curated:fur,False,fur,thief,thief
+curated:gloria_2pet,curated:gloria,False,gloria,glory,glory
+curated:gloriam_2pet,curated:gloriam,False,gloriam,glory,glory
+curated:gomorrhaeorum_2pet,curated:gomorrhaeorum_matt,False,Gomorrhæorum,of the Gomorrhites,of the Gomorrhites
+curated:habemus_2pet,curated:habemus,False,habemus,we have,we have
+curated:habentes_2pet,curated:habentes,False,habentes,having (holding),having (holding)
+curated:habere_2pet,curated:habere,False,habere,to have,to have
+curated:habitans_2pet,curated:habitans,False,habitans,dwelling,dwelling
+curated:habitat_2pet,curated:habitat,False,habitat,dwells,dwells
+curated:habuit_2pet,curated:habuit,False,habuit,had,had
+curated:haec_2pet,curated:haec_this,False,hæc,this,this
+curated:hanc_2pet,curated:hanc_b1,False,hanc,this,this
+curated:hi_2pet,curated:hi,False,Hi,these,these
+curated:hic_2pet,curated:hic_here,False,Hic,here,here
+curated:his_2pet,curated:his_these_those,False,his,these (those),these (those)
+curated:hoc_2pet,curated:hoc,False,hoc,this,this
+curated:homines_2pet,curated:homines,False,homines,men (people),men (people)
+curated:hominis_2pet,curated:hominis,False,hominis,of a man (human being),of a man (human being)
+curated:hominum_2pet,curated:hominum,False,hominum,of men (people),of men (people)
+curated:honorem_2pet,curated:honorem_2sam,False,honorem,honour,honour
+curated:horum_2pet,curated:horum,False,horum,of these (things),of these (things)
+curated:hujus_2pet,curated:hujus_this,False,hujus,this,this
+curated:hujuscemodi_2pet,curated:hujuscemodi_num,False,hujuscemodi,such,such
+curated:humana_2pet,curated:humana_4kgs,False,humana,human,human
+curated:igitur_2pet,curated:igitur_num,False,igitur,so,so
+curated:igni_2pet,curated:igni_deu,False,igni,with fire,with fire
+curated:ignis_2pet,curated:ignis_fire,False,ignis,fire,fire
+curated:ignorant_2pet,curated:ignorant,False,ignorant,do not know,do not know
+curated:iis_2pet,curated:iis,False,iis,them (those),them (those)
+curated:ille_2pet,curated:ille_he,False,ille,he,he
+curated:illis_2pet,curated:illis_those,False,illis,those,those
+curated:illius_2pet,curated:illius,False,illius,of that / his / her / its,of that / his / her / its
+curated:illud_2pet,curated:illud_num,False,illud,it,it
+curated:illusores_2pet,curated:illusores_prov,False,illusores,scorners (mockers),scorners (mockers)
+curated:immaculati_2pet,curated:immaculati_ps,False,immaculati,immaculate,immaculate
+curated:immunditiae_2pet,curated:immunditiae,False,immunditiæ,of uncleanness,of uncleanness
+curated:impetu_2pet,curated:impetu,False,impetu,swiftness (rush),swiftness (rush)
+curated:impie_2pet,curated:impie,False,impie,wickedly,wickedly
+curated:impiorum_2pet,curated:impiorum,False,impiorum,of the wicked (ungodly),of the wicked (ungodly)
+curated:in_2pet,curated:in_in,False,in,in,in
+curated:incipiam_2pet,curated:incipiam,False,incipiam,I will begin,I will begin
+curated:indocti_2pet,curated:indocti_prov,False,indocti,untaught,untaught
+curated:iniquitatis_2pet,curated:iniquitatis,False,iniquitatis,of iniquity,of iniquity
+curated:iniquos_2pet,curated:iniquos_2_ps,False,iniquos,the wicked (unjust),the wicked (unjust)
+curated:initio_2pet,curated:initio,False,initio,beginning,beginning
+curated:injuria_2pet,curated:injuria_sir,False,injuria,"injury (injustice, wrong, offense)","injury (injustice, wrong, offense)"
+curated:injustitiae_2pet,curated:injustitiae_sir,False,injustitiæ,injustice (severity),injustice (severity)
+curated:insipientiam_2pet,curated:insipientiam_ps,False,insipientiam,foolishness,foolishness
+curated:insipientium_2pet,curated:insipientium_prov,False,insipientium,of fools (the foolish),of fools (the foolish)
+curated:instabiles_2pet,curated:instabiles_1cor,False,instabiles,unsteady,unsteady
+curated:intellectu_2pet,curated:intellectu_ps,False,intellectu,comprehension,comprehension
+curated:intelligentes_2pet,curated:intelligentes_job,False,intelligentes,understanding,understanding
+curated:introducere_2pet,curated:introducere,False,introducere,to bring in,to bring in
+curated:introitus_2pet,curated:introitus_4kgs,False,introitus,coming in,coming in
+curated:inveniri_2pet,curated:inveniri_4kgs,False,inveniri,to be found,to be found
+curated:inviolati_2pet,curated:inviolati_sir,False,inviolati,"uninjured, unhurt (inviolable)","uninjured, unhurt (inviolable)"
+curated:ipsa_2pet,curated:ipsa_itself,False,ipsa,itself,itself
+curated:ipso_2pet,curated:ipse,False,ipso,he / she / it; himself / herself / itself; the same / very,he / she / it; himself / herself / itself; the same / very
+curated:ipsi_2pet,curated:ipsi_they_themselves,False,ipsi,they themselves,they themselves
+curated:ipsius_2pet,curated:ipsius_num,False,ipsius,his,his
+curated:ipsorum_2pet,curated:ipsorum_num,False,ipsorum,their,their
+curated:ipsum_2pet,curated:ipsum,False,ipsum,itself,itself
+curated:jam_2pet,curated:jam_now,False,jam,now,now
+curated:jesu_2pet,curated:jesu_matt,False,Jesu,Jesus,Jesus
+curated:jesus_2pet,curated:jesus_matt,False,Jesus,Jesus,Jesus
+curated:judicii_2pet,curated:judicii,False,judicii,of judgment,of judgment
+curated:judicium_2pet,curated:judicium_num,False,judicium,judgment,judgment
+curated:justam_2pet,curated:justam,False,justam,just (right),just (right)
+curated:justitia_2pet,curated:justitia_3kgs,False,justitia,righteousness,righteousness
+curated:justitiae_2pet,curated:justitiae,False,justitiæ,of justice (righteousness),of justice (righteousness)
+curated:justum_2pet,curated:justum,False,Justum,just (right),just (right)
+curated:justus_2pet,curated:justus,False,justus,just,just
+curated:juxta_2pet,curated:juxta_according,False,juxta,according to,according to
+curated:latet_2pet,curated:latet,False,Latet,lies hidden,lies hidden
+curated:libertatem_2pet,curated:libertatem_tob,False,libertatem,freedom,freedom
+curated:loco_2pet,curated:loco_num,False,loco,place,place
+curated:locuti_2pet,curated:locuti_num,False,locuti,spoke,spoke
+curated:longanimitatem_2pet,curated:longanimitatem_2tim,False,longanimitatem,patience,patience
+curated:loquens_2pet,curated:loquens,False,loquens,speaking,speaking
+curated:loquentes_2pet,curated:loquentes_job,False,loquentes,speaking,speaking
+curated:lota_2pet,curated:lota,False,lota,washed,washed
+curated:lucernae_2pet,curated:lucernae,False,lucernæ,lamps,lamps
+curated:lucifer_2pet,curated:lucifer_job,False,lucifer,morning star,morning star
+curated:luti_2pet,curated:luti,False,luti,of clay / mortar,of clay / mortar
+curated:luxuriae_2pet,curated:luxuriae,False,luxuriæ,to excess (debauchery),to excess (debauchery)
+curated:luxuriosa_2pet,curated:luxuriosa_prov,False,luxuriosa,luxuriant,luxuriant
+curated:magis_2pet,curated:magis,False,magis,rather (more),rather (more)
+curated:magnifica_2pet,curated:magnifica_1sam,False,magnifica,great things,great things
+curated:magnitudinis_2pet,curated:magnitudinis,False,magnitudinis,of greatness (size),of greatness (size)
+curated:magno_2pet,curated:magno,False,magno,great,great
+curated:maledictionis_2pet,curated:maledictionis,False,maledictionis,of the curse,of the curse
+curated:mandato_2pet,curated:mandato_ps,False,mandato,order,order
+curated:manu_2pet,curated:manu_hand,False,manu,hand,hand
+curated:maxima_2pet,curated:maxima,False,maxima,very great,very great
+curated:mei_2pet,curated:mei_my,False,mei,my,my
+curated:melius_2pet,curated:melius,False,Melius,better,better
+curated:memores_2pet,curated:memores,False,memores,mindful,mindful
+curated:memoriam_2pet,curated:memoriam,False,memoriam,remembrance / memory,remembrance / memory
+curated:mendaces_2pet,curated:mendaces_ps,False,mendaces,lying,lying
+curated:mentem_2pet,curated:mentem,False,mentem,mind,mind
+curated:mercedem_2pet,curated:mercedem,False,mercedem,reward (pay),reward (pay)
+curated:metuunt_2pet,curated:metuunt_sir,False,metuunt,fear (be afraid),fear (be afraid)
+curated:meum_2pet,curated:meum_my,False,meum,my,my
+curated:meus_2pet,curated:meus_num,False,meus,my,my
+curated:mihi_2pet,curated:mihi_to_me,False,mihi,to me,to me
+curated:mille_2pet,curated:mille_1chr,False,mille,a thousand,a thousand
+curated:ministrate_2pet,curated:ministrate_2chr,False,ministrate,attend,attend
+curated:monte_2pet,curated:monte_2chr,False,monte,mountain,mountain
+curated:multi_2pet,curated:multi_2sam,False,multi,many,many
+curated:mundi_2pet,curated:mundi,False,mundi,of the world,of the world
+curated:mundo_2pet,curated:mundo_world_matt,False,mundo,world,world
+curated:mundus_2pet,curated:mundus_world_matt,False,mundus,the world,the world
+curated:mutum_2pet,curated:mutum,False,mutum,mute / dumb,mute / dumb
+curated:naturae_2pet,curated:naturae,False,naturæ,of nature,of nature
+curated:naturaliter_2pet,curated:naturaliter_rom,False,naturaliter,natural,natural
+curated:ne_2pet,curated:ne_prov,False,ne,lest / do not,lest / do not
+curated:nebulae_2pet,curated:nebulae,False,nebulæ,of the cloud / mist,of the cloud / mist
+curated:nec_2pet,curated:nec,False,nec,nor (and not),nor (and not)
+curated:negant_2pet,curated:negant_luke,False,negant,they deny,they deny
+curated:nobis_2pet,curated:nobis_to_us,False,nobis,to us,to us
+curated:nobiscum_2pet,curated:nobiscum,False,nobiscum,with us,with us
+curated:nolens_2pet,curated:nolens,False,nolens,unwilling (unintentionally),unwilling (unintentionally)
+curated:non_2pet,curated:non,False,non,not,not
+curated:nos_2pet,curated:nos_us,False,nos,us,us
+curated:noster_2pet,curated:noster_2chr,False,noster,our,our
+curated:nostri_2pet,curated:nostri_our_num,False,nostri,our,our
+curated:notam_2pet,curated:notam_ps,False,notam,well known,well known
+curated:novam_2pet,curated:novam,False,novam,new,new
+curated:novissimis_2pet,curated:novissimis_3kgs,False,novissimis,lowest,lowest
+curated:novit_2pet,curated:novit,False,Novit,knows,knows
+curated:novos_2pet,curated:novos,False,Novos,new,new
+curated:nunc_2pet,curated:nunc,False,nunc,now,now
+curated:obitum_2pet,curated:obitum,False,obitum,death,death
+curated:oblivionem_2pet,curated:oblivionem_wis,False,oblivionem,forgetfulness (oblivion),forgetfulness (oblivion)
+curated:oculos_2pet,curated:oculos,False,oculos,eyes,eyes
+curated:omnem_2pet,curated:omnem_all,False,omnem,all,all
+curated:omnes_2pet,curated:omnes_num,False,omnes,all,all
+curated:omnia_2pet,curated:omnia,False,omnia,all,all
+curated:omnibus_2pet,curated:omnibus_num,False,omnibus,all,all
+curated:omnis_2pet,curated:omnis,False,omnis,all,all
+curated:opera_2pet,curated:opera_1chr,False,opera,works,works
+curated:operam_2pet,curated:operam,False,operam,effort,effort
+curated:operibus_2pet,curated:operibus,False,operibus,works (dat./abl. pl.),works (dat./abl. pl.)
+curated:oportet_2pet,curated:oportet_tob,False,oportet,it is fitting,it is fitting
+curated:oppressum_2pet,curated:oppressum_job,False,oppressum,pressed down,pressed down
+curated:oriatur_2pet,curated:oriatur,False,oriatur,should arise,should arise
+curated:pace_2pet,curated:pace,False,pace,peace,peace
+curated:patienter_2pet,curated:patienter_job,False,patienter,patiently,patiently
+curated:patientia_2pet,curated:patientia_job,False,patientia,patience,patience
+curated:patientiam_2pet,curated:patientiam_job,False,patientiam,endurance,endurance
+curated:patre_2pet,curated:patre_2chr,False,Patre,father,father
+curated:patres_2pet,curated:patres,False,patres,fathers,fathers
+curated:paululum_2pet,curated:paululum,False,paululum,a little,a little
+curated:paulus_2pet,curated:paulus_1cor,False,Paulus,Paul,Paul
+curated:pax_2pet,curated:pax_2chr,False,pax,peace,peace
+curated:peccantibus_2pet,curated:peccantibus_heb,False,peccantibus,sin,sin
+curated:pecora_2pet,curated:pecora,False,pecora,cattle (livestock),cattle (livestock)
+curated:pepercit_2pet,curated:pepercit_1sam,False,pepercit,spared,spared
+curated:per_2pet,curated:per_by,False,per,by,by
+curated:perditio_2pet,curated:perditio_tob,False,perditio,destruction,destruction
+curated:perditionem_2pet,curated:perditionem,False,perditionem,destruction (perdition),destruction (perdition)
+curated:perditionis_2pet,curated:perditionis,False,perditionis,of destruction,of destruction
+curated:peribunt_2pet,curated:peribunt,False,peribunt,shall perish,shall perish
+curated:periit_2pet,curated:periit,False,periit,perished,perished
+curated:perire_2pet,curated:perire_2sam,False,perire,to perish,to perish
+curated:perseverant_2pet,curated:perseverant_matt,False,perseverant,they persevere,they persevere
+curated:petrus_2pet,curated:petrus_matt,False,Petrus,Peter,Peter
+curated:pietatem_2pet,curated:pietatem_sir,False,pietatem,godliness (piety),godliness (piety)
+curated:placentes_2pet,curated:placentes_eph,False,placentes,cake,cake
+curated:plenos_2pet,curated:plenos_eccl,False,plenos,full,full
+curated:poenitentiam_2pet,curated:poenitentiam_3kgs,False,pœnitentiam,repentance (penance),repentance (penance)
+curated:ponens_2pet,curated:ponens,False,ponens,placing (putting),placing (putting)
+curated:populo_2pet,curated:populo_people,False,populo,people,people
+curated:portant_2pet,curated:portant,False,portant,carry,carry
+curated:post_2pet,curated:post_after,False,post,after,after
+curated:posteriora_2pet,curated:posteriora,False,posteriora,back parts (the hinder parts),back parts (the hinder parts)
+curated:praeceptorum_2pet,curated:praeceptorum,False,præceptorum,of the precepts (commandments),of the precepts (commandments)
+curated:praedixi_2pet,curated:praedixi_1sam,False,prædixi,I foretold,I foretold
+curated:praescientes_2pet,curated:praescientes_acts,False,præscientes,getting to know out beforehand,getting to know out beforehand
+curated:praesenti_2pet,curated:praesenti,False,præsenti,present,present
+curated:praesto_2pet,curated:praesto_1sam,False,præsto,here (ready),here (ready)
+curated:pretiosa_2pet,curated:pretiosa_1sam,False,pretiosa,precious,precious
+curated:primum_2pet,curated:primum,False,primum,first,first
+curated:prioribus_2pet,curated:prioribus,False,prioribus,(the) former,(the) former
+curated:prius_2pet,curated:prius,False,prius,first,first
+curated:prohibuit_2pet,curated:prohibuit,False,prohibuit,forbade,forbade
+curated:promissa_2pet,curated:promissa,False,promissa,promises,promises
+curated:promissio_2pet,curated:promissio_jdt,False,promissio,promise,promise
+curated:promissionem_2pet,curated:promissionem_sir,False,promissionem,promise (act),promise (act)
+curated:promittentes_2pet,curated:promittentes_2macc,False,promittentes,promising,promising
+curated:prophetae_2pet,curated:prophetae,False,prophetæ,of the prophet,of the prophet
+curated:prophetia_2pet,curated:prophetia_prov,False,prophetia,prophecy,prophecy
+curated:prophetis_2pet,curated:prophetis_3kgs,False,prophetis,prophets,prophets
+curated:propria_2pet,curated:propria,False,propria,own,own
+curated:proprias_2pet,curated:proprias_john,False,proprias,own,own
+curated:propter_2pet,curated:propter_lev,False,Propter,because of (for),because of (for)
+curated:pseudoprophetae_2pet,curated:pseudoprophetae_matt,False,pseudoprophetæ,false prophet,false prophet
+curated:purgationis_2pet,curated:purgationis,False,purgationis,of cleansing (purification),of cleansing (purification)
+curated:quae_2pet,curated:quae_which,False,quæ,which,which
+curated:quaedam_2pet,curated:quaedam_4kgs,False,quædam,a certain,a certain
+curated:quales_2pet,curated:quales,False,quales,such as,such as
+curated:quam_2pet,curated:quam_which_num,False,quam,which,which
+curated:quamdiu_2pet,curated:quamdiu,False,quamdiu,as long as,as long as
+curated:quapropter_2pet,curated:quapropter_1sam,False,Quapropter,therefore,therefore
+curated:quasi_2pet,curated:quasi_like,False,quasi,like,like
+curated:quem_2pet,curated:quem_whom,False,quem,whom,whom
+curated:qui_2pet,curated:qui_who,False,qui,who,who
+curated:quia_2pet,curated:quia,False,quia,because,because
+curated:quibus_2pet,curated:quibus_which,False,quibus,which,which
+curated:quidam_2pet,curated:quidam,False,quidam,certain (ones),certain (ones)
+curated:quidem_2pet,curated:quidem_indeed,False,quidem,indeed,indeed
+curated:quis_2pet,curated:quis_who,False,quis,who,who
+curated:quo_2pet,curated:quo_which_num,False,quo,which,which
+curated:quod_2pet,curated:quod_eo,False,quod,that,that
+curated:quomodo_2pet,curated:quomodo_how,False,Quomodo,how,how
+curated:quos_2pet,curated:quos_whom,False,quos,whom,whom
+curated:rectam_2pet,curated:rectam_1sam,False,rectam,right,right
+curated:redigens_2pet,curated:redigens,False,redigens,reducing,reducing
+curated:regnum_2pet,curated:regnum,False,regnum,kingdom,kingdom
+curated:repositi_2pet,curated:repositi_ezra,False,repositi,laid up,laid up
+curated:retrorsum_2pet,curated:retrorsum_4kgs,False,retrorsum,backward,backward
+curated:reversus_2pet,curated:reversus,False,reversus,returned,returned
+curated:reverti_2pet,curated:reverti,False,reverti,to return,to return
+curated:rursus_2pet,curated:rursus,False,rursus,again,again
+curated:salutem_2pet,curated:salutem_1sam,False,salutem,deliverance,deliverance
+curated:salvatoris_2pet,curated:salvatoris_isa,False,Salvatoris,of savior,of savior
+curated:sapientiam_2pet,curated:sapientiam,False,sapientiam,wisdom,wisdom
+curated:scientes_2pet,curated:scientes,False,scientes,knowing,knowing
+curated:scientiam_2pet,curated:scientiam_2chr,False,scientiam,skill,skill
+curated:scribo_2pet,curated:scribo_1cor,False,scribo,I write,I write
+curated:scripsit_2pet,curated:scripsit,False,scripsit,wrote,wrote
+curated:scripturae_2pet,curated:scripturae_1macc,False,Scripturæ,writing,writing
+curated:se_2pet,curated:se_himself,False,se,himself,himself
+curated:secundam_2pet,curated:secundam_3kgs,False,secundam,second,second
+curated:secundum_2pet,curated:secundum_ps,False,secundum,according to,according to
+curated:secuti_2pet,curated:secuti,False,secuti,followed,followed
+curated:sed_2pet,curated:sed,False,sed,but,but
+curated:semper_2pet,curated:semper_2chr,False,semper,always,always
+curated:sequentur_2pet,curated:sequentur,False,sequentur,will follow,will follow
+curated:sermonem_2pet,curated:sermonem_num,False,sermonem,word,word
+curated:servi_2pet,curated:servi_lev,False,servi,servants,servants
+curated:servus_2pet,curated:servus_num,False,servus,servant,servant
+curated:si_2pet,curated:si_if,False,si,if,if
+curated:sibi_2pet,curated:sibi_for_himself,False,sibi,for himself,for himself
+curated:sic_2pet,curated:sic,False,Sic,thus,thus
+curated:sicut_2pet,curated:sicut,False,sicut,as (just as),as (just as)
+curated:sine_2pet,curated:sine,False,sine,without,without
+curated:sint_2pet,curated:sint,False,sint,they may be,they may be
+curated:sitis_2pet,curated:sitis_levfix,False,sitis,you (pl.) should be,you (pl.) should be
+curated:sodomorum_2pet,curated:sodomorum,False,Sodomorum,Sodoma (pl. Sodomi) (proper name: Sodom),Sodoma (pl. Sodomi) (proper name: Sodom)
+curated:solventur_2pet,curated:solventur_job,False,solventur,they will be loosened,they will be loosened
+curated:speculatores_2pet,curated:speculatores_1sam,False,speculatores,watchmen,watchmen
+curated:spiritu_2pet,curated:spiritu_num,False,Spiritu,spirit,spirit
+curated:sua_2pet,curated:sua_his_own,False,sua,his (own),his (own)
+curated:suae_2pet,curated:suae_his_own,False,suæ,his (own),his (own)
+curated:suam_2pet,curated:suam_his_own,False,suam,his (own),his (own)
+curated:suis_2pet,curated:suis_his_own,False,suis,his (own),his (own)
+curated:sum_2pet,curated:sum_i_am,False,sum,I am,I am
+curated:sunt_2pet,curated:sunt_were,False,sunt,were,were
+curated:suorum_2pet,curated:suorum_num,False,suorum,their (own),their (own)
+curated:superatus_2pet,curated:superatus_1sam,False,superatus,overcome,overcome
+curated:superba_2pet,curated:superba_ezek,False,Superba,arrogant (overbearing),arrogant (overbearing)
+curated:sus_2pet,curated:sus,False,Sus,pig (swine),pig (swine)
+curated:suscitare_2pet,curated:suscitare,False,suscitare,to rouse (stir up),to rouse (stir up)
+curated:suum_2pet,curated:suum_his_own,False,suum,his (own),his (own)
+curated:tabernaculi_2pet,curated:tabernaculi,False,tabernaculi,of the tent (of meeting),of the tent (of meeting)
+curated:tabernaculo_2pet,curated:tabernaculo_tent_of_meeting,False,tabernaculo,tent (of meeting),tent (of meeting)
+curated:tabescent_2pet,curated:tabescent,False,tabescent,they shall waste away,they shall waste away
+curated:tardat_2pet,curated:tardat_sir,False,tardat,"check, retard (hinder)","check, retard (hinder)"
+curated:tenebrarum_2pet,curated:tenebrarum_deut,False,tenebrarum,of darkness,of darkness
+curated:tentans_2pet,curated:tentans_matt,False,tentans,handling,handling
+curated:tentatione_2pet,curated:tentatione_ps,False,tentatione,temptation,temptation
+curated:terra_2pet,curated:terra_land,False,terra,land,land
+curated:terram_2pet,curated:terram_land,False,terram,land,land
+curated:tradidit_2pet,curated:tradidit_handed_over,False,tradidit,handed over,handed over
+curated:traditum_2pet,curated:traditum_esth,False,traditum,handed down (recorded),handed down (recorded)
+curated:tunc_2pet,curated:tunc,False,tunc,then,then
+curated:ubi_2pet,curated:ubi,False,ubi,where,where
+curated:unum_2pet,curated:unum_one,False,Unum,one,one
+curated:unus_2pet,curated:unus_num,False,unus,one,one
+curated:ut_2pet,curated:ut_that_lev,False,ut,that (so that),that (so that)
+curated:vacuos_2pet,curated:vacuos_jdt,False,vacuos,empty-handed,empty-handed
+curated:vanitatis_2pet,curated:vanitatis_ps,False,vanitatis,vanity,vanity
+curated:velox_2pet,curated:velox,False,velox,swift,swift
+curated:velut_2pet,curated:velut,False,velut,just as,just as
+curated:venient_2pet,curated:venient,False,venient,will come,will come
+curated:verbis_2pet,curated:verbis,False,verbis,words,words
+curated:verbo_2pet,curated:verbo_deu,False,verbo,word,word
+curated:verborum_2pet,curated:verborum,False,verborum,of words,of words
+curated:veri_2pet,curated:veri_wis,False,veri,true,true
+curated:veritate_2pet,curated:veritate_3kgs,False,veritate,truth,truth
+curated:veritatis_2pet,curated:veritatis_neh,False,veritatis,of truth,of truth
+curated:vero_2pet,curated:vero_num,False,vero,but,but
+curated:vestra_2pet,curated:vestra,False,vestra,your (pl.),your (pl.)
+curated:vestram_2pet,curated:vestram,False,vestram,your (pl.),your (pl.)
+curated:vestris_2pet,curated:vestris_your,False,vestris,your (pl.),your (pl.)
+curated:vestrorum_2pet,curated:vestrorum_lev,False,vestrorum,your (pl.),your (pl.)
+curated:veterum_2pet,curated:veterum,False,veterum,of the old (things),of the old (things)
+curated:via_2pet,curated:via_way,False,via,way,way
+curated:viam_2pet,curated:viam_num,False,viam,way,way
+curated:virtute_2pet,curated:virtute,False,virtute,might (power),might (power)
+curated:vitam_2pet,curated:vitam,False,vitam,life,life
+curated:vobis_2pet,curated:vobis_to_you_pl,False,vobis,to you (pl.),to you (pl.)
+curated:vobiscum_2pet,curated:vobiscum,False,vobiscum,with you (pl.),with you (pl.)
+curated:vocationem_2pet,curated:vocationem_1cor,False,vocationem,calling,calling
+curated:vocavit_2pet,curated:vocavit_num,False,vocavit,called,called
+curated:voce_2pet,curated:voce_deu,False,voce,voice,voice
+curated:vocem_2pet,curated:vocem_b1,False,vocem,voice,voice
+curated:volentes_2pet,curated:volentes,False,volentes,wishing,wishing
+curated:voluntate_2pet,curated:voluntate,False,voluntate,will,will
+curated:voluptatem_2pet,curated:voluptatem_ps,False,voluptatem,pleasure,pleasure
+curated:vomitum_2pet,curated:vomitum_prov,False,vomitum,vomit,vomit
+curated:vos_2pet,curated:vos,False,Vos,you (pl.),you (pl.)
+curated:amorem_2pet,w:amor,False,amorem,love,love
+curated:olim_2pet,w:olim,False,olim,formerly,formerly
+curated:properantes_2pet,w:properanter,False,properantes,"hurriedly, hastily","hurriedly, hastily"

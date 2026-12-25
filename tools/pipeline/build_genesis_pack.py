@@ -119,6 +119,14 @@ VULGATE_FIRST_TIM = VENDOR / "open-bibles" / "lat-clementine-1timothy.usfx.xml"
 VULGATE_SECOND_TIM = VENDOR / "open-bibles" / "lat-clementine-2timothy.usfx.xml"
 VULGATE_TITUS = VENDOR / "open-bibles" / "lat-clementine-titus.usfx.xml"
 VULGATE_PHILEMON = VENDOR / "open-bibles" / "lat-clementine-philemon.usfx.xml"
+VULGATE_HEBREWS = VENDOR / "open-bibles" / "lat-clementine-hebrews.usfx.xml"
+VULGATE_JAMES = VENDOR / "open-bibles" / "lat-clementine-james.usfx.xml"
+VULGATE_FIRST_PET = VENDOR / "open-bibles" / "lat-clementine-1peter.usfx.xml"
+VULGATE_SECOND_PET = VENDOR / "open-bibles" / "lat-clementine-2peter.usfx.xml"
+VULGATE_FIRST_JOHN = VENDOR / "open-bibles" / "lat-clementine-1john.usfx.xml"
+VULGATE_SECOND_JOHN = VENDOR / "open-bibles" / "lat-clementine-2john.usfx.xml"
+VULGATE_THIRD_JOHN = VENDOR / "open-bibles" / "lat-clementine-3john.usfx.xml"
+VULGATE_JUDE = VENDOR / "open-bibles" / "lat-clementine-jude.usfx.xml"
 DOUAY_ESTHER = VENDOR / "open-bibles" / "eng-dra-esther.zefania.xml"
 DOUAY_JOB = VENDOR / "open-bibles" / "eng-dra-job.zefania.xml"
 DOUAY_PSALMS = VENDOR / "open-bibles" / "eng-dra-psalms.zefania.xml"
@@ -164,12 +172,20 @@ DOUAY_FIRST_TIM = VENDOR / "open-bibles" / "eng-dra-1timothy.zefania.xml"
 DOUAY_SECOND_TIM = VENDOR / "open-bibles" / "eng-dra-2timothy.zefania.xml"
 DOUAY_TITUS = VENDOR / "open-bibles" / "eng-dra-titus.zefania.xml"
 DOUAY_PHILEMON = VENDOR / "open-bibles" / "eng-dra-philemon.zefania.xml"
+DOUAY_HEBREWS = VENDOR / "open-bibles" / "eng-dra-hebrews.zefania.xml"
+DOUAY_JAMES = VENDOR / "open-bibles" / "eng-dra-james.zefania.xml"
+DOUAY_FIRST_PET = VENDOR / "open-bibles" / "eng-dra-1peter.zefania.xml"
+DOUAY_SECOND_PET = VENDOR / "open-bibles" / "eng-dra-2peter.zefania.xml"
+DOUAY_FIRST_JOHN = VENDOR / "open-bibles" / "eng-dra-1john.zefania.xml"
+DOUAY_SECOND_JOHN = VENDOR / "open-bibles" / "eng-dra-2john.zefania.xml"
+DOUAY_THIRD_JOHN = VENDOR / "open-bibles" / "eng-dra-3john.zefania.xml"
+DOUAY_JUDE = VENDOR / "open-bibles" / "eng-dra-jude.zefania.xml"
 DICTLINE = VENDOR / "whitaker" / "DICTLINE.GEN"
 DRBO_DOUAY = VENDOR / "drbo" / "drbo_douay.json"
-DRBO_DOUAY_SHA256 = "52d9385a2c9216832e9b86f1b2619506ebc8b501b1e87ffe8c0f2fd070081213"
+DRBO_DOUAY_SHA256 = "2c35f7d0dc792b63044ad73964d3c9ba12217df5b9bb5ae33c2af7ac60c12359"
 
-PACK_VERSION = "0.1.71-poc"
-BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc", "Prov": "0.1.42-poc", "Eccl": "0.1.43-poc", "Song": "0.1.44-poc", "Wis": "0.1.45-poc", "Sir": "0.1.46-poc", "Isa": "0.1.47-poc", "Jer": "0.1.48-poc", "Lam": "0.1.49-poc", "Bar": "0.1.50-poc", "Ezek": "0.1.51-poc", "Dan": "0.1.52-poc", "Hos": "0.1.53-poc", "Joel": "0.1.54-poc", "Amos": "0.1.55-poc", "Obad": "0.1.56-poc", "Jonah": "0.1.57-poc", "Mic": "0.1.58-poc", "Nah": "0.1.59-poc", "Hab": "0.1.60-poc", "Zeph": "0.1.61-poc", "Hag": "0.1.62-poc", "Zech": "0.1.63-poc", "Mal": "0.1.64-poc", "1Macc": "0.1.65-poc", "2Macc": "0.1.66-poc", "Matt": "0.1.67-poc", "Mark": "0.1.67-poc", "Luke": "0.1.68-poc", "John": "0.1.68-poc", "Acts": "0.1.69-poc", "Rom": "0.1.69-poc", "1Cor": "0.1.70-poc", "2Cor": "0.1.70-poc", "Gal": "0.1.70-poc", "Eph": "0.1.71-poc", "Phil": "0.1.71-poc", "Col": "0.1.71-poc", "1Thess": "0.1.71-poc", "2Thess": "0.1.71-poc", "1Tim": "0.1.71-poc", "2Tim": "0.1.71-poc", "Titus": "0.1.71-poc", "Phlm": "0.1.71-poc"}
+PACK_VERSION = "0.1.72-poc"
+BOOK_VERSIONS = {"Gen": "0.1.24-poc", "Exo": "0.1.24-poc", "Lev": "0.1.24-poc", "Num": "0.1.24-poc", "Deut": "0.1.25-poc", "Josh": "0.1.26-poc", "Judg": "0.1.27-poc", "Ruth": "0.1.28-poc", "1Sam": "0.1.29-poc", "2Sam": "0.1.30-poc", "1Kgs": "0.1.31-poc", "2Kgs": "0.1.32-poc", "1Chr": "0.1.33-poc", "2Chr": "0.1.34-poc", "Ezra": "0.1.35-poc", "Neh": "0.1.36-poc", "Tob": "0.1.37-poc", "Jdt": "0.1.38-poc", "Esth": "0.1.39-poc", "Job": "0.1.40-poc", "Ps": "0.1.41-poc", "Prov": "0.1.42-poc", "Eccl": "0.1.43-poc", "Song": "0.1.44-poc", "Wis": "0.1.45-poc", "Sir": "0.1.46-poc", "Isa": "0.1.47-poc", "Jer": "0.1.48-poc", "Lam": "0.1.49-poc", "Bar": "0.1.50-poc", "Ezek": "0.1.51-poc", "Dan": "0.1.52-poc", "Hos": "0.1.53-poc", "Joel": "0.1.54-poc", "Amos": "0.1.55-poc", "Obad": "0.1.56-poc", "Jonah": "0.1.57-poc", "Mic": "0.1.58-poc", "Nah": "0.1.59-poc", "Hab": "0.1.60-poc", "Zeph": "0.1.61-poc", "Hag": "0.1.62-poc", "Zech": "0.1.63-poc", "Mal": "0.1.64-poc", "1Macc": "0.1.65-poc", "2Macc": "0.1.66-poc", "Matt": "0.1.67-poc", "Mark": "0.1.67-poc", "Luke": "0.1.68-poc", "John": "0.1.68-poc", "Acts": "0.1.69-poc", "Rom": "0.1.69-poc", "1Cor": "0.1.70-poc", "2Cor": "0.1.70-poc", "Gal": "0.1.70-poc", "Eph": "0.1.71-poc", "Phil": "0.1.71-poc", "Col": "0.1.71-poc", "1Thess": "0.1.71-poc", "2Thess": "0.1.71-poc", "1Tim": "0.1.71-poc", "2Tim": "0.1.71-poc", "Titus": "0.1.71-poc", "Phlm": "0.1.71-poc", "Heb": "0.1.72-poc", "Jas": "0.1.72-poc", "1Pet": "0.1.72-poc", "2Pet": "0.1.72-poc", "1John": "0.1.72-poc", "2John": "0.1.72-poc", "3John": "0.1.72-poc", "Jude": "0.1.72-poc"}
 GENERATED_AT = datetime.fromtimestamp(
     int(os.environ.get("SOURCE_DATE_EPOCH", DEFAULT_SOURCE_DATE_EPOCH)), timezone.utc
 ).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -1382,7 +1398,7 @@ SECOND_MACC_DOUAY_SOURCE: dict[tuple[int, int], tuple[int, int]] = {
     **{(14, v): (15, v) for v in range(1, 47)},
     **{(15, v): (16, v) for v in range(1, 41)},
 }
-DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}, "Wis": {}, "Sir": SIRACH_DOUAY_SOURCE, "Isa": ISAIAH_DOUAY_SOURCE, "Jer": JEREMIAH_DOUAY_SOURCE, "Lam": {}, "Bar": BARUCH_DOUAY_SOURCE, "Ezek": EZEKIEL_DOUAY_SOURCE, "Dan": DANIEL_DOUAY_SOURCE, "Hos": {}, "Joel": {}, "Amos": {}, "Obad": {}, "Jonah": {}, "Mic": MICAH_DOUAY_SOURCE, "Nah": {}, "Hab": {}, "Zeph": {}, "Hag": {}, "Zech": {}, "Mal": {}, "1Macc": {}, "2Macc": SECOND_MACC_DOUAY_SOURCE, "Matt": {}, "Mark": {}, "Luke": {}, "John": {(4, 17): (4, 16), (15, 10): (15, 1)}, "Acts": {}, "Rom": {(9, 10): (9, 1), (11, 10): (11, 1)}, "1Cor": {}, "2Cor": {}, "Gal": {}, "Eph": {}, "Phil": {}, "Col": {}, "1Thess": {(4, 13): (4, 12), (4, 14): (4, 13), (4, 15): (4, 14), (4, 16): (4, 15), (4, 17): (4, 16), (4, 18): (4, 17)}, "2Thess": {(2, 12): (2, 11), (2, 13): (2, 12), (2, 14): (2, 13), (2, 15): (2, 14), (2, 16): (2, 15), (2, 17): (2, 16)}, "1Tim": {}, "2Tim": {}, "Titus": {}, "Phlm": {}}
+DOUAY_SOURCES = {"Gen": GENESIS_DOUAY_SOURCE, "Exo": EXODUS_DOUAY_SOURCE, "Lev": {}, "Deut": DEUTERONOMY_DOUAY_SOURCE, "Josh": JOSHUA_DOUAY_SOURCE, "Judg": JUDGES_DOUAY_SOURCE, "Ruth": {}, "1Sam": FIRST_KINGS_DOUAY_SOURCE, "2Sam": SECOND_KINGS_DOUAY_SOURCE, "1Kgs": THIRD_KINGS_DOUAY_SOURCE, "2Kgs": {}, "1Chr": FIRST_PAR_DOUAY_SOURCE, "2Chr": SECOND_PAR_DOUAY_SOURCE, "Ezra": {}, "Neh": {}, "Tob": {}, "Jdt": JUDITH_DOUAY_SOURCE, "Esth": {}, "Job": JOB_DOUAY_SOURCE, "Ps": PSALMS_DOUAY_SOURCE, "Prov": {}, "Eccl": {}, "Song": {}, "Wis": {}, "Sir": SIRACH_DOUAY_SOURCE, "Isa": ISAIAH_DOUAY_SOURCE, "Jer": JEREMIAH_DOUAY_SOURCE, "Lam": {}, "Bar": BARUCH_DOUAY_SOURCE, "Ezek": EZEKIEL_DOUAY_SOURCE, "Dan": DANIEL_DOUAY_SOURCE, "Hos": {}, "Joel": {}, "Amos": {}, "Obad": {}, "Jonah": {}, "Mic": MICAH_DOUAY_SOURCE, "Nah": {}, "Hab": {}, "Zeph": {}, "Hag": {}, "Zech": {}, "Mal": {}, "1Macc": {}, "2Macc": SECOND_MACC_DOUAY_SOURCE, "Matt": {}, "Mark": {}, "Luke": {}, "John": {(4, 17): (4, 16), (15, 10): (15, 1)}, "Acts": {}, "Rom": {(9, 10): (9, 1), (11, 10): (11, 1)}, "1Cor": {}, "2Cor": {}, "Gal": {}, "Eph": {}, "Phil": {}, "Col": {}, "1Thess": {(4, 13): (4, 12), (4, 14): (4, 13), (4, 15): (4, 14), (4, 16): (4, 15), (4, 17): (4, 16), (4, 18): (4, 17)}, "2Thess": {(2, 12): (2, 11), (2, 13): (2, 12), (2, 14): (2, 13), (2, 15): (2, 14), (2, 16): (2, 15), (2, 17): (2, 16)}, "1Tim": {}, "2Tim": {}, "Titus": {}, "Phlm": {}, "Heb": {}, "Jas": {}, "1Pet": {}, "2Pet": {}, "1John": {}, "2John": {}, "3John": {}, "Jude": {}}
 
 
 DRBO_RESTORE_SOURCE = "Douay-Rheims Challoner (drbo.org)"
@@ -1508,6 +1524,17 @@ DRBO_RESTORES: dict[str, dict[tuple[int, int], str]] = {
     "2Tim": {},
     "Titus": {},
     "Phlm": {},
+    "Heb": {
+        (11, 14): "For they that say these things, do signify that they seek a country.",
+        (11, 15): "And truly if they had been mindful of that from whence they came out, they had doubtless time to return.",
+    },
+    "Jas": {},
+    "1Pet": {},
+    "2Pet": {},
+    "1John": {},
+    "2John": {},
+    "3John": {},
+    "Jude": {},
     "Rom": {
         (9, 1): 'I speak the truth in Christ, I lie not, my conscience bearing me witness in the Holy Ghost:',
         (9, 2): 'That I have great sadness, and continual sorrow in my heart.',
@@ -7345,6 +7372,35 @@ TITUS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
 }
 
 PHILEMON_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {}
+HEBREWS_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 5): (("to day", "today", 1),),
+    (3, 7): (("To day", "Today", 1),),
+    (3, 13): (("to day", "today", 1),),
+    (3, 15): (("To day", "Today", 1),),
+    (4, 7): (("To day", "Today", 2),),
+    (9, 15): (("trangressions", "transgressions", 1),),
+    (11, 38): (("in caved of", "in caves of", 1),),
+    (13, 8): (("to day", "today", 1),),
+}
+JAMES_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (2, 8): (("fulfil", "fulfill", 1),),
+    (4, 13): (("To day or to morrow", "Today or tomorrow", 1),),
+    (5, 4): (("Lord of sabaoth.", "Lord of Sabaoth.", 1),),
+}
+FIRST_PET_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (4, 2): (("in the flesh ,", "in the flesh,", 1),),
+}
+SECOND_PET_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {}
+FIRST_JOHN_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (3, 4): (("commmitteth", "committeth", 1),),
+    (3, 8): (("commmitteth", "committeth", 1),),
+    (3, 9): (("commmitteth", "committeth", 1),),
+}
+SECOND_JOHN_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {}
+THIRD_JOHN_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {}
+JUDE_DOUAY_FIXES: dict[tuple[int, int], tuple[tuple[str, str, int], ...]] = {
+    (1, 20): (("upon you most holy", "upon your most holy", 1),),
+}
 
 DOUAY_FIXES: dict[str, tuple[dict[tuple[int, int], tuple[tuple[str, str, int], ...]], ...]] = {
     "Gen": (GENESIS_DOUAY_FIXES, GENESIS_DOUAY_STYLE_FIXES),
@@ -7410,6 +7466,14 @@ DOUAY_FIXES: dict[str, tuple[dict[tuple[int, int], tuple[tuple[str, str, int], .
     "2Tim": (SECOND_TIM_DOUAY_FIXES,),
     "Titus": (TITUS_DOUAY_FIXES,),
     "Phlm": (PHILEMON_DOUAY_FIXES,),
+    "Heb": (HEBREWS_DOUAY_FIXES,),
+    "Jas": (JAMES_DOUAY_FIXES,),
+    "1Pet": (FIRST_PET_DOUAY_FIXES,),
+    "2Pet": (SECOND_PET_DOUAY_FIXES,),
+    "1John": (FIRST_JOHN_DOUAY_FIXES,),
+    "2John": (SECOND_JOHN_DOUAY_FIXES,),
+    "3John": (THIRD_JOHN_DOUAY_FIXES,),
+    "Jude": (JUDE_DOUAY_FIXES,),
 }
 DOUAY_SAME_VERSE_OVERLAP = 0.9
 DOUAY_PLACEHOLDER = re.compile(r"(?i)dummy|\[English underlay missing")
@@ -14262,6 +14326,14 @@ MACCABEES_ROWS = {
     "2 Timothy": ("2timothy_scriba_final.json", "fba5bc05035c2ba245eb7ff8a4f19de5b117174810b325497294f41ad2fe49a6", 657),
     "Titus": ("titus_scriba_final.json", "37b9cec93f6a414f5269e2eef65af88c3af5b82c1acc3bf2bf233c644915ac9b", 401),
     "Philemon": ("philemon_scriba_final.json", "e455aee7e3a756530c9b34bac27e4d0f0787c736509785c9b749afc02692061a", 195),
+    "Hebrews": ("hebrews_scriba_final.json", "15fcd655905f5b65a15b2dd1bd3b485a893734babe61e870ff1764bdc706630e", 1889),
+    "James": ("james_scriba_final.json", "1690e1b433de9159b7b58b2ab02e1e9ce8465baccb8d6143f7f471fd8b9e3992", 835),
+    "1 Peter": ("1peter_scriba_final.json", "dee7c34722341ddde30fc09505abfe50967d38a419683ad585e42f8bdbd13a7b", 852),
+    "2 Peter": ("2peter_scriba_final.json", "33e9b7ebd7558904ee8891dceeb0bdf94dd5848ddc7e823d55fba0411b11b5f9", 614),
+    "1 John": ("1john_scriba_final.json", "5848d21c6d3f776f7c8252ec52a9ffda1529bc11e71e97f7375605842f19d528", 497),
+    "2 John": ("2john_scriba_final.json", "bd034f8c9f4327f640a54fe8a869c71466ceb5ab7033ade3a2cfc8a53fd6c0a7", 148),
+    "3 John": ("3john_scriba_final.json", "7c16f74ca1ba97468a4b1269d2f281b95c67f600203a9dd9e773863095382dd9", 152),
+    "Jude": ("jude_scriba_final.json", "e13c1b40a3d4b4a7567179cefb15dddf1ded89760d27f5a55d0042c09846291b", 299),
 }
 
 
@@ -14599,6 +14671,70 @@ def philemon_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
     return maccabees_scriba_glosses(philemon_rows(), gloss_ids, title="Philemon")
 
 
+def hebrews_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "hebrews_scriba_final.json", "Hebrews")
+
+
+def hebrews_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(hebrews_rows(), gloss_ids, title="Hebrews")
+
+
+def james_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "james_scriba_final.json", "James")
+
+
+def james_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(james_rows(), gloss_ids, title="James")
+
+
+def first_pet_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "1peter_scriba_final.json", "1 Peter")
+
+
+def first_pet_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(first_pet_rows(), gloss_ids, title="1 Peter")
+
+
+def second_pet_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "2peter_scriba_final.json", "2 Peter")
+
+
+def second_pet_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(second_pet_rows(), gloss_ids, title="2 Peter")
+
+
+def first_john_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "1john_scriba_final.json", "1 John")
+
+
+def first_john_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(first_john_rows(), gloss_ids, title="1 John")
+
+
+def second_john_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "2john_scriba_final.json", "2 John")
+
+
+def second_john_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(second_john_rows(), gloss_ids, title="2 John")
+
+
+def third_john_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "3john_scriba_final.json", "3 John")
+
+
+def third_john_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(third_john_rows(), gloss_ids, title="3 John")
+
+
+def jude_rows() -> list[dict]:
+    return maccabees_rows(Path(__file__).resolve().parent / "data" / "jude_scriba_final.json", "Jude")
+
+
+def jude_scriba_glosses(gloss_ids: dict) -> tuple[dict, dict, int]:
+    return maccabees_scriba_glosses(jude_rows(), gloss_ids, title="Jude")
+
+
 def build_ephesians(gloss_ids: dict[str, dict], meta: dict):
     return _build_maccabees(gloss_ids, meta, osis="Eph", title="Ephesians", usfx_id="EPH", vulgate_path=VULGATE_EPHESIANS, douay_path=DOUAY_EPHESIANS, scriba_path=(Path(__file__).resolve().parent / "data") / "ephesians_scriba_final.json", division="Pauline Epistles")
 
@@ -14633,6 +14769,38 @@ def build_titus(gloss_ids: dict[str, dict], meta: dict):
 
 def build_philemon(gloss_ids: dict[str, dict], meta: dict):
     return _build_maccabees(gloss_ids, meta, osis="Phlm", title="Philemon", usfx_id="PHM", vulgate_path=VULGATE_PHILEMON, douay_path=DOUAY_PHILEMON, scriba_path=(Path(__file__).resolve().parent / "data") / "philemon_scriba_final.json", division="Pauline Epistles")
+
+
+def build_hebrews(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="Heb", title="Hebrews", usfx_id="HEB", vulgate_path=VULGATE_HEBREWS, douay_path=DOUAY_HEBREWS, scriba_path=(Path(__file__).resolve().parent / "data") / "hebrews_scriba_final.json", division="Pauline Epistles")
+
+
+def build_james(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="Jas", title="James", usfx_id="JAS", vulgate_path=VULGATE_JAMES, douay_path=DOUAY_JAMES, scriba_path=(Path(__file__).resolve().parent / "data") / "james_scriba_final.json", division="Catholic Epistles")
+
+
+def build_first_pet(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="1Pet", title="1 Peter", usfx_id="1PE", vulgate_path=VULGATE_FIRST_PET, douay_path=DOUAY_FIRST_PET, scriba_path=(Path(__file__).resolve().parent / "data") / "1peter_scriba_final.json", division="Catholic Epistles")
+
+
+def build_second_pet(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="2Pet", title="2 Peter", usfx_id="2PE", vulgate_path=VULGATE_SECOND_PET, douay_path=DOUAY_SECOND_PET, scriba_path=(Path(__file__).resolve().parent / "data") / "2peter_scriba_final.json", division="Catholic Epistles")
+
+
+def build_first_john(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="1John", title="1 John", usfx_id="1JN", vulgate_path=VULGATE_FIRST_JOHN, douay_path=DOUAY_FIRST_JOHN, scriba_path=(Path(__file__).resolve().parent / "data") / "1john_scriba_final.json", division="Catholic Epistles")
+
+
+def build_second_john(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="2John", title="2 John", usfx_id="2JN", vulgate_path=VULGATE_SECOND_JOHN, douay_path=DOUAY_SECOND_JOHN, scriba_path=(Path(__file__).resolve().parent / "data") / "2john_scriba_final.json", division="Catholic Epistles")
+
+
+def build_third_john(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="3John", title="3 John", usfx_id="3JN", vulgate_path=VULGATE_THIRD_JOHN, douay_path=DOUAY_THIRD_JOHN, scriba_path=(Path(__file__).resolve().parent / "data") / "3john_scriba_final.json", division="Catholic Epistles")
+
+
+def build_jude(gloss_ids: dict[str, dict], meta: dict):
+    return _build_maccabees(gloss_ids, meta, osis="Jude", title="Jude", usfx_id="JUD", vulgate_path=VULGATE_JUDE, douay_path=DOUAY_JUDE, scriba_path=(Path(__file__).resolve().parent / "data") / "jude_scriba_final.json", division="Catholic Epistles")
 
 
 
@@ -14881,6 +15049,14 @@ def build(out_root: Path = ROOT):
     second_tim_pack, second_tim_stats, second_tim_notes = build_second_tim(gloss_ids, pack["meta"])
     titus_pack, titus_stats, titus_notes = build_titus(gloss_ids, pack["meta"])
     philemon_pack, philemon_stats, philemon_notes = build_philemon(gloss_ids, pack["meta"])
+    hebrews_pack, hebrews_stats, hebrews_notes = build_hebrews(gloss_ids, pack["meta"])
+    james_pack, james_stats, james_notes = build_james(gloss_ids, pack["meta"])
+    first_pet_pack, first_pet_stats, first_pet_notes = build_first_pet(gloss_ids, pack["meta"])
+    second_pet_pack, second_pet_stats, second_pet_notes = build_second_pet(gloss_ids, pack["meta"])
+    first_john_pack, first_john_stats, first_john_notes = build_first_john(gloss_ids, pack["meta"])
+    second_john_pack, second_john_stats, second_john_notes = build_second_john(gloss_ids, pack["meta"])
+    third_john_pack, third_john_stats, third_john_notes = build_third_john(gloss_ids, pack["meta"])
+    jude_pack, jude_stats, jude_notes = build_jude(gloss_ids, pack["meta"])
     reviewed_notes = {**reviewed_notes, **job_notes}
     reviewed_notes = {**reviewed_notes, **ps_notes}
     reviewed_notes = {**reviewed_notes, **prov_notes}
@@ -14892,14 +15068,14 @@ def build(out_root: Path = ROOT):
     reviewed_notes = {**reviewed_notes, **jer_notes}
     reviewed_notes = {**reviewed_notes, **lam_notes}
     reviewed_notes = {**reviewed_notes, **bar_notes, **ezek_notes, **dan_notes, **hos_notes, **joel_notes, **amos_notes, **obad_notes, **jonah_notes, **mic_notes, **nah_notes, **hab_notes, **zeph_notes, **hag_notes, **zech_notes, **mal_notes, **m1_notes, **m2_notes, **matt_notes, **mark_notes, **luke_notes, **john_notes, **acts_notes, **romans_notes, **first_cor_notes, **second_cor_notes, **galatians_notes}
-    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats, prov_stats, eccl_stats, song_stats, wis_stats, sir_stats, isa_stats, jer_stats, lam_stats, bar_stats, ezek_stats, dan_stats, hos_stats, joel_stats, amos_stats, obad_stats, jonah_stats, mic_stats, nah_stats, hab_stats, zeph_stats, hag_stats, zech_stats, mal_stats, m1_stats, m2_stats, matt_stats, mark_stats, luke_stats, john_stats, acts_stats, romans_stats, first_cor_stats, second_cor_stats, galatians_stats, ephesians_stats, philippians_stats, colossians_stats, first_thess_stats, second_thess_stats, first_tim_stats, second_tim_stats, titus_stats, philemon_stats)
+    later_books = (exodus_stats, leviticus_stats, numbers_stats, deuteronomy_stats, joshua_stats, judges_stats, ruth_stats, first_kings_stats, second_kings_stats, third_kings_stats, fourth_kings_stats, first_par_stats, second_par_stats, first_esdras_stats, second_esdras_stats, tobit_stats, judith_stats, esther_stats, job_stats, ps_stats, prov_stats, eccl_stats, song_stats, wis_stats, sir_stats, isa_stats, jer_stats, lam_stats, bar_stats, ezek_stats, dan_stats, hos_stats, joel_stats, amos_stats, obad_stats, jonah_stats, mic_stats, nah_stats, hab_stats, zeph_stats, hag_stats, zech_stats, mal_stats, m1_stats, m2_stats, matt_stats, mark_stats, luke_stats, john_stats, acts_stats, romans_stats, first_cor_stats, second_cor_stats, galatians_stats, ephesians_stats, philippians_stats, colossians_stats, first_thess_stats, second_thess_stats, first_tim_stats, second_tim_stats, titus_stats, philemon_stats, hebrews_stats, james_stats, first_pet_stats, second_pet_stats, first_john_stats, second_john_stats, third_john_stats, jude_stats)
 
     catalog = {
         "name": "latin-learner",
         "version": PACK_VERSION,
         "generatedAt": GENERATED_AT,
-        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus and Philemon (POC)",
-        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon)",
+        "scope": "Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John and Jude (POC)",
+        "navOrder": "Catholic canon (Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Kings, 2 Kings, 3 Kings, 4 Kings, 1 Paralipomenon, 2 Paralipomenon, 1 Esdras, 2 Esdras, Tobias, Judith, Esther, Job, Psalms, Proverbs, Ecclesiastes, Canticle of Canticles, Wisdom, Ecclesiasticus, Isaias, Jeremias, Lamentations, Baruch, Ezechiel, Daniel, Osee, Joel, Amos, Abdias, Jonas, Micheas, Nahum, Habacuc, Sophonias, Aggeus, Zacharias, Malachias, 1 Machabees, 2 Machabees, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude)",
         "latinPin": "Clementine Vulgate USFX (open-bibles)",
         "books": [
             {
@@ -15542,6 +15718,86 @@ def build(out_root: Path = ROOT):
                 "asset": "data/books/Phlm.json",
                 "assetGz": "data/books/Phlm.json.gz",
             },
+            {
+                "osis": "Heb",
+                "title": "Hebrews",
+                "division": "Pauline Epistles",
+                "order": 64,
+                "chapters": hebrews_stats["chapters"],
+                "verses": hebrews_stats["verses"],
+                "asset": "data/books/Heb.json",
+                "assetGz": "data/books/Heb.json.gz",
+            },
+            {
+                "osis": "Jas",
+                "title": "James",
+                "division": "Catholic Epistles",
+                "order": 65,
+                "chapters": james_stats["chapters"],
+                "verses": james_stats["verses"],
+                "asset": "data/books/Jas.json",
+                "assetGz": "data/books/Jas.json.gz",
+            },
+            {
+                "osis": "1Pet",
+                "title": "1 Peter",
+                "division": "Catholic Epistles",
+                "order": 66,
+                "chapters": first_pet_stats["chapters"],
+                "verses": first_pet_stats["verses"],
+                "asset": "data/books/1Pet.json",
+                "assetGz": "data/books/1Pet.json.gz",
+            },
+            {
+                "osis": "2Pet",
+                "title": "2 Peter",
+                "division": "Catholic Epistles",
+                "order": 67,
+                "chapters": second_pet_stats["chapters"],
+                "verses": second_pet_stats["verses"],
+                "asset": "data/books/2Pet.json",
+                "assetGz": "data/books/2Pet.json.gz",
+            },
+            {
+                "osis": "1John",
+                "title": "1 John",
+                "division": "Catholic Epistles",
+                "order": 68,
+                "chapters": first_john_stats["chapters"],
+                "verses": first_john_stats["verses"],
+                "asset": "data/books/1John.json",
+                "assetGz": "data/books/1John.json.gz",
+            },
+            {
+                "osis": "2John",
+                "title": "2 John",
+                "division": "Catholic Epistles",
+                "order": 69,
+                "chapters": second_john_stats["chapters"],
+                "verses": second_john_stats["verses"],
+                "asset": "data/books/2John.json",
+                "assetGz": "data/books/2John.json.gz",
+            },
+            {
+                "osis": "3John",
+                "title": "3 John",
+                "division": "Catholic Epistles",
+                "order": 70,
+                "chapters": third_john_stats["chapters"],
+                "verses": third_john_stats["verses"],
+                "asset": "data/books/3John.json",
+                "assetGz": "data/books/3John.json.gz",
+            },
+            {
+                "osis": "Jude",
+                "title": "Jude",
+                "division": "Catholic Epistles",
+                "order": 71,
+                "chapters": jude_stats["chapters"],
+                "verses": jude_stats["verses"],
+                "asset": "data/books/Jude.json",
+                "assetGz": "data/books/Jude.json.gz",
+            },
         ],
         "glossesAsset": "data/glosses.json",
         "glossesAssetGz": "data/glosses.json.gz",
@@ -15559,7 +15815,7 @@ def build(out_root: Path = ROOT):
 
     assert list(BOOK_VERSIONS) == [book["osis"] for book in catalog["books"]], list(BOOK_VERSIONS)
     assert PACK_VERSION == max(BOOK_VERSIONS.values(), key=pack_version_key), BOOK_VERSIONS
-    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack, "Prov": prov_pack, "Eccl": eccl_pack, "Song": song_pack, "Wis": wis_pack, "Sir": sir_pack, "Isa": isa_pack, "Jer": jer_pack, "Lam": lam_pack, "Bar": bar_pack, "Ezek": ezek_pack, "Dan": dan_pack, "Hos": hos_pack, "Joel": joel_pack, "Amos": amos_pack, "Obad": obad_pack, "Jonah": jonah_pack, "Mic": mic_pack, "Nah": nah_pack, "Hab": hab_pack, "Zeph": zeph_pack, "Hag": hag_pack, "Zech": zech_pack, "Mal": mal_pack, "1Macc": m1_pack, "2Macc": m2_pack, "Matt": matt_pack, "Mark": mark_pack, "Luke": luke_pack, "John": john_pack, "Acts": acts_pack, "Rom": romans_pack, "1Cor": first_cor_pack, "2Cor": second_cor_pack, "Gal": galatians_pack, "Eph": ephesians_pack, "Phil": philippians_pack, "Col": colossians_pack, "1Thess": first_thess_pack, "2Thess": second_thess_pack, "1Tim": first_tim_pack, "2Tim": second_tim_pack, "Titus": titus_pack, "Phlm": philemon_pack})
+    douay_guard({"Gen": pack, "Exo": exodus_pack, "Lev": leviticus_pack, "Num": numbers_pack, "Deut": deuteronomy_pack, "Josh": joshua_pack, "Judg": judges_pack, "Ruth": ruth_pack, "1Sam": first_kings_pack, "2Sam": second_kings_pack, "1Kgs": third_kings_pack, "2Kgs": fourth_kings_pack, "1Chr": first_par_pack, "2Chr": second_par_pack, "Ezra": first_esdras_pack, "Neh": second_esdras_pack, "Tob": tobit_pack, "Jdt": judith_pack, "Esth": esther_pack, "Job": job_pack, "Ps": ps_pack, "Prov": prov_pack, "Eccl": eccl_pack, "Song": song_pack, "Wis": wis_pack, "Sir": sir_pack, "Isa": isa_pack, "Jer": jer_pack, "Lam": lam_pack, "Bar": bar_pack, "Ezek": ezek_pack, "Dan": dan_pack, "Hos": hos_pack, "Joel": joel_pack, "Amos": amos_pack, "Obad": obad_pack, "Jonah": jonah_pack, "Mic": mic_pack, "Nah": nah_pack, "Hab": hab_pack, "Zeph": zeph_pack, "Hag": hag_pack, "Zech": zech_pack, "Mal": mal_pack, "1Macc": m1_pack, "2Macc": m2_pack, "Matt": matt_pack, "Mark": mark_pack, "Luke": luke_pack, "John": john_pack, "Acts": acts_pack, "Rom": romans_pack, "1Cor": first_cor_pack, "2Cor": second_cor_pack, "Gal": galatians_pack, "Eph": ephesians_pack, "Phil": philippians_pack, "Col": colossians_pack, "1Thess": first_thess_pack, "2Thess": second_thess_pack, "1Tim": first_tim_pack, "2Tim": second_tim_pack, "Titus": titus_pack, "Phlm": philemon_pack, "Heb": hebrews_pack, "Jas": james_pack, "1Pet": first_pet_pack, "2Pet": second_pet_pack, "1John": first_john_pack, "2John": second_john_pack, "3John": third_john_pack, "Jude": jude_pack})
     user_notes.sanitize(gloss_ids, reviewed_notes)
     gloss_ids = dict(sorted(gloss_ids.items()))
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -15638,6 +15894,14 @@ def build(out_root: Path = ROOT):
     write_json_gz(ASSETS / "books" / "2Tim.json", second_tim_pack)
     write_json_gz(ASSETS / "books" / "Titus.json", titus_pack)
     write_json_gz(ASSETS / "books" / "Phlm.json", philemon_pack)
+    write_json_gz(ASSETS / "books" / "Heb.json", hebrews_pack)
+    write_json_gz(ASSETS / "books" / "Jas.json", james_pack)
+    write_json_gz(ASSETS / "books" / "1Pet.json", first_pet_pack)
+    write_json_gz(ASSETS / "books" / "2Pet.json", second_pet_pack)
+    write_json_gz(ASSETS / "books" / "1John.json", first_john_pack)
+    write_json_gz(ASSETS / "books" / "2John.json", second_john_pack)
+    write_json_gz(ASSETS / "books" / "3John.json", third_john_pack)
+    write_json_gz(ASSETS / "books" / "Jude.json", jude_pack)
     reject_gloss_control_characters(gloss_ids)
     gloss_map = gloss_ids
     write_json_gz(ASSETS / "glosses.json", gloss_map)
@@ -15904,6 +16168,38 @@ def build(out_root: Path = ROOT):
     )
     (REPORTS / "pack_philemon.json").write_text(
         json.dumps({"book": "Phlm", **philemon_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_hebrews.json").write_text(
+        json.dumps({"book": "Heb", **hebrews_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_james.json").write_text(
+        json.dumps({"book": "Jas", **james_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_1peter.json").write_text(
+        json.dumps({"book": "1Pet", **first_pet_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_2peter.json").write_text(
+        json.dumps({"book": "2Pet", **second_pet_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_1john.json").write_text(
+        json.dumps({"book": "1John", **first_john_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_2john.json").write_text(
+        json.dumps({"book": "2John", **second_john_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_3john.json").write_text(
+        json.dumps({"book": "3John", **third_john_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    (REPORTS / "pack_jude.json").write_text(
+        json.dumps({"book": "Jude", **jude_stats, "glossCount": len(gloss_ids)}, indent=2) + "\n",
         encoding="utf-8",
     )
     (REPORTS / "pack_2macc.json").write_text(json.dumps(m2_stats, indent=2) + "\n", encoding="utf-8")
